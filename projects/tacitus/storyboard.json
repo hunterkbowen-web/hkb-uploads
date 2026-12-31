@@ -1,0 +1,433 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b2a8",
+"hst": "bowl",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#e0d8c4"
+},
+"feel": "sly"
+}
+],
+"title": "HE HATED THEM",
+"turn": "h1:written"
+},
+{
+"at": "h1:written",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b2a8",
+"hst": "bowl",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#e0d8c4"
+},
+"feel": "sly",
+"act": "teach"
+}
+],
+"title": {
+"text": "AN ENEMY",
+"at": "h1:despised"
+},
+"blank": false
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b2a8",
+"hst": "bowl",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#e0d8c4"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "FACTS RIGHT",
+"at": "h2:right"
+}
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b2a8",
+"hst": "bowl",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#e0d8c4"
+},
+"feel": "proud",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": "TACITUS"
+},
+{
+"at": "s1:around",
+"recipe": "page",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b2a8",
+"hst": "bowl",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#e0d8c4"
+},
+"feel": "calm",
+"act": "point"
+}
+],
+"title": "AD 116",
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "march",
+"mood": "fire",
+"set": "rome",
+"title": "ROME BURNS"
+},
+{
+"at": "s2:nero",
+"recipe": "crowd",
+"mood": "fire",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "BLAME THEM",
+"at": "s2:christians"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s3",
+"recipe": "question",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b2a8",
+"hst": "bowl",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#e0d8c4"
+},
+"feel": "calm"
+}
+],
+"title": "WHO?"
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "CHRISTUS",
+"at": "s4:christus"
+}
+},
+{
+"at": "s4:reign",
+"recipe": "talk",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "pilate",
+"feel": "worried",
+"talk": true
+},
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "PILATE",
+"at": "s4:pilate"
+}
+},
+{
+"at": "s5",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "disciple0",
+"feel": "happy"
+},
+{
+"who": "disciple1",
+"feel": "calm"
+},
+{
+"who": "woman0",
+"feel": "joy"
+}
+],
+"title": "JUDEA",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s5:spread",
+"recipe": "crowd",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy",
+"act": "welcome"
+}
+],
+"title": "TO ROME",
+"crowdDo": "cheer"
+},
+{
+"at": "s6",
+"recipe": "shadow",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b2a8",
+"hst": "bowl",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#e0d8c4"
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "SUPERSTITION",
+"at": "s6:superstition"
+},
+"turn": "s6:nothing"
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "WHY IT MATTERS",
+"blank": false
+},
+{
+"at": "s7:no",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": "NO REASON TO"
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "GENUINE",
+"at": "s8:genuine"
+}
+},
+{
+"at": "s9",
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": "FROM CHRISTIANS?"
+},
+{
+"at": "s9:even",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b2a8",
+"hst": "bowl",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#e0d8c4"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "PLAIN HISTORY",
+"blank": false
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": "CHRIST"
+},
+{
+"at": "s10:under",
+"recipe": "talk",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "pilate",
+"feel": "worried",
+"talk": true
+}
+],
+"title": "UNDER PILATE"
+},
+{
+"at": "s10:just",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "disciple2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE GOSPELS",
+"at": "s10:gospels"
+},
+"prop": "book"
+},
+{
+"at": "s11",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b2a8",
+"hst": "bowl",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#e0d8c4"
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": "AN ENEMY"
+}
+]
+}

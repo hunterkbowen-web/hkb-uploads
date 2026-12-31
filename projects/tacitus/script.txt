@@ -1,0 +1,14 @@
+# Tacitus on Christ. Mon Jan 12, 10 AM Eastern. Apologetics.
+h1 | One of the earliest Roman records of Jesus was written by a man who despised Christians. | pause .3 | speed .95
+h2 | And he still got the key facts right. | pause .45
+s1 | Tacitus was a Roman senator and historian. Around AD one sixteen, he wrote a history of the emperors. | pause .35
+s2 | Describing the great fire of Rome in AD sixty-four, he says Nero blamed a group the crowd called Christians. | pause .35
+s3 | Then he explains where the name came from. | pause .3
+s4 | Christus, he writes, was executed in the reign of Tiberius, by Pontius Pilate. | pause .5 | speed .95
+s5 | The movement started in Judea, he says, and spread all the way to Rome. | pause .35
+s6 | He calls it a deadly superstition. He has nothing kind to say about it. | pause .4
+s7 | That's why historians value it. He had no reason to help the Christian story. | pause .4
+s8 | Most scholars, Christian or not, accept the passage as genuine. | pause .35
+s9 | Some think he may have heard it from Christians. Even so, a hostile Roman wrote it down as plain history. | pause .45
+s10 | A man called Christ. Executed under Pilate. While Tiberius ruled. Just like the Gospels say. | pause .5 | speed .95
+s11 | Written by an enemy. What other ancient source would you add? | pause .2
