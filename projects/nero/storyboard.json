@@ -1,0 +1,410 @@
+{
+"shots": [
+{
+"recipe": "march",
+"mood": "fire",
+"set": "rome",
+"title": "ROME BURNS"
+},
+{
+"at": "h1:and",
+"recipe": "shadow",
+"mood": "fire",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "BLAME",
+"at": "h1:blame"
+},
+"turn": "h1:blame"
+},
+{
+"at": "h2",
+"recipe": "crowd",
+"mood": "fire",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "sly",
+"act": "point"
+}
+],
+"title": {
+"text": "THE CHRISTIANS",
+"at": "h2:christians"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "fire",
+"set": "rome",
+"cast": [
+{
+"who": "man0",
+"feel": "scared"
+}
+],
+"count": 6,
+"label": "DAYS"
+},
+{
+"at": "s1:of",
+"recipe": "rain",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": "woman0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "14 DISTRICTS",
+"at": "s1:districts"
+},
+"thing": "paper"
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": "man1",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": "RUMORS",
+"crowdDo": "murmur"
+},
+{
+"at": "s2:the",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b2a8",
+"hst": "bowl",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#e0d8c4"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "TACITUS",
+"at": "s2:tacitus"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man2",
+"feel": "worried"
+}
+],
+"title": "BLAME THEM"
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b2a8",
+"hst": "bowl",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#e0d8c4"
+},
+"feel": "sad"
+}
+],
+"title": "A MOCKERY"
+},
+{
+"at": "s4:some",
+"recipe": "shadow",
+"mood": "blood",
+"set": "rome",
+"cast": [
+{
+"who": "woman1",
+"feel": "scared"
+}
+],
+"title": {
+"text": "ANIMAL SKINS",
+"at": "s4:skins"
+},
+"turn": "s4:dogs"
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "blood",
+"set": "city",
+"cast": [
+{
+"who": "man3",
+"feel": "sad",
+"look": "down"
+}
+],
+"title": "CRUCIFIED"
+},
+{
+"at": "s6",
+"recipe": "march",
+"mood": "fire",
+"set": "garden",
+"title": {
+"text": "TORCHES",
+"at": "s6:fire"
+}
+},
+{
+"at": "s6:in",
+"recipe": "shadow",
+"mood": "fire",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "HIS GARDENS",
+"at": "s6:gardens"
+}
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "joy",
+"act": "cheer"
+}
+],
+"title": "GAMES",
+"crowdDo": "cheer"
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b2a8",
+"hst": "bowl",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#e0d8c4"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "BACKFIRED",
+"at": "s8:backfired"
+}
+},
+{
+"at": "s8:says",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "woman0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "PITY",
+"at": "s8:pity"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "man0",
+"feel": "sad",
+"talk": true
+},
+{
+"who": "woman1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "ONE MAN'S CRUELTY",
+"at": "s9:cruelty"
+}
+},
+{
+"at": "s10",
+"recipe": "walk",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": "disciple0",
+"feel": "calm"
+},
+{
+"who": "disciple1",
+"feel": "calm"
+}
+],
+"title": "PETER AND PAUL",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s11",
+"recipe": "leave",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "scared"
+}
+],
+"title": "AD 68",
+"turn": "s11:later"
+},
+{
+"at": "s11:the",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "joy",
+"act": "bless"
+}
+],
+"title": {
+"text": "OUTLIVED",
+"at": "s11:outlived"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s12",
+"recipe": "close",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "woman0",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": "WHAT WOULD YOU DO?"
+}
+]
+}

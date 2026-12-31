@@ -1,0 +1,15 @@
+# Nero's torches. Fri Jan 16, 10 AM Eastern.
+h1 | In AD sixty-four, Rome burned, and the emperor needed someone to blame. | pause .3 | speed .95
+h2 | He chose the Christians, and lit his gardens with them. | pause .45
+s1 | The fire burned for six days. Of Rome's fourteen districts, only four came through untouched. | pause .35
+s2 | Rumors said Nero wanted it. The historian Tacitus says nobody knew for sure. | pause .35
+s3 | To end the rumors, Nero blamed a group most Romans already disliked. | pause .35
+s4 | Tacitus says the deaths were made into a mockery. Some were dressed in animal skins and torn by dogs. | pause .4
+s5 | Some were crucified. | pause .35
+s6 | And some were set on fire, to light the night, in Nero's own gardens. | pause .5
+s7 | Nero held games there, and walked through the crowd dressed as a chariot driver. | pause .4
+s8 | But it backfired. Tacitus, who hated Christians, says people began to pity them. | pause .4
+s9 | They seemed to be dying, he wrote, not for the public good, but for one man's cruelty. | pause .45
+s10 | Christian tradition says Peter and Paul were both killed in Rome under Nero. | pause .35
+s11 | Nero died four years later. The faith he tried to burn outlived his empire. | pause .35 | speed .95
+s12 | What would you have done in that crowd? | pause .2
