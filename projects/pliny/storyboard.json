@@ -1,0 +1,448 @@
+{
+"shots": [
+{
+"recipe": "question",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": "CENTURIES LATER?"
+},
+{
+"at": "h1:a",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#3a4a6a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "A ROMAN LETTER",
+"at": "h1:letter"
+},
+"blank": false
+},
+{
+"at": "h2",
+"recipe": "talk",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#3a4a6a"
+},
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "woman0",
+"feel": "scared"
+}
+],
+"title": {
+"text": "INTERROGATED",
+"at": "h2:interrogating"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#3a4a6a"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "PLINY",
+"at": "s1:pliny"
+},
+"style": "march",
+"crowd": false
+},
+{
+"at": "s1:governor",
+"recipe": "count",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#3a4a6a"
+},
+"feel": "calm"
+}
+],
+"count": 112,
+"label": "AD"
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": "man1",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": "ACCUSED",
+"crowdDo": "murmur"
+},
+{
+"at": "s2:so",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#3a4a6a"
+},
+"feel": "worried",
+"talk": true
+},
+{
+"who": {
+"skin": "a",
+"hair": "#8a8680",
+"hst": "bowl",
+"age": 1,
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "TRAJAN",
+"at": "s2:trajan"
+}
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#3a4a6a"
+},
+"feel": "angry"
+}
+],
+"title": {
+"text": "3 TIMES",
+"at": "s3:three"
+}
+},
+{
+"at": "s3:if",
+"recipe": "shadow",
+"mood": "blood",
+"set": "rome",
+"cast": [
+{
+"who": "man3",
+"feel": "calm"
+}
+],
+"title": {
+"text": "EXECUTED",
+"at": "s3:executed"
+},
+"turn": "s3:executed"
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "woman1",
+"feel": "scared"
+}
+],
+"title": {
+"text": "DEACONESSES",
+"at": "s4:deaconesses"
+}
+},
+{
+"at": "s4:to",
+"recipe": "question",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#3a4a6a"
+},
+"feel": "worried"
+}
+],
+"title": "WHAT WENT ON?"
+},
+{
+"at": "s5",
+"recipe": "walk",
+"mood": "night",
+"set": "village",
+"cast": [
+{
+"who": "woman0",
+"feel": "calm"
+},
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BEFORE DAWN",
+"at": "s5:dawn"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s5:sang",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "woman1",
+"feel": "joy",
+"act": "pray"
+}
+],
+"title": {
+"text": "TO CHRIST, AS TO A GOD",
+"at": "s5:god"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "man0",
+"feel": "calm",
+"talk": true,
+"act": "pray"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "AN OATH",
+"at": "s6:oath"
+}
+},
+{
+"at": "s6:then",
+"recipe": "talk",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "kid1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A SIMPLE MEAL",
+"at": "s6:meal"
+},
+"prop": "bread"
+},
+{
+"at": "s7",
+"recipe": "shadow",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#3a4a6a"
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "SUPERSTITION",
+"at": "s7:superstition"
+},
+"turn": "s7:but"
+},
+{
+"at": "s7:but",
+"recipe": "question",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#3a4a6a"
+},
+"feel": "worried"
+}
+],
+"title": "NO CRIME"
+},
+{
+"at": "s8",
+"recipe": "page",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a8680",
+"hst": "bowl",
+"age": 1,
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "calm",
+"act": "stop"
+}
+],
+"title": {
+"text": "DON'T HUNT THEM",
+"at": "s8:hunt"
+},
+"blank": false
+},
+{
+"at": "s9",
+"recipe": "count",
+"mood": "dawn",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"count": 80,
+"label": "YEARS AFTER"
+},
+{
+"at": "s9:two",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BEFORE NICAEA",
+"at": "s9:nicaea"
+},
+"prop": "book"
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "woman0",
+"feel": "joy",
+"act": "pray"
+}
+],
+"title": {
+"text": "ALREADY",
+"at": "s10:already"
+},
+"crowdDo": "cheer"
+}
+]
+}

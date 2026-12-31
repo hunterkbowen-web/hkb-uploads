@@ -1,0 +1,13 @@
+# Pliny's letter. Mon Jan 18, 10 AM Eastern. Apologetics.
+h1 | Some say Christians only started calling Jesus God centuries later. A Roman governor's letter says otherwise. | pause .3 | speed .95
+h2 | He was interrogating Christians, and he wrote down what they did. | pause .45
+s1 | Around AD one twelve, Pliny the Younger was governor of a Roman province in what's now northern Turkey. | pause .35
+s2 | People were being accused of being Christians, so he wrote to the emperor, Trajan, for advice. | pause .4
+s3 | He asked them three times. If they kept saying yes, he had them executed. | pause .45
+s4 | He even had two slave women, called deaconesses, tortured, to find out what really went on. | pause .4
+s5 | What did he find? They met on a fixed day, before dawn, and sang a hymn to Christ, as to a god. | pause .55 | speed .95
+s6 | They swore an oath not to steal, not to commit adultery, and not to break their word. Then they shared a simple meal. | pause .4
+s7 | Pliny called it a depraved and excessive superstition. But he found no crime. | pause .45
+s8 | Trajan wrote back: don't hunt them down, and don't accept anonymous accusations. | pause .4
+s9 | This was about eighty years after the cross, and two centuries before the Council of Nicaea. | pause .4
+s10 | And Christians were already singing to Christ, as to a god. | pause .2 | speed .95
