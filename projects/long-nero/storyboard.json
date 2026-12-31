@@ -1,0 +1,1071 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "march",
+"mood": "fire",
+"set": "rome",
+"title": "1. THE FIRE"
+},
+{
+"at": "a1:started",
+"recipe": "crowd",
+"mood": "fire",
+"set": "rome",
+"cast": [
+{
+"who": "man0",
+"feel": "scared"
+}
+],
+"title": {
+"text": "AD 64",
+"at": "a1:sixty-four"
+},
+"crowdDo": "shock"
+},
+{
+"at": "a2",
+"recipe": "walk",
+"mood": "storm",
+"set": "rome",
+"cast": [
+{
+"who": "woman0",
+"feel": "scared"
+},
+{
+"who": "kid0",
+"feel": "scared"
+}
+],
+"title": {
+"text": "THE WIND",
+"at": "a2:wind"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "a3",
+"recipe": "count",
+"mood": "fire",
+"set": "rome",
+"cast": [
+{
+"who": "man1",
+"feel": "worried"
+}
+],
+"count": 6,
+"label": "DAYS"
+},
+{
+"at": "a4",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b2a8",
+"hst": "bowl",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#e0d8c4"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "14 DISTRICTS",
+"at": "a4:fourteen"
+},
+"blank": false
+},
+{
+"at": "a4:three",
+"recipe": "rain",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": "man2",
+"feel": "sad"
+}
+],
+"title": {
+"text": "3 GONE",
+"at": "a4:three"
+},
+"thing": "paper"
+},
+{
+"at": "a4:only",
+"recipe": "close",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "woman1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "4 UNTOUCHED",
+"at": "a4:four"
+}
+},
+{
+"at": "b1",
+"recipe": "question",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": "man3",
+"feel": "worried"
+}
+],
+"title": "2. DID NERO FIDDLE?"
+},
+{
+"at": "b2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "ANTIUM",
+"at": "b2:antium"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "b3",
+"recipe": "talk",
+"mood": "day",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "calm",
+"talk": true,
+"act": "welcome"
+},
+{
+"who": "woman0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "HIS GARDENS",
+"at": "b3:gardens"
+}
+},
+{
+"at": "b3:and",
+"recipe": "crowd",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": "man0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "CHEAP GRAIN",
+"at": "b3:grain"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "b4",
+"recipe": "shadow",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "sly",
+"act": "open"
+}
+],
+"title": {
+"text": "THE FALL OF TROY",
+"at": "b4:troy"
+},
+"turn": "b4:sang"
+},
+{
+"at": "b5",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b2a8",
+"hst": "bowl",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#e0d8c4"
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "A RUMOR",
+"at": "b5:rumor"
+}
+},
+{
+"at": "b5:and",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NO FIDDLES",
+"at": "b5:fiddle"
+}
+},
+{
+"at": "c1",
+"recipe": "crowd",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": "man1",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": "3. THE RUMOR",
+"crowdDo": "murmur"
+},
+{
+"at": "c2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "THE GOLDEN HOUSE",
+"at": "c2:golden"
+},
+"prop": "crown"
+},
+{
+"at": "c3",
+"recipe": "question",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": "man2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ON PURPOSE?",
+"at": "c3:purpose"
+}
+},
+{
+"at": "c4",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b2a8",
+"hst": "bowl",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#e0d8c4"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "NOBODY KNEW",
+"blank": false
+},
+{
+"at": "c4:but",
+"recipe": "shadow",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "BLAME",
+"at": "c4:blame"
+},
+"turn": "c4:blame"
+},
+{
+"at": "d1",
+"recipe": "crowd",
+"mood": "fire",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "angry",
+"act": "point"
+}
+],
+"title": "4. THE SCAPEGOAT",
+"crowdDo": "shock"
+},
+{
+"at": "d2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm",
+"talk": true
+},
+{
+"who": "man3",
+"feel": "happy"
+}
+],
+"title": "A CHURCH IN ROME"
+},
+{
+"at": "d2:paul",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "ROMANS",
+"at": "d2:romans"
+},
+"blank": false
+},
+{
+"at": "d3",
+"recipe": "crowd",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": "man1",
+"feel": "angry"
+}
+],
+"title": {
+"text": "DISTRUSTED",
+"at": "d3:distrusted"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "d3:christians",
+"recipe": "close",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "woman0",
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": "NO OTHER GODS"
+},
+{
+"at": "d4",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b2a8",
+"hst": "bowl",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#e0d8c4"
+},
+"feel": "sly"
+}
+],
+"title": "TACITUS"
+},
+{
+"at": "d4:it",
+"recipe": "talk",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "pilate",
+"feel": "worried",
+"talk": true
+},
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "CHRISTUS",
+"at": "d4:christus"
+}
+},
+{
+"at": "e1",
+"recipe": "page",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b2a8",
+"hst": "bowl",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#e0d8c4"
+},
+"feel": "sad",
+"act": "teach"
+}
+],
+"title": "5. THE TORCHES",
+"blank": false
+},
+{
+"at": "e2",
+"recipe": "shadow",
+"mood": "blood",
+"set": "rome",
+"cast": [
+{
+"who": "woman1",
+"feel": "scared"
+}
+],
+"title": {
+"text": "SKINS AND DOGS",
+"at": "e2:dogs"
+},
+"turn": "e2:torn"
+},
+{
+"at": "e2:some:2",
+"recipe": "close",
+"mood": "blood",
+"set": "city",
+"cast": [
+{
+"who": "man3",
+"feel": "sad",
+"look": "down"
+}
+],
+"title": "CRUCIFIED"
+},
+{
+"at": "e3",
+"recipe": "march",
+"mood": "fire",
+"set": "garden",
+"title": {
+"text": "TORCHES",
+"at": "e3:fire"
+}
+},
+{
+"at": "e3:in",
+"recipe": "shadow",
+"mood": "fire",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "NERO'S GARDENS",
+"at": "e3:gardens"
+}
+},
+{
+"at": "e4",
+"recipe": "crowd",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "joy",
+"act": "cheer"
+}
+],
+"title": "GAMES",
+"crowdDo": "cheer"
+},
+{
+"at": "e5",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "woman0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "PITY",
+"at": "e5:pity"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "e5:they",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b2a8",
+"hst": "bowl",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#e0d8c4"
+},
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "ONE MAN'S CRUELTY",
+"at": "e5:cruelty"
+}
+},
+{
+"at": "f1",
+"recipe": "walk",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#d8d4cc",
+"hst": "bowl",
+"beard": "long",
+"age": 1,
+"tunic": "#4a6a8a",
+"trim": "#e0d8c4",
+"cloak": "#8a6a3a"
+},
+"feel": "calm"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm"
+}
+],
+"title": "6. PETER AND PAUL",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "f2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "AD 96",
+"at": "f2:ninety-six"
+},
+"blank": false
+},
+{
+"at": "f2:already",
+"recipe": "talk",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "bishop",
+"feel": "sad",
+"talk": true
+},
+{
+"who": "woman1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "MARTYRS",
+"at": "f2:martyrs"
+}
+},
+{
+"at": "f3",
+"recipe": "close",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#d8d4cc",
+"hst": "bowl",
+"beard": "long",
+"age": 1,
+"tunic": "#4a6a8a",
+"trim": "#e0d8c4",
+"cloak": "#8a6a3a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "PETER",
+"at": "f3:peter"
+}
+},
+{
+"at": "f3:and",
+"recipe": "close",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "PAUL",
+"at": "f3:paul"
+}
+},
+{
+"at": "f4",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy"
+}
+],
+"title": {
+"text": "UNDER THE VATICAN",
+"at": "f4:vatican"
+},
+"prop": "chest"
+},
+{
+"at": "g1",
+"recipe": "leave",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "worried"
+}
+],
+"title": "7. NERO'S END",
+"turn": "g1:later"
+},
+{
+"at": "g2",
+"recipe": "march",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry"
+}
+],
+"title": {
+"text": "THE ARMY",
+"at": "g2:army"
+}
+},
+{
+"at": "g2:and",
+"recipe": "crowd",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": "elder0",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "ENEMY OF THE STATE",
+"at": "g2:enemy"
+},
+"crowdDo": "shock"
+},
+{
+"at": "g3",
+"recipe": "close",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "sad"
+}
+],
+"title": "AD 68"
+},
+{
+"at": "g3:suetonius",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "proud",
+"talk": true,
+"act": "open"
+}
+],
+"title": {
+"text": "WHAT AN ARTIST",
+"at": "g3:artist"
+}
+},
+{
+"at": "g4",
+"recipe": "page",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "REVELATION",
+"at": "g4:revelation"
+},
+"blank": false
+},
+{
+"at": "g4:spelled",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"count": 666,
+"label": "NERO CAESAR"
+},
+{
+"at": "h1",
+"recipe": "close",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8743a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "sly"
+}
+],
+"title": "8. WHAT IT MEANT"
+},
+{
+"at": "h2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "TERTULLIAN",
+"at": "h2:tertullian"
+},
+"blank": false
+},
+{
+"at": "h2:the",
+"recipe": "rain",
+"mood": "gold",
+"set": "open",
+"cast": [
+{
+"who": "woman0",
+"feel": "joy"
+}
+],
+"title": {
+"text": "BLOOD IS SEED",
+"at": "h2:seed"
+},
+"thing": "star"
+},
+{
+"at": "h3",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"act": "bless"
+}
+],
+"title": {
+"text": "A CHRISTIAN EMPEROR",
+"at": "h3:emperor"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "h4",
+"recipe": "walk",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy"
+},
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "VATICAN CITY",
+"at": "h4:vatican"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "h5",
+"recipe": "close",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "woman0",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": "WATCH NEXT"
+}
+]
+}

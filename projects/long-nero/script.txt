@@ -1,0 +1,36 @@
+# LONG VIDEO, YouTube only, 16:9. Nero and the fire of Rome. Sat Jan 16, 4 PM Eastern.
+a1 | On a summer night in AD sixty-four, a fire started in the shops around Rome's great chariot track. | pause .35 | speed .95 | chapter The fire
+a2 | The wind carried it through narrow streets packed with wooden buildings. | pause .35
+a3 | It burned for six days, died down, and then broke out again. | pause .35
+a4 | Rome had fourteen districts. When it was over, three were gone completely. Seven more were badly damaged. Only four were untouched. | pause .6
+b1 | So where was the emperor? | pause .3 | chapter Did Nero fiddle?
+b2 | Nero was at his villa in Antium, about thirty miles away. He rushed back to the city. | pause .35
+b3 | The historian Tacitus says he opened public buildings and even his own gardens to people who had lost their homes, and cut the price of grain. | pause .4
+b4 | But a story spread that while Rome burned, Nero sang about the fall of Troy. | pause .35
+b5 | Tacitus calls it a rumor. And the fiddle wouldn't be invented for over a thousand years. | pause .6
+c1 | The rumor didn't go away. | pause .3 | chapter The rumor
+c2 | After the fire, Nero took a huge piece of the burned land and began building a palace called the Golden House. | pause .35
+c3 | People asked the obvious question. Had the emperor cleared the ground on purpose? | pause .35
+c4 | Tacitus says nobody knew whether the fire was an accident or Nero's doing. But Nero needed someone else to blame. | pause .6
+d1 | He chose the Christians. | pause .4 | chapter The scapegoat
+d2 | There was already a church in Rome. Paul had written them a letter, his letter to the Romans, a few years before. | pause .35
+d3 | Most Romans distrusted them. Christians wouldn't honor the gods, and kept to their own meetings. | pause .35
+d4 | Tacitus, who disliked them too, explains the name. It came from Christus, who was executed under Pontius Pilate in the reign of Tiberius. | pause .6
+e1 | What came next, Tacitus describes plainly. | pause .3 | chapter The torches
+e2 | Some were dressed in the skins of animals and torn by dogs. Some were crucified. | pause .4
+e3 | And some were set on fire, to light the night, in Nero's gardens. | pause .45
+e4 | Nero held games there and drove among the crowd, dressed as a chariot driver. | pause .35
+e5 | But Tacitus says the crowd began to pity them. They seemed to die not for the public good, but for one man's cruelty. | pause .6
+f1 | Two of those killed in Rome around this time, according to early Christian tradition, were Peter and Paul. | pause .35 | chapter Peter and Paul
+f2 | A letter from the church in Rome, written around AD ninety-six, already speaks of both as martyrs. | pause .35
+f3 | Later tradition says Peter was crucified, and Paul, a Roman citizen, was beheaded. | pause .4
+f4 | Under the Vatican today lies a burial area that Catholics believe holds Peter's grave. | pause .6
+g1 | Nero's own end came four years later. | pause .3 | chapter Nero's end
+g2 | The army turned on him, and the Senate declared him an enemy of the state. | pause .35
+g3 | In AD sixty-eight, he took his own life. Suetonius says his last words were: what an artist dies in me. | pause .45
+g4 | Many scholars think the number six six six in the Book of Revelation points to him. Spelled in Hebrew, the name Nero Caesar adds up to six six six. | pause .6
+h1 | Nero tried to make the Christians disappear. | pause .35 | chapter What it meant
+h2 | About a hundred and thirty years later, the writer Tertullian put it like this: the blood of Christians is seed. | pause .45
+h3 | Within three centuries, the empire that burned them had a Christian emperor. | pause .4
+h4 | And the gardens where they died are now part of Vatican City. | pause .5
+h5 | If you want the short version, watch the Short on Nero's torches next. | pause .3
