@@ -1,0 +1,14 @@
+# Josephus on James. Sun Jan 24, 10 AM Eastern. Apologetics.
+h1 | A Jewish historian who never became a Christian named the brother of Jesus. | pause .3 | speed .95
+h2 | And he told us how he died. | pause .45
+s1 | Josephus was a Jewish general who fought Rome, surrendered, and became a historian for the emperors. | pause .35
+s2 | Around AD ninety-three, he finished a huge history of the Jewish people, called the Antiquities. | pause .35
+s3 | In book twenty, he describes the year sixty-two. The Roman governor had just died, and the new one hadn't arrived yet. | pause .4
+s4 | So the high priest, Ananus, took his chance. He called the council together. | pause .35
+s5 | And he brought before them the brother of Jesus, who was called Christ, whose name was James. | pause .55 | speed .92
+s6 | Ananus had James and some others stoned to death. | pause .45
+s7 | It backfired. Ananus was removed from office after only three months. | pause .4
+s8 | Most scholars accept this passage as real. One leading expert called its authenticity almost universally acknowledged. | pause .4
+s9 | Josephus wasn't trying to prove anything about Jesus. He just used him to say which James he meant. | pause .45
+s10 | Paul calls James the Lord's brother too, in Galatians. | pause .35
+s11 | An outsider, with no reason to make it up, naming a family. What other source should we cover? | pause .2

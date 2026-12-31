@@ -1,0 +1,530 @@
+{
+"shots": [
+{
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a5a8a",
+"cloak": "#6a4a3a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "NOT A CHRISTIAN",
+"blank": false
+},
+{
+"at": "h1:named",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a5a8a",
+"cloak": "#6a4a3a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "JESUS' BROTHER",
+"at": "h1:brother"
+}
+},
+{
+"at": "h2",
+"recipe": "shadow",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#a8946a",
+"trim": "#5a4a2a",
+"cloak": "#6a5a4a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "HOW HE DIED",
+"at": "h2:died"
+},
+"turn": "h2:died"
+},
+{
+"at": "s1",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a5a8a",
+"cloak": "#6a4a3a"
+},
+"feel": "angry"
+}
+],
+"title": {
+"text": "FOUGHT ROME",
+"at": "s1:rome"
+}
+},
+{
+"at": "s1:surrendered",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a5a8a",
+"cloak": "#6a4a3a"
+},
+"feel": "happy",
+"talk": true
+},
+{
+"who": "king",
+"feel": "proud"
+}
+],
+"title": {
+"text": "A HISTORIAN",
+"at": "s1:historian"
+}
+},
+{
+"at": "s2",
+"recipe": "count",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a5a8a",
+"cloak": "#6a4a3a"
+},
+"feel": "calm"
+}
+],
+"count": 93,
+"label": "AD"
+},
+{
+"at": "s2:called",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a5a8a",
+"cloak": "#6a4a3a"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "ANTIQUITIES",
+"at": "s2:antiquities"
+},
+"prop": "scroll"
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a5a8a",
+"cloak": "#6a4a3a"
+},
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "AD 62",
+"at": "s3:sixty-two"
+},
+"blank": false
+},
+{
+"at": "s3:the",
+"recipe": "leave",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"title": "NO GOVERNOR",
+"turn": "s3:died"
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#d8d4cc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#3a5a8a",
+"trim": "#e8b53a",
+"cloak": "#8a6a3a"
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "ANANUS",
+"at": "s4:ananus"
+}
+},
+{
+"at": "s4:he",
+"recipe": "crowd",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#d8d4cc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#3a5a8a",
+"trim": "#e8b53a",
+"cloak": "#8a6a3a"
+},
+"feel": "sly",
+"act": "point"
+}
+],
+"title": {
+"text": "THE COUNCIL",
+"at": "s4:council"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#d8d4cc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#3a5a8a",
+"trim": "#e8b53a",
+"cloak": "#8a6a3a"
+},
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#a8946a",
+"trim": "#5a4a2a",
+"cloak": "#6a5a4a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "JAMES",
+"at": "s5:james"
+}
+},
+{
+"at": "s5:who",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a5a8a",
+"cloak": "#6a4a3a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "BROTHER OF JESUS",
+"at": "s5:jesus"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "shadow",
+"mood": "blood",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#a8946a",
+"trim": "#5a4a2a",
+"cloak": "#6a5a4a"
+},
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "STONED",
+"at": "s6:stoned"
+},
+"turn": "s6:stoned"
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#d8d4cc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#3a5a8a",
+"trim": "#e8b53a",
+"cloak": "#8a6a3a"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "REMOVED",
+"at": "s7:removed"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s7:after",
+"recipe": "count",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#d8d4cc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#3a5a8a",
+"trim": "#e8b53a",
+"cloak": "#8a6a3a"
+},
+"feel": "sad"
+}
+],
+"count": 3,
+"label": "MONTHS"
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "GENUINE",
+"at": "s8:real"
+}
+},
+{
+"at": "s8:one",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "proud",
+"act": "point"
+}
+],
+"title": "ALMOST UNIVERSALLY ACKNOWLEDGED",
+"blank": false
+},
+{
+"at": "s9",
+"recipe": "question",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a5a8a",
+"cloak": "#6a4a3a"
+},
+"feel": "calm"
+}
+],
+"title": "NOT PROVING ANYTHING"
+},
+{
+"at": "s9:he",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a5a8a",
+"cloak": "#6a4a3a"
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "WHICH JAMES",
+"at": "s9:james"
+}
+},
+{
+"at": "s10",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "disciple0",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "GALATIANS 1:19",
+"at": "s10:galatians"
+},
+"blank": false
+},
+{
+"at": "s11",
+"recipe": "close",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#a8946a",
+"trim": "#5a4a2a",
+"cloak": "#6a5a4a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": "AN OUTSIDER"
+}
+]
+}
