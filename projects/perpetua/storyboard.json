@@ -1,0 +1,491 @@
+{
+"shots": [
+{
+"recipe": "page",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a3a5a",
+"cloak": "#5a4a6a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "A PRISON DIARY",
+"blank": false
+},
+{
+"at": "h1:prison",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a3a5a",
+"cloak": "#5a4a6a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "STILL READ",
+"at": "h1:read"
+}
+},
+{
+"at": "h2",
+"recipe": "shadow",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a3a5a",
+"cloak": "#5a4a6a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE ARENA",
+"at": "h2:arena"
+},
+"turn": "h2:die"
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a3a5a",
+"cloak": "#5a4a6a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "PERPETUA",
+"at": "s1:perpetua"
+}
+},
+{
+"at": "s1:she",
+"recipe": "count",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a3a5a",
+"cloak": "#5a4a6a"
+},
+"feel": "calm"
+}
+],
+"count": 22,
+"label": "YEARS OLD"
+},
+{
+"at": "s1:and",
+"recipe": "talk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a3a5a",
+"cloak": "#5a4a6a"
+},
+"feel": "joy",
+"talk": true,
+"act": "hold"
+},
+{
+"who": "kid2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A BABY BOY",
+"at": "s1:baby"
+}
+},
+{
+"at": "s2",
+"recipe": "march",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry"
+}
+],
+"title": {
+"text": "ARRESTED",
+"at": "s2:arrested"
+}
+},
+{
+"at": "s2:including",
+"recipe": "close",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "FELICITY",
+"at": "s2:felicity"
+}
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#d8d4cc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#3a5a8a",
+"cloak": "#6a4a3a"
+},
+"feel": "sad",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a3a5a",
+"cloak": "#5a4a6a"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "HER FATHER",
+"at": "s3:father"
+}
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a3a5a",
+"cloak": "#5a4a6a"
+},
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "A WATER JUG",
+"at": "s4:jug"
+},
+"blank": false
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a3a5a",
+"cloak": "#5a4a6a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "A CHRISTIAN",
+"at": "s5:christian"
+}
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#d8d4cc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#ece6d6",
+"trim": "#3a5a8a",
+"cloak": "#6a4a3a"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "AGAIN AND AGAIN",
+"at": "s6:again"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s6:she",
+"recipe": "close",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a3a5a",
+"cloak": "#5a4a6a"
+},
+"feel": "sad"
+}
+],
+"title": "HIS GRIEF"
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a3a5a",
+"cloak": "#5a4a6a"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "DARK AND CROWDED",
+"at": "s7:dark"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s7:including",
+"recipe": "rain",
+"mood": "dawn",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a3a5a",
+"cloak": "#5a4a6a"
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "A LADDER TO HEAVEN",
+"at": "s7:ladder"
+},
+"thing": "star"
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "joy",
+"talk": true,
+"act": "hold"
+},
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a3a5a",
+"cloak": "#5a4a6a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "A DAUGHTER",
+"at": "s8:daughter"
+}
+},
+{
+"at": "s9",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sad"
+}
+],
+"title": {
+"text": "THE DIARY STOPS",
+"at": "s9:stops"
+}
+},
+{
+"at": "s9:they",
+"recipe": "walk",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a3a5a",
+"cloak": "#5a4a6a"
+},
+"feel": "calm"
+},
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "TOGETHER",
+"at": "s9:together"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s10",
+"recipe": "page",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "HER OWN WORDS",
+"at": "s10:writing"
+},
+"blank": false
+},
+{
+"at": "s11",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a3a5a",
+"cloak": "#5a4a6a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": "COULD YOU?"
+}
+]
+}

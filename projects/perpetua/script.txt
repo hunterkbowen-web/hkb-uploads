@@ -1,0 +1,14 @@
+# Perpetua's prison diary. Fri Jan 22, 10 AM Eastern.
+h1 | In AD two oh three, a young mother kept a diary in a Roman prison. We can still read it. | pause .3 | speed .95
+h2 | She knew she was going to die in the arena. | pause .45
+s1 | Her name was Vibia Perpetua. She was twenty-two, from a good family in Carthage, North Africa, and she was nursing a baby boy. | pause .4
+s2 | She was arrested for being a Christian, along with others, including a pregnant slave named Felicity. | pause .4
+s3 | Her father came to the prison and begged her to give it up. | pause .35
+s4 | She pointed at a water jug and asked him: can this be called anything other than what it is? | pause .45
+s5 | No, he said. So I cannot be called anything other than what I am, she wrote. A Christian. | pause .55 | speed .95
+s6 | Her father came back again and again. She wrote that his grief hurt her more than the prison. | pause .4
+s7 | In the dark, crowded cell, she wrote down her dreams, including a narrow ladder to heaven with a dragon at its foot. | pause .4
+s8 | Felicity gave birth to a daughter in prison, two days before the games. | pause .4
+s9 | Then the diary stops. Another writer finished the story. They died in the arena together. | pause .45
+s10 | She's one of the earliest Christian women whose own writing survives. | pause .4
+s11 | Eighteen hundred years later, her words are still read. Could you have written them? | pause .2
