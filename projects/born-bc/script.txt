@@ -1,0 +1,13 @@
+# Jesus born BC. Wed Jan 20, 10 AM Eastern.
+h1 | Jesus was probably born a few years Before Christ. | pause .3 | speed .95
+h2 | Blame a monk's math, from five hundred years later. | pause .45
+s1 | For centuries, Christians didn't count years from Jesus at all. They counted from emperors, or from the founding of Rome. | pause .35
+s2 | Then, around AD five twenty-five, a monk named Dionysius the Short was working out the dates of Easter. | pause .35
+s3 | He decided to number the years from the birth of Christ, Anno Domini, the year of the Lord. | pause .4
+s4 | Matthew says Jesus was born while Herod the Great was king. | pause .35
+s5 | And most historians date Herod's death to four BC, using the Jewish historian Josephus and an eclipse he mentions. | pause .4
+s6 | So if Herod was alive, Jesus was born before four BC. Herod ordered the boys two and under killed, which points even earlier. | pause .45
+s7 | That puts Jesus's birth around six to four BC. Before Christ. | pause .5 | speed .95
+s8 | The English monk Bede made it popular in the seven hundreds, and today the whole world counts this way. | pause .4
+s9 | And there's no year zero. The calendar jumps straight from one BC to AD one. | pause .4
+s10 | So your calendar is off by about four years. Did you know that? | pause .2

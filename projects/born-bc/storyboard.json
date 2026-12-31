@@ -1,0 +1,414 @@
+{
+"shots": [
+{
+"recipe": "question",
+"mood": "night",
+"set": "village",
+"cast": [
+{
+"who": "joseph",
+"feel": "shocked"
+},
+{
+"who": "mary",
+"feel": "calm"
+}
+],
+"title": "BORN BC?"
+},
+{
+"at": "h1:born",
+"recipe": "close",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "mary",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "BEFORE CHRIST",
+"at": "h1:christ"
+}
+},
+{
+"at": "h2",
+"recipe": "rain",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a6a4a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3028"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "A MONK'S MATH",
+"at": "h2:math"
+},
+"thing": "paper"
+},
+{
+"at": "s1",
+"recipe": "crowd",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": "king",
+"feel": "proud"
+}
+],
+"title": "COUNTING BY EMPERORS",
+"crowdDo": "cheer"
+},
+{
+"at": "s1:they",
+"recipe": "page",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "FROM ROME'S FOUNDING",
+"at": "s1:founding"
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "count",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a6a4a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3028"
+},
+"feel": "calm"
+}
+],
+"count": 525,
+"label": "AD"
+},
+{
+"at": "s2:a",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a6a4a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3028"
+},
+"feel": "happy",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DIONYSIUS THE SHORT",
+"at": "s2:dionysius"
+}
+},
+{
+"at": "s2:working",
+"recipe": "rain",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a6a4a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3028"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "EASTER DATES",
+"at": "s2:easter"
+},
+"thing": "paper"
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a6a4a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3028"
+},
+"feel": "proud",
+"act": "point"
+}
+],
+"title": {
+"text": "ANNO DOMINI",
+"at": "s3:anno"
+},
+"blank": false
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1e14",
+"hst": "long",
+"beard": "long",
+"age": 1,
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#2a2a4a",
+"crown": 1
+},
+"feel": "sly",
+"talk": true
+},
+{
+"who": "elder1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "HEROD",
+"at": "s4:herod"
+}
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "4 BC",
+"at": "s5:four"
+},
+"blank": false
+},
+{
+"at": "s5:using",
+"recipe": "shadow",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "AN ECLIPSE",
+"at": "s5:eclipse"
+},
+"eyes": false
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": "BEFORE 4 BC"
+},
+{
+"at": "s6:herod:2",
+"recipe": "march",
+"mood": "night",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1e14",
+"hst": "long",
+"beard": "long",
+"age": 1,
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#2a2a4a",
+"crown": 1
+},
+"feel": "angry"
+}
+],
+"title": {
+"text": "TWO AND UNDER",
+"at": "s6:two"
+}
+},
+{
+"at": "s7",
+"recipe": "count",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "mary",
+"feel": "happy"
+}
+],
+"count": 6,
+"label": "TO 4 BC"
+},
+{
+"at": "s7:before",
+"recipe": "close",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "joseph",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": "BEFORE CHRIST"
+},
+{
+"at": "s8",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BEDE",
+"at": "s8:bede"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s8:and",
+"recipe": "crowd",
+"mood": "modern",
+"set": "city",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE WHOLE WORLD",
+"at": "s8:world"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s9",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NO YEAR ZERO",
+"at": "s9:zero"
+}
+},
+{
+"at": "s9:the",
+"recipe": "page",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": "1 BC, THEN AD 1",
+"blank": false
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "mary",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "OFF BY 4 YEARS",
+"at": "s10:four"
+}
+}
+]
+}
