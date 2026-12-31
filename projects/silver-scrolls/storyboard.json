@@ -1,0 +1,411 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "shocked"
+}
+],
+"title": "OLDEST VERSE",
+"prop": "scroll"
+},
+{
+"at": "h1:smaller",
+"recipe": "close",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "SMALLER THAN A FINGER",
+"at": "h1:finger"
+}
+},
+{
+"at": "h2",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "YOU'VE HEARD IT",
+"at": "h2:heard"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "dawn",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "calm"
+}
+],
+"count": 1979,
+"label": "AD"
+},
+{
+"at": "s1:archaeologist",
+"recipe": "walk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "happy"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "GABRIEL BARKAY",
+"at": "s1:barkay"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:at",
+"recipe": "leave",
+"mood": "grim",
+"set": "cave",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "KETEF HINNOM",
+"at": "s1:ketef"
+},
+"turn": "s1:hinnom"
+},
+{
+"at": "s2",
+"recipe": "question",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "ROBBED",
+"at": "s2:robbers"
+}
+},
+{
+"at": "s2:but",
+"recipe": "reveal",
+"mood": "fire",
+"set": "cave",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "UNDER THE CEILING",
+"at": "s2:ceiling"
+},
+"prop": "chest"
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "shocked",
+"look": "down"
+}
+],
+"title": {
+"text": "ROLLED SILVER",
+"at": "s3:silver"
+}
+},
+{
+"at": "s3:the",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "calm"
+}
+],
+"count": 39,
+"label": "MM LONG"
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried",
+"talk": true
+},
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "TOO FRAGILE",
+"at": "s4:fragile"
+}
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "dawn",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"act": "point"
+}
+],
+"title": {
+"text": "NUMBERS 6",
+"at": "s5:numbers"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "rain",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "bless"
+}
+],
+"title": {
+"text": "THE LORD BLESS YOU",
+"at": "s6:bless"
+},
+"thing": "star"
+},
+{
+"at": "s6:the:2",
+"recipe": "close",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"look": "camera",
+"act": "bless"
+}
+],
+"title": {
+"text": "AND GIVE YOU PEACE",
+"at": "s6:peace"
+}
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "woman0",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "kid1",
+"feel": "joy"
+}
+],
+"title": {
+"text": "WORN AS AMULETS",
+"at": "s7:amulets"
+}
+},
+{
+"at": "s8",
+"recipe": "page",
+"mood": "modern",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "2004",
+"at": "s8:two"
+},
+"blank": false
+},
+{
+"at": "s9",
+"recipe": "count",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"count": 600,
+"label": "BC"
+},
+{
+"at": "s9:just",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": {
+"text": "BABYLON",
+"at": "s9:babylon"
+}
+},
+{
+"at": "s10",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "shepherd0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "400 YEARS OLDER",
+"at": "s10:older"
+},
+"prop": "scroll"
+},
+{
+"at": "s11",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "joy",
+"act": "bless"
+}
+],
+"title": {
+"text": "SAME WORDS",
+"at": "s11:words"
+},
+"crowdDo": "cheer"
+}
+]
+}

@@ -1,0 +1,14 @@
+# Ketef Hinnom silver scrolls. Thu Jan 21, 10 AM Eastern. Apologetics.
+h1 | The oldest Bible verse ever found is smaller than your finger, and older than the Dead Sea Scrolls. | pause .3 | speed .95
+h2 | And you've probably heard it in church. | pause .45
+s1 | In nineteen seventy-nine, archaeologist Gabriel Barkay dug burial caves outside Jerusalem, at a place called Ketef Hinnom. | pause .35
+s2 | Robbers had emptied most of the tombs long ago. But one chamber still had a layer of objects under a fallen ceiling. | pause .4
+s3 | Among them were two tiny rolled-up sheets of silver. The smaller one is less than two inches long. | pause .4
+s4 | They were so fragile it took years to unroll them safely. | pause .35
+s5 | When scholars finally read the scratched letters, they found the blessing from Numbers chapter six. | pause .4
+s6 | The Lord bless you and keep you. The Lord make his face shine upon you, and give you peace. | pause .6 | speed .92
+s7 | Someone wore these as amulets, probably on a cord around the neck. | pause .35
+s8 | In two thousand four, a team re-studied them with new imaging. | pause .35
+s9 | They dated them to around six hundred BC, just before Babylon destroyed Jerusalem. | pause .4
+s10 | That's around four hundred years older than the Dead Sea Scrolls. | pause .4
+s11 | Twenty-six centuries later, churches still close with the same words. | pause .2 | speed .95
