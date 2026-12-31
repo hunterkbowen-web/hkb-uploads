@@ -1,0 +1,33 @@
+# LONG VIDEO, YouTube only, 16:9. Paul's journeys and the stones. Sat Jan 30, 4 PM Eastern.
+a1 | The book of Acts follows the apostle Paul across the Roman world, city by city, naming local officials as it goes. | pause .35 | speed .95 | chapter Checking Luke
+a2 | That's risky for a writer. Every name is a detail someone could check. | pause .4
+a3 | So let's check a few, against what archaeologists have dug up. | pause .6
+b1 | First stop, the island of Cyprus. | pause .3 | chapter Cyprus
+b2 | Acts says Paul met the Roman governor there, a man named Sergius Paulus, and calls him an intelligent man who wanted to hear the message. | pause .4
+b3 | In Rome, an inscription from the time of the emperor Claudius names a Lucius Sergius Paullus, one of the officials in charge of the river Tiber. | pause .45
+b4 | Other inscriptions show the same family in central Turkey, right where Paul headed next. | pause .4
+b5 | Scholars debate whether they're the same man, or his relatives. But the name fits the right family, at the right time. | pause .6
+c1 | Next, Thessalonica, in northern Greece. | pause .3 | chapter Thessalonica
+c2 | Acts says a mob dragged Paul's friends before the city officials, and uses an unusual Greek title for them: politarchs. | pause .4
+c3 | That word isn't found in other surviving ancient books. But it turned up carved in stone. | pause .4
+c4 | An inscription from Thessalonica's old Vardar Gate, now in the British Museum, lists the city's politarchs. | pause .4
+c5 | Dozens of other inscriptions use the title, many from Macedonia, exactly where Luke uses it. | pause .6
+d1 | Then Corinth, where Paul stayed a year and a half. | pause .3 | chapter Gallio
+d2 | Acts says the Jews there dragged Paul before the governor, Gallio, who threw the case out. | pause .4
+d3 | At Delphi, archaeologists found pieces of a letter from the emperor Claudius that calls Gallio my friend, and proconsul. | pause .4
+d4 | The letter can be dated to AD fifty-two. That puts Gallio in Corinth around fifty-one, and gives us one of the firmest dates in Paul's whole life. | pause .6
+e1 | Corinth gave us another name. | pause .3 | chapter Erastus
+e2 | At the end of his letter to the Romans, written from Corinth, Paul sends greetings from Erastus, the city treasurer. | pause .4
+e3 | In nineteen twenty-nine, archaeologists in Corinth found a paving stone with an inscription. Erastus laid this pavement at his own expense, in return for his office. | pause .45
+e4 | Is it the same Erastus? Scholars disagree about the titles and the date. But a city official named Erastus, in Corinth, in the first century, is a striking match. | pause .6
+f1 | In Ephesus, Acts describes a riot. | pause .3 | chapter Ephesus
+f2 | Silversmiths who made little shrines of the goddess Artemis were losing business, and the crowd poured into the theater, chanting: great is Artemis of the Ephesians. | pause .45
+f3 | The theater is still there. It could hold around twenty-five thousand people. And the temple of Artemis was one of the Seven Wonders of the ancient world. | pause .6
+g1 | Finally, Paul sailed to Rome as a prisoner. | pause .3 | chapter Shipwreck
+g2 | Acts twenty-seven describes the storm, the cargo thrown overboard, and the wreck on the island of Malta, in close detail. | pause .4
+g3 | In the eighteen forties, a Scottish yachtsman, James Smith, retraced the voyage, and argued every nautical detail fit the real winds, coasts and ships. | pause .45
+g4 | Not every scholar agrees on where exactly the ship went down. But the account reads like someone who was on board. | pause .6
+h1 | None of this proves the miracles in Acts. | pause .35 | chapter What it shows
+h2 | But it shows that Luke got the local details right: the names, the titles, the places and the dates. | pause .45
+h3 | Ancient historians who got the small things right usually deserve a careful hearing on the big things too. | pause .45
+h4 | For another Bible detail found in the ground, watch the Short on the Pool of Bethesda next. | pause .3

@@ -1,0 +1,988 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "walk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm"
+},
+{
+"who": "disciple1",
+"feel": "happy"
+}
+],
+"title": "1. CHECKING LUKE",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "a1:naming",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "disciple2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "NAMES AND TITLES",
+"at": "a1:officials"
+},
+"blank": false
+},
+{
+"at": "a2",
+"recipe": "question",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "RISKY",
+"at": "a2:risky"
+}
+},
+{
+"at": "a3",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "LET'S CHECK",
+"at": "a3:check"
+},
+"prop": "papyrus"
+},
+{
+"at": "b1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "happy"
+}
+],
+"title": "2. CYPRUS",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "b2",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#8a2a2a"
+},
+"feel": "happy",
+"talk": true,
+"act": "welcome"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "SERGIUS PAULUS",
+"at": "b2:sergius"
+}
+},
+{
+"at": "b2:calls",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#8a2a2a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "WANTED TO HEAR",
+"at": "b2:hear"
+}
+},
+{
+"at": "b3",
+"recipe": "page",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "L. SERGIUS PAULLUS",
+"at": "b3:paullus"
+},
+"blank": false
+},
+{
+"at": "b3:one",
+"recipe": "walk",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE TIBER",
+"at": "b3:tiber"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "b4",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#7a2a4a",
+"cloak": "#8a2a2a"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "THE SAME FAMILY",
+"at": "b4:family"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "b5",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "sly",
+"talk": true
+}
+],
+"title": {
+"text": "DEBATED",
+"at": "b5:debate"
+}
+},
+{
+"at": "b5:but",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE RIGHT TIME",
+"at": "b5:time"
+}
+},
+{
+"at": "c1",
+"recipe": "march",
+"mood": "night",
+"set": "city",
+"title": "3. THESSALONICA"
+},
+{
+"at": "c2",
+"recipe": "crowd",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "man3",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "A MOB",
+"at": "c2:mob"
+},
+"crowdDo": "shock"
+},
+{
+"at": "c2:and",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "POLITARCHS",
+"at": "c2:politarchs"
+},
+"blank": false
+},
+{
+"at": "c3",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NOWHERE ELSE?",
+"at": "c3:books"
+}
+},
+{
+"at": "c3:but",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "CARVED IN STONE",
+"at": "c3:stone"
+},
+"prop": "papyrus"
+},
+{
+"at": "c4",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE VARDAR GATE",
+"at": "c4:vardar"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "c4:now",
+"recipe": "reveal",
+"mood": "modern",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "BRITISH MUSEUM",
+"at": "c4:museum"
+},
+"prop": "papyrus"
+},
+{
+"at": "c5",
+"recipe": "count",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"count": 30,
+"label": "INSCRIPTIONS"
+},
+{
+"at": "d1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm"
+}
+],
+"title": "4. GALLIO",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "d2",
+"recipe": "talk",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": "elder0",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "DRAGGED TO COURT",
+"at": "d2:dragged"
+}
+},
+{
+"at": "d2:gallio",
+"recipe": "close",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#3a5a8a",
+"cloak": "#6a2a5a"
+},
+"feel": "sly",
+"act": "stop"
+}
+],
+"title": {
+"text": "CASE DISMISSED",
+"at": "d2:case"
+}
+},
+{
+"at": "d3",
+"recipe": "walk",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DELPHI",
+"at": "d3:delphi"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "d3:a",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "MY FRIEND, PROCONSUL",
+"at": "d3:proconsul"
+},
+"blank": false
+},
+{
+"at": "d4",
+"recipe": "count",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 52,
+"label": "AD"
+},
+{
+"at": "d4:that",
+"recipe": "close",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "ABOUT AD 51",
+"at": "d4:fifty-one"
+}
+},
+{
+"at": "e1",
+"recipe": "question",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": "5. ERASTUS"
+},
+{
+"at": "e2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "ROMANS 16:23",
+"at": "e2:romans"
+},
+"blank": false
+},
+{
+"at": "e2:paul",
+"recipe": "talk",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#a8946a",
+"trim": "#3a6a4a"
+},
+"feel": "proud",
+"talk": true,
+"act": "welcome"
+},
+{
+"who": "man1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "CITY TREASURER",
+"at": "e2:treasurer"
+}
+},
+{
+"at": "e3",
+"recipe": "count",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"count": 1929,
+"label": "AD"
+},
+{
+"at": "e3:erastus",
+"recipe": "reveal",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "ERASTUS PAID FOR IT",
+"at": "e3:expense"
+},
+"prop": "papyrus"
+},
+{
+"at": "e4",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "sly",
+"talk": true
+}
+],
+"title": {
+"text": "SAME MAN?",
+"at": "e4:same"
+}
+},
+{
+"at": "e4:but",
+"recipe": "close",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#a8946a",
+"trim": "#3a6a4a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "A STRIKING MATCH",
+"at": "e4:match"
+}
+},
+{
+"at": "f1",
+"recipe": "crowd",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": "6. EPHESUS",
+"crowdDo": "shock"
+},
+{
+"at": "f2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "man3",
+"feel": "angry",
+"talk": true
+},
+{
+"who": "man4",
+"feel": "worried"
+}
+],
+"title": {
+"text": "SILVERSMITHS",
+"at": "f2:silversmiths"
+}
+},
+{
+"at": "f2:and",
+"recipe": "crowd",
+"mood": "fire",
+"set": "rome",
+"cast": [
+{
+"who": "man2",
+"feel": "furious",
+"act": "cheer"
+}
+],
+"title": {
+"text": "GREAT IS ARTEMIS",
+"at": "f2:artemis"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "f3",
+"recipe": "count",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"count": 25000,
+"label": "SEATS"
+},
+{
+"at": "f3:and",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A WONDER OF THE WORLD",
+"at": "f3:wonders"
+},
+"prop": "lamp"
+},
+{
+"at": "g1",
+"recipe": "walk",
+"mood": "storm",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm"
+},
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"title": "7. SHIPWRECK",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "g2",
+"recipe": "rain",
+"mood": "storm",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "THE STORM",
+"at": "g2:storm"
+},
+"thing": "paper"
+},
+{
+"at": "g2:and",
+"recipe": "close",
+"mood": "night",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm",
+"look": "up"
+}
+],
+"title": {
+"text": "MALTA",
+"at": "g2:malta"
+}
+},
+{
+"at": "g3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "JAMES SMITH",
+"at": "g3:smith"
+},
+"blank": false
+},
+{
+"at": "g3:and",
+"recipe": "talk",
+"mood": "day",
+"set": "open",
+"cast": [
+{
+"who": "elder2",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "man0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "IT FITS",
+"at": "g3:fit"
+}
+},
+{
+"at": "g4",
+"recipe": "question",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHERE EXACTLY?",
+"at": "g4:exactly"
+}
+},
+{
+"at": "g4:but",
+"recipe": "close",
+"mood": "dawn",
+"set": "open",
+"cast": [
+{
+"who": "disciple2",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "ON BOARD",
+"at": "g4:board"
+}
+},
+{
+"at": "h1",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": "8. WHAT IT SHOWS"
+},
+{
+"at": "h2",
+"recipe": "page",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "DETAILS RIGHT",
+"at": "h2:right"
+},
+"blank": false
+},
+{
+"at": "h3",
+"recipe": "close",
+"mood": "dawn",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "A CAREFUL HEARING",
+"at": "h3:hearing"
+}
+},
+{
+"at": "h4",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "joy"
+}
+],
+"title": "WATCH NEXT",
+"style": "walk",
+"crowd": false
+}
+]
+}
