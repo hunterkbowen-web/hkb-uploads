@@ -108,6 +108,12 @@
 "recipe": "slam",
 "mood": "lamp",
 "set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
 "title": {
 "text": "AD 1000",
 "at": "a4:thousand"
@@ -452,6 +458,12 @@
 "recipe": "slam",
 "mood": "modern",
 "set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "sly"
+}
+],
 "title": "1954",
 "prop": "papyrus",
 "burst": false
@@ -1032,6 +1044,12 @@
 "recipe": "slam",
 "mood": "modern",
 "set": "hall",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
 "title": "CAREFUL",
 "prop": "papyrus",
 "burst": false
