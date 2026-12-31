@@ -1,0 +1,35 @@
+# LONG VIDEO, YouTube only, 16:9. How the Bible got into English. Tue Jan 12, 4 PM Eastern.
+a1 | Six hundred years ago, owning a Bible in English could get you questioned for heresy. | pause .35 | speed .95 | chapter Locked in Latin
+a2 | Today, most English speakers can read one on their phone for free. How did we get from there to here? | pause .5
+a3 | In the Middle Ages, the Bible of the western church was in Latin. Priests read it. Most people heard it, and never read it. | pause .35
+a4 | There were English pieces, like the Psalms and Gospels in Old English. But no complete Bible that ordinary people could read. | pause .6
+b1 | Then, in the thirteen eighties, an Oxford scholar named John Wycliffe said every Christian should be able to read God's word. | pause .35 | chapter Wycliffe
+b2 | His followers translated the whole Bible from Latin into English, copying every page by hand. | pause .35
+b3 | Church leaders saw danger. In fourteen oh nine, rules made at Oxford banned new English translations without a bishop's approval. | pause .4
+b4 | Wycliffe had already died. But in fourteen twenty-eight, his bones were dug up, burned, and his ashes thrown into a river. | pause .6
+c1 | Two inventions changed everything. | pause .3 | chapter Press and Greek
+c2 | Around fourteen fifty, Johannes Gutenberg began printing with movable type. A book could now be made in days, not months. | pause .35
+c3 | And in fifteen sixteen, the scholar Erasmus printed the New Testament in its original Greek. | pause .35
+c4 | Now a translator could go back to the source, not just translate a translation. | pause .6
+d1 | William Tyndale did exactly that. | pause .3 | chapter Tyndale
+d2 | He told a priest he would make a boy who drives the plough know more Scripture than he did. | pause .35
+d3 | In fifteen twenty-six, his New Testament, from the Greek, came off a press in Germany and was smuggled into England. | pause .35
+d4 | The Bishop of London bought up copies and burned them. | pause .35
+d5 | In fifteen thirty-six, Tyndale was betrayed, strangled, and burned. His last words, as John Foxe records them, were a prayer: Lord, open the King of England's eyes. | pause .7 | speed .95
+e1 | And then, almost at once, things changed. | pause .35 | chapter The king's Bible
+e2 | King Henry the Eighth had broken with Rome. In fifteen thirty-five, Miles Coverdale published the first complete printed Bible in English. | pause .35
+e3 | In fifteen thirty-nine, the king approved the Great Bible for every church in England. | pause .35
+e4 | Much of it was Tyndale's work. Churches chained copies to the pulpit, so they couldn't walk off, and crowds gathered to hear it read. | pause .6
+f1 | But England swung back and forth between Catholic and Protestant rulers. | pause .35 | chapter Geneva
+f2 | Under Queen Mary, Protestant scholars fled to Geneva, and there, in fifteen sixty, they made a new Bible. | pause .35
+f3 | The Geneva Bible was small, cheap, and full of study notes. It was one of the first English Bibles to number every verse. | pause .35
+f4 | It was the Bible Shakespeare quoted, and the Bible the Pilgrims carried on the Mayflower. | pause .6
+g1 | Then in sixteen oh four, the new king, James the First, agreed to a new translation. | pause .35 | chapter King James
+g2 | Around fifty scholars worked in six teams, at Oxford, Cambridge, and Westminster. | pause .35
+g3 | They didn't start from scratch. Their rules told them to follow the Bishops' Bible, and check it against Tyndale, Coverdale, Geneva and the rest. | pause .4
+g4 | In sixteen eleven, the King James Version was printed. | pause .35
+g5 | One study estimates that over eighty percent of its New Testament wording still came from Tyndale. | pause .6
+h1 | So the man who was burned for an English Bible ended up writing most of the one that lasted. | pause .4 | chapter What it meant
+h2 | Today, the Bible has been translated, in full, into more than seven hundred languages. | pause .4
+h3 | Every one of them follows the same idea Wycliffe and Tyndale were punished for: that ordinary people should read it for themselves. | pause .5
+h4 | If you want the short version of Tyndale's story, watch the Short next. | pause .3
