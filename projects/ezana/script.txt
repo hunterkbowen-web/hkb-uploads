@@ -1,0 +1,14 @@
+# Ezana of Aksum. Sat Jan 30, 10 AM Eastern.
+h1 | One of the first Christian kingdoms in the world wasn't in Europe. It was in Africa. | pause .3 | speed .95
+h2 | And it started with two captured boys. | pause .45
+s1 | In the three hundreds, a ship from Tyre, in what's now Lebanon, stopped at a port on the Red Sea. | pause .35
+s2 | Locals attacked it and killed nearly everyone on board. They spared two boys, Frumentius and Aedesius. | pause .4
+s3 | The boys were taken to the king of Aksum, a rich trading empire in what's now Ethiopia and Eritrea. | pause .4
+s4 | They rose to serve at the royal court, and Frumentius helped raise the young prince, Ezana. | pause .4
+s5 | Years later, Frumentius traveled to Alexandria and asked the bishop there to send someone to Aksum. | pause .4
+s6 | The bishop, Athanasius, sent him back as the first bishop of Aksum. | pause .4
+s7 | And King Ezana became a Christian. | pause .45
+s8 | You can see the change on his coins. The old pagan symbols, a crescent and a disc, were replaced with a cross. | pause .45
+s9 | The Metropolitan Museum calls him the first world leader to put the cross on coins. Others say among the first. | pause .4
+s10 | Ethiopia's church still traces itself back to Frumentius. | pause .4
+s11 | Two captured boys, and a kingdom changed. Did you know this story? | pause .2

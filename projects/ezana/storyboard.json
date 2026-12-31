@@ -1,0 +1,501 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "proud",
+"act": "bless"
+}
+],
+"title": "AFRICA",
+"crowdDo": "cheer"
+},
+{
+"at": "h1:it",
+"recipe": "close",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "AN EARLY CHRISTIAN KINGDOM",
+"at": "h1:africa"
+}
+},
+{
+"at": "h2",
+"recipe": "walk",
+"mood": "night",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "scared"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#5a3a22",
+"hst": "bowl",
+"tunic": "#6a8a5a",
+"trim": "#e0d8c4"
+},
+"feel": "scared"
+}
+],
+"title": {
+"text": "TWO BOYS",
+"at": "h2:boys"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "happy"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#5a3a22",
+"hst": "bowl",
+"tunic": "#6a8a5a",
+"trim": "#e0d8c4"
+},
+"feel": "happy"
+},
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "FROM TYRE",
+"at": "s1:tyre"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "march",
+"mood": "fire",
+"set": "open",
+"cast": [
+{
+"who": "man3",
+"feel": "angry"
+}
+],
+"title": {
+"text": "ATTACKED",
+"at": "s2:attacked"
+}
+},
+{
+"at": "s2:they",
+"recipe": "close",
+"mood": "night",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "scared"
+}
+],
+"title": {
+"text": "SPARED",
+"at": "s2:spared"
+}
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "calm",
+"talk": true
+},
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "worried"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#5a3a22",
+"hst": "bowl",
+"tunic": "#6a8a5a",
+"trim": "#e0d8c4"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "AKSUM",
+"at": "s3:aksum"
+}
+},
+{
+"at": "s3:a",
+"recipe": "rain",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "proud"
+}
+],
+"title": {
+"text": "A TRADING EMPIRE",
+"at": "s3:empire"
+},
+"thing": "coin"
+},
+{
+"at": "s4",
+"recipe": "crowd",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "proud",
+"act": "teach"
+}
+],
+"title": "AT THE ROYAL COURT",
+"crowdDo": "murmur"
+},
+{
+"at": "s4:and",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "happy",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "kid2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "PRINCE EZANA",
+"at": "s4:ezana"
+}
+},
+{
+"at": "s5",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "TO ALEXANDRIA",
+"at": "s5:alexandria"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s5:asked",
+"recipe": "talk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"title": "SEND SOMEONE"
+},
+{
+"at": "s6",
+"recipe": "page",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "ATHANASIUS",
+"at": "s6:athanasius"
+},
+"blank": false
+},
+{
+"at": "s6:sent",
+"recipe": "close",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "joy",
+"look": "camera"
+}
+],
+"title": {
+"text": "FIRST BISHOP",
+"at": "s6:bishop"
+}
+},
+{
+"at": "s7",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "KING EZANA",
+"at": "s7:ezana"
+},
+"prop": "crown"
+},
+{
+"at": "s8",
+"recipe": "rain",
+"mood": "dawn",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "HIS COINS",
+"at": "s8:coins"
+},
+"thing": "coin"
+},
+{
+"at": "s8:old",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A CROSS",
+"at": "s8:cross"
+}
+},
+{
+"at": "s9",
+"recipe": "page",
+"mood": "modern",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THE MET",
+"at": "s9:metropolitan"
+},
+"blank": false
+},
+{
+"at": "s9:others",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "AMONG THE FIRST",
+"at": "s9:among"
+}
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "joy",
+"act": "bless"
+}
+],
+"title": {
+"text": "ETHIOPIA'S CHURCH",
+"at": "s10:church"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s11",
+"recipe": "close",
+"mood": "dawn",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": "DID YOU KNOW?"
+}
+]
+}
