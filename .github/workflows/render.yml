@@ -27,7 +27,9 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
       - name: Check the project name
-        run: case "$PROJECT" in *[!a-z0-9-]*|"") echo "bad project name"; exit 1;; esac; test -d "projects/$PROJECT"
+        run: |
+          case "$PROJECT" in *[!a-z0-9-]*|"") echo "bad project name"; exit 1;; esac
+          test -d "projects/$PROJECT"
       - name: ffmpeg
         run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
       - name: Cache the voice
@@ -55,7 +57,6 @@ jobs:
           ffmpeg -v error -y -i "$V" -vf scale=-2:720 -c:v libx264 -crf 28 -preset veryfast -c:a aac -b:a 96k /tmp/p/preview.mp4
           ffprobe -v error -show_entries format=duration,size -of compact "$V" > /tmp/p/full-size.txt
           git config user.name "render bot"; git config user.email "actions@users.noreply.github.com"
-          git fetch origin previews || true
-          git switch previews 2>/dev/null || git switch --orphan previews
+          if git fetch --depth 1 origin previews:refs/remotes/origin/previews; then git switch -c previews origin/previews; else git switch --orphan previews; fi
           rm -rf "$PROJECT" && mkdir -p "$PROJECT" && cp /tmp/p/* "$PROJECT"/
           git add "$PROJECT" && git commit -m "Preview of $PROJECT (run $GITHUB_RUN_NUMBER)" && git push origin previews
