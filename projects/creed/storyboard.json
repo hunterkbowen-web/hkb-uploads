@@ -1,0 +1,485 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "magdalene",
+"feel": "shocked"
+}
+],
+"title": "HE ROSE?",
+"prop": "lamp"
+},
+{
+"at": "h1:didn't",
+"recipe": "question",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "CENTURIES LATER?",
+"at": "h1:centuries"
+}
+},
+{
+"at": "h1:even",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "A FEW YEARS",
+"at": "h1:few"
+}
+},
+{
+"at": "h2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "PAUL'S LETTER",
+"at": "h2:letters"
+},
+"blank": false
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm"
+}
+],
+"count": 55,
+"label": "AD"
+},
+{
+"at": "s1:paul",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man0",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "CORINTH",
+"at": "s1:corinth"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "I RECEIVED",
+"at": "s2:received"
+}
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "disciple1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "PASSED ON",
+"at": "s3:tradition"
+}
+},
+{
+"at": "s3:paul",
+"recipe": "page",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "OLDER THAN THE LETTER",
+"at": "s3:older"
+},
+"blank": false
+},
+{
+"at": "s4",
+"recipe": "shadow",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DIED",
+"at": "s4:died"
+},
+"eyes": false
+},
+{
+"at": "s4:he",
+"recipe": "close",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"look": "down"
+}
+],
+"title": {
+"text": "BURIED",
+"at": "s4:buried"
+}
+},
+{
+"at": "s4:he:2",
+"recipe": "rain",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": "magdalene",
+"feel": "joy"
+}
+],
+"title": {
+"text": "RAISED",
+"at": "s4:raised"
+},
+"thing": "star"
+},
+{
+"at": "s4:and",
+"recipe": "talk",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "jesus",
+"feel": "happy",
+"talk": true,
+"act": "welcome"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#d8d4cc",
+"hst": "bowl",
+"beard": "long",
+"age": 1,
+"tunic": "#4a6a8a",
+"trim": "#e0d8c4",
+"cloak": "#8a6a3a"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "PETER",
+"at": "s4:peter"
+}
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "jesus",
+"feel": "joy",
+"act": "bless"
+}
+],
+"title": {
+"text": "500 AT ONCE",
+"at": "s5:five"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s5:then:2",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#a8946a",
+"trim": "#5a4a2a",
+"cloak": "#6a5a4a"
+},
+"feel": "calm"
+},
+{
+"who": "disciple0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "JAMES",
+"at": "s5:james"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm"
+}
+],
+"title": "WHEN?"
+},
+{
+"at": "s7:in",
+"recipe": "talk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "happy",
+"talk": true
+},
+{
+"who": {
+"skin": "b",
+"hair": "#d8d4cc",
+"hst": "bowl",
+"beard": "long",
+"age": 1,
+"tunic": "#4a6a8a",
+"trim": "#e0d8c4",
+"cloak": "#8a6a3a"
+},
+"feel": "calm"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#a8946a",
+"trim": "#5a4a2a",
+"cloak": "#6a5a4a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "PETER AND JAMES",
+"at": "s7:james"
+}
+},
+{
+"at": "s8",
+"recipe": "count",
+"mood": "dawn",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 3,
+"label": "YEARS AFTER"
+},
+{
+"at": "s9",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly",
+"act": "teach"
+}
+],
+"title": {
+"text": "A SKEPTIC AGREES",
+"at": "s9:ludemann"
+},
+"blank": false
+},
+{
+"at": "s10",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NOT PROOF",
+"at": "s10:prove"
+}
+},
+{
+"at": "s10:but",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "disciple1",
+"feel": "joy",
+"act": "teach"
+}
+],
+"title": {
+"text": "RIGHT AWAY",
+"at": "s10:away"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s11",
+"recipe": "close",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "GO AND ASK",
+"at": "s11:ask"
+}
+}
+]
+}
