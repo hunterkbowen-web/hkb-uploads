@@ -1,0 +1,16 @@
+# Alexamenos graffito. Mon Jan 4, 10 AM Eastern. Aim 165-185 words.
+h1 | One of the oldest pictures of Jesus on the cross was drawn to mock him. | pause .25 | speed .95
+h2 | It's scratched into a wall in Rome, right next to the emperors' palace. | pause .4
+s1 | Look closely. A man hangs on a cross. But he has the head of a donkey. | pause .35
+s2 | Below him, a young man raises his hand in worship. | pause .3
+s3 | And scratched in clumsy Greek: Alexamenos worships his god. | pause .45
+s4 | Most scholars date it to around the year two hundred. | pause .35
+s5 | To a Roman, this was the punchline. Crucifixion was the death for slaves and rebels. | pause .3
+s6 | Worshipping a crucified man sounded insane. | pause .35
+s7 | There was even a rumor that Christians secretly worshipped a donkey. Tertullian had to answer it. | pause .4
+s8 | Paul had already admitted it. To outsiders, the cross looked like foolishness. | pause .45
+s9 | Workers dug the wall up in eighteen fifty-seven. | pause .3
+s10 | And in the next room, a different hand scratched his name again, with one Latin word. | pause .7
+s11 | Alexamenos fidelis. Alexamenos is faithful. | pause .8 | speed .9
+s12 | Nobody knows who wrote it. A friend, maybe. Or Alexamenos himself. | pause .35
+s13 | The joke was meant to shame him. Eighteen hundred years later, it's his faith we remember. | pause .2 | speed .95
