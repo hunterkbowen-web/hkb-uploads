@@ -1,0 +1,443 @@
+{
+"shots": [
+{
+"recipe": "rain",
+"mood": "storm",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "worried"
+}
+],
+"title": "AN ANGEL?",
+"thing": "star"
+},
+{
+"at": "h1:about",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "A DIFFERENT GOSPEL",
+"at": "h1:gospel"
+},
+"blank": false
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "man0",
+"feel": "shocked"
+}
+],
+"title": "CENTURIES LATER",
+"prop": "book"
+},
+{
+"at": "h2:began",
+"recipe": "count",
+"mood": "night",
+"set": "open",
+"cast": [
+{
+"who": "man0",
+"feel": "worried"
+}
+],
+"count": 2,
+"label": "NEW RELIGIONS"
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "GALATIANS 1:8",
+"at": "s1:galatians"
+}
+},
+{
+"at": "s1:even",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "EVEN AN ANGEL",
+"at": "s1:angel"
+},
+"blank": false
+},
+{
+"at": "s1:let",
+"recipe": "shadow",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "angry"
+}
+],
+"title": {
+"text": "ACCURSED",
+"at": "s1:accursed"
+},
+"eyes": false
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "man1",
+"feel": "worried"
+}
+],
+"title": "NOT A PREDICTION"
+},
+{
+"at": "s2:he",
+"recipe": "walk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm"
+}
+],
+"title": "GALATIA",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "NOT EVEN AN ANGEL",
+"at": "s3:angel"
+}
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "man2",
+"feel": "calm"
+},
+{
+"who": "woman2",
+"feel": "calm"
+}
+],
+"title": "ISLAMIC TRADITION",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s4:quran",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "AD 610",
+"at": "s4:six"
+},
+"prop": "book"
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "MESSIAH",
+"at": "s5:messiah"
+},
+"blank": false
+},
+{
+"at": "s5:but",
+"recipe": "question",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOT CRUCIFIED",
+"at": "s5:crucified"
+}
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": "1820s",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s6:moroni",
+"recipe": "reveal",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "GOLDEN PLATES",
+"at": "s6:plates"
+},
+"prop": "chest"
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
+"title": "NEITHER"
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE MESSAGE",
+"at": "s8:message"
+}
+},
+{
+"at": "s9",
+"recipe": "page",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": "1 COR 15",
+"blank": false
+},
+{
+"at": "s9:was:2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "disciple0",
+"feel": "joy"
+},
+{
+"who": "magdalene",
+"feel": "joy"
+}
+],
+"title": {
+"text": "RAISED",
+"at": "s9:raised"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": "WHAT DO YOU THINK?"
+}
+]
+}
