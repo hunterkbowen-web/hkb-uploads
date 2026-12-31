@@ -1,0 +1,13 @@
+# Did Luther nail the 95 Theses? Sun Jan 31, 10 AM Eastern.
+h1 | The most famous hammer blow in history may never have happened. | pause .3 | speed .95
+h2 | And a note found in two thousand seven changed the argument. | pause .45
+s1 | You know the picture. October thirty-first, fifteen seventeen. Martin Luther nails ninety-five theses to a church door, and the Reformation begins. | pause .45
+s2 | What we know for sure: that day, Luther mailed his theses to an archbishop, with a letter that still survives. | pause .45
+s3 | But nobody who was there wrote that they saw him post anything. | pause .4
+s4 | The first account came from his friend Philip Melanchthon, almost thirty years later, after Luther had died. | pause .4
+s6 | In nineteen sixty-two, a Catholic historian named Erwin Iserloh argued it never happened at all. | pause .4
+s7 | Then, in two thousand seven, a researcher found a handwritten note by Luther's assistant, Georg Rorer. | pause .35
+s8 | It says the theses were posted on the doors of Wittenberg's churches, on the eve of All Saints' Day. | pause .45
+s9 | Rorer wasn't there either. Historians still argue. | pause .4
+s10 | And the hammer? The first picture of it is from sixteen ninety-seven. If he posted them, he may have used paste. | pause .45
+s11 | Nail, paste, or a letter in the mail. Which version did you learn? | pause .2

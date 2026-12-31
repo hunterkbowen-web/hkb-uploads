@@ -1,0 +1,402 @@
+{
+"shots": [
+{
+"recipe": "slam",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "angry"
+}
+],
+"title": "THE HAMMER",
+"prop": "papyrus",
+"burst": false
+},
+{
+"at": "h1:may",
+"recipe": "question",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "NEVER HAPPENED?",
+"at": "h1:happened"
+}
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "modern",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A NOTE, 2007",
+"at": "h2:note"
+},
+"prop": "papyrus"
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "proud"
+}
+],
+"count": 1517,
+"label": "AD"
+},
+{
+"at": "s1:martin",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "95 THESES",
+"at": "s1:theses"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "FOR SURE",
+"at": "s2:sure"
+},
+"blank": false
+},
+{
+"at": "s2:luther",
+"recipe": "talk",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "worried",
+"talk": true
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A LETTER",
+"at": "s2:letter"
+}
+},
+{
+"at": "s3",
+"recipe": "question",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "man0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO EYEWITNESS",
+"at": "s3:saw"
+}
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a6a4a",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#2a2a30",
+"trim": "#8a7a5a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "MELANCHTHON",
+"at": "s4:melanchthon"
+}
+},
+{
+"at": "s4:almost",
+"recipe": "count",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a6a4a",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#2a2a30",
+"trim": "#8a7a5a"
+},
+"feel": "calm"
+}
+],
+"count": 29,
+"label": "YEARS LATER"
+},
+{
+"at": "s6",
+"recipe": "page",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"act": "teach"
+}
+],
+"title": {
+"text": "1962: A LEGEND?",
+"at": "s6:sixty-two"
+},
+"blank": false
+},
+{
+"at": "s7",
+"recipe": "walk",
+"mood": "modern",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "2007",
+"at": "s7:two"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s7:a",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "RORER'S NOTE",
+"at": "s7:note"
+},
+"prop": "book"
+},
+{
+"at": "s8",
+"recipe": "shadow",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "ON THE DOORS",
+"at": "s8:doors"
+},
+"eyes": false
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "sly",
+"talk": true
+}
+],
+"title": {
+"text": "STILL ARGUED",
+"at": "s9:argue"
+}
+},
+{
+"at": "s10",
+"recipe": "question",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "THE HAMMER?",
+"at": "s10:hammer"
+}
+},
+{
+"at": "s10:first",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"count": 1697,
+"label": "FIRST HAMMER"
+},
+{
+"at": "s10:if",
+"recipe": "close",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "PASTE?",
+"at": "s10:paste"
+}
+},
+{
+"at": "s11",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "joy",
+"act": "teach"
+}
+],
+"title": {
+"text": "WHICH VERSION?",
+"at": "s11:version"
+},
+"crowdDo": "murmur"
+}
+]
+}
