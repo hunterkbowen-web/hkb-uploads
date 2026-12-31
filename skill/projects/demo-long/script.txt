@@ -1,0 +1,22 @@
+# A made-up story that shows the long widescreen format. Each letter is one part.
+a1 | One night, a king threw his own crown on the table. | pause .35 | chapter The crown
+a2 | He said, whoever finds what I lost, can keep it. | pause .45
+a3 | Nobody knew what he had lost. And nobody dared to ask. | pause .5
+a4 | So here is what they tried, and why every one of them was wrong. | pause .6
+b1 | First, the whole village came to look. | pause .35 | chapter The search
+b2 | They looked in the hills. They looked in the caves. | pause .35
+b3 | In one cave they found a chest, buried for a hundred years. | pause .4
+b4 | They carried it back to the palace, and they were sure they had won. | pause .4
+b5 | But inside, there was only gold. And gold was not the answer. | pause .7
+c1 | Then the scholars had a turn. | pause .35 | chapter The scholars
+c2 | They read every scroll in the library, looking for a missing page. | pause .4
+c3 | They argued for thirty days. | pause .35
+c4 | And in the end, all they had was more questions. | pause .6
+d1 | On the last night, a child walked into the hall. | pause .4 | chapter One question
+d2 | She did not look at the crown. She looked at the king. | pause .4
+d3 | And she asked him. Did you lose a friend? | pause .9
+d4 | The king said nothing for a long time. | pause .8
+d5 | Then he stood up, and he walked out into the dark, alone. | pause .5
+e1 | Far away, an old monk heard a knock. | pause .4 | chapter The answer
+e2 | It was the king. And he had only one word to say. Sorry. | pause .6
+e3 | The crown is still on that table. Nobody ever came back for it. | pause .4

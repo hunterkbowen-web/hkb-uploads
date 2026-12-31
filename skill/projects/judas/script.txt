@@ -1,0 +1,15 @@
+# The finished film "Judas". Speed 1.13
+h1 | An ancient book claims that Jesus asked Judas to betray him. | pause 0.25 | speed 0.95
+h2 | It was lost in Egypt for about seventeen hundred years. | pause 0.4 | speed 0.97
+s1 | But the Bible tells a darker story. | pause 0.35 | speed 0.95
+s2 | Judas was one of the Twelve. He walked with Jesus. He even kept the money bag. And John says, he stole from it. | pause 0.35
+s3 | Then, he made a deal. Thirty pieces of silver. | pause 0.45
+s4 | That night, at supper, Jesus said: one of you will betray me. In John's Gospel, he hands Judas a piece of bread. | pause 0.35
+s5 | And Judas walks out. Into the dark. | pause 0.55 | speed 0.88
+s6 | Hours later, torches moved through a garden called Gethsemane. Judas had arranged a signal. The man I kiss... is the one. | pause 0.7 | speed 0.95
+s7 | Matthew says, Jesus called him friend. | pause 0.7 | speed 0.88
+s8 | So why did he do it? Matthew points to money. Luke says Satan entered him. Mark never explains. | pause 0.4
+s9 | And that book from Egypt? It is truly ancient. But it was written long after Jesus died. Scholars don't treat it as history. | pause 0.4
+s10 | Most do accept this. Jesus was handed over, by one of his own. | pause 0.45 | speed 0.95
+s11 | By morning, Matthew says, Judas was sorry. He threw the silver back. But it was too late. | pause 0.45
+s12 | Two thousand years later, we're still asking why. | pause 0.2 | speed 0.93

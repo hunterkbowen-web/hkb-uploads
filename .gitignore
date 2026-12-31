@@ -1,0 +1,5 @@
+skill/voice/
+skill/engine/node_modules/
+projects/*/.build/
+projects/*/finished/
+__pycache__/

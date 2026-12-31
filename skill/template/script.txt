@@ -1,0 +1,5 @@
+# id | what to say | pause after, in seconds | speed (1 is normal)
+# h1 is the hook. h2 is the second hook, at 4 to 7 seconds. Aim for 165 to 185 words in all.
+h1 | TODO the strangest true thing in the story. | pause .25 | speed .95
+h2 | TODO a twist or a question. | pause .4
+s1 | TODO | pause .35

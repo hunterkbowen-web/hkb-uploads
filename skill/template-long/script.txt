@@ -1,0 +1,6 @@
+# id | what to say | pause after, in seconds | speed (1 is normal) | chapter Name (starts a YouTube chapter on this line)
+# Use a new letter for each part: a1, a2 ... b1, b2 ... The first line must have a chapter. Aim for 750 to 1,300 words (5 to 9 minutes).
+a1 | TODO the strangest true thing in the story. | pause .4 | chapter TODO
+a2 | TODO the question this video answers. | pause .5
+b1 | TODO | pause .4 | chapter TODO
+c1 | TODO | pause .4 | chapter TODO

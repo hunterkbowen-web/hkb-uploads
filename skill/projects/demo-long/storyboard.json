@@ -1,0 +1,23 @@
+{"format":"long","shots":[
+ {"recipe":"slam","mood":"lamp","set":"hall","prop":"crown","cast":[{"who":"king","feel":"angry"},{"who":"queen","feel":"shocked"}],"title":"HIS OWN CROWN"},
+ {"at":"a2","recipe":"close","mood":"grim","set":"hall","cast":[{"who":"king","feel":"angry","talk":true,"turn":"a2:lost","to":"sad"}]},
+ {"at":"a3","recipe":"crowd","mood":"day","set":"open","crowdDo":"murmur","cast":[{"who":"man0","feel":"worried"}],"title":{"text":"NOBODY KNEW","at":"a3:knew"}},
+ {"at":"a4","recipe":"question","cast":[{"who":"man3","feel":"worried","act":"open"}],"title":{"text":"ALL WRONG","at":"a4:wrong"}},
+ {"at":"b1","recipe":"walk","mood":"day","cast":[{"who":"man0","feel":"happy"},{"who":"woman0","feel":"joy"},{"who":"kid0","feel":"joy"}],"title":"1. THE VILLAGE"},
+ {"at":"b2","recipe":"talk","mood":"gold","set":"open","cam":"crane","cast":[{"who":"man3","act":"point","look":"right"},{"who":"woman1","act":"shock","feel":"worried","look":"left"}]},
+ {"at":"b3","recipe":"reveal","cast":["man1","man4"],"prop":"chest","title":{"text":"100 YEARS","at":"b3:hundred"}},
+ {"at":"b4","recipe":"crowd","mood":"dawn","set":"open","crowdDo":"cheer","cast":[{"who":"man1","feel":"joy","act":"cheer"}]},
+ {"at":"b5","recipe":"rain","cast":[{"who":"man4","feel":"joy","act":"open","turn":"b5:not","to":"sad"}],"title":{"text":"ONLY GOLD","at":"b5:gold"}},
+ {"at":"c1","recipe":"talk","mood":"modern","set":"lab","cast":[{"who":"scholar","feel":"proud"},{"who":"monk","feel":"calm"},{"who":"elder1","feel":"sly"}],"title":"2. THE SCHOLARS"},
+ {"at":"c2","recipe":"page","mood":"lamp","set":"room","cast":[{"who":"scholar","feel":"worried","look":"up"}],"title":{"text":"A MISSING PAGE?","at":"c2:missing"}},
+ {"at":"c3","recipe":"count","count":30,"label":"DAYS","cast":[{"who":"elder1","feel":"angry"}]},
+ {"at":"c4","recipe":"rain","mood":"modern","thing":"question","cast":[{"who":"scholar","feel":"shocked","act":"shock"}]},
+ {"at":"d1","recipe":"walk","mood":"lamp","set":"hall","crowd":false,"cast":[{"who":"kid1","feel":"calm"}],"title":"3. THE CHILD"},
+ {"at":"d2","recipe":"talk","mood":"lamp","set":"hall","cast":[{"who":"kid1","feel":"calm"},{"who":"king","feel":"angry","turn":"d2:king","to":"calm"}]},
+ {"at":"d3","recipe":"close","mood":"fire","set":"hall","cast":[{"who":"kid1","feel":"calm","talk":true,"size":1.3}],"title":{"text":"A FRIEND?","at":"d3:friend"}},
+ {"at":"d4","recipe":"close","mood":"night","set":"plain","silence":true,"cast":[{"who":"king","feel":"sad","look":"down"}]},
+ {"at":"d5","recipe":"leave","cast":[{"who":"king","feel":"sad"}]},
+ {"at":"e1","recipe":"talk","mood":"night","set":"room","cast":[{"who":"monk","feel":"calm","turn":"e1:knock","to":"shocked"}]},
+ {"at":"e2","recipe":"talk","mood":"dawn","set":"village","cast":[{"who":"king","feel":"sad","act":"heart"},{"who":"monk","feel":"shocked","turn":"e2:sorry","to":"happy","act":"rest","actTo":"welcome"}],"title":{"text":"SORRY","at":"e2:sorry","white":true}},
+ {"at":"e3","recipe":"shadow","mood":"lamp","eyes":"#ffd070","cast":[{"who":"queen","feel":"worried","look":"camera"}],"title":{"text":"STILL THERE","at":"e3:still"}}
+]}

@@ -1,0 +1,6 @@
+{"format":"long","shots":[
+ {"recipe":"slam","prop":"bag","cast":[{"who":"man0","feel":"shocked"},{"who":"elder1","feel":"sly"}],"title":"TODO"},
+ {"at":"a2","recipe":"close","mood":"night","cast":[{"who":"man0","feel":"calm"}]},
+ {"at":"b1","recipe":"talk","mood":"day","cast":["man0","woman0"]},
+ {"at":"c1","recipe":"talk","mood":"gold","cast":["man0","elder1"]}
+]}

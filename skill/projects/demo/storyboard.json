@@ -1,0 +1,15 @@
+{"shots":[
+ {"recipe":"slam","mood":"lamp","set":"hall","prop":"crown","cast":[{"who":"king","feel":"angry"},{"who":"queen","feel":"shocked"}],"title":"HIS OWN CROWN"},
+ {"at":"h2","recipe":"close","mood":"grim","set":"hall","cast":[{"who":"king","feel":"angry","talk":true,"turn":"h2:lost","to":"sad"}],"title":{"text":"WHAT DID HE LOSE?","at":"h2:lost"}},
+ {"at":"s1","recipe":"walk","mood":"day","cast":[{"who":"man0","feel":"happy"},{"who":"woman0","feel":"joy"},{"who":"kid0","feel":"joy"}],"title":"EVERYONE CAME"},
+ {"at":"s2","recipe":"talk","mood":"gold","set":"open","cam":"crane","cast":[{"who":"man3","act":"point","look":"right"},{"who":"woman1","act":"shock","feel":"worried","look":"left"}]},
+ {"at":"s2:they:2","recipe":"reveal","cast":["man1","man4"],"prop":"chest","title":{"text":"IN THE CAVES","at":"s2:caves"}},
+ {"at":"s3","recipe":"rain","cast":[{"who":"man4","feel":"joy","act":"open"}],"title":"GOLD"},
+ {"at":"s3:and","recipe":"question","cast":[{"who":"king","feel":"sad","act":"open"}],"title":{"text":"NOT THE ANSWER","at":"s3:not","size":120}},
+ {"at":"s4","recipe":"talk","mood":"lamp","set":"hall","cast":[{"who":"kid1","feel":"calm","talk":true,"act":"offer"},{"who":"king","feel":"calm","turn":"s4:friend","to":"shocked"}],"title":{"text":"A FRIEND?","at":"s4:friend"}},
+ {"at":"s5","recipe":"close","mood":"night","set":"plain","silence":true,"cast":[{"who":"king","feel":"sad","look":"down"}]},
+ {"at":"s6","recipe":"count","count":30,"label":"YEARS","cast":[{"who":"king","feel":"sad","look":"down"}]},
+ {"at":"s7","recipe":"leave","cast":[{"who":"king","feel":"sad"}]},
+ {"at":"s7:to","recipe":"talk","mood":"dawn","set":"village","cast":[{"who":"king","feel":"sad","act":"heart"},{"who":"monk","feel":"shocked","turn":"s7:sorry","to":"happy","act":"rest","actTo":"welcome"}],"title":{"text":"SORRY","at":"s7:sorry","white":true}},
+ {"at":"s8","recipe":"shadow","mood":"lamp","eyes":"#ffd070","cast":[{"who":"king","feel":"worried","look":"camera"}],"title":{"text":"WHAT WOULD YOU GIVE?","size":110}}
+]}

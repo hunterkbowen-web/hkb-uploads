@@ -1,0 +1,11 @@
+# id | what to say | pause after, in seconds | speed. This is a made-up story to show every tool.
+h1 | One night, a king threw his own crown on the table. | pause .25
+h2 | He said, whoever finds what I lost, can keep it. | pause .4
+s1 | So the whole village came to look. | pause .3
+s2 | They looked in the hills. They looked in the caves. | pause .3
+s3 | But they only found gold. And gold was not the answer. | pause .4
+s4 | Then a child asked him. Did you lose a friend? | pause .8
+s5 | The king said nothing. | pause .7
+s6 | Thirty years of silence, and one small question. | pause .3
+s7 | That night, he walked out alone. To say sorry. | pause .35
+s8 | So what would you give, to get a friend back? | pause .2

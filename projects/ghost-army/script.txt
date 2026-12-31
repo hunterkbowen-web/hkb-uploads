@@ -1,0 +1,15 @@
+# The Ghost Army. Sat Jan 9, 10 AM Eastern.
+h1 | In nineteen forty-four, the US Army sent rubber tanks into battle. | pause .25 | speed .95
+h2 | And it worked. The Germans were fooled again and again. | pause .4
+s1 | They were called the Ghost Army. About eleven hundred men, many of them artists. | pause .3
+s2 | Their job was to pretend to be a whole division, somewhere it wasn't. | pause .35
+s3 | They inflated fake tanks, trucks and artillery, and parked them where enemy planes would see. | pause .3
+s4 | Sound trucks played recordings of engines and men building bridges, loud enough to carry for miles. | pause .3
+s5 | Radio operators faked the chatter of units that weren't there. | pause .3
+s6 | Some even sewed on fake patches and told stories in cafes, hoping spies were listening. | pause .45
+s7 | From Normandy to the Rhine, they staged more than twenty deceptions. | pause .35
+s8 | In March nineteen forty-five, they drew German attention away from a real crossing of the Rhine. | pause .5
+s9 | Their work stayed classified until nineteen ninety-six. | pause .35
+s10 | Some of them became famous. Fashion designer Bill Blass. Painter Ellsworth Kelly. | pause .4
+s11 | In twenty twenty-four, Congress finally gave them its Gold Medal. | pause .4
+s12 | So the next time you see a tank, ask yourself. Is it real, or is it full of air? | pause .2 | speed .95

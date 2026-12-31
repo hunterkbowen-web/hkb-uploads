@@ -1,0 +1,61 @@
+# Renders one HKB History video with the HKB Shorts skill on GitHub's machine (Chrome included).
+# The finished video goes on a release (a public download link Metricool can copy from),
+# and a small preview plus the contact sheet go on the "previews" branch for Claude to check.
+name: Render a video
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Folder name under projects/ (for example ghost-army)"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: render-${{ inputs.project }}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      PROJECT: ${{ inputs.project }}
+      HKB_PROJECTS: ${{ github.workspace }}/projects
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Check the project name
+        run: case "$PROJECT" in *[!a-z0-9-]*|"") echo "bad project name"; exit 1;; esac; test -d "projects/$PROJECT"
+      - name: ffmpeg
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - name: Cache the voice
+        uses: actions/cache@v4
+        with: { path: skill/voice, key: kokoro-v1.0 }
+      - name: Engine and Chrome
+        run: |
+          cd skill/engine && npm ci --no-audit --no-fund
+          npx playwright install chromium
+          sudo npx playwright install-deps chromium
+      - name: Set up the skill
+        run: python3 skill/hkb.py setup
+      - name: Make the film
+        run: python3 skill/hkb.py make "$PROJECT"
+      - name: Publish the video on a release
+        run: |
+          D="projects/$PROJECT/finished"; V=$(ls "$D"/*.mp4 | head -1)
+          cp "$V" "/tmp/$PROJECT.mp4"
+          tag="$PROJECT-$GITHUB_RUN_NUMBER"
+          gh release create "$tag" "/tmp/$PROJECT.mp4" --title "$tag" --notes "Rendered by run $GITHUB_RUN_ID"
+      - name: Preview for Claude
+        run: |
+          D="projects/$PROJECT/finished"; V=$(ls "$D"/*.mp4 | head -1)
+          mkdir -p /tmp/p && cp "$D"/*.jpg "$D"/*.txt /tmp/p/ 2>/dev/null || true
+          ffmpeg -v error -y -i "$V" -vf scale=-2:720 -c:v libx264 -crf 28 -preset veryfast -c:a aac -b:a 96k /tmp/p/preview.mp4
+          ffprobe -v error -show_entries format=duration,size -of compact "$V" > /tmp/p/full-size.txt
+          git config user.name "render bot"; git config user.email "actions@users.noreply.github.com"
+          git fetch origin previews || true
+          git switch previews 2>/dev/null || git switch --orphan previews
+          rm -rf "$PROJECT" && mkdir -p "$PROJECT" && cp /tmp/p/* "$PROJECT"/
+          git add "$PROJECT" && git commit -m "Preview of $PROJECT (run $GITHUB_RUN_NUMBER)" && git push origin previews

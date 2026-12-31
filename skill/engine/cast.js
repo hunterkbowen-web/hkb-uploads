@@ -1,0 +1,15 @@
+import {person,horse,camel,mount,banner} from './eng.js';
+const GD='#e8b53a';
+export const baldwinKid=()=>person({kid:1,skin:'a',hair:'#d99a4a',hst:'bowl',tunic:'#f4ecda',trim:GD,sleeve:'#f4ecda',leg:'#8a5a44',belt:'#7a4428'});
+export const baldwin=(o={})=>person({skin:'a',s:.92,hair:'#d99a4a',hst:'bowl',crown:1,tunic:'#b9c2cc',sleeve:'#aeb8c2',tabard:'#fbf6ea',emblem:GD,trim:GD,cloak:'#3f6fb8',wrap:-1,leg:'#9aa3ad',boot:'#5a4034',...o});
+export const boy=(i,o={})=>person({kid:1,...[{hair:'#4a2f22',hst:'curl',tunic:'#c8503c',skin:'b'},{hair:'#a4532a',hst:'side',tunic:'#4f8a58',skin:'a'},{hair:'#2e2422',hst:'bowl',tunic:'#d08a2e',skin:'c'},{hair:'#6a4028',hst:'side',tunic:'#4a72b8',skin:'b'}][i],...o});
+export const william=()=>person({long:1,s:1.06,skin:'a',hair:'#8f8880',hst:'tons',beard:'short',tunic:'#5a3f6e',sleeve:'#5a3f6e',trim:GD,cloak:'#3d2b50',age:1,belt:'#d8b060'});
+export const saladin=(o={})=>person({skin:'c',s:1.04,hair:'#2c211e',beard:'short',turban:1,spike:1,gem:1,tc:'#f6efdf',tunic:'#2f7a68',sleeve:'#e9b63f',trim:GD,cloak:'#e2a82e',belt:'#8a3a2a',leg:'#7a4a3a',long:o.long,...o});
+export const knight=(o={})=>person({coif:1,hat:'helm',tunic:'#aab3bd',sleeve:'#9aa3ad',tabard:'#f7f1e2',emblem:'#c8382e',skin:'a',leg:'#8d97a2',boot:'#4a3a32',...o});
+export const foot=(o={})=>person({hat:'helm',tunic:'#4a72b8',sleeve:'#7a8fb0',skin:'b',hair:'#5a3a28',...o});
+export const ayy=(i=0,o={})=>person({skin:['c','d','b'][i%3],hair:'#2c211e',beard:i%2?'short':0,turban:1,tc:['#f3ead6','#e9b63f','#d9e2dc'][i%3],tunic:['#d9a02c','#2f7a68','#b4552f'][i%3],...o});
+export const bishop=()=>person({long:1,s:1.05,hat:'mitre',beard:'long',hair:'#e9e4da',tunic:'#f4ecda',tabard:'#c8382e',trim:GD,cloak:'#c8382e',age:1});
+export const kingHorse=(o={})=>horse({c:'#efe9df',mane:'#cfc6b8',muz:'#d8b8a8',cloth:'#fbf6ea',emblem:GD,ct:GD,...o});
+export const kHorse=(i=0,o={})=>horse({c:['#8a5a3c','#5a4238','#a8744a'][i%3],cloth:'#f7f1e2',emblem:'#c8382e',ct:'#c8382e',...o});
+export const aHorse=(i=0,o={})=>horse({c:['#6a4634','#c9a27a','#3f332e'][i%3],cloth:['#e2a82e','#2f7a68','#b4552f'][i%3],ct:'#f3ead6',...o});
+export const KB=()=>banner({emblem:GD,c:'#fbf6ea',tr:GD}),SB=(o={})=>banner({c:'#f0b52e',tr:'#a8401f',disc:'#a8401f',tail:1,...o});
