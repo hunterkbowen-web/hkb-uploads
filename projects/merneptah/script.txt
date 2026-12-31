@@ -1,0 +1,13 @@
+# Merneptah Stele. Mon Jan 25, 10 AM Eastern. Apologetics.
+h1 | An Egyptian pharaoh bragged that Israel was wiped out. Instead, he proved it existed. | pause .3 | speed .95
+h2 | It's the oldest mention of Israel outside the Bible. | pause .45
+s1 | In eighteen ninety-six, Flinders Petrie was digging at Thebes, in Egypt, and found a granite slab, taller than a man. | pause .35
+s2 | It was a victory poem for Pharaoh Merneptah, the son of Ramesses the Great, from about twelve oh eight BC. | pause .4
+s3 | Most of it is about his war with Libya. But near the end, he lists the enemies he crushed in Canaan. | pause .4
+s4 | And there it is. Israel is laid waste. Its seed is no more. | pause .6 | speed .92
+s5 | Here's the clever part. Egyptian writing used little signs to say what kind of thing a name was. | pause .35
+s6 | The cities on the list get the sign for a city. Israel gets the sign for a people. | pause .45
+s7 | So by about twelve hundred BC, Israel was already a people living in Canaan, big enough for Pharaoh to brag about beating. | pause .45
+s8 | A few scholars read the name differently, but most Egyptologists accept Israel. | pause .35
+s9 | It doesn't tell us anything about the Exodus. But it does show Israel was there. | pause .4
+s10 | Pharaoh said Israel's seed was gone. Three thousand years later, here we are reading about it. | pause .2 | speed .95
