@@ -1,0 +1,14 @@
+# William Tyndale. Sun Jan 11, 10 AM Eastern.
+h1 | They burned his Bibles, and then they burned him. You probably still quote him. | pause .3 | speed .95
+h2 | Let there be light. Am I my brother's keeper? That English wording is his. | pause .4
+s1 | In the fifteen-twenties, translating the Bible into English without a bishop's approval was banned. | pause .3
+s2 | William Tyndale told a priest: I will make a boy who drives the plough know more Scripture than you. | pause .4
+s3 | So he left England, and never came back. | pause .3
+s4 | In fifteen twenty-six, his New Testament, from the Greek, came off a press in Germany, and was smuggled home. | pause .35
+s5 | The Bishop of London bought up copies, and burned them. | pause .4
+s6 | In fifteen thirty-five, a man posing as his friend betrayed him. | pause .35
+s7 | He was strangled, and his body was burned. | pause .5
+s8 | His last words, as John Foxe records them: Lord, open the King of England's eyes. | pause .7 | speed .92
+s9 | Three years later, the king approved an English Bible for every church, built largely on Tyndale's work. | pause .4
+s10 | One study says over eighty percent of the King James New Testament is still his wording. | pause .4
+s11 | He wanted a ploughboy to read it. Five hundred years later, you still read his words. | pause .2 | speed .95
