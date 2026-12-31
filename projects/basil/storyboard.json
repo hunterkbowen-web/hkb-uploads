@@ -1,0 +1,437 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "grim",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"act": "welcome"
+}
+],
+"title": "NOBODY ELSE WOULD",
+"crowdDo": "murmur"
+},
+{
+"at": "h1:took",
+"recipe": "close",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE FIRST HOSPITAL?",
+"at": "h1:hospital"
+}
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8680",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#3a5a8a",
+"cloak": "#5a4a3a"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A NEW CITY",
+"at": "h2:city"
+},
+"prop": "lamp"
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "man0",
+"feel": "sad"
+}
+],
+"count": 370,
+"label": "AD"
+},
+{
+"at": "s1:in",
+"recipe": "walk",
+"mood": "storm",
+"set": "city",
+"cast": [
+{
+"who": "woman0",
+"feel": "sad"
+},
+{
+"who": "kid0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "FAMINE",
+"at": "s1:famine"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "man1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "BASIL",
+"at": "s2:basil"
+}
+},
+{
+"at": "s2:sold",
+"recipe": "rain",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "joy",
+"act": "offer"
+}
+],
+"title": {
+"text": "FEED THE HUNGRY",
+"at": "s2:hungry"
+},
+"thing": "coin"
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "SOMETHING BIGGER",
+"at": "s3:bigger"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s4",
+"recipe": "crowd",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "monk",
+"feel": "happy",
+"act": "welcome"
+}
+],
+"title": {
+"text": "SICK, OLD, POOR",
+"at": "s4:poor"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s4:monks",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"talk": true,
+"act": "hold"
+},
+{
+"who": "man2",
+"feel": "sad"
+}
+],
+"title": {
+"text": "PATIENTS STAYED",
+"at": "s4:stayed"
+}
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "man3",
+"feel": "sad",
+"look": "down"
+}
+],
+"title": {
+"text": "LEPERS",
+"at": "s5:lepers"
+}
+},
+{
+"at": "s5:the",
+"recipe": "shadow",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "man3",
+"feel": "scared"
+}
+],
+"title": {
+"text": "PUSHED OUT",
+"at": "s5:pushed"
+},
+"turn": "s5:out"
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8680",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#3a5a8a",
+"cloak": "#5a4a3a"
+},
+"feel": "joy",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "GREGORY",
+"at": "s6:gregory"
+}
+},
+{
+"at": "s6:and",
+"recipe": "count",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8680",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#3a5a8a",
+"cloak": "#5a4a3a"
+},
+"feel": "proud"
+}
+],
+"count": 7,
+"label": "WONDERS"
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "HOUSES FOR THE POOR",
+"blank": false
+},
+{
+"at": "s7:what",
+"recipe": "talk",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BEDS AND CARE",
+"at": "s7:beds"
+}
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "THE FIRST?",
+"at": "s8:first"
+}
+},
+{
+"at": "s8:but",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "EARLIEST EVIDENCE",
+"at": "s8:evidence"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"act": "hold"
+}
+],
+"title": {
+"text": "AS IF SERVING CHRIST",
+"at": "s9:christ"
+}
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "modern",
+"set": "city",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy",
+"act": "welcome"
+}
+],
+"title": "1,700 YEARS LATER",
+"crowdDo": "cheer"
+}
+]
+}

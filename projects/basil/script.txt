@@ -1,0 +1,13 @@
+# Basil's hospital. Wed Jan 27, 10 AM Eastern.
+h1 | The hospital as we know it may have started with a bishop who took in the people nobody else would touch. | pause .3 | speed .95
+h2 | His friend called it a new city. | pause .45
+s1 | Around AD three seventy, in Caesarea, in what's now central Turkey, a famine hit. | pause .35
+s2 | The local bishop, Basil, sold off his family's land and used the money to feed the hungry. | pause .4
+s3 | Then he built something bigger, just outside the city. | pause .35
+s4 | It had rooms for the sick, the old, the poor, and travelers. Monks and doctors cared for patients who stayed there. | pause .4
+s5 | And it had a house for lepers, the people most of the ancient world pushed out of town. | pause .45
+s6 | Basil's friend, Gregory of Nazianzus, called it a new city, and said it was greater than the Seven Wonders of the World. | pause .45
+s7 | Christians had run houses for travelers and the poor before. What was new was medical care, and patients staying in beds, all in one place. | pause .45
+s8 | Historians argue over whether it was truly the first hospital. But it's the earliest one we have clear evidence for. | pause .4
+s9 | Basil said Christians should serve the sick as if serving Christ himself. | pause .4 | speed .95
+s10 | Seventeen hundred years later, how many hospitals still carry a saint's name? | pause .2
