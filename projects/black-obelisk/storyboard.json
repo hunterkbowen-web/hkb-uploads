@@ -1,0 +1,464 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1e14",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a4a8a",
+"trim": "#e8b53a",
+"cloak": "#3a5a3a",
+"crown": 1
+},
+"feel": "worried",
+"act": "pray"
+}
+],
+"title": "BOWING",
+"crowdDo": "murmur"
+},
+{
+"at": "h1:of",
+"recipe": "close",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1e14",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a4a8a",
+"trim": "#e8b53a",
+"cloak": "#3a5a3a",
+"crown": 1
+},
+"feel": "sad",
+"look": "down"
+}
+],
+"title": {
+"text": "A BIBLE KING",
+"at": "h1:king"
+}
+},
+{
+"at": "h2",
+"recipe": "shadow",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "long",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#2a3a5a",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "BY HIS ENEMY",
+"at": "h2:enemy"
+},
+"turn": "h2:carved"
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#3a3a44",
+"trim": "#8a7a5a"
+},
+"feel": "happy"
+},
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "LAYARD, 1846",
+"at": "s1:layard"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:digging",
+"recipe": "leave",
+"mood": "grim",
+"set": "cave",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#3a3a44",
+"trim": "#8a7a5a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "NIMRUD",
+"at": "s1:nimrud"
+},
+"turn": "s1:assyria"
+},
+{
+"at": "s2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#3a3a44",
+"trim": "#8a7a5a"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A BLACK STONE",
+"at": "s2:black"
+},
+"prop": "papyrus"
+},
+{
+"at": "s3",
+"recipe": "crowd",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "long",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#2a3a5a",
+"crown": 1
+},
+"feel": "proud",
+"act": "cheer"
+}
+],
+"title": {
+"text": "SHALMANESER III",
+"at": "s3:shalmaneser"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "841 BC",
+"at": "s4:eight"
+},
+"blank": false
+},
+{
+"at": "s4:shows",
+"recipe": "talk",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "long",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#2a3a5a",
+"crown": 1
+},
+"feel": "proud",
+"talk": true
+},
+{
+"who": {
+"skin": "b",
+"hair": "#2a1e14",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a4a8a",
+"trim": "#e8b53a",
+"cloak": "#3a5a3a",
+"crown": 1
+},
+"feel": "scared",
+"act": "pray"
+}
+],
+"title": {
+"text": "FACE DOWN",
+"at": "s4:face"
+}
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1e14",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a4a8a",
+"trim": "#e8b53a",
+"cloak": "#3a5a3a",
+"crown": 1
+},
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "JEHU, SON OF OMRI",
+"at": "s5:omri"
+}
+},
+{
+"at": "s5:he",
+"recipe": "rain",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "long",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#2a3a5a",
+"crown": 1
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "SILVER AND GOLD",
+"at": "s5:gold"
+},
+"thing": "coin"
+},
+{
+"at": "s6",
+"recipe": "page",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "2 KINGS 9",
+"at": "s6:kings"
+},
+"blank": false
+},
+{
+"at": "s6:says",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1e14",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a4a8a",
+"trim": "#e8b53a",
+"cloak": "#3a5a3a",
+"crown": 1
+},
+"feel": "angry"
+}
+],
+"title": {
+"text": "A BLOODY REVOLT",
+"at": "s6:revolt"
+}
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "THE IRONY",
+"at": "s7:irony"
+}
+},
+{
+"at": "s7:jehu",
+"recipe": "shadow",
+"mood": "blood",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1e14",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a4a8a",
+"trim": "#e8b53a",
+"cloak": "#3a5a3a",
+"crown": 1
+},
+"feel": "furious"
+}
+],
+"title": {
+"text": "OMRI'S FAMILY",
+"at": "s7:family"
+},
+"turn": "s7:wiped"
+},
+{
+"at": "s7:but",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "long",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#2a3a5a",
+"crown": 1
+},
+"feel": "sly",
+"talk": true
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "SON OF OMRI?",
+"at": "s7:son"
+}
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "worried",
+"talk": true
+}
+],
+"title": {
+"text": "MOST SAY JEHU",
+"at": "s8:jehu"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "IN ASSYRIA'S RECORDS",
+"at": "s9:records"
+}
+},
+{
+"at": "s10",
+"recipe": "reveal",
+"mood": "modern",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "BRITISH MUSEUM",
+"at": "s10:museum"
+},
+"prop": "papyrus"
+}
+]
+}

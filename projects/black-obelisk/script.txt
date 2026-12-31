@@ -1,0 +1,13 @@
+# Black Obelisk, Jehu. Tue Jan 26, 10 AM Eastern. Apologetics.
+h1 | This is probably the earliest picture of a king from the Bible. And he's bowing. | pause .3 | speed .95
+h2 | Carved by his enemy, almost three thousand years ago. | pause .45
+s1 | In eighteen forty-six, the explorer Austen Henry Layard was digging at Nimrud, in Iraq, an old capital of Assyria. | pause .35
+s2 | He found a tall black stone, covered on all four sides with carvings and writing. | pause .35
+s3 | It celebrates King Shalmaneser the Third, and the tribute that kings brought him. | pause .4
+s4 | One panel, from eight forty-one BC, shows a man face down on the ground in front of the Assyrian king. | pause .4
+s5 | The caption names him: Jehu, son of Omri. He brings silver, gold, and a golden bowl. | pause .5 | speed .95
+s6 | Jehu is in the Bible. Second Kings, chapters nine and ten, says he seized the throne of Israel in a bloody revolt. | pause .4
+s7 | And here's the irony. Jehu wiped out the family of Omri. But Assyria still called him son of Omri, because that was their name for his kingdom. | pause .5
+s8 | Most scholars agree it's Jehu, though some think the kneeling man could be his messenger, or a different king. | pause .4
+s9 | Either way, a king from the pages of Second Kings shows up in Assyria's own records. | pause .4
+s10 | Today it stands in the British Museum. Have you seen it? | pause .2
