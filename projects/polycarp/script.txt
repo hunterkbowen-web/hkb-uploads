@@ -1,0 +1,16 @@
+# Polycarp. Sat Jan 9, 10 AM Eastern.
+h1 | An old man was told to curse Jesus or burn. He answered in one sentence that people still quote. | pause .3 | speed .95
+h2 | And he may have learned about Jesus from someone who knew him. | pause .45
+s1 | His name was Polycarp, bishop of Smyrna, in what is now Turkey. | pause .3
+s2 | Irenaeus, who knew him as a boy, says Polycarp had learned from the apostle John. | pause .45
+s3 | Around AD one fifty-five, a stadium crowd shouted for Christians to die. | pause .35
+s4 | When soldiers came for him, he fed them, and asked for an hour to pray. | pause .45
+s5 | In the stadium, the governor tried to save him. Just say, away with the atheists. | pause .3
+s6 | That's what Romans called Christians. | pause .35
+s7 | Polycarp looked at the crowd, waved his hand at them, and said: away with the atheists. | pause .55
+s8 | So the governor pushed harder. Curse Christ, and I'll let you go. | pause .7
+s9 | Polycarp said: Eighty-six years I have served him, and he has done me no wrong. How can I blaspheme my King who saved me? | pause .7 | speed .92
+s10 | They tied him to a stake and lit the fire. | pause .4
+s11 | The account says the flames curved around him like a sail. So an executioner stabbed him. | pause .45
+s12 | His church wrote it all down, one of the oldest martyr stories outside the Bible. | pause .4
+s13 | Eighty-six years, and one sentence. What would you have said? | pause .2 | speed .95

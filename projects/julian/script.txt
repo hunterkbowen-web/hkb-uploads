@@ -1,0 +1,15 @@
+# Julian the Apostate. Sun Jan 10, 10 AM Eastern.
+h1 | A Roman emperor who hated Christians admitted they took better care of the poor than Rome did. | pause .3 | speed .95
+h2 | He wrote it in a letter, and he was furious about it. | pause .4
+s1 | His name was Julian. He was the nephew of Constantine, the first Christian emperor. | pause .3
+s2 | When Julian was a boy, soldiers killed most of his family. He was raised a Christian anyway. | pause .35
+s3 | But in secret, he turned to the old gods. | pause .4
+s4 | In three sixty-one, he became emperor, and set out to bring paganism back. | pause .3
+s5 | He reopened temples and restored sacrifices. Christians called him the Apostate. The one who turned away. | pause .35
+s6 | But he had a problem. Christians were winning people over with kindness. | pause .4
+s7 | So he wrote to a pagan high priest, Arsacius. | pause .3
+s8 | The impious Galileans, he said, feed our poor as well as their own. | pause .3
+s9 | And everyone can see our people get no help from us. | pause .5
+s10 | He ordered pagan priests to start feeding the poor too. | pause .35
+s11 | But two years later, he died fighting in Persia. Legend says his last words were, you have won, Galilean. | pause .45
+s12 | His plan died with him. But his letter survived, the enemy who admitted what Christians did best. | pause .2 | speed .95

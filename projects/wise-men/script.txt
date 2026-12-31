@@ -1,0 +1,15 @@
+# The Wise Men. Wed Jan 6 (Epiphany), 10 AM Eastern.
+h1 | The Bible never says there were three wise men. Or that they were kings. | pause .3 | speed .95
+h2 | And they probably never stood at the manger. | pause .45
+s1 | Matthew says magi came from the east, following a star, asking where the newborn king of the Jews was. | pause .35
+s2 | Magi were priests and scholars, likely from Persia, famous for watching the sky. | pause .35
+s3 | Matthew lists three gifts. Gold, frankincense and myrrh. | pause .3
+s4 | That's probably where three comes from. Early Christian art shows two magi, or four. | pause .3
+s5 | Some Syriac writings say there were twelve. | pause .45
+s6 | Later Christians read Psalm seventy-two, where kings bring gifts, and slowly the magi became kings. | pause .35
+s7 | Centuries later, they got names. Caspar, Melchior and Balthazar. | pause .45
+s8 | And the manger? Matthew says they found the child in a house. | pause .35
+s9 | Then Herod ordered every boy in Bethlehem two and under killed, based on what the magi told him. | pause .4
+s10 | So Jesus may have been a toddler by then. | pause .45
+s11 | On January sixth, many churches celebrate their visit. It's called Epiphany. | pause .4
+s12 | Maybe not three. Probably not kings. But strangers who came a very long way to kneel. | pause .2 | speed .95

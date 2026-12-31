@@ -1,0 +1,15 @@
+# P52, the oldest New Testament scrap. Tue Jan 5, 10 AM Eastern.
+h1 | The oldest piece of the New Testament we know of is smaller than a credit card. | pause .25 | speed .95
+h2 | And of all the lines it could have saved, it kept Pilate asking Jesus: what is truth? | pause .5
+s1 | It's called P fifty-two. A scrap of papyrus with Greek on both sides. | pause .3
+s2 | Writing on both sides means it came from a book, not a scroll. | pause .4
+s3 | In nineteen twenty, Bernard Grenfell bought it in Egypt with a pile of other fragments. | pause .3
+s4 | For years it sat in a library in Manchester. Then in nineteen thirty-five, Colin Roberts showed what it was. | pause .3
+s5 | The Gospel of John, chapter eighteen. | pause .45
+s6 | On the front, Jesus' accusers tell Pilate they can't execute anyone. | pause .3
+s7 | On the back, Jesus says he came to testify to the truth. | pause .4
+s8 | And Pilate answers. What is truth? | pause .8 | speed .9
+s9 | Some scholars once dated John as late as AD one sixty. | pause .3
+s10 | But this copy had already reached Egypt, and its handwriting may be older than that. | pause .35
+s11 | Scholars date it anywhere from about AD one twenty-five to two hundred, and the argument isn't over. | pause .4
+s12 | It sits behind glass in Manchester today. A scrap the size of a credit card, still asking: what is truth? | pause .2 | speed .95
