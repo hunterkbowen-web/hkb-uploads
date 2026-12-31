@@ -1,0 +1,945 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "walk",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "man0",
+"feel": "scared"
+},
+{
+"who": "woman0",
+"feel": "scared"
+},
+{
+"who": "kid0",
+"feel": "scared"
+}
+],
+"title": "1. WHEN PLAGUE HIT",
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "a1:sensible",
+"recipe": "close",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "scared"
+}
+],
+"title": {
+"text": "THEY RAN",
+"at": "a1:ran"
+}
+},
+{
+"at": "a2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TOWARD THE SICK",
+"at": "a2:sick"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "a3",
+"recipe": "crowd",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": "bishop",
+"feel": "joy",
+"act": "bless"
+}
+],
+"title": {
+"text": "AN EMPIRE",
+"at": "a3:empire"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "b1",
+"recipe": "march",
+"mood": "storm",
+"set": "rome",
+"title": "2. ROME'S PLAGUES"
+},
+{
+"at": "b2",
+"recipe": "count",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": "man2",
+"feel": "sad"
+}
+],
+"count": 165,
+"label": "AD"
+},
+{
+"at": "b2:some",
+"recipe": "rain",
+"mood": "blood",
+"set": "rome",
+"cast": [
+{
+"who": "woman2",
+"feel": "sad"
+}
+],
+"title": {
+"text": "MILLIONS?",
+"at": "b2:millions"
+},
+"thing": "paper"
+},
+{
+"at": "b3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "ABOUT 90 YEARS LATER",
+"at": "b3:ninety"
+},
+"blank": false
+},
+{
+"at": "b3:named",
+"recipe": "close",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE PLAGUE OF CYPRIAN",
+"at": "b3:cyprian"
+}
+},
+{
+"at": "b4",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "elder2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO CURE",
+"at": "b4:cure"
+}
+},
+{
+"at": "b4:ancient",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm",
+"talk": true,
+"act": "hold"
+},
+{
+"who": "man3",
+"feel": "sad"
+}
+],
+"title": {
+"text": "WATER, FOOD, REST",
+"at": "b4:food"
+},
+"prop": "cup"
+},
+{
+"at": "c1",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "3. CYPRIAN",
+"crowdDo": "murmur"
+},
+{
+"at": "c2",
+"recipe": "page",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "HIS BIOGRAPHER",
+"at": "c2:biographer"
+},
+"blank": false
+},
+{
+"at": "c2:cyprian",
+"recipe": "talk",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "proud",
+"talk": true,
+"act": "open"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "CARE FOR EVERYONE",
+"at": "c2:everyone"
+}
+},
+{
+"at": "c3",
+"recipe": "close",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "LOVE YOUR ENEMIES",
+"at": "c3:enemies"
+}
+},
+{
+"at": "c4",
+"recipe": "rain",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "NOT THE END",
+"at": "c4:end"
+},
+"thing": "star"
+},
+{
+"at": "d1",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#a8a29a",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#3a5a8a",
+"cloak": "#5a4a3a"
+},
+"feel": "calm"
+}
+],
+"title": "4. DIONYSIUS",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "d1:bishop",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#a8a29a",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#3a5a8a",
+"cloak": "#5a4a3a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "A LETTER",
+"at": "d1:letter"
+},
+"blank": false
+},
+{
+"at": "d2",
+"recipe": "talk",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm",
+"talk": true,
+"act": "hold"
+},
+{
+"who": "man2",
+"feel": "sad"
+}
+],
+"title": {
+"text": "THEY DIDN'T SPARE THEMSELVES",
+"at": "d2:spare"
+}
+},
+{
+"at": "d2:they",
+"recipe": "walk",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "woman0",
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "VISITING THE SICK",
+"at": "d2:visited"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "d3",
+"recipe": "close",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "woman0",
+"feel": "sad",
+"look": "down"
+}
+],
+"title": {
+"text": "MANY DIED",
+"at": "d3:died"
+}
+},
+{
+"at": "d4",
+"recipe": "crowd",
+"mood": "storm",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": {
+"text": "PUSHED AWAY",
+"at": "d4:pushed"
+},
+"crowdDo": "shock"
+},
+{
+"at": "d4:and",
+"recipe": "shadow",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "man3",
+"feel": "sad"
+}
+],
+"title": {
+"text": "INTO THE STREETS",
+"at": "d4:streets"
+}
+},
+{
+"at": "d5",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NOT NEUTRAL",
+"at": "d5:neutral"
+}
+},
+{
+"at": "e1",
+"recipe": "page",
+"mood": "modern",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "5. WHY IT MATTERED",
+"blank": false
+},
+{
+"at": "e1:rodney",
+"recipe": "close",
+"mood": "modern",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "RODNEY STARK",
+"at": "e1:stark"
+}
+},
+{
+"at": "e2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy",
+"talk": true,
+"act": "hold"
+},
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BASIC CARE",
+"at": "e2:care"
+},
+"prop": "bread"
+},
+{
+"at": "e3",
+"recipe": "page",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "LIVES SAVED",
+"at": "e3:lives"
+},
+"blank": false
+},
+{
+"at": "e3:and",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "man2",
+"feel": "happy"
+},
+{
+"who": "woman1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "BONDED",
+"at": "e3:bonded"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "e4",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "sly",
+"talk": true
+}
+],
+"title": {
+"text": "DEBATED",
+"at": "e4:debate"
+}
+},
+{
+"at": "e4:but",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "welcome"
+}
+],
+"title": {
+"text": "THE CHURCH GREW",
+"at": "e4:grow"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "f1",
+"recipe": "close",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "sly"
+}
+],
+"title": "6. JULIAN NOTICED"
+},
+{
+"at": "f2",
+"recipe": "page",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "THE GALILEANS",
+"at": "f2:galileans"
+},
+"blank": false
+},
+{
+"at": "f2:fed",
+"recipe": "talk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "woman0",
+"feel": "joy",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "man0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "HIS POOR TOO",
+"at": "f2:too"
+},
+"prop": "bread"
+},
+{
+"at": "f3",
+"recipe": "question",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NEVER CAUGHT ON",
+"at": "f3:caught"
+}
+},
+{
+"at": "g1",
+"recipe": "march",
+"mood": "storm",
+"set": "city",
+"title": "7. LUTHER STAYED"
+},
+{
+"at": "g1:in",
+"recipe": "count",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "worried"
+}
+],
+"count": 1527,
+"label": "AD"
+},
+{
+"at": "g2",
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "scholar",
+"feel": "scared"
+},
+{
+"who": "modern0",
+"feel": "scared"
+}
+],
+"title": {
+"text": "THE UNIVERSITY FLED",
+"at": "g2:fled"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "g2:martin",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm",
+"talk": true,
+"act": "welcome"
+},
+{
+"who": "man3",
+"feel": "sad"
+}
+],
+"title": {
+"text": "HE STAYED",
+"at": "g2:stayed"
+}
+},
+{
+"at": "g3",
+"recipe": "page",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "DON'T ABANDON THEM",
+"at": "g3:neighbors"
+},
+"blank": false
+},
+{
+"at": "g4",
+"recipe": "close",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "FUMIGATE",
+"at": "g4:fumigate"
+}
+},
+{
+"at": "g4:faith",
+"recipe": "rain",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "NOT CARELESS",
+"at": "g4:careless"
+},
+"thing": "star"
+},
+{
+"at": "h1",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": "8. WHAT IT MEANT"
+},
+{
+"at": "h2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THEY STAYED",
+"at": "h2:stayed"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "h3",
+"recipe": "close",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "man2",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "REMEMBERED",
+"at": "h3:remembered"
+}
+},
+{
+"at": "h4",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "sly"
+}
+],
+"title": "WATCH NEXT",
+"crowdDo": "murmur"
+}
+]
+}

@@ -1,0 +1,32 @@
+# LONG VIDEO, YouTube only, 16:9. When plague hit, Christians stayed. Tue Jan 26, 4 PM Eastern.
+a1 | When a deadly plague swept through Roman cities, most people did the sensible thing. They ran. | pause .35 | speed .95 | chapter When plague hit
+a2 | But one group kept walking toward the sick. | pause .4
+a3 | And according to some historians, that choice helped a small, persecuted faith take over an empire. | pause .6
+b1 | The Roman world was hit by waves of epidemic disease. | pause .3 | chapter Rome's plagues
+b2 | In the hundred sixties AD, a plague, probably smallpox, spread across the empire. Some estimates say millions died. | pause .4
+b3 | About ninety years later came another, so terrible it's named after a bishop who wrote about it: the Plague of Cyprian. | pause .45
+b4 | Doctors had no cure. Ancient medicine had little to offer beyond rest, water and food. | pause .6
+c1 | Cyprian was bishop of Carthage, in North Africa. | pause .3 | chapter Cyprian
+c2 | His biographer says that when the plague hit, Cyprian gathered his church and told them to care for everyone, not just fellow Christians. | pause .4
+c3 | Loving only your own, he argued, was what pagans did. Christians should love their enemies too. | pause .45
+c4 | In his own sermon on the plague, he told them not to be afraid of death, because death wasn't the end. | pause .6
+d1 | In Alexandria, Egypt, Bishop Dionysius wrote a letter describing the same plague. | pause .3 | chapter Dionysius
+d2 | Most of our brothers, he wrote, did not spare themselves. They visited the sick without a thought for the danger, and cared for them. | pause .45
+d3 | Many caught the disease themselves and died. | pause .4
+d4 | The pagans, he says, did the opposite. They pushed away the sick, even their own families, and threw them half dead into the streets. | pause .45
+d5 | It's a Christian bishop writing to Christians, so it's not a neutral source. But other sources point the same way. | pause .6
+e1 | In the nineteen nineties, the sociologist Rodney Stark asked a simple question. | pause .3 | chapter Why it mattered
+e2 | What happens when someone sick gets basic care, water, food and warmth, instead of being left alone? | pause .4
+e3 | He argued that simple nursing could have saved many lives, and Christians who survived, and the pagans they nursed, became bonded together. | pause .45
+e4 | Stark's numbers are estimates, and historians debate them. But the pattern, he argued, helped the church grow. | pause .6
+f1 | A century later, even Rome's last pagan emperor noticed. | pause .3 | chapter Julian noticed
+f2 | Julian wrote that the impious Galileans fed not only their own poor, but his too. | pause .4
+f3 | He ordered pagan priests to start doing the same. It never caught on. | pause .6
+g1 | The habit lasted. In fifteen twenty-seven, plague reached Wittenberg, in Germany. | pause .3 | chapter Luther stayed
+g2 | The university fled. Martin Luther stayed behind, and turned his home into a place to care for the sick. | pause .4
+g3 | He wrote that Christians should not run away and leave their neighbors to die. | pause .4
+g4 | But he also said to fumigate, take medicine, and avoid places and people when you didn't need to go. Faith, he wrote, doesn't mean being careless. | pause .6
+h1 | Historians still argue over how much this explains the rise of Christianity. | pause .35 | chapter What it meant
+h2 | But the sources agree on one thing. When everyone else ran from plague, many Christians stayed. | pause .45
+h3 | And the people they nursed remembered it. | pause .5
+h4 | If you want the short version of Julian's story, watch the Short next. | pause .3
