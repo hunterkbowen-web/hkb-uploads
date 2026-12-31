@@ -1,0 +1,371 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": "BURIED",
+"prop": "chest"
+},
+{
+"at": "h1:describes",
+"recipe": "slam",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "DUG UP",
+"at": "h1:dug"
+},
+"prop": "chest",
+"burst": false
+},
+{
+"at": "h2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+},
+{
+"who": "woman0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "5 PORCHES",
+"at": "h2:five"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "sad"
+}
+],
+"title": {
+"text": "38 YEARS",
+"at": "s1:years"
+}
+},
+{
+"at": "s1:healed",
+"recipe": "talk",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"talk": true,
+"act": "bless"
+},
+{
+"who": "man2",
+"feel": "shocked"
+}
+],
+"title": "HEALED"
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "BETHESDA",
+"at": "s2:bethesda"
+},
+"blank": false
+},
+{
+"at": "s2:five",
+"recipe": "count",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "man0",
+"feel": "happy"
+}
+],
+"count": 5,
+"label": "PORCHES"
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "lamp",
+"set": "city",
+"cast": [
+{
+"who": "man0",
+"feel": "worried"
+}
+],
+"title": "STRANGE"
+},
+{
+"at": "s3:some",
+"recipe": "question",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A SYMBOL?",
+"at": "s3:symbol"
+}
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": "NO POOL",
+"style": "sneak",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#a8a29a",
+"hst": "bowl",
+"beard": "long",
+"age": 1,
+"tunic": "#3a3a44",
+"trim": "#8a7a5a"
+},
+"feel": "proud",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "CONRAD SCHICK",
+"at": "s5:conrad"
+}
+},
+{
+"at": "s5:found",
+"recipe": "reveal",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#a8a29a",
+"hst": "bowl",
+"beard": "long",
+"age": 1,
+"tunic": "#3a3a44",
+"trim": "#8a7a5a"
+},
+"feel": "joy"
+}
+],
+"title": "A STONE TANK",
+"prop": "chest"
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy",
+"act": "cheer"
+}
+],
+"title": "1964",
+"crowdDo": "cheer"
+},
+{
+"at": "s6:second",
+"recipe": "count",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"count": 2,
+"label": "POOLS"
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "dawn",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": "FOUR SIDES",
+"blank": false
+},
+{
+"at": "s7:dam",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": "PLUS THE DAM"
+},
+{
+"at": "s7:see",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "FIVE",
+"at": "s7:five"
+}
+},
+{
+"at": "s8",
+"recipe": "shadow",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "man3",
+"feel": "sly"
+}
+],
+"title": "HEALING GODS",
+"turn": "s8:temple"
+},
+{
+"at": "s9",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": "AD 70"
+},
+{
+"at": "s9:but",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "disciple0",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "JOHN KNEW",
+"blank": false
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "disciple0",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": "HE WAS THERE"
+},
+{
+"at": "s11",
+"recipe": "walk",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "joy"
+},
+{
+"who": "jesus",
+"feel": "happy"
+}
+],
+"title": {
+"text": "GET UP",
+"at": "s11:get"
+},
+"style": "walk",
+"crowd": false
+}
+]
+}

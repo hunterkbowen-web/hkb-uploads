@@ -1,0 +1,14 @@
+# Pool of Bethesda. Tue Jan 13, 10 AM Eastern. Apologetics.
+h1 | For centuries, nobody could find a place John's Gospel describes in detail. Then they dug it up. | pause .3 | speed .95
+h2 | A pool in Jerusalem, with five porches. | pause .4
+s1 | John chapter five says Jesus healed a man who had been unable to walk for thirty-eight years. | pause .35
+s2 | It happened at a pool called Bethesda, by the Sheep Gate, with five covered porches. | pause .4
+s3 | Five is a strange number for a pool. Some readers took it as a symbol, not a real place. | pause .4
+s4 | And until the eighteen hundreds, there was no pool to point to. | pause .35
+s5 | Then a German architect named Conrad Schick dug near the Church of Saint Anne, and found a huge stone tank. | pause .35
+s6 | In the nineteen sixties, digging uncovered a second pool beside it, with a dam between them. | pause .4
+s7 | Two pools. Four sides, and a dam across the middle. Many scholars see John's five porches right there. | pause .45
+s8 | Later, the Romans built a temple to their healing gods on the very same spot. | pause .4
+s9 | Jerusalem was destroyed in AD seventy, but John still knew how this pool looked. | pause .4
+s10 | That's the kind of detail you get from someone who had been there. | pause .4
+s11 | Five porches. Thirty-eight years. One command: get up and walk. | pause .2 | speed .95
