@@ -1,0 +1,472 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": "ON A PILLAR",
+"crowdDo": "murmur"
+},
+{
+"at": "h1:for",
+"recipe": "count",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "calm"
+}
+],
+"count": 36,
+"label": "YEARS"
+},
+{
+"at": "h2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "man0",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "happy"
+},
+{
+"who": "kid0",
+"feel": "joy"
+}
+],
+"title": {
+"text": "FROM EVERYWHERE",
+"at": "h2:world"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "happy"
+},
+{
+"who": "shepherd1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "SIMEON",
+"at": "s1:simeon"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "A MONK",
+"at": "s2:monk"
+}
+},
+{
+"at": "s2:so",
+"recipe": "talk",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "worried",
+"talk": true,
+"act": "stop"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "PLEASE LEAVE",
+"at": "s2:leave"
+}
+},
+{
+"at": "s3",
+"recipe": "leave",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "calm"
+}
+],
+"title": "ALONE",
+"turn": "s3:alone"
+},
+{
+"at": "s3:but",
+"recipe": "crowd",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy",
+"act": "pray"
+}
+],
+"title": {
+"text": "CROWDS",
+"at": "s3:crowds"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s4",
+"recipe": "question",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "A PILLAR",
+"at": "s4:pillar"
+}
+},
+{
+"at": "s4:just",
+"recipe": "count",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "calm"
+}
+],
+"count": 3,
+"label": "METERS"
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "man1",
+"feel": "joy",
+"act": "cheer"
+}
+],
+"title": {
+"text": "MORE PEOPLE",
+"at": "s5:more"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s5:and",
+"recipe": "count",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "proud"
+}
+],
+"count": 15,
+"label": "METERS"
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "storm",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "STORMS",
+"at": "s6:storms"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s6:followers",
+"recipe": "talk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "kid1",
+"feel": "happy",
+"talk": true
+},
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "UP THE LADDER",
+"at": "s6:ladder"
+},
+"prop": "bread"
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "joy",
+"act": "teach"
+}
+],
+"title": {
+"text": "TWICE A DAY",
+"at": "s7:twice"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s7:pilgrims",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "man3",
+"feel": "calm"
+},
+{
+"who": "woman2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "FROM BRITAIN",
+"at": "s7:britain"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s8",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THEODORET SAW HIM",
+"at": "s8:theodoret"
+},
+"blank": false
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "night",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "asleep"
+}
+],
+"title": {
+"text": "459",
+"at": "s9:four"
+}
+},
+{
+"at": "s9:a",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A GREAT CHURCH",
+"at": "s9:church"
+},
+"prop": "lamp"
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "ONE DAY?",
+"at": "s10:day"
+}
+}
+]
+}

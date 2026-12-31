@@ -1,0 +1,13 @@
+# Simeon Stylites. Thu Jan 28, 10 AM Eastern.
+h1 | This man lived on top of a pillar for about thirty-six years. | pause .3 | speed .95
+h2 | And people traveled from across the world to talk to him. | pause .45
+s1 | Simeon was a shepherd boy, born around AD three ninety, near the edge of Syria. | pause .35
+s2 | He became a monk, and his fasting was so extreme that other monks asked him to leave. | pause .4
+s3 | So he went off alone. But crowds found him anyway, looking for prayer, advice, and healing. | pause .4
+s4 | To get away from them, he climbed up onto a pillar, just over three meters high. | pause .4
+s5 | It didn't work. More people came. And the pillars got taller, until the last one stood more than fifteen meters, about fifty feet. | pause .45
+s6 | He stood up there through summer heat and winter storms. Followers brought food up by ladder. | pause .4
+s7 | Twice a day, he preached to the crowds below. Pilgrims came from as far away as Britain. | pause .4
+s8 | The historian Theodoret met him while he was still alive, and wrote down what he saw. | pause .4
+s9 | Simeon died up there in four fifty-nine. A huge church was built around his pillar, and its ruins still stand near Aleppo. | pause .45
+s10 | Thirty-six years on a pillar. Could you do one day? | pause .2 | speed .95
