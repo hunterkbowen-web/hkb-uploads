@@ -1,0 +1,52 @@
+# LONG VIDEO, YouTube only, 16:9. Ten plagues, ten gods. Tue Jan 5, 4 PM Eastern.
+a1 | Before the first plague ever struck Egypt, God made a promise. | pause .3 | speed .95 | chapter The promise
+a2 | On all the gods of Egypt, I will execute judgment. | pause .5 | speed .92
+a3 | So what if the ten plagues weren't random disasters? What if each one was aimed at something Egypt worshipped? | pause .45
+a4 | Let's go through all ten, and keep score. | pause .4
+a5 | One honest note first. The Bible doesn't match each plague to a god. Exodus twelve says God judged the gods of Egypt, and Numbers thirty-three says it again. Pairing each plague with one god is a reading many teachers use. It isn't spelled out in the text. | pause .5
+a6 | The story begins with slaves. The Israelites had lived in Egypt for generations, and Pharaoh had worked them without mercy. | pause .35
+a7 | Moses and his brother Aaron stand before Pharaoh and say, let my people go. | pause .35
+a8 | And Pharaoh answers with a question. Who is the Lord, that I should obey him? | pause .7
+b1 | Plague one. Aaron strikes the Nile with his staff, and the water turns to blood. The fish die. The river stinks. Egypt can't drink. | pause .35 | chapter The river and the frogs
+b2 | For Egypt, the Nile was everything. Its yearly flood fed the whole country, and that flood was linked to Hapi, a god pictured as a heavy, well-fed man carrying offerings. | pause .35
+b3 | But Pharaoh's magicians copy the sign. So Pharaoh shrugs, and goes home. | pause .5
+b4 | Plague two. Frogs. In the houses, in the bedrooms, in the beds, in the ovens. | pause .35
+b5 | Egypt had a frog-headed goddess named Heqet, linked with birth and new life. Frogs were a sign of blessing. Now there were too many to count, and nobody wanted them. | pause .35
+b6 | The magicians make frogs too. But notice. They can add more. They can't take any away. | pause .35
+b7 | For the first time, Pharaoh asks Moses to pray for him. The frogs die, and pile up in heaps. And Pharaoh changes his mind. | pause .6
+c1 | Plague three. Aaron strikes the dust of the ground, and it becomes gnats, on people and on animals. | pause .35 | chapter Dust and flies
+c2 | This time the magicians try, and fail. They tell Pharaoh, this is the finger of God. | pause .35
+c3 | Some link this plague to Geb, the god of the earth. The dust of Egypt itself had turned against Egypt. | pause .5
+c4 | Plague four. Swarms of flies, so thick the land is ruined. | pause .35
+c5 | And here the story changes. The land of Goshen, where the Israelites lived, is spared. From now on, the plagues draw a line between Egypt and Israel. | pause .35
+c6 | Some point to Khepri, the beetle-headed god of the rising sun. Others say the point of this plague is the line itself. | pause .35
+c7 | Pharaoh offers a deal. Worship your God, but stay in Egypt. Moses says no. And once the flies are gone, so is the deal. | pause .6
+d1 | Plague five. A disease strikes the livestock. Horses, donkeys, camels, cattle, sheep. | pause .35 | chapter Cattle and boils
+d2 | Egypt honored sacred cattle. Hathor, the great cow goddess. And the Apis bull, worshipped at Memphis, buried when it died like a king. | pause .35
+d3 | Pharaoh sends men to check on Israel's herds. Not one has died. | pause .5
+d4 | Plague six. Moses throws handfuls of soot into the air, and boils break out on people and animals all over Egypt. | pause .35
+d5 | The magicians can't even stand in front of Moses, because the boils are on them too. | pause .35
+d6 | Egypt had gods of healing, like Sekhmet, the lion goddess of plague and cure. None of them helped. | pause .6
+e1 | Plague seven. Hail mixed with fire, the worst storm Egypt had ever seen. | pause .35 | chapter Hail and locusts
+e2 | This time there's a warning. Bring your animals inside. Some of Pharaoh's own officials listen, and save their herds. | pause .35
+e3 | The sky was the goddess Nut, arched over the earth. Now the sky itself was falling. | pause .35
+e4 | And Pharaoh says, for the first time, I have sinned. The Lord is right, and I and my people are wrong. | pause .4
+e5 | Then the hail stops. And he changes his mind again. | pause .55
+e6 | Plague eight. Locusts. So many that the ground goes dark. They eat every plant the hail left behind. | pause .35
+e7 | Pharaoh's own officials beg him. Don't you know Egypt is ruined? | pause .35
+e8 | Egypt's harvest was in the hands of its gods. None of them could stop it. | pause .6
+f1 | Plague nine. Darkness. Three days of darkness so thick it could be felt. Nobody could see anyone else, or leave their place. | pause .4 | chapter Darkness
+f2 | But Exodus says, all the Israelites had light where they lived. | pause .5
+f3 | This may be the boldest plague of all. Egypt's greatest god was the sun. Ra. Pharaoh called himself the son of Ra. | pause .4
+f4 | And for three days, the sun simply went out. | pause .7 | speed .92
+f5 | Pharaoh tells Moses, get out, and never see my face again. Moses answers, I won't. | pause .7
+g1 | Plague ten. At midnight, the firstborn of Egypt die. From the son of Pharaoh on his throne, to the son of a prisoner in the dungeon. | pause .4 | speed .95 | chapter The last plague
+g2 | Israelite families had been told to kill a lamb, and mark their doors with its blood. Where the Lord saw the blood, death passed over. | pause .4
+g3 | That night is the first Passover, still remembered by Jewish families every spring. | pause .35
+g4 | Pharaoh was treated as a god on earth. His firstborn son was meant to be the next god-king. Now Pharaoh's own house was in mourning. | pause .5
+g5 | And finally, in the middle of the night, Pharaoh lets them go. | pause .7
+h1 | Ten plagues. The river, the frogs, the earth, the cattle, the healers, the sky, the harvest, the sun, and Pharaoh himself. | pause .5 | chapter What it meant
+h2 | Historians still debate when, or whether, the Exodus happened as the Bible tells it, and no Egyptian record mentions it. | pause .4
+h3 | But to the people who first heard this story, the message was clear. | pause .4
+h4 | Every plague answered the question Pharaoh asked at the start. Who is the Lord? | pause .5 | speed .95
+h5 | If you want to see how all of this started, watch the Short on the plagues next. | pause .3

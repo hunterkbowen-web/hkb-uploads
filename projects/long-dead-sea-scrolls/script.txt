@@ -1,0 +1,40 @@
+# LONG VIDEO, YouTube only, 16:9. The Dead Sea Scrolls. Sat Jan 9, 4 PM Eastern.
+a1 | In a cave above the Dead Sea, a scroll of Isaiah sat in a clay jar for more than two thousand years. | pause .35 | speed .95 | chapter The question
+a2 | When it came out, it answered a question people had asked for centuries. Has the Bible changed? | pause .5
+a3 | Here's the problem. Before printing, every copy of the Bible was made by hand. Every copy was a copy of a copy. | pause .35
+a4 | And before nineteen forty-seven, the oldest complete Hebrew Bible manuscripts we had came from around the year one thousand. | pause .35
+a5 | Isaiah lived about seven hundred years before Jesus. That left a gap of well over a thousand years between the prophet and our oldest full copy. | pause .35
+a6 | Plenty of time, critics said, for mistakes and changes to pile up. | pause .6
+b1 | Then, in the winter of nineteen forty-six and forty-seven, three Bedouin shepherds were looking after their flocks near a place called Qumran. | pause .35 | chapter The cave
+b2 | The story usually told is that one of them threw a stone into a cave, and heard pottery break. | pause .35
+b3 | Inside were tall clay jars, and in them, rolls of leather wrapped in linen. | pause .4
+b4 | They had no idea what they'd found. For a while, the scrolls hung in a tent. | pause .35
+b5 | Then they passed to a dealer in Bethlehem named Kando, who sold shoes and antiques. | pause .6
+c1 | Three of the scrolls went to Eleazar Sukenik, a professor at the Hebrew University in Jerusalem. | pause .35 | chapter The sale
+c2 | He bought them in late nineteen forty-seven, as Jerusalem was sliding into war. | pause .35
+c3 | Four others went to a Syrian Orthodox archbishop named Mar Samuel, who took them to America, looking for a buyer. | pause .4
+c4 | For years, nobody would pay his price. So in nineteen fifty-four, he put an ad in the Wall Street Journal. | pause .35
+c5 | Four Dead Sea scrolls. Biblical manuscripts dating back to at least two hundred BC. Ideal gift to an educational or religious institution. | pause .5 | speed .95
+c6 | Sukenik's son, Yigael Yadin, was in America at the time. Through a middleman, he bought all four for two hundred fifty thousand dollars, and brought them home to Jerusalem. | pause .6
+d1 | Meanwhile, archaeologists and Bedouin raced each other through the cliffs. | pause .35 | chapter Eleven caves
+d2 | By nineteen fifty-six, eleven caves had given up the remains of about nine hundred scrolls. | pause .35
+d3 | A few were whole. Most were fragments, tens of thousands of them, like a jigsaw puzzle with the box thrown away. | pause .4
+d4 | About a quarter are books of the Hebrew Bible. Every book is there in some form, except one. Esther. | pause .5
+d5 | Others are commentaries, hymns, prayers, and rules for a strict religious community. | pause .35
+d6 | And one strange scroll is made of copper. It lists hidden treasure, gold and silver buried in places with names like the ruin in the valley. Nobody has ever found it. | pause .6
+e1 | But the scroll that mattered most was the Great Isaiah Scroll. | pause .35 | chapter The Isaiah scroll
+e2 | All sixty-six chapters, on seventeen sheets of leather sewn together, more than seven meters long. | pause .35
+e3 | It was copied around a hundred and twenty-five years before Jesus was born. | pause .5
+e4 | Now scholars could finally check. Lay a two-thousand-year-old Isaiah next to the medieval copies, and compare them line by line. | pause .6
+e5 | Most of the differences were small. Spelling. A word here and there. A letter added or dropped. | pause .4
+e6 | Some were real variants, and modern Bibles list many of them in the footnotes. | pause .4
+e7 | But across a thousand years of copying by hand, the text of Isaiah had come through largely the same. | pause .7
+f1 | That's the headline. But it isn't the whole story. | pause .4 | chapter What we still argue about
+f2 | Not every scroll matches that closely. Some books, like Jeremiah, show up in more than one version, a longer one and a shorter one. | pause .4
+f3 | And who wrote and hid the scrolls is still debated. Many scholars think a Jewish group called the Essenes lived at Qumran. Others think the scrolls came from Jerusalem, hidden before the Romans destroyed the city in AD seventy. | pause .5
+f4 | And be careful with fragments for sale. In twenty twenty, the Museum of the Bible found that all sixteen of its Dead Sea Scroll fragments were modern fakes. | pause .6
+g1 | Today, most of the scrolls are in Jerusalem, in the Shrine of the Book, a white dome shaped like the lid of one of those clay jars. | pause .4 | chapter Where they are now
+g2 | And you can read many of them online, in high resolution, for free. | pause .5
+g3 | So, has the Bible changed? For Isaiah, the answer from that cave is: much less than people feared. | pause .5
+g4 | A shepherd, a stone, and a cave. And a scroll of Isaiah that still says, two thousand years later, almost exactly what it says today. | pause .5 | speed .95
+g5 | If you want the short version of this story, watch the Dead Sea Scrolls Short next. | pause .3
