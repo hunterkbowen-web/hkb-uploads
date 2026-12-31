@@ -1,0 +1,458 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "short",
+"tunic": "#3a5a8a",
+"trim": "#e8b53a",
+"cloak": "#6a3a6a",
+"crown": 1
+},
+"feel": "scared"
+}
+],
+"title": "A BIRD IN A CAGE",
+"turn": "h1:bragged"
+},
+{
+"at": "h1:like",
+"recipe": "close",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "short",
+"tunic": "#3a5a8a",
+"trim": "#e8b53a",
+"cloak": "#6a3a6a",
+"crown": 1
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "TRAPPED",
+"at": "h1:cage"
+}
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "long",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#2a3a5a",
+"crown": 1
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "WHAT'S MISSING?",
+"at": "h2:brag"
+}
+},
+{
+"at": "s1",
+"recipe": "march",
+"mood": "night",
+"set": "desert",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry"
+},
+{
+"who": "soldier1",
+"feel": "angry"
+}
+],
+"title": "701 BC"
+},
+{
+"at": "s1:marched",
+"recipe": "crowd",
+"mood": "fire",
+"set": "village",
+"cast": [
+{
+"who": "man0",
+"feel": "scared"
+}
+],
+"title": {
+"text": "JUDAH",
+"at": "s1:judah"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "2 KINGS",
+"at": "s2:kings"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "long",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#2a3a5a",
+"crown": 1
+},
+"feel": "proud",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man2",
+"feel": "worried"
+}
+],
+"title": "HIS VERSION"
+},
+{
+"at": "s3:one",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "BRITISH MUSEUM",
+"at": "s3:museum"
+},
+"prop": "papyrus"
+},
+{
+"at": "s4",
+"recipe": "count",
+"mood": "fire",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "long",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#2a3a5a",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"count": 46,
+"label": "CITIES"
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "short",
+"tunic": "#3a5a8a",
+"trim": "#e8b53a",
+"cloak": "#6a3a6a",
+"crown": 1
+},
+"feel": "worried",
+"look": "up"
+}
+],
+"title": "SHUT UP IN JERUSALEM"
+},
+{
+"at": "s5:like",
+"recipe": "shadow",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "short",
+"tunic": "#3a5a8a",
+"trim": "#e8b53a",
+"cloak": "#6a3a6a",
+"crown": 1
+},
+"feel": "scared"
+}
+],
+"title": {
+"text": "LIKE A BIRD",
+"at": "s5:bird"
+},
+"turn": "s5:cage"
+},
+{
+"at": "s6",
+"recipe": "rain",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "long",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#2a3a5a",
+"crown": 1
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "30 TALENTS OF GOLD",
+"at": "s6:gold"
+},
+"thing": "coin"
+},
+{
+"at": "s6:second",
+"recipe": "page",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "SAME: 30",
+"at": "s6:too"
+},
+"blank": false
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "800 VS 300",
+"at": "s7:three"
+}
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": "THE PART THAT MATTERS"
+},
+{
+"at": "s8:he",
+"recipe": "talk",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "long",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#2a3a5a",
+"crown": 1
+},
+"feel": "proud",
+"talk": true,
+"act": "point"
+},
+{
+"who": "soldier0",
+"feel": "sly"
+}
+],
+"title": "EVERY CITY..."
+},
+{
+"at": "s8:never",
+"recipe": "question",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "long",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#2a3a5a",
+"crown": 1
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOT JERUSALEM",
+"at": "s8:jerusalem"
+}
+},
+{
+"at": "s9",
+"recipe": "page",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "long",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#2a3a5a",
+"crown": 1
+},
+"feel": "proud",
+"act": "point"
+}
+],
+"title": {
+"text": "LACHISH",
+"at": "s9:lachish"
+},
+"blank": false
+},
+{
+"at": "s10",
+"recipe": "shadow",
+"mood": "night",
+"set": "desert",
+"cast": [
+{
+"who": "soldier1",
+"feel": "scared"
+}
+],
+"title": {
+"text": "AN ANGEL",
+"at": "s10:angel"
+},
+"turn": "s10:struck",
+"eyes": false
+},
+{
+"at": "s10:the",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NEVER SAYS HE WON",
+"at": "s10:won"
+}
+},
+{
+"at": "s11",
+"recipe": "count",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "short",
+"tunic": "#3a5a8a",
+"trim": "#e8b53a",
+"cloak": "#6a3a6a",
+"crown": 1
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"count": 46,
+"label": "NOT 47"
+}
+]
+}

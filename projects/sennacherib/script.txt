@@ -1,0 +1,14 @@
+# Sennacherib's Prism. Tue Jan 19, 10 AM Eastern. Apologetics.
+h1 | The king of Assyria bragged that he trapped Jerusalem's king like a bird in a cage. | pause .3 | speed .95
+h2 | Notice what he doesn't brag about. | pause .45
+s1 | In seven oh one BC, Sennacherib, king of the Assyrian empire, marched on the little kingdom of Judah. | pause .35
+s2 | The Bible tells this story in Second Kings. | pause .35
+s3 | Sennacherib told it too, carved on clay prisms. One of them sits in the British Museum. | pause .4
+s4 | He says he captured forty-six of King Hezekiah's walled cities. | pause .35
+s5 | And Hezekiah himself, he writes, I shut up in Jerusalem, like a bird in a cage. | pause .5 | speed .95
+s6 | He even lists the payment Hezekiah sent him: thirty talents of gold. Second Kings says thirty talents of gold, too. | pause .45
+s7 | The silver doesn't match. The prism says eight hundred talents, the Bible says three hundred. | pause .4
+s8 | But here's the part that matters. He brags about every city he took. He never says he took Jerusalem. | pause .5
+s9 | Instead, he carved a giant picture of a different city he captured, Lachish, on his palace walls. | pause .4
+s10 | Second Kings says an angel struck his army. The prism never says why he left. It just never says he won. | pause .5
+s11 | Forty-six cities. Not the forty-seventh. | pause .2 | speed .95
