@@ -1,0 +1,15 @@
+# Saint Patrick. Thu Jan 15, 10 AM Eastern.
+h1 | Saint Patrick wasn't Irish. He was a teenager kidnapped by Irish raiders and made a slave. | pause .3 | speed .95
+h2 | And later, he chose to go back. | pause .45
+s1 | We know this from his own words. Patrick wrote a short book, his Confession, in the four hundreds. | pause .35
+s2 | He grew up in Roman Britain. His father was a deacon. But Patrick says he didn't know God. | pause .35
+s3 | At about sixteen, raiders carried him across the sea to Ireland. | pause .35
+s4 | For six years he tended flocks, in snow and frost and rain. | pause .35
+s5 | And that's where he started to pray. He says up to a hundred times a day. | pause .45
+s6 | One night, he says, a voice told him: your ship is ready. | pause .35
+s7 | He fled about two hundred miles, found a ship, and made it home. | pause .4
+s8 | Then he had a dream. He heard the Irish calling to him: come and walk among us again. | pause .45
+s9 | So he went back. To the land where he had been a slave. | pause .5 | speed .95
+s10 | He spent the rest of his life there, and says he baptized thousands. | pause .35
+s11 | The snakes and the shamrock came later, as legends. | pause .35
+s12 | The real story is better. Would you have gone back? | pause .2

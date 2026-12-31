@@ -1,0 +1,433 @@
+{
+"shots": [
+{
+"recipe": "march",
+"mood": "night",
+"set": "village",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry"
+}
+],
+"title": "KIDNAPPED"
+},
+{
+"at": "h1:he",
+"recipe": "close",
+"mood": "grim",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8823a",
+"hst": "bowl",
+"tunic": "#5a7a4a",
+"trim": "#e0d8c4",
+"cloak": "#7a5a3a"
+},
+"feel": "scared"
+}
+],
+"title": {
+"text": "A SLAVE",
+"at": "h1:slave"
+}
+},
+{
+"at": "h2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8823a",
+"hst": "bowl",
+"tunic": "#5a7a4a",
+"trim": "#e0d8c4",
+"cloak": "#7a5a3a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "HE WENT BACK",
+"at": "h2:back"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8823a",
+"hst": "bowl",
+"tunic": "#5a7a4a",
+"trim": "#e0d8c4",
+"cloak": "#7a5a3a"
+},
+"feel": "calm"
+}
+],
+"title": "HIS OWN WORDS"
+},
+{
+"at": "s1:patrick",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8823a",
+"hst": "bowl",
+"tunic": "#5a7a4a",
+"trim": "#e0d8c4",
+"cloak": "#7a5a3a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "HIS CONFESSION",
+"at": "s1:confession"
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "monk",
+"feel": "happy",
+"talk": true
+},
+{
+"who": {
+"skin": "a",
+"hair": "#c8823a",
+"hst": "bowl",
+"tunic": "#5a7a4a",
+"trim": "#e0d8c4",
+"cloak": "#7a5a3a"
+},
+"feel": "sly"
+}
+],
+"title": "ROMAN BRITAIN"
+},
+{
+"at": "s2:but",
+"recipe": "question",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8823a",
+"hst": "bowl",
+"tunic": "#5a7a4a",
+"trim": "#e0d8c4",
+"cloak": "#7a5a3a"
+},
+"feel": "sly"
+}
+],
+"title": "NO GOD"
+},
+{
+"at": "s3",
+"recipe": "march",
+"mood": "storm",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8823a",
+"hst": "bowl",
+"tunic": "#5a7a4a",
+"trim": "#e0d8c4",
+"cloak": "#7a5a3a"
+},
+"feel": "scared"
+}
+],
+"title": "AGE 16"
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8823a",
+"hst": "bowl",
+"tunic": "#5a7a4a",
+"trim": "#e0d8c4",
+"cloak": "#7a5a3a"
+},
+"feel": "sad"
+},
+{
+"who": "shepherd1",
+"feel": "sad"
+}
+],
+"title": "6 YEARS",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8823a",
+"hst": "bowl",
+"tunic": "#5a7a4a",
+"trim": "#e0d8c4",
+"cloak": "#7a5a3a"
+},
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": "HE PRAYED"
+},
+{
+"at": "s5:he:2",
+"recipe": "rain",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8823a",
+"hst": "bowl",
+"tunic": "#5a7a4a",
+"trim": "#e0d8c4",
+"cloak": "#7a5a3a"
+},
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": "100 A DAY",
+"thing": "star"
+},
+{
+"at": "s6",
+"recipe": "shadow",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8823a",
+"hst": "bowl",
+"tunic": "#5a7a4a",
+"trim": "#e0d8c4",
+"cloak": "#7a5a3a"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "YOUR SHIP",
+"at": "s6:ship"
+},
+"turn": "s6:voice",
+"eyes": false
+},
+{
+"at": "s7",
+"recipe": "walk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8823a",
+"hst": "bowl",
+"tunic": "#5a7a4a",
+"trim": "#e0d8c4",
+"cloak": "#7a5a3a"
+},
+"feel": "scared"
+}
+],
+"title": "200 MILES",
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "s7:found",
+"recipe": "leave",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8823a",
+"hst": "bowl",
+"tunic": "#5a7a4a",
+"trim": "#e0d8c4",
+"cloak": "#7a5a3a"
+},
+"feel": "happy"
+}
+],
+"title": "HOME",
+"turn": "s7:home"
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8823a",
+"hst": "bowl",
+"tunic": "#5a7a4a",
+"trim": "#e0d8c4",
+"cloak": "#7a5a3a"
+},
+"feel": "asleep"
+}
+],
+"title": "A DREAM"
+},
+{
+"at": "s8:he:2",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "open",
+"cast": [
+{
+"who": "woman0",
+"feel": "happy",
+"act": "welcome"
+}
+],
+"title": {
+"text": "COME BACK",
+"at": "s8:come"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s9",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8823a",
+"hst": "bowl",
+"tunic": "#5a7a4a",
+"trim": "#e0d8c4",
+"cloak": "#7a5a3a"
+},
+"feel": "calm"
+}
+],
+"title": "HE WENT BACK",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8823a",
+"hst": "bowl",
+"tunic": "#5a7a4a",
+"trim": "#e0d8c4",
+"cloak": "#7a5a3a"
+},
+"feel": "joy",
+"act": "bless"
+}
+],
+"title": {
+"text": "THOUSANDS",
+"at": "s10:thousands"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s11",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": "LEGENDS"
+},
+{
+"at": "s12",
+"recipe": "close",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8823a",
+"hst": "bowl",
+"tunic": "#5a7a4a",
+"trim": "#e0d8c4",
+"cloak": "#7a5a3a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "WOULD YOU?",
+"at": "s12:would"
+}
+}
+]
+}
