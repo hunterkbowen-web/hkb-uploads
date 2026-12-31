@@ -1,1986 +1,1986 @@
 {
- "format": "long",
- "shots": [
-  {
-   "recipe": "shadow",
-   "mood": "grim",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "proud"
-    }
-   ],
-   "title": "1. THE PROMISE",
-   "turn": "a1:promise"
-  },
-  {
-   "at": "a2",
-   "recipe": "page",
-   "mood": "gold",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "b",
-      "hair": "#e0dcd4",
-      "hst": "long",
-      "beard": "long",
-      "age": 1,
-      "tunic": "#8a6a4a",
-      "trim": "#5a3a22",
-      "cloak": "#3a4a6a"
-     },
-     "feel": "calm",
-     "act": "teach"
-    }
-   ],
-   "title": {
-    "text": "ALL THE GODS",
-    "at": "a2:gods",
-    "sub": "exodus 12:12",
-    "white": true
-   }
-  },
-  {
-   "at": "a3",
-   "recipe": "crowd",
-   "mood": "fire",
-   "set": "desert",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "worried",
-     "act": "open"
-    }
-   ],
-   "title": {
-    "text": "RANDOM?",
-    "at": "a3:random"
-   },
-   "crowdDo": "murmur"
-  },
-  {
-   "at": "a3:what:2",
-   "recipe": "question",
-   "mood": "grim",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#e8b53a",
-      "cloak": "#5a2a6a"
-     },
-     "feel": "worried"
-    }
-   ],
-   "title": {
-    "text": "AIMED?",
-    "at": "a3:aimed"
-   }
-  },
-  {
-   "at": "a4",
-   "recipe": "count",
-   "mood": "gold",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "b",
-      "hair": "#e0dcd4",
-      "hst": "long",
-      "beard": "long",
-      "age": 1,
-      "tunic": "#8a6a4a",
-      "trim": "#5a3a22",
-      "cloak": "#3a4a6a"
-     },
-     "feel": "calm"
-    }
-   ],
-   "count": 10,
-   "label": "PLAGUES"
-  },
-  {
-   "at": "a5",
-   "recipe": "talk",
-   "mood": "lamp",
-   "set": "lab",
-   "cast": [
-    {
-     "who": "scholar",
-     "feel": "calm",
-     "talk": true,
-     "act": "teach"
-    },
-    {
-     "who": "modern1",
-     "feel": "worried"
-    }
-   ],
-   "title": "AN HONEST NOTE"
-  },
-  {
-   "at": "a5:exodus",
-   "recipe": "page",
-   "mood": "lamp",
-   "set": "lab",
-   "cast": [
-    {
-     "who": "scholar",
-     "feel": "calm",
-     "act": "teach"
-    }
-   ],
-   "title": {
-    "text": "EXODUS 12, NUMBERS 33",
-    "white": true,
-    "size": 90
-   }
-  },
-  {
-   "at": "a5:pairing",
-   "recipe": "close",
-   "mood": "lamp",
-   "set": "lab",
-   "cast": [
-    {
-     "who": "scholar",
-     "feel": "sly",
-     "act": "open",
-     "turn": "a5:isn't",
-     "to": "calm"
-    }
-   ],
-   "title": {
-    "text": "A READING",
-    "at": "a5:reading"
-   }
-  },
-  {
-   "at": "a6",
-   "recipe": "walk",
-   "mood": "blood",
-   "set": "desert",
-   "cast": [
-    {
-     "who": "man1",
-     "feel": "sad"
-    },
-    {
-     "who": "woman0",
-     "feel": "sad"
-    },
-    {
-     "who": "man4",
-     "feel": "sad"
-    }
-   ],
-   "title": "SLAVES",
-   "style": "solemn"
-  },
-  {
-   "at": "a6:and",
-   "recipe": "shadow",
-   "mood": "blood",
-   "set": "desert",
-   "cast": [
-    {
-     "who": "man0",
-     "feel": "scared"
-    }
-   ],
-   "title": {
-    "text": "NO MERCY",
-    "at": "a6:mercy"
-   },
-   "turn": "a6:pharaoh"
-  },
-  {
-   "at": "a7",
-   "recipe": "talk",
-   "mood": "gold",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "b",
-      "hair": "#e0dcd4",
-      "hst": "long",
-      "beard": "long",
-      "age": 1,
-      "tunic": "#8a6a4a",
-      "trim": "#5a3a22",
-      "cloak": "#3a4a6a"
-     },
-     "feel": "calm",
-     "talk": true,
-     "act": "stop",
-     "x": -1.2
-    },
-    {
-     "who": {
-      "skin": "b",
-      "hair": "#3a2a1a",
-      "hst": "long",
-      "beard": "long",
-      "tunic": "#e0d8c4",
-      "trim": "#3a5a9a",
-      "cloak": "#6a3a2a"
-     },
-     "feel": "calm",
-     "x": -0.4
-    },
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "proud",
-     "x": 1.0
-    }
-   ],
-   "title": {
-    "text": "LET MY PEOPLE GO",
-    "at": "a7:let",
-    "size": 100
-   }
-  },
-  {
-   "at": "a8",
-   "recipe": "close",
-   "mood": "fire",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "sly",
-     "talk": true,
-     "turn": "a8:obey",
-     "to": "angry"
-    }
-   ],
-   "title": {
-    "text": "WHO IS THE LORD?",
-    "at": "a8:who",
-    "sub": "exodus 5:2",
-    "white": true
-   }
-  },
-  {
-   "at": "b1",
-   "recipe": "rain",
-   "mood": "blood",
-   "set": "open",
-   "cast": [
-    {
-     "who": {
-      "skin": "b",
-      "hair": "#3a2a1a",
-      "hst": "long",
-      "beard": "long",
-      "tunic": "#e0d8c4",
-      "trim": "#3a5a9a",
-      "cloak": "#6a3a2a"
-     },
-     "feel": "calm",
-     "act": "pointup"
-    }
-   ],
-   "title": "2. THE RIVER",
-   "thing": "star"
-  },
-  {
-   "at": "b1:the:2",
-   "recipe": "crowd",
-   "mood": "blood",
-   "set": "open",
-   "cast": [
-    {
-     "who": "man3",
-     "feel": "shocked",
-     "act": "shock"
-    }
-   ],
-   "title": {
-    "text": "BLOOD",
-    "at": "b1:blood"
-   },
-   "crowdDo": "shock"
-  },
-  {
-   "at": "b1:river",
-   "recipe": "close",
-   "mood": "blood",
-   "set": "open",
-   "cast": [
-    {
-     "who": "woman1",
-     "feel": "sad",
-     "act": "grief"
-    }
-   ],
-   "title": {
-    "text": "CAN'T DRINK",
-    "at": "b1:drink"
-   }
-  },
-  {
-   "at": "b2",
-   "recipe": "talk",
-   "mood": "day",
-   "set": "open",
-   "cast": [
-    {
-     "who": "man3",
-     "feel": "happy",
-     "act": "welcome"
-    },
-    {
-     "who": "woman2",
-     "feel": "happy"
-    }
-   ],
-   "title": {
-    "text": "THE NILE",
-    "at": "b2:nile"
-   }
-  },
-  {
-   "at": "b2:its",
-   "recipe": "walk",
-   "mood": "gold",
-   "set": "open",
-   "cast": [
-    {
-     "who": "man1",
-     "feel": "happy"
-    },
-    {
-     "who": "kid0",
-     "feel": "joy"
-    }
-   ],
-   "style": "walk"
-  },
-  {
-   "at": "b2:linked",
-   "recipe": "page",
-   "mood": "gold",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#e8b53a",
-      "cloak": "#5a2a6a"
-     },
-     "feel": "proud",
-     "act": "teach"
-    }
-   ],
-   "title": {
-    "text": "HAPI",
-    "at": "b2:hapi"
-   }
-  },
-  {
-   "at": "b3",
-   "recipe": "talk",
-   "mood": "lamp",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#e8b53a",
-      "cloak": "#5a2a6a"
-     },
-     "feel": "sly",
-     "act": "bless"
-    },
-    {
-     "who": {
-      "skin": "d",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#c83a2a",
-      "cloak": "#2a5a4a"
-     },
-     "feel": "sly"
-    },
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "happy",
-     "x": 1.4
-    }
-   ],
-   "title": {
-    "text": "COPIED",
-    "at": "b3:copy"
-   }
-  },
-  {
-   "at": "b3:so",
-   "recipe": "leave",
-   "mood": "night",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "proud"
-    }
-   ],
-   "turn": "b3:home"
-  },
-  {
-   "at": "b4",
-   "recipe": "rain",
-   "mood": "day",
-   "set": "village",
-   "cast": [
-    {
-     "who": "woman0",
-     "feel": "shocked",
-     "act": "shock"
-    }
-   ],
-   "title": "FROGS",
-   "thing": "question"
-  },
-  {
-   "at": "b4:in:3",
-   "recipe": "question",
-   "mood": "lamp",
-   "set": "room",
-   "cast": [
-    {
-     "who": "man2",
-     "feel": "scared"
-    }
-   ],
-   "title": {
-    "text": "IN THE BEDS",
-    "at": "b4:beds"
-   }
-  },
-  {
-   "at": "b5",
-   "recipe": "page",
-   "mood": "gold",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "d",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#c83a2a",
-      "cloak": "#2a5a4a"
-     },
-     "feel": "calm",
-     "act": "teach"
-    }
-   ],
-   "title": {
-    "text": "HEQET",
-    "at": "b5:heqet"
-   }
-  },
-  {
-   "at": "b5:frogs",
-   "recipe": "close",
-   "mood": "day",
-   "set": "village",
-   "cast": [
-    {
-     "who": "woman1",
-     "feel": "happy",
-     "turn": "b5:now",
-     "to": "worried"
-    }
-   ],
-   "title": {
-    "text": "TOO MANY",
-    "at": "b5:many"
-   }
-  },
-  {
-   "at": "b6",
-   "recipe": "talk",
-   "mood": "lamp",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#e8b53a",
-      "cloak": "#5a2a6a"
-     },
-     "feel": "proud",
-     "act": "open"
-    },
-    {
-     "who": {
-      "skin": "d",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#c83a2a",
-      "cloak": "#2a5a4a"
-     },
-     "feel": "happy"
-    }
-   ],
-   "title": {
-    "text": "MORE FROGS",
-    "at": "b6:frogs"
-   }
-  },
-  {
-   "at": "b6:they:2",
-   "recipe": "close",
-   "mood": "grim",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#e8b53a",
-      "cloak": "#5a2a6a"
-     },
-     "feel": "worried",
-     "turn": "b6:can't",
-     "to": "shocked"
-    }
-   ],
-   "title": {
-    "text": "CAN'T UNDO",
-    "at": "b6:can't"
-   }
-  },
-  {
-   "at": "b7",
-   "recipe": "talk",
-   "mood": "night",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "worried",
-     "talk": true,
-     "act": "pray"
-    },
-    {
-     "who": {
-      "skin": "b",
-      "hair": "#e0dcd4",
-      "hst": "long",
-      "beard": "long",
-      "age": 1,
-      "tunic": "#8a6a4a",
-      "trim": "#5a3a22",
-      "cloak": "#3a4a6a"
-     },
-     "feel": "calm"
-    }
-   ],
-   "title": {
-    "text": "PRAY FOR ME",
-    "at": "b7:pray"
-   }
-  },
-  {
-   "at": "b7:the:2",
-   "recipe": "rain",
-   "mood": "dawn",
-   "set": "village",
-   "cast": [
-    {
-     "who": "man4",
-     "feel": "sad"
-    }
-   ],
-   "title": {
-    "text": "HEAPS",
-    "at": "b7:heaps"
-   },
-   "thing": "question"
-  },
-  {
-   "at": "b7:and:2",
-   "recipe": "close",
-   "mood": "grim",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "sly",
-     "turn": "b7:mind",
-     "to": "angry"
-    }
-   ],
-   "title": "CHANGED HIS MIND"
-  },
-  {
-   "at": "c1",
-   "recipe": "rain",
-   "mood": "day",
-   "set": "desert",
-   "cast": [
-    {
-     "who": {
-      "skin": "b",
-      "hair": "#3a2a1a",
-      "hst": "long",
-      "beard": "long",
-      "tunic": "#e0d8c4",
-      "trim": "#3a5a9a",
-      "cloak": "#6a3a2a"
-     },
-     "feel": "calm",
-     "act": "pointup"
-    }
-   ],
-   "title": "3. DUST AND FLIES",
-   "thing": "paper"
-  },
-  {
-   "at": "c1:it",
-   "recipe": "crowd",
-   "mood": "day",
-   "set": "desert",
-   "cast": [
-    {
-     "who": "man3",
-     "feel": "shocked",
-     "act": "shock"
-    }
-   ],
-   "title": {
-    "text": "GNATS",
-    "at": "c1:gnats"
-   },
-   "crowdDo": "shock"
-  },
-  {
-   "at": "c2",
-   "recipe": "talk",
-   "mood": "lamp",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#e8b53a",
-      "cloak": "#5a2a6a"
-     },
-     "feel": "worried",
-     "talk": true,
-     "act": "open"
-    },
-    {
-     "who": {
-      "skin": "d",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#c83a2a",
-      "cloak": "#2a5a4a"
-     },
-     "feel": "scared"
-    }
-   ],
-   "title": {
-    "text": "THEY FAIL",
-    "at": "c2:fail"
-   }
-  },
-  {
-   "at": "c2:they",
-   "recipe": "close",
-   "mood": "grim",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#e8b53a",
-      "cloak": "#5a2a6a"
-     },
-     "feel": "scared",
-     "talk": true,
-     "look": "up"
-    }
-   ],
-   "title": {
-    "text": "THE FINGER OF GOD",
-    "at": "c2:finger",
-    "sub": "exodus 8:19",
-    "white": true,
-    "size": 96
-   }
-  },
-  {
-   "at": "c3",
-   "recipe": "page",
-   "mood": "dawn",
-   "set": "desert",
-   "cast": [
-    {
-     "who": "scholar",
-     "feel": "calm",
-     "act": "teach"
-    }
-   ],
-   "title": {
-    "text": "GEB",
-    "at": "c3:geb"
-   }
-  },
-  {
-   "at": "c3:the:2",
-   "recipe": "close",
-   "mood": "dawn",
-   "set": "desert",
-   "cast": [
-    {
-     "who": "man0",
-     "feel": "sad",
-     "look": "down"
-    }
-   ],
-   "title": {
-    "text": "THE EARTH",
-    "at": "c3:dust"
-   }
-  },
-  {
-   "at": "c4",
-   "recipe": "rain",
-   "mood": "grim",
-   "set": "village",
-   "cast": [
-    {
-     "who": "man1",
-     "feel": "angry",
-     "act": "shock"
-    }
-   ],
-   "title": "FLIES",
-   "thing": "question"
-  },
-  {
-   "at": "c5",
-   "recipe": "walk",
-   "mood": "gold",
-   "set": "village",
-   "cast": [
-    {
-     "who": "man4",
-     "feel": "happy"
-    },
-    {
-     "who": "woman0",
-     "feel": "joy"
-    },
-    {
-     "who": "kid1",
-     "feel": "joy"
-    }
-   ],
-   "title": {
-    "text": "GOSHEN",
-    "at": "c5:goshen"
-   },
-   "style": "walk"
-  },
-  {
-   "at": "c5:from",
-   "recipe": "talk",
-   "mood": "gold",
-   "set": "village",
-   "cast": [
-    {
-     "who": {
-      "skin": "b",
-      "hair": "#e0dcd4",
-      "hst": "long",
-      "beard": "long",
-      "age": 1,
-      "tunic": "#8a6a4a",
-      "trim": "#5a3a22",
-      "cloak": "#3a4a6a"
-     },
-     "feel": "calm",
-     "act": "point"
-    },
-    {
-     "who": "man4",
-     "feel": "happy"
-    }
-   ],
-   "title": {
-    "text": "A LINE",
-    "at": "c5:line"
-   }
-  },
-  {
-   "at": "c6",
-   "recipe": "page",
-   "mood": "dawn",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "d",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#c83a2a",
-      "cloak": "#2a5a4a"
-     },
-     "feel": "calm",
-     "act": "teach"
-    }
-   ],
-   "title": {
-    "text": "KHEPRI",
-    "at": "c6:khepri"
-   }
-  },
-  {
-   "at": "c6:others",
-   "recipe": "close",
-   "mood": "lamp",
-   "set": "lab",
-   "cast": [
-    {
-     "who": "scholar",
-     "feel": "calm",
-     "act": "open"
-    }
-   ]
-  },
-  {
-   "at": "c7",
-   "recipe": "talk",
-   "mood": "lamp",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "sly",
-     "talk": true,
-     "act": "offer"
-    },
-    {
-     "who": {
-      "skin": "b",
-      "hair": "#e0dcd4",
-      "hst": "long",
-      "beard": "long",
-      "age": 1,
-      "tunic": "#8a6a4a",
-      "trim": "#5a3a22",
-      "cloak": "#3a4a6a"
-     },
-     "feel": "calm",
-     "turn": "c7:no",
-     "to": "angry"
-    }
-   ],
-   "title": {
-    "text": "A DEAL",
-    "at": "c7:deal"
-   }
-  },
-  {
-   "at": "c7:and",
-   "recipe": "leave",
-   "mood": "night",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "sly"
-    }
-   ],
-   "turn": "c7:deal"
-  },
-  {
-   "at": "d1",
-   "recipe": "crowd",
-   "mood": "grim",
-   "set": "open",
-   "cast": [
-    {
-     "who": "shepherd0",
-     "feel": "sad",
-     "act": "grief"
-    }
-   ],
-   "title": "4. CATTLE AND BOILS",
-   "crowdDo": "shock"
-  },
-  {
-   "at": "d1:horses",
-   "recipe": "walk",
-   "mood": "grim",
-   "set": "open",
-   "cast": [
-    {
-     "who": "shepherd1",
-     "feel": "sad"
-    }
-   ],
-   "title": {
-    "text": "THE LIVESTOCK",
-    "at": "d1:livestock"
-   },
-   "style": "solemn",
-   "crowd": false
-  },
-  {
-   "at": "d2",
-   "recipe": "page",
-   "mood": "gold",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#e8b53a",
-      "cloak": "#5a2a6a"
-     },
-     "feel": "proud",
-     "act": "teach"
-    }
-   ],
-   "title": {
-    "text": "HATHOR",
-    "at": "d2:hathor"
-   }
-  },
-  {
-   "at": "d2:and",
-   "recipe": "crowd",
-   "mood": "gold",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "d",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#c83a2a",
-      "cloak": "#2a5a4a"
-     },
-     "feel": "proud",
-     "act": "bless"
-    }
-   ],
-   "title": {
-    "text": "APIS",
-    "at": "d2:apis"
-   },
-   "crowdDo": "cheer"
-  },
-  {
-   "at": "d3",
-   "recipe": "talk",
-   "mood": "day",
-   "set": "village",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#e8e0cc",
-      "trim": "#3a6a9a"
-     },
-     "feel": "worried",
-     "act": "point"
-    },
-    {
-     "who": "shepherd2",
-     "feel": "happy"
-    }
-   ],
-   "title": {
-    "text": "NOT ONE",
-    "at": "d3:not"
-   }
-  },
-  {
-   "at": "d4",
-   "recipe": "rain",
-   "mood": "blood",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "b",
-      "hair": "#e0dcd4",
-      "hst": "long",
-      "beard": "long",
-      "age": 1,
-      "tunic": "#8a6a4a",
-      "trim": "#5a3a22",
-      "cloak": "#3a4a6a"
-     },
-     "feel": "calm",
-     "act": "pointup"
-    }
-   ],
-   "title": {
-    "text": "SOOT",
-    "at": "d4:soot"
-   },
-   "thing": "paper"
-  },
-  {
-   "at": "d4:and",
-   "recipe": "crowd",
-   "mood": "blood",
-   "set": "desert",
-   "cast": [
-    {
-     "who": "man2",
-     "feel": "scared",
-     "act": "shock"
-    }
-   ],
-   "title": {
-    "text": "BOILS",
-    "at": "d4:boils"
-   },
-   "crowdDo": "shock"
-  },
-  {
-   "at": "d5",
-   "recipe": "close",
-   "mood": "grim",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#e8b53a",
-      "cloak": "#5a2a6a"
-     },
-     "feel": "sad",
-     "act": "grief"
-    }
-   ],
-   "title": {
-    "text": "CAN'T STAND",
-    "at": "d5:stand"
-   }
-  },
-  {
-   "at": "d6",
-   "recipe": "page",
-   "mood": "lamp",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "d",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#c83a2a",
-      "cloak": "#2a5a4a"
-     },
-     "feel": "worried",
-     "act": "pray"
-    }
-   ],
-   "title": {
-    "text": "SEKHMET",
-    "at": "d6:sekhmet"
-   }
-  },
-  {
-   "at": "d6:none",
-   "recipe": "question",
-   "mood": "grim",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "d",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#c83a2a",
-      "cloak": "#2a5a4a"
-     },
-     "feel": "sad"
-    }
-   ],
-   "title": "NO HELP"
-  },
-  {
-   "at": "e1",
-   "recipe": "march",
-   "mood": "storm",
-   "title": "5. HAIL AND LOCUSTS"
-  },
-  {
-   "at": "e2",
-   "recipe": "talk",
-   "mood": "storm",
-   "set": "village",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#e8e0cc",
-      "trim": "#3a6a9a"
-     },
-     "feel": "worried",
-     "talk": true,
-     "act": "point"
-    },
-    {
-     "who": "shepherd0",
-     "feel": "scared"
-    }
-   ],
-   "title": {
-    "text": "A WARNING",
-    "at": "e2:warning"
-   }
-  },
-  {
-   "at": "e2:some",
-   "recipe": "walk",
-   "mood": "storm",
-   "set": "open",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#e8e0cc",
-      "trim": "#3a6a9a"
-     },
-     "feel": "scared"
-    },
-    {
-     "who": "shepherd1",
-     "feel": "scared"
-    }
-   ],
-   "title": {
-    "text": "THEY LISTENED",
-    "at": "e2:listen"
-   },
-   "style": "hurry"
-  },
-  {
-   "at": "e3",
-   "recipe": "page",
-   "mood": "storm",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#e8b53a",
-      "cloak": "#5a2a6a"
-     },
-     "feel": "scared",
-     "act": "pointup"
-    }
-   ],
-   "title": {
-    "text": "NUT",
-    "at": "e3:nut"
-   }
-  },
-  {
-   "at": "e3:now",
-   "recipe": "rain",
-   "mood": "storm",
-   "set": "open",
-   "cast": [
-    {
-     "who": "man3",
-     "feel": "scared",
-     "act": "shock"
-    }
-   ],
-   "title": "THE SKY FALLS",
-   "thing": "star"
-  },
-  {
-   "at": "e4",
-   "recipe": "close",
-   "mood": "storm",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "sad",
-     "talk": true,
-     "act": "heart"
-    }
-   ],
-   "title": {
-    "text": "I HAVE SINNED",
-    "at": "e4:sinned",
-    "sub": "exodus 9:27",
-    "white": true
-   }
-  },
-  {
-   "at": "e5",
-   "recipe": "close",
-   "mood": "day",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "sly",
-     "turn": "e5:mind",
-     "to": "angry"
-    }
-   ],
-   "title": "AGAIN"
-  },
-  {
-   "at": "e6",
-   "recipe": "rain",
-   "mood": "grim",
-   "set": "open",
-   "cast": [
-    {
-     "who": "man4",
-     "feel": "shocked",
-     "act": "shock"
-    }
-   ],
-   "title": "LOCUSTS",
-   "thing": "question"
-  },
-  {
-   "at": "e6:they",
-   "recipe": "crowd",
-   "mood": "grim",
-   "set": "open",
-   "cast": [
-    {
-     "who": "woman2",
-     "feel": "sad",
-     "act": "grief"
-    }
-   ],
-   "title": {
-    "text": "NOTHING LEFT",
-    "at": "e6:left"
-   },
-   "crowdDo": "shock"
-  },
-  {
-   "at": "e7",
-   "recipe": "talk",
-   "mood": "fire",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#e8e0cc",
-      "trim": "#3a6a9a"
-     },
-     "feel": "scared",
-     "talk": true,
-     "act": "open"
-    },
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "angry"
-    }
-   ],
-   "title": {
-    "text": "EGYPT IS RUINED",
-    "at": "e7:ruined",
-    "size": 100
-   }
-  },
-  {
-   "at": "e8",
-   "recipe": "question",
-   "mood": "grim",
-   "set": "open",
-   "cast": [
-    {
-     "who": {
-      "skin": "d",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#c83a2a",
-      "cloak": "#2a5a4a"
-     },
-     "feel": "worried"
-    }
-   ],
-   "title": {
-    "text": "NO HARVEST",
-    "at": "e8:harvest"
-   }
-  },
-  {
-   "at": "f1",
-   "recipe": "close",
-   "mood": "night",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "scared",
-     "look": "up"
-    }
-   ],
-   "title": "6. DARKNESS"
-  },
-  {
-   "at": "f1:three",
-   "recipe": "shadow",
-   "mood": "night",
-   "set": "temple",
-   "cast": [
-    {
-     "who": "man1",
-     "feel": "scared"
-    }
-   ],
-   "title": {
-    "text": "THREE DAYS",
-    "at": "f1:three"
-   },
-   "turn": "f1:felt"
-  },
-  {
-   "at": "f2",
-   "recipe": "walk",
-   "mood": "gold",
-   "set": "village",
-   "cast": [
-    {
-     "who": "woman0",
-     "feel": "joy"
-    },
-    {
-     "who": "kid2",
-     "feel": "joy"
-    },
-    {
-     "who": "man4",
-     "feel": "happy"
-    }
-   ],
-   "title": {
-    "text": "LIGHT",
-    "at": "f2:light"
-   },
-   "style": "walk"
-  },
-  {
-   "at": "f3",
-   "recipe": "crowd",
-   "mood": "gold",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "proud",
-     "act": "pointup"
-    }
-   ],
-   "title": {
-    "text": "RA",
-    "at": "f3:ra"
-   },
-   "crowdDo": "cheer"
-  },
-  {
-   "at": "f3:pharaoh",
-   "recipe": "close",
-   "mood": "gold",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "proud",
-     "talk": true
-    }
-   ],
-   "title": {
-    "text": "SON OF RA",
-    "at": "f3:son"
-   }
-  },
-  {
-   "at": "f4",
-   "recipe": "close",
-   "mood": "night",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "shocked",
-     "look": "up"
-    }
-   ],
-   "title": {
-    "text": "THE SUN WENT OUT",
-    "at": "f4:sun",
-    "size": 100
-   },
-   "silence": true
-  },
-  {
-   "at": "f5",
-   "recipe": "talk",
-   "mood": "night",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "furious",
-     "talk": true,
-     "act": "point"
-    },
-    {
-     "who": {
-      "skin": "b",
-      "hair": "#e0dcd4",
-      "hst": "long",
-      "beard": "long",
-      "age": 1,
-      "tunic": "#8a6a4a",
-      "trim": "#5a3a22",
-      "cloak": "#3a4a6a"
-     },
-     "feel": "calm",
-     "talk": true,
-     "turn": "f5:moses",
-     "to": "sad"
-    }
-   ],
-   "title": {
-    "text": "NEVER AGAIN",
-    "at": "f5:never"
-   }
-  },
-  {
-   "at": "g1",
-   "recipe": "close",
-   "mood": "night",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "calm",
-     "look": "down"
-    }
-   ],
-   "title": "7. THE LAST PLAGUE"
-  },
-  {
-   "at": "g1:from",
-   "recipe": "crowd",
-   "mood": "blood",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "sad",
-     "act": "grief"
-    }
-   ],
-   "title": {
-    "text": "THE FIRSTBORN",
-    "at": "g1:firstborn"
-   },
-   "crowdDo": "shock"
-  },
-  {
-   "at": "g2",
-   "recipe": "talk",
-   "mood": "lamp",
-   "set": "village",
-   "cast": [
-    {
-     "who": "man1",
-     "feel": "calm",
-     "act": "hold"
-    },
-    {
-     "who": "woman0",
-     "feel": "worried"
-    }
-   ],
-   "title": {
-    "text": "A LAMB",
-    "at": "g2:lamb"
-   }
-  },
-  {
-   "at": "g2:where",
-   "recipe": "leave",
-   "mood": "night",
-   "set": "village",
-   "cast": [
-    {
-     "who": "man1",
-     "feel": "calm"
-    }
-   ],
-   "title": {
-    "text": "PASSED OVER",
-    "at": "g2:passed"
-   },
-   "turn": "g2:over"
-  },
-  {
-   "at": "g3",
-   "recipe": "talk",
-   "mood": "lamp",
-   "set": "room",
-   "cast": [
-    {
-     "who": "man4",
-     "feel": "happy",
-     "act": "bless"
-    },
-    {
-     "who": "woman2",
-     "feel": "happy"
-    },
-    {
-     "who": "kid0",
-     "feel": "joy",
-     "size": 1.3
-    }
-   ],
-   "title": {
-    "text": "PASSOVER",
-    "at": "g3:passover"
-   },
-   "prop": "bread"
-  },
-  {
-   "at": "g4",
-   "recipe": "page",
-   "mood": "gold",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bald",
-      "tunic": "#e8e0cc",
-      "trim": "#e8b53a",
-      "cloak": "#5a2a6a"
-     },
-     "feel": "calm",
-     "act": "teach"
-    }
-   ],
-   "title": {
-    "text": "GOD-KING",
-    "at": "g4:firstborn"
-   }
-  },
-  {
-   "at": "g4:now",
-   "recipe": "close",
-   "mood": "grim",
-   "set": "temple",
-   "cast": [
-    {
-     "who": {
-      "skin": "c",
-      "hair": "#1a1410",
-      "hst": "bowl",
-      "tunic": "#f0e6c8",
-      "trim": "#e8b53a",
-      "cloak": "#2a4a8a",
-      "crown": 1
-     },
-     "feel": "sad",
-     "act": "grief",
-     "look": "down"
-    }
-   ],
-   "title": {
-    "text": "MOURNING",
-    "at": "g4:mourning"
-   }
-  },
-  {
-   "at": "g5",
-   "recipe": "march",
-   "mood": "night",
-   "title": {
-    "text": "LET THEM GO",
-    "at": "g5:lets"
-   }
-  },
-  {
-   "at": "h1",
-   "recipe": "count",
-   "mood": "gold",
-   "set": "desert",
-   "cast": [
-    {
-     "who": {
-      "skin": "b",
-      "hair": "#e0dcd4",
-      "hst": "long",
-      "beard": "long",
-      "age": 1,
-      "tunic": "#8a6a4a",
-      "trim": "#5a3a22",
-      "cloak": "#3a4a6a"
-     },
-     "feel": "calm"
-    }
-   ],
-   "title": "8. WHAT IT MEANT",
-   "count": 10,
-   "label": "GODS"
-  },
-  {
-   "at": "h2",
-   "recipe": "talk",
-   "mood": "lamp",
-   "set": "lab",
-   "cast": [
-    {
-     "who": "scholar",
-     "feel": "calm",
-     "talk": true,
-     "act": "teach"
-    },
-    {
-     "who": "monk",
-     "feel": "worried",
-     "talk": true
-    }
-   ],
-   "title": {
-    "text": "STILL DEBATED",
-    "at": "h2:debate"
-   }
-  },
-  {
-   "at": "h2:egyptian",
-   "recipe": "page",
-   "mood": "grim",
-   "set": "room",
-   "blank": true,
-   "cast": [
-    {
-     "who": "scholar",
-     "feel": "worried",
-     "act": "teach"
-    }
-   ],
-   "title": "NO RECORD"
-  },
-  {
-   "at": "h3",
-   "recipe": "walk",
-   "mood": "dawn",
-   "set": "desert",
-   "cast": [
-    {
-     "who": {
-      "skin": "b",
-      "hair": "#e0dcd4",
-      "hst": "long",
-      "beard": "long",
-      "age": 1,
-      "tunic": "#8a6a4a",
-      "trim": "#5a3a22",
-      "cloak": "#3a4a6a"
-     },
-     "feel": "calm"
-    },
-    {
-     "who": {
-      "skin": "b",
-      "hair": "#3a2a1a",
-      "hst": "long",
-      "beard": "long",
-      "tunic": "#e0d8c4",
-      "trim": "#3a5a9a",
-      "cloak": "#6a3a2a"
-     },
-     "feel": "calm"
-    },
-    {
-     "who": "man4",
-     "feel": "happy"
-    }
-   ],
-   "style": "solemn"
-  },
-  {
-   "at": "h4",
-   "recipe": "close",
-   "mood": "gold",
-   "set": "desert",
-   "cast": [
-    {
-     "who": {
-      "skin": "b",
-      "hair": "#e0dcd4",
-      "hst": "long",
-      "beard": "long",
-      "age": 1,
-      "tunic": "#8a6a4a",
-      "trim": "#5a3a22",
-      "cloak": "#3a4a6a"
-     },
-     "feel": "calm",
-     "look": "camera",
-     "turn": "h4:who",
-     "to": "happy"
-    }
-   ],
-   "title": {
-    "text": "WHO IS THE LORD?",
-    "at": "h4:who"
-   }
-  },
-  {
-   "at": "h5",
-   "recipe": "walk",
-   "mood": "dawn",
-   "set": "desert",
-   "cast": [
-    {
-     "who": "man4",
-     "feel": "joy"
-    },
-    {
-     "who": "woman0",
-     "feel": "joy"
-    },
-    {
-     "who": "kid1",
-     "feel": "joy"
-    }
-   ],
-   "title": "WATCH NEXT",
-   "style": "walk"
-  }
- ]
+"format": "long",
+"shots": [
+{
+"recipe": "shadow",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"title": "1. THE PROMISE",
+"turn": "a1:promise"
+},
+{
+"at": "a2",
+"recipe": "page",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e0dcd4",
+"hst": "long",
+"beard": "long",
+"age": 1,
+"tunic": "#8a6a4a",
+"trim": "#5a3a22",
+"cloak": "#3a4a6a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "ALL THE GODS",
+"at": "a2:gods",
+"sub": "exodus 12:12",
+"white": true
+}
+},
+{
+"at": "a3",
+"recipe": "crowd",
+"mood": "fire",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "worried",
+"act": "open"
+}
+],
+"title": {
+"text": "RANDOM?",
+"at": "a3:random"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "a3:what:2",
+"recipe": "question",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#5a2a6a"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "AIMED?",
+"at": "a3:aimed"
+}
+},
+{
+"at": "a4",
+"recipe": "count",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e0dcd4",
+"hst": "long",
+"beard": "long",
+"age": 1,
+"tunic": "#8a6a4a",
+"trim": "#5a3a22",
+"cloak": "#3a4a6a"
+},
+"feel": "calm"
+}
+],
+"count": 10,
+"label": "PLAGUES"
+},
+{
+"at": "a5",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": "AN HONEST NOTE"
+},
+{
+"at": "a5:exodus",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "EXODUS 12, NUMBERS 33",
+"white": true,
+"size": 90
+}
+},
+{
+"at": "a5:pairing",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"act": "open",
+"turn": "a5:isn't",
+"to": "calm"
+}
+],
+"title": {
+"text": "A READING",
+"at": "a5:reading"
+}
+},
+{
+"at": "a6",
+"recipe": "walk",
+"mood": "blood",
+"set": "desert",
+"cast": [
+{
+"who": "man1",
+"feel": "sad"
+},
+{
+"who": "woman0",
+"feel": "sad"
+},
+{
+"who": "man4",
+"feel": "sad"
+}
+],
+"title": "SLAVES",
+"style": "solemn"
+},
+{
+"at": "a6:and",
+"recipe": "shadow",
+"mood": "blood",
+"set": "desert",
+"cast": [
+{
+"who": "man0",
+"feel": "scared"
+}
+],
+"title": {
+"text": "NO MERCY",
+"at": "a6:mercy"
+},
+"turn": "a6:pharaoh"
+},
+{
+"at": "a7",
+"recipe": "talk",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e0dcd4",
+"hst": "long",
+"beard": "long",
+"age": 1,
+"tunic": "#8a6a4a",
+"trim": "#5a3a22",
+"cloak": "#3a4a6a"
+},
+"feel": "calm",
+"talk": true,
+"act": "stop",
+"x": -1.2
+},
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#e0d8c4",
+"trim": "#3a5a9a",
+"cloak": "#6a3a2a"
+},
+"feel": "calm",
+"x": -0.4
+},
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "proud",
+"x": 1.0
+}
+],
+"title": {
+"text": "LET MY PEOPLE GO",
+"at": "a7:let",
+"size": 100
+}
+},
+{
+"at": "a8",
+"recipe": "close",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "sly",
+"talk": true,
+"turn": "a8:obey",
+"to": "angry"
+}
+],
+"title": {
+"text": "WHO IS THE LORD?",
+"at": "a8:who",
+"sub": "exodus 5:2",
+"white": true
+}
+},
+{
+"at": "b1",
+"recipe": "rain",
+"mood": "blood",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#e0d8c4",
+"trim": "#3a5a9a",
+"cloak": "#6a3a2a"
+},
+"feel": "calm",
+"act": "pointup"
+}
+],
+"title": "2. THE RIVER",
+"thing": "star"
+},
+{
+"at": "b1:the:2",
+"recipe": "crowd",
+"mood": "blood",
+"set": "open",
+"cast": [
+{
+"who": "man3",
+"feel": "shocked",
+"act": "shock"
+}
+],
+"title": {
+"text": "BLOOD",
+"at": "b1:blood"
+},
+"crowdDo": "shock"
+},
+{
+"at": "b1:river",
+"recipe": "close",
+"mood": "blood",
+"set": "open",
+"cast": [
+{
+"who": "woman1",
+"feel": "sad",
+"act": "grief"
+}
+],
+"title": {
+"text": "CAN'T DRINK",
+"at": "b1:drink"
+}
+},
+{
+"at": "b2",
+"recipe": "talk",
+"mood": "day",
+"set": "open",
+"cast": [
+{
+"who": "man3",
+"feel": "happy",
+"act": "welcome"
+},
+{
+"who": "woman2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE NILE",
+"at": "b2:nile"
+}
+},
+{
+"at": "b2:its",
+"recipe": "walk",
+"mood": "gold",
+"set": "open",
+"cast": [
+{
+"who": "man1",
+"feel": "happy"
+},
+{
+"who": "kid0",
+"feel": "joy"
+}
+],
+"style": "walk"
+},
+{
+"at": "b2:linked",
+"recipe": "page",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#5a2a6a"
+},
+"feel": "proud",
+"act": "teach"
+}
+],
+"title": {
+"text": "HAPI",
+"at": "b2:hapi"
+}
+},
+{
+"at": "b3",
+"recipe": "talk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#5a2a6a"
+},
+"feel": "sly",
+"act": "bless"
+},
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#c83a2a",
+"cloak": "#2a5a4a"
+},
+"feel": "sly"
+},
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "happy",
+"x": 1.4
+}
+],
+"title": {
+"text": "COPIED",
+"at": "b3:copy"
+}
+},
+{
+"at": "b3:so",
+"recipe": "leave",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"turn": "b3:home"
+},
+{
+"at": "b4",
+"recipe": "rain",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "woman0",
+"feel": "shocked",
+"act": "shock"
+}
+],
+"title": "FROGS",
+"thing": "question"
+},
+{
+"at": "b4:in:3",
+"recipe": "question",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "man2",
+"feel": "scared"
+}
+],
+"title": {
+"text": "IN THE BEDS",
+"at": "b4:beds"
+}
+},
+{
+"at": "b5",
+"recipe": "page",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#c83a2a",
+"cloak": "#2a5a4a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "HEQET",
+"at": "b5:heqet"
+}
+},
+{
+"at": "b5:frogs",
+"recipe": "close",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy",
+"turn": "b5:now",
+"to": "worried"
+}
+],
+"title": {
+"text": "TOO MANY",
+"at": "b5:many"
+}
+},
+{
+"at": "b6",
+"recipe": "talk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#5a2a6a"
+},
+"feel": "proud",
+"act": "open"
+},
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#c83a2a",
+"cloak": "#2a5a4a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "MORE FROGS",
+"at": "b6:frogs"
+}
+},
+{
+"at": "b6:they:2",
+"recipe": "close",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#5a2a6a"
+},
+"feel": "worried",
+"turn": "b6:can't",
+"to": "shocked"
+}
+],
+"title": {
+"text": "CAN'T UNDO",
+"at": "b6:can't"
+}
+},
+{
+"at": "b7",
+"recipe": "talk",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "worried",
+"talk": true,
+"act": "pray"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#e0dcd4",
+"hst": "long",
+"beard": "long",
+"age": 1,
+"tunic": "#8a6a4a",
+"trim": "#5a3a22",
+"cloak": "#3a4a6a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "PRAY FOR ME",
+"at": "b7:pray"
+}
+},
+{
+"at": "b7:the:2",
+"recipe": "rain",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "man4",
+"feel": "sad"
+}
+],
+"title": {
+"text": "HEAPS",
+"at": "b7:heaps"
+},
+"thing": "question"
+},
+{
+"at": "b7:and:2",
+"recipe": "close",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "sly",
+"turn": "b7:mind",
+"to": "angry"
+}
+],
+"title": "CHANGED HIS MIND"
+},
+{
+"at": "c1",
+"recipe": "rain",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#e0d8c4",
+"trim": "#3a5a9a",
+"cloak": "#6a3a2a"
+},
+"feel": "calm",
+"act": "pointup"
+}
+],
+"title": "3. DUST AND FLIES",
+"thing": "paper"
+},
+{
+"at": "c1:it",
+"recipe": "crowd",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "man3",
+"feel": "shocked",
+"act": "shock"
+}
+],
+"title": {
+"text": "GNATS",
+"at": "c1:gnats"
+},
+"crowdDo": "shock"
+},
+{
+"at": "c2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#5a2a6a"
+},
+"feel": "worried",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#c83a2a",
+"cloak": "#2a5a4a"
+},
+"feel": "scared"
+}
+],
+"title": {
+"text": "THEY FAIL",
+"at": "c2:fail"
+}
+},
+{
+"at": "c2:they",
+"recipe": "close",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#5a2a6a"
+},
+"feel": "scared",
+"talk": true,
+"look": "up"
+}
+],
+"title": {
+"text": "THE FINGER OF GOD",
+"at": "c2:finger",
+"sub": "exodus 8:19",
+"white": true,
+"size": 96
+}
+},
+{
+"at": "c3",
+"recipe": "page",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "GEB",
+"at": "c3:geb"
+}
+},
+{
+"at": "c3:the:2",
+"recipe": "close",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "man0",
+"feel": "sad",
+"look": "down"
+}
+],
+"title": {
+"text": "THE EARTH",
+"at": "c3:dust"
+}
+},
+{
+"at": "c4",
+"recipe": "rain",
+"mood": "grim",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "angry",
+"act": "shock"
+}
+],
+"title": "FLIES",
+"thing": "question"
+},
+{
+"at": "c5",
+"recipe": "walk",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "man4",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "joy"
+},
+{
+"who": "kid1",
+"feel": "joy"
+}
+],
+"title": {
+"text": "GOSHEN",
+"at": "c5:goshen"
+},
+"style": "walk"
+},
+{
+"at": "c5:from",
+"recipe": "talk",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e0dcd4",
+"hst": "long",
+"beard": "long",
+"age": 1,
+"tunic": "#8a6a4a",
+"trim": "#5a3a22",
+"cloak": "#3a4a6a"
+},
+"feel": "calm",
+"act": "point"
+},
+{
+"who": "man4",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A LINE",
+"at": "c5:line"
+}
+},
+{
+"at": "c6",
+"recipe": "page",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#c83a2a",
+"cloak": "#2a5a4a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "KHEPRI",
+"at": "c6:khepri"
+}
+},
+{
+"at": "c6:others",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "open"
+}
+]
+},
+{
+"at": "c7",
+"recipe": "talk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "sly",
+"talk": true,
+"act": "offer"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#e0dcd4",
+"hst": "long",
+"beard": "long",
+"age": 1,
+"tunic": "#8a6a4a",
+"trim": "#5a3a22",
+"cloak": "#3a4a6a"
+},
+"feel": "calm",
+"turn": "c7:no",
+"to": "angry"
+}
+],
+"title": {
+"text": "A DEAL",
+"at": "c7:deal"
+}
+},
+{
+"at": "c7:and",
+"recipe": "leave",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "sly"
+}
+],
+"turn": "c7:deal"
+},
+{
+"at": "d1",
+"recipe": "crowd",
+"mood": "grim",
+"set": "open",
+"cast": [
+{
+"who": "shepherd0",
+"feel": "sad",
+"act": "grief"
+}
+],
+"title": "4. CATTLE AND BOILS",
+"crowdDo": "shock"
+},
+{
+"at": "d1:horses",
+"recipe": "walk",
+"mood": "grim",
+"set": "open",
+"cast": [
+{
+"who": "shepherd1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "THE LIVESTOCK",
+"at": "d1:livestock"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "d2",
+"recipe": "page",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#5a2a6a"
+},
+"feel": "proud",
+"act": "teach"
+}
+],
+"title": {
+"text": "HATHOR",
+"at": "d2:hathor"
+}
+},
+{
+"at": "d2:and",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#c83a2a",
+"cloak": "#2a5a4a"
+},
+"feel": "proud",
+"act": "bless"
+}
+],
+"title": {
+"text": "APIS",
+"at": "d2:apis"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "d3",
+"recipe": "talk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#e8e0cc",
+"trim": "#3a6a9a"
+},
+"feel": "worried",
+"act": "point"
+},
+{
+"who": "shepherd2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "NOT ONE",
+"at": "d3:not"
+}
+},
+{
+"at": "d4",
+"recipe": "rain",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e0dcd4",
+"hst": "long",
+"beard": "long",
+"age": 1,
+"tunic": "#8a6a4a",
+"trim": "#5a3a22",
+"cloak": "#3a4a6a"
+},
+"feel": "calm",
+"act": "pointup"
+}
+],
+"title": {
+"text": "SOOT",
+"at": "d4:soot"
+},
+"thing": "paper"
+},
+{
+"at": "d4:and",
+"recipe": "crowd",
+"mood": "blood",
+"set": "desert",
+"cast": [
+{
+"who": "man2",
+"feel": "scared",
+"act": "shock"
+}
+],
+"title": {
+"text": "BOILS",
+"at": "d4:boils"
+},
+"crowdDo": "shock"
+},
+{
+"at": "d5",
+"recipe": "close",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#5a2a6a"
+},
+"feel": "sad",
+"act": "grief"
+}
+],
+"title": {
+"text": "CAN'T STAND",
+"at": "d5:stand"
+}
+},
+{
+"at": "d6",
+"recipe": "page",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#c83a2a",
+"cloak": "#2a5a4a"
+},
+"feel": "worried",
+"act": "pray"
+}
+],
+"title": {
+"text": "SEKHMET",
+"at": "d6:sekhmet"
+}
+},
+{
+"at": "d6:none",
+"recipe": "question",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#c83a2a",
+"cloak": "#2a5a4a"
+},
+"feel": "sad"
+}
+],
+"title": "NO HELP"
+},
+{
+"at": "e1",
+"recipe": "march",
+"mood": "storm",
+"title": "5. HAIL AND LOCUSTS"
+},
+{
+"at": "e2",
+"recipe": "talk",
+"mood": "storm",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#e8e0cc",
+"trim": "#3a6a9a"
+},
+"feel": "worried",
+"talk": true,
+"act": "point"
+},
+{
+"who": "shepherd0",
+"feel": "scared"
+}
+],
+"title": {
+"text": "A WARNING",
+"at": "e2:warning"
+}
+},
+{
+"at": "e2:some",
+"recipe": "walk",
+"mood": "storm",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#e8e0cc",
+"trim": "#3a6a9a"
+},
+"feel": "scared"
+},
+{
+"who": "shepherd1",
+"feel": "scared"
+}
+],
+"title": {
+"text": "THEY LISTENED",
+"at": "e2:listen"
+},
+"style": "hurry"
+},
+{
+"at": "e3",
+"recipe": "page",
+"mood": "storm",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#5a2a6a"
+},
+"feel": "scared",
+"act": "pointup"
+}
+],
+"title": {
+"text": "NUT",
+"at": "e3:nut"
+}
+},
+{
+"at": "e3:now",
+"recipe": "rain",
+"mood": "storm",
+"set": "open",
+"cast": [
+{
+"who": "man3",
+"feel": "scared",
+"act": "shock"
+}
+],
+"title": "THE SKY FALLS",
+"thing": "star"
+},
+{
+"at": "e4",
+"recipe": "close",
+"mood": "storm",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "sad",
+"talk": true,
+"act": "heart"
+}
+],
+"title": {
+"text": "I HAVE SINNED",
+"at": "e4:sinned",
+"sub": "exodus 9:27",
+"white": true
+}
+},
+{
+"at": "e5",
+"recipe": "close",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "sly",
+"turn": "e5:mind",
+"to": "angry"
+}
+],
+"title": "AGAIN"
+},
+{
+"at": "e6",
+"recipe": "rain",
+"mood": "grim",
+"set": "open",
+"cast": [
+{
+"who": "man4",
+"feel": "shocked",
+"act": "shock"
+}
+],
+"title": "LOCUSTS",
+"thing": "question"
+},
+{
+"at": "e6:they",
+"recipe": "crowd",
+"mood": "grim",
+"set": "open",
+"cast": [
+{
+"who": "woman2",
+"feel": "sad",
+"act": "grief"
+}
+],
+"title": {
+"text": "NOTHING LEFT",
+"at": "e6:left"
+},
+"crowdDo": "shock"
+},
+{
+"at": "e7",
+"recipe": "talk",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#e8e0cc",
+"trim": "#3a6a9a"
+},
+"feel": "scared",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "angry"
+}
+],
+"title": {
+"text": "EGYPT IS RUINED",
+"at": "e7:ruined",
+"size": 100
+}
+},
+{
+"at": "e8",
+"recipe": "question",
+"mood": "grim",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#c83a2a",
+"cloak": "#2a5a4a"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO HARVEST",
+"at": "e8:harvest"
+}
+},
+{
+"at": "f1",
+"recipe": "close",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "scared",
+"look": "up"
+}
+],
+"title": "6. DARKNESS"
+},
+{
+"at": "f1:three",
+"recipe": "shadow",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "man1",
+"feel": "scared"
+}
+],
+"title": {
+"text": "THREE DAYS",
+"at": "f1:three"
+},
+"turn": "f1:felt"
+},
+{
+"at": "f2",
+"recipe": "walk",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "woman0",
+"feel": "joy"
+},
+{
+"who": "kid2",
+"feel": "joy"
+},
+{
+"who": "man4",
+"feel": "happy"
+}
+],
+"title": {
+"text": "LIGHT",
+"at": "f2:light"
+},
+"style": "walk"
+},
+{
+"at": "f3",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "proud",
+"act": "pointup"
+}
+],
+"title": {
+"text": "RA",
+"at": "f3:ra"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "f3:pharaoh",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "proud",
+"talk": true
+}
+],
+"title": {
+"text": "SON OF RA",
+"at": "f3:son"
+}
+},
+{
+"at": "f4",
+"recipe": "close",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "shocked",
+"look": "up"
+}
+],
+"title": {
+"text": "THE SUN WENT OUT",
+"at": "f4:sun",
+"size": 100
+},
+"silence": true
+},
+{
+"at": "f5",
+"recipe": "talk",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "furious",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#e0dcd4",
+"hst": "long",
+"beard": "long",
+"age": 1,
+"tunic": "#8a6a4a",
+"trim": "#5a3a22",
+"cloak": "#3a4a6a"
+},
+"feel": "calm",
+"talk": true,
+"turn": "f5:moses",
+"to": "sad"
+}
+],
+"title": {
+"text": "NEVER AGAIN",
+"at": "f5:never"
+}
+},
+{
+"at": "g1",
+"recipe": "close",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "calm",
+"look": "down"
+}
+],
+"title": "7. THE LAST PLAGUE"
+},
+{
+"at": "g1:from",
+"recipe": "crowd",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "sad",
+"act": "grief"
+}
+],
+"title": {
+"text": "THE FIRSTBORN",
+"at": "g1:firstborn"
+},
+"crowdDo": "shock"
+},
+{
+"at": "g2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "calm",
+"act": "hold"
+},
+{
+"who": "woman0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "A LAMB",
+"at": "g2:lamb"
+}
+},
+{
+"at": "g2:where",
+"recipe": "leave",
+"mood": "night",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "PASSED OVER",
+"at": "g2:passed"
+},
+"turn": "g2:over"
+},
+{
+"at": "g3",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "man4",
+"feel": "happy",
+"act": "bless"
+},
+{
+"who": "woman2",
+"feel": "happy"
+},
+{
+"who": "kid0",
+"feel": "joy",
+"size": 1.3
+}
+],
+"title": {
+"text": "PASSOVER",
+"at": "g3:passover"
+},
+"prop": "bread"
+},
+{
+"at": "g4",
+"recipe": "page",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#5a2a6a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "GOD-KING",
+"at": "g4:firstborn"
+}
+},
+{
+"at": "g4:now",
+"recipe": "close",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "sad",
+"act": "grief",
+"look": "down"
+}
+],
+"title": {
+"text": "MOURNING",
+"at": "g4:mourning"
+}
+},
+{
+"at": "g5",
+"recipe": "march",
+"mood": "night",
+"title": {
+"text": "LET THEM GO",
+"at": "g5:lets"
+}
+},
+{
+"at": "h1",
+"recipe": "page",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e0dcd4",
+"hst": "long",
+"beard": "long",
+"age": 1,
+"tunic": "#8a6a4a",
+"trim": "#5a3a22",
+"cloak": "#3a4a6a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "8. WHAT IT MEANT",
+"blank": false
+},
+{
+"at": "h2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "monk",
+"feel": "worried",
+"talk": true
+}
+],
+"title": {
+"text": "STILL DEBATED",
+"at": "h2:debate"
+}
+},
+{
+"at": "h2:egyptian",
+"recipe": "page",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried",
+"act": "teach"
+}
+],
+"title": "NO RECORD",
+"blank": true
+},
+{
+"at": "h3",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e0dcd4",
+"hst": "long",
+"beard": "long",
+"age": 1,
+"tunic": "#8a6a4a",
+"trim": "#5a3a22",
+"cloak": "#3a4a6a"
+},
+"feel": "calm"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#e0d8c4",
+"trim": "#3a5a9a",
+"cloak": "#6a3a2a"
+},
+"feel": "calm"
+},
+{
+"who": "man4",
+"feel": "happy"
+}
+],
+"style": "solemn"
+},
+{
+"at": "h4",
+"recipe": "close",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e0dcd4",
+"hst": "long",
+"beard": "long",
+"age": 1,
+"tunic": "#8a6a4a",
+"trim": "#5a3a22",
+"cloak": "#3a4a6a"
+},
+"feel": "calm",
+"look": "camera",
+"turn": "h4:who",
+"to": "happy"
+}
+],
+"title": {
+"text": "WHO IS THE LORD?",
+"at": "h4:who"
+}
+},
+{
+"at": "h5",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "man4",
+"feel": "joy"
+},
+{
+"who": "woman0",
+"feel": "joy"
+},
+{
+"who": "kid1",
+"feel": "joy"
+}
+],
+"title": "WATCH NEXT",
+"style": "walk"
+}
+]
 }

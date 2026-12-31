@@ -34,7 +34,6 @@
 "feel": "calm"
 }
 ],
-"title": "2,000",
 "count": 2000,
 "label": "YEARS"
 },
@@ -156,9 +155,8 @@
 "feel": "worried"
 }
 ],
-"title": "THE GAP",
 "count": 1000,
-"label": "YEARS"
+"label": "YEAR GAP"
 },
 {
 "at": "a6",
@@ -494,9 +492,8 @@
 "feel": "shocked"
 }
 ],
-"title": "AT LEAST",
 "count": 200,
-"label": "BC"
+"label": "BC AT LEAST"
 },
 {
 "at": "c5:ideal",
@@ -612,7 +609,6 @@
 "feel": "happy"
 }
 ],
-"title": "CAVES",
 "count": 11,
 "label": "CAVES"
 },
@@ -766,7 +762,6 @@
 "feel": "calm"
 }
 ],
-"title": "CHAPTERS",
 "count": 66,
 "label": "CHAPTERS"
 },
