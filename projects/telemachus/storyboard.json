@@ -1,0 +1,419 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "fire",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "shocked",
+"act": "stop"
+}
+],
+"title": "STOP!",
+"crowdDo": "shock"
+},
+{
+"at": "h1:the",
+"recipe": "shadow",
+"mood": "blood",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "KILLED",
+"at": "h1:killed"
+},
+"turn": "h1:killed"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE FIGHTS ENDED",
+"at": "h2:ended"
+}
+},
+{
+"at": "s1",
+"recipe": "crowd",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy"
+}
+],
+"title": "CHRISTIAN ROME",
+"crowdDo": "cheer"
+},
+{
+"at": "s1:but",
+"recipe": "talk",
+"mood": "fire",
+"set": "rome",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "soldier1",
+"feel": "angry"
+}
+],
+"title": {
+"text": "GLADIATORS",
+"at": "s1:gladiator"
+}
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"act": "stop"
+}
+],
+"title": {
+"text": "CONSTANTINE, 325",
+"at": "s2:constantine"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "TELEMACHUS",
+"at": "s3:telemachus"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s4",
+"recipe": "leave",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "calm"
+}
+],
+"title": "INTO THE ARENA",
+"turn": "s4:fights"
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "blood",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "worried",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "soldier0",
+"feel": "angry"
+}
+],
+"title": {
+"text": "PULLED THEM APART",
+"at": "s5:apart"
+}
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "storm",
+"set": "rome",
+"cast": [
+{
+"who": "man1",
+"feel": "furious",
+"act": "point"
+}
+],
+"title": {
+"text": "FURIOUS",
+"at": "s6:furious"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s6:they",
+"recipe": "close",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "asleep"
+}
+],
+"title": "STONED"
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "worried",
+"talk": true
+},
+{
+"who": "elder0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "HONORIUS",
+"at": "s7:honorius"
+}
+},
+{
+"at": "s7:he",
+"recipe": "page",
+"mood": "dawn",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": {
+"text": "BANNED",
+"at": "s7:banned"
+},
+"blank": false
+},
+{
+"at": "s8",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THEODORET",
+"at": "s8:theodoret"
+},
+"blank": false
+},
+{
+"at": "s9",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHICH ARENA?",
+"at": "s9:arena"
+}
+},
+{
+"at": "s9:and",
+"recipe": "shadow",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": "man3",
+"feel": "scared"
+}
+],
+"title": {
+"text": "ANIMAL HUNTS",
+"at": "s9:hunts"
+}
+},
+{
+"at": "s10",
+"recipe": "walk",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "man0",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE END",
+"at": "s10:ended"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s10:telemachus",
+"recipe": "close",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": "REMEMBERED"
+},
+{
+"at": "s11",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a4a",
+"trim": "#3a3028",
+"cloak": "#4a3a2a"
+},
+"feel": "calm",
+"act": "stop"
+}
+],
+"title": "WOULD YOU?",
+"crowdDo": "murmur"
+}
+]
+}

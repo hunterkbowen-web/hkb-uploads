@@ -1,0 +1,14 @@
+# Telemachus. Sat Jan 23, 10 AM Eastern.
+h1 | One monk walked into a gladiator fight to stop it. The crowd killed him. | pause .3 | speed .95
+h2 | And according to the ancient account, the fights ended because of him. | pause .45
+s1 | By the four hundreds, Rome had been officially Christian for decades. But gladiator games still drew huge crowds. | pause .35
+s2 | Constantine had tried to restrict them back in three twenty-five. It didn't work. | pause .35
+s3 | Then a monk named Telemachus came to Rome from the East. | pause .3
+s4 | He went into the arena during the fights. | pause .3
+s5 | He stepped down onto the sand, and tried to pull the fighters apart. | pause .45
+s6 | The crowd was furious. They stoned him to death. | pause .6
+s7 | When the emperor Honorius heard what happened, he banned the gladiator fights. | pause .4
+s8 | That story comes from one source, the church historian Theodoret, writing a few decades later. | pause .35
+s9 | He doesn't name the arena, or the exact date. And animal hunts went on long after. | pause .4
+s10 | But fights to the death between men ended in the early four hundreds. Telemachus is the name history remembers. | pause .45
+s11 | One man stepped into the sand. Would you have? | pause .2 | speed .95
