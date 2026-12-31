@@ -1,0 +1,37 @@
+# LONG VIDEO, YouTube only, 16:9. Hezekiah versus Assyria. Sat Jan 23, 4 PM Eastern.
+a1 | Around seven hundred BC, a small kingdom decided to defy the most powerful empire on earth. | pause .35 | speed .95 | chapter The rebel king
+a2 | The kingdom was Judah. The empire was Assyria. And the king who took the risk was Hezekiah. | pause .4
+a3 | Second Kings says he rebelled against the king of Assyria, and would not serve him. | pause .35
+a4 | Rebels against Assyria usually ended up dead, or deported. So Hezekiah got ready. | pause .6
+b1 | First, water. Jerusalem's spring, the Gihon, sat outside the city walls. | pause .35 | chapter The tunnel
+b2 | So he had a tunnel cut through solid rock, more than five hundred meters, to bring the water inside. | pause .35
+b3 | Two crews dug toward each other from opposite ends. | pause .35
+b4 | In eighteen eighty, boys wading in the tunnel found an inscription carved into the wall. | pause .35
+b5 | It describes the final moment: the crews heard each other's voices through the rock, and struck pick against pick. | pause .45
+b6 | In two thousand three, scientists carbon-dated plant material in the tunnel's plaster to around seven hundred BC. | pause .6
+c1 | Next, walls. | pause .3 | chapter The broad wall
+c2 | In the nineteen seventies, archaeologist Nahman Avigad uncovered a massive wall in Jerusalem, about seven meters thick. | pause .35
+c3 | It ran right over the foundations of houses that had been torn down to build it. | pause .35
+c4 | The prophet Isaiah says the same thing happened: you counted the houses of Jerusalem, and tore them down to strengthen the wall. | pause .6
+d1 | In seven oh one BC, Assyria came. | pause .3 | chapter The invasion
+d2 | King Sennacherib swept through Judah's towns. The worst blow fell on Lachish, Judah's second city. | pause .35
+d3 | Archaeologists at Lachish found the siege ramp the Assyrians piled against the walls, along with arrowheads and sling stones. | pause .4
+d4 | And Sennacherib was so proud of it, he covered a room in his palace at Nineveh with carved pictures of the siege. | pause .4
+d5 | Those carvings are in the British Museum today. | pause .6
+e1 | Then he turned to Jerusalem. | pause .3 | chapter Like a bird in a cage
+e2 | His own account survives on clay prisms. He says he took forty-six of Hezekiah's walled cities. | pause .35
+e3 | And Hezekiah, he says, I shut up in Jerusalem, like a bird in a cage. | pause .45 | speed .95
+e4 | He lists the tribute Hezekiah paid: thirty talents of gold. Second Kings gives the same amount of gold. | pause .4
+e5 | But nowhere does he claim he captured Jerusalem. | pause .6
+f1 | So why did he leave? | pause .3 | chapter Why he left
+f2 | Second Kings says the angel of the Lord struck the Assyrian camp in the night, and Sennacherib went home. | pause .4
+f3 | The Greek historian Herodotus tells a strange story about an Assyrian army whose bowstrings were eaten by mice in the night. | pause .4
+f4 | Historians still debate what really happened: disease, a payoff, or trouble back home. | pause .35
+f5 | The prism doesn't explain it. It just doesn't say he won. | pause .6
+g1 | Second Kings adds one more detail. Sennacherib was killed by his own sons. | pause .35 | chapter The end of Sennacherib
+g2 | Assyrian records agree that he was murdered, in six eighty-one BC. | pause .6
+h1 | And in two thousand fifteen, archaeologists sifting soil near the Temple Mount found a tiny clay seal impression. | pause .35 | chapter The king's seal
+h2 | It reads: belonging to Hezekiah, son of Ahaz, king of Judah. | pause .45 | speed .95
+h3 | A tunnel, a wall, a ruined city, an enemy's boast, and the king's own seal. | pause .45
+h4 | Few stories in the Bible have this much in the ground to compare. | pause .45
+h5 | If you want the short version, watch the Short on Sennacherib's prism next. | pause .3
