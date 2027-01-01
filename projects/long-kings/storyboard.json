@@ -1,0 +1,830 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "proud",
+"act": "open"
+}
+],
+"title": "1. ENEMY RECORDS",
+"crowdDo": "murmur"
+},
+{
+"at": "a1:for",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "disciple2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "ONLY THE BIBLE",
+"at": "a1:itself"
+},
+"blank": false
+},
+{
+"at": "a2",
+"recipe": "reveal",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "ENEMY RECORDS",
+"at": "a2:enemies"
+},
+"prop": "papyrus"
+},
+{
+"at": "a3",
+"recipe": "shadow",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#2a2a30",
+"crown": 1
+},
+"feel": "sly",
+"act": "point"
+}
+],
+"title": {
+"text": "BRAGGING",
+"at": "a3:bragging"
+}
+},
+{
+"at": "b1",
+"recipe": "count",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"title": "2. MERNEPTAH",
+"count": 1208,
+"label": "BC"
+},
+{
+"at": "b2",
+"recipe": "close",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "ITS SEED IS NO MORE",
+"at": "b2:seed"
+}
+},
+{
+"at": "b3",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+},
+{
+"who": "woman0",
+"feel": "calm"
+},
+{
+"who": "kid1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ALREADY A PEOPLE",
+"at": "b3:people"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "c1",
+"recipe": "march",
+"mood": "storm",
+"set": "desert",
+"title": "3. MESHA"
+},
+{
+"at": "c1:the",
+"recipe": "crowd",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#a8946a",
+"trim": "#8a2a2a",
+"cloak": "#5a3a2a",
+"crown": 1
+},
+"feel": "proud",
+"act": "cheer"
+}
+],
+"title": {
+"text": "KING OF MOAB",
+"at": "c1:moab"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "c2",
+"recipe": "reveal",
+"mood": "modern",
+"set": "hall",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE MESHA STELE",
+"at": "c2:stele"
+},
+"prop": "papyrus"
+},
+{
+"at": "c2:who",
+"recipe": "close",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "OMRI",
+"at": "c2:oppressed"
+}
+},
+{
+"at": "c3",
+"recipe": "rain",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "YAHWEH",
+"at": "c3:yahweh"
+},
+"thing": "star"
+},
+{
+"at": "c3:and",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "HOUSE OF DAVID?",
+"at": "c3:david"
+}
+},
+{
+"at": "d1",
+"recipe": "count",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": "4. TEL DAN",
+"count": 1993,
+"label": "AD"
+},
+{
+"at": "d1:at",
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TEL DAN",
+"at": "d1:tel"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "d2",
+"recipe": "rain",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "BROKEN PIECES",
+"at": "d2:pieces"
+},
+"thing": "paper"
+},
+{
+"at": "d2:boast",
+"recipe": "shadow",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "soldier1",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "KING OF ISRAEL",
+"at": "d2:israel"
+}
+},
+{
+"at": "d2:and",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"act": "point"
+}
+],
+"title": {
+"text": "THE HOUSE OF DAVID",
+"at": "d2:david"
+},
+"blank": false
+},
+{
+"at": "d3",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "DAVID'S LINE",
+"at": "d3:line"
+}
+},
+{
+"at": "d3:most",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "MOST SCHOLARS AGREE",
+"at": "d3:accept"
+},
+"blank": false
+},
+{
+"at": "e1",
+"recipe": "march",
+"mood": "storm",
+"set": "city",
+"title": "5. ASSYRIA"
+},
+{
+"at": "e2",
+"recipe": "crowd",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#2a2a30",
+"crown": 1
+},
+"feel": "proud",
+"act": "point"
+}
+],
+"title": {
+"text": "SHALMANESER III",
+"at": "e2:shalmaneser"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "e2:jehu",
+"recipe": "talk",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a6a4a",
+"trim": "#e8b53a",
+"cloak": "#5a3a2a",
+"crown": 1
+},
+"feel": "worried",
+"talk": true,
+"act": "offer"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#2a2a30",
+"crown": 1
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "JEHU BOWS",
+"at": "e2:bowing"
+},
+"prop": "bag"
+},
+{
+"at": "e3",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE ONLY PICTURE",
+"at": "e3:picture"
+},
+"prop": "portrait"
+},
+{
+"at": "e4",
+"recipe": "march",
+"mood": "fire",
+"set": "desert",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry"
+}
+],
+"title": {
+"text": "SENNACHERIB",
+"at": "e4:sennacherib's"
+}
+},
+{
+"at": "e4:he",
+"recipe": "close",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#3a2a6a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "worried",
+"look": "up"
+}
+],
+"title": {
+"text": "LIKE A BIRD IN A CAGE",
+"at": "e4:cage"
+}
+},
+{
+"at": "e5",
+"recipe": "count",
+"mood": "grim",
+"set": "desert",
+"cast": [
+{
+"who": "soldier1",
+"feel": "proud"
+}
+],
+"count": 46,
+"label": "TOWNS"
+},
+{
+"at": "e5:never",
+"recipe": "question",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#3a2a6a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "NOT JERUSALEM",
+"at": "e5:took"
+}
+},
+{
+"at": "f1",
+"recipe": "crowd",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": "6. BABYLON",
+"crowdDo": "shock"
+},
+{
+"at": "f2",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THE BABYLONIAN CHRONICLE",
+"at": "f2:chronicle"
+},
+"blank": false
+},
+{
+"at": "f2:capturing",
+"recipe": "count",
+"mood": "storm",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44",
+"crown": 1
+},
+"feel": "sad"
+}
+],
+"count": 597,
+"label": "BC"
+},
+{
+"at": "f3",
+"recipe": "talk",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "man2",
+"feel": "calm",
+"talk": true,
+"act": "offer"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44",
+"crown": 1
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "OIL FOR JEHOIACHIN",
+"at": "f3:jehoiachin"
+},
+"prop": "cup"
+},
+{
+"at": "f3:five",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "kid0",
+"feel": "happy"
+},
+{
+"who": "kid1",
+"feel": "happy"
+},
+{
+"who": "kid2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "FIVE SONS",
+"at": "f3:sons"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "g1",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": "7. WHAT IT SHOWS"
+},
+{
+"at": "g2",
+"recipe": "rain",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#2a2a30",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "BOASTS AND RECEIPTS",
+"at": "g2:lists"
+},
+"thing": "paper"
+},
+{
+"at": "g3",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "sly",
+"talk": true
+}
+],
+"title": {
+"text": "NOT PERFECT",
+"at": "g3:perfectly"
+}
+},
+{
+"at": "g3:but",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "joy"
+}
+],
+"title": {
+"text": "THE NAMES LINE UP",
+"at": "g3:line"
+},
+"prop": "papyrus"
+},
+{
+"at": "g4",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "REAL PEOPLE",
+"at": "g4:real"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "g4:in",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a6a4a",
+"trim": "#e8b53a",
+"cloak": "#5a3a2a",
+"crown": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "IN THEIR ENEMIES' WORDS",
+"at": "g4:words"
+}
+},
+{
+"at": "h1",
+"recipe": "shadow",
+"mood": "fire",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": "WATCH NEXT"
+}
+]
+}

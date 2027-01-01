@@ -1,0 +1,29 @@
+# LONG VIDEO, YouTube only, 16:9. What really happened at Nicaea. Sat Feb 6, 4 PM Eastern.
+a1 | In three twenty-five AD, a few hundred bishops met in a lakeside town in what's now Turkey. | pause .35 | speed .95 | chapter Nicaea
+a2 | The internet says a lot happened there. That they voted on which books went in the Bible. That they made Jesus God. That Santa Claus punched a heretic. | pause .45
+a3 | So let's check what the sources actually say. | pause .6
+b1 | The fight started in Alexandria, in Egypt. | pause .3 | chapter The fight
+b2 | A priest named Arius taught that the Son of God was created by the Father. There was a time, he said, when the Son did not exist. | pause .4
+b3 | His bishop, Alexander, said no. The Son is eternal, and fully God, like the Father. | pause .4
+b4 | The argument spread across the eastern churches, in letters, in sermons, and even in popular songs. | pause .6
+c1 | Constantine had just become sole ruler of the Roman world. | pause .3 | chapter Constantine
+c2 | He wanted a united church. So he called bishops from across the empire, and let them travel on the imperial post. | pause .4
+c3 | Nothing on that scale had happened in the church before. | pause .6
+d1 | At the council, Arius's side lost badly. | pause .3 | chapter The creed
+d2 | The bishops wrote a creed saying the Son is of one substance with the Father. God from God, light from light, true God from true God. | pause .45
+d3 | Almost every bishop signed. Arius and two bishops who refused were sent into exile. | pause .4
+d4 | They also settled how to date Easter, and made rules about church life. | pause .6
+e1 | So, did Nicaea decide which books are in the Bible? | pause .3 | chapter Myth one
+e2 | No. None of the surviving records from the council mention it. That idea became popular many centuries later. | pause .4
+e3 | And the four Gospels were already being treated as scripture about a hundred and fifty years earlier. | pause .6
+f1 | Did Nicaea invent the idea that Jesus is God? | pause .3 | chapter Myth two
+f2 | No. The council argued about how to put into words what most churches already believed. | pause .4
+f3 | About two hundred years earlier, a Roman governor, Pliny, wrote that Christians sang hymns to Christ as to a god. | pause .4
+f4 | Arius was the one teaching something new. And when it came to a vote, it wasn't close. | pause .6
+g1 | And did Saint Nicholas punch Arius? | pause .3 | chapter Myth three
+g2 | The first source for that story was written about a thousand years later. | pause .4
+g3 | And it doesn't even name Arius. It says Nicholas struck a certain Arian. So it's a legend, not history. | pause .6
+h1 | Nicaea didn't end the fight. Arius's ideas came back, and for decades emperors took sides. | pause .35 | chapter After Nicaea
+h2 | But the creed lasted. Expanded in three eighty-one, it's still said in churches around the world. | pause .4
+h3 | Catholic, Orthodox and many Protestant churches share it, seventeen centuries later. | pause .45
+h4 | For the Santa Claus story, watch the Short next. | pause .3

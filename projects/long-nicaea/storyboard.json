@@ -1,0 +1,946 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": "1. NICAEA",
+"crowdDo": "murmur"
+},
+{
+"at": "a1:met",
+"recipe": "walk",
+"mood": "dawn",
+"set": "open",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+},
+{
+"who": "elder2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A LAKESIDE TOWN",
+"at": "a1:lakeside"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "a2",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "THE INTERNET SAYS",
+"at": "a2:internet"
+}
+},
+{
+"at": "a2:that",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "hold"
+}
+],
+"title": {
+"text": "PICKED THE BIBLE?",
+"at": "a2:books"
+},
+"blank": false
+},
+{
+"at": "a2:that:2",
+"recipe": "rain",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "MADE JESUS GOD?",
+"at": "a2:god"
+},
+"thing": "star"
+},
+{
+"at": "a2:that:3",
+"recipe": "slam",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "furious",
+"act": "point"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a2a30",
+"trim": "#8a8a8a",
+"cloak": "#3a3a44"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "SANTA PUNCH?",
+"at": "a2:heretic"
+}
+},
+{
+"at": "a3",
+"recipe": "reveal",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE SOURCES",
+"at": "a3:sources"
+},
+"prop": "papyrus"
+},
+{
+"at": "b1",
+"recipe": "march",
+"mood": "storm",
+"set": "city",
+"title": "2. THE FIGHT"
+},
+{
+"at": "b2",
+"recipe": "talk",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a2a30",
+"trim": "#8a8a8a",
+"cloak": "#3a3a44"
+},
+"feel": "proud",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "man0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ARIUS",
+"at": "b2:arius"
+}
+},
+{
+"at": "b2:there",
+"recipe": "close",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a2a30",
+"trim": "#8a8a8a",
+"cloak": "#3a3a44"
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "A TIME BEFORE THE SON?",
+"at": "b2:exist"
+}
+},
+{
+"at": "b3",
+"recipe": "shadow",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": {
+"text": "ALEXANDER SAYS NO",
+"at": "b3:no"
+}
+},
+{
+"at": "b3:the",
+"recipe": "rain",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "calm",
+"act": "pointup"
+}
+],
+"title": {
+"text": "FULLY GOD",
+"at": "b3:fully"
+},
+"thing": "star"
+},
+{
+"at": "b4",
+"recipe": "crowd",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "LETTERS, SERMONS, SONGS",
+"at": "b4:songs"
+},
+"crowdDo": "shock"
+},
+{
+"at": "c1",
+"recipe": "close",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": "3. CONSTANTINE"
+},
+{
+"at": "c2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ONE CHURCH",
+"at": "c2:united"
+}
+},
+{
+"at": "c2:so",
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE IMPERIAL POST",
+"at": "c2:post"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "c3",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "joy",
+"act": "welcome"
+}
+],
+"title": {
+"text": "FIRST OF ITS KIND",
+"at": "c3:scale"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "d1",
+"recipe": "shadow",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a2a30",
+"trim": "#8a8a8a",
+"cloak": "#3a3a44"
+},
+"feel": "sad"
+}
+],
+"title": "4. THE CREED"
+},
+{
+"at": "d2",
+"recipe": "page",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "ONE SUBSTANCE",
+"at": "d2:substance"
+},
+"blank": false
+},
+{
+"at": "d2:god",
+"recipe": "rain",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "LIGHT FROM LIGHT",
+"at": "d2:light"
+},
+"thing": "star"
+},
+{
+"at": "d3",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "cheer"
+}
+],
+"title": {
+"text": "ALMOST ALL SIGNED",
+"at": "d3:signed"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "d3:arius",
+"recipe": "walk",
+"mood": "grim",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a2a30",
+"trim": "#8a8a8a",
+"cloak": "#3a3a44"
+},
+"feel": "sad"
+},
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "EXILE",
+"at": "d3:exile"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "d4",
+"recipe": "count",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"count": 20,
+"label": "RULES"
+},
+{
+"at": "e1",
+"recipe": "question",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": "5. MYTH ONE"
+},
+{
+"at": "e2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"act": "point"
+}
+],
+"title": {
+"text": "NOT IN THE RECORDS",
+"at": "e2:mention"
+},
+"blank": false
+},
+{
+"at": "e2:that",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "CENTURIES LATER",
+"at": "e2:later"
+}
+},
+{
+"at": "e3",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "FOUR GOSPELS",
+"at": "e3:gospels"
+},
+"prop": "codex"
+},
+{
+"at": "e3:about",
+"recipe": "count",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"count": 150,
+"label": "YEARS EARLIER"
+},
+{
+"at": "f1",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": "6. MYTH TWO"
+},
+{
+"at": "f2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "PUTTING IT INTO WORDS",
+"at": "f2:words"
+}
+},
+{
+"at": "f3",
+"recipe": "page",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "PLINY, AROUND 112",
+"at": "f3:pliny"
+},
+"blank": false
+},
+{
+"at": "f3:christians",
+"recipe": "walk",
+"mood": "night",
+"set": "village",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm"
+},
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HYMNS TO CHRIST",
+"at": "f3:christ"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "f4",
+"recipe": "close",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a2a30",
+"trim": "#8a8a8a",
+"cloak": "#3a3a44"
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "SOMETHING NEW",
+"at": "f4:new"
+}
+},
+{
+"at": "f4:and",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "joy",
+"act": "cheer"
+}
+],
+"title": {
+"text": "NOT CLOSE",
+"at": "f4:close"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "g1",
+"recipe": "slam",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "furious",
+"act": "point"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a2a30",
+"trim": "#8a8a8a",
+"cloak": "#3a3a44"
+},
+"feel": "shocked"
+}
+],
+"title": "7. MYTH THREE"
+},
+{
+"at": "g2",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"count": 1000,
+"label": "YEARS LATER"
+},
+{
+"at": "g3",
+"recipe": "page",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "A CERTAIN ARIAN",
+"at": "g3:arian"
+},
+"blank": false
+},
+{
+"at": "g3:so",
+"recipe": "shadow",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "LEGEND",
+"at": "g3:legend"
+}
+},
+{
+"at": "h1",
+"recipe": "march",
+"mood": "storm",
+"set": "rome",
+"title": "8. AFTER NICAEA"
+},
+{
+"at": "h1:arius's",
+"recipe": "talk",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a2a30",
+"trim": "#8a8a8a",
+"cloak": "#3a3a44"
+},
+"feel": "sly",
+"talk": true
+},
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "worried",
+"talk": true
+}
+],
+"title": {
+"text": "EMPERORS TOOK SIDES",
+"at": "h1:sides"
+}
+},
+{
+"at": "h2",
+"recipe": "page",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "hold"
+}
+],
+"title": {
+"text": "THE CREED LASTED",
+"at": "h2:lasted"
+},
+"blank": false
+},
+{
+"at": "h2:expanded",
+"recipe": "count",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"count": 381,
+"label": "AD"
+},
+{
+"at": "h2:it's",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "joy",
+"act": "bless"
+}
+],
+"title": {
+"text": "STILL SAID TODAY",
+"at": "h2:world"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "h3",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy"
+},
+{
+"who": "man2",
+"feel": "happy"
+},
+{
+"who": "kid1",
+"feel": "joy"
+}
+],
+"title": {
+"text": "17 CENTURIES",
+"at": "h3:centuries"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "h4",
+"recipe": "close",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "joy",
+"look": "camera"
+}
+],
+"title": "WATCH NEXT"
+}
+]
+}
