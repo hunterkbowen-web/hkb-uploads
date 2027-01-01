@@ -1,0 +1,294 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "man1",
+"feel": "sly"
+}
+],
+"title": "STOLEN"
+},
+{
+"at": "h1:tore",
+"recipe": "rain",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "man1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "GOLD COVER TORN OFF",
+"at": "h1:cover"
+},
+"thing": "coin"
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "man0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "FOUND UNDER DIRT",
+"at": "h2:dirt"
+},
+"prop": "book"
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy",
+"act": "hold"
+}
+],
+"title": {
+"text": "THE BOOK OF KELLS",
+"at": "s1:kells"
+},
+"blank": false
+},
+{
+"at": "s1:made",
+"recipe": "count",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"count": 800,
+"label": "AD"
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+},
+{
+"who": "elder2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "IONA",
+"at": "s2:iona"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3",
+"recipe": "march",
+"mood": "storm",
+"set": "plain",
+"title": {
+"text": "VIKINGS",
+"at": "s3:vikings"
+}
+},
+{
+"at": "s3:many",
+"recipe": "walk",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "worried"
+},
+{
+"who": "elder1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "TO KELLS, IRELAND",
+"at": "s3:ireland"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "100+ CALVES",
+"at": "s4:calves"
+}
+},
+{
+"at": "s5",
+"recipe": "rain",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "SPIRALS AND KNOTS",
+"at": "s5:knots"
+},
+"thing": "star"
+},
+{
+"at": "s5:some",
+"recipe": "question",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "TINY ANIMALS",
+"at": "s5:glass"
+}
+},
+{
+"at": "s6",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "joy"
+}
+],
+"title": {
+"text": "THE CHI-RHO PAGE",
+"at": "s6:christ"
+},
+"prop": "codex"
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "worried",
+"act": "point"
+}
+],
+"title": {
+"text": "A CHRONICLE, 1007",
+"at": "s7:chronicle"
+},
+"blank": false
+},
+{
+"at": "s7:stolen",
+"recipe": "shadow",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": "man1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "STOLEN FROM KELLS",
+"at": "s7:kells"
+}
+},
+{
+"at": "s8",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "UNDER THE SOD",
+"at": "s8:sod"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s9",
+"recipe": "crowd",
+"mood": "modern",
+"set": "hall",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "TRINITY COLLEGE, DUBLIN",
+"at": "s9:dublin"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "dawn",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "ONE PAGE AT A TIME",
+"at": "s10:page"
+}
+}
+]
+}

@@ -1,0 +1,13 @@
+# megiddo. Tue Mar 2, 10:00 AM Eastern.
+h1 | Prisoners digging at a jail in Israel uncovered a mosaic that says: to God Jesus Christ. | pause .3 | speed .95
+h2 | It may be older than Constantine. | pause .45
+s1 | In two thousand five, Israel's Megiddo prison was getting a new building. | pause .35
+s2 | Inmates were put to work on the dig, under archaeologist Yotam Tepper. | pause .4
+s3 | Under the floor, they found a mosaic with fish, and Greek writing. | pause .4
+s4 | One line says a woman named Akeptous gave a table to God Jesus Christ, as a memorial. | pause .45
+s5 | Another names a Roman officer, Gaianus, who paid for the mosaic. | pause .4
+s6 | The excavators dated the room to the two hundreds AD, when Christianity was still illegal. | pause .45
+s7 | Some scholars argue for a later date. The debate isn't settled. | pause .4
+s8 | Either way, it's one of the oldest Christian prayer halls ever found. | pause .4
+s9 | And it shows believers calling Jesus God in the plainest words, long before the big church councils. | pause .45
+s10 | Found by prisoners, under a prison. | pause .2 | speed .95

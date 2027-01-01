@@ -1,0 +1,13 @@
+# aquinas. Sun Mar 7, 10:00 AM Eastern.
+h1 | One of the greatest thinkers in history stopped writing in the middle of his masterpiece. He said it was all straw. | pause .3 | speed .95
+h2 | He died on this day in twelve seventy-four. | pause .45
+s1 | Thomas Aquinas was born in Italy to a noble family, who wanted him to become a powerful abbot. | pause .4
+s2 | Instead, he joined the Dominicans, a new order of poor preaching friars. | pause .4
+s3 | His family kidnapped him on the road, and held him at home for about a year to change his mind. He didn't. | pause .45
+s4 | At university, he was big and quiet. Classmates called him the dumb ox. | pause .4
+s5 | His teacher, Albert the Great, said this ox would one day bellow so loud, the whole world would hear. | pause .45
+s6 | Thomas wrote millions of words. His Summa Theologica tries to answer almost every question about God, one careful argument at a time. | pause .45
+s7 | Then, in December twelve seventy-three, after a Mass, he stopped. | pause .4
+s8 | His friend begged him to finish. Thomas said: everything I have written seems like straw, compared to what I have seen. | pause .45
+s9 | Three months later, he died on the way to a church council. The Summa was never finished. | pause .4
+s10 | The dumb ox is still read around the world. | pause .2 | speed .95

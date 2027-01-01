@@ -1,0 +1,387 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "worried"
+},
+{
+"who": "elder1",
+"feel": "calm"
+}
+],
+"title": "PULLING PLOUGHS",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "h1:drank",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "elder1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "WATER AND BREAD",
+"at": "h1:vegetables"
+},
+"prop": "bread"
+},
+{
+"at": "h2",
+"recipe": "crowd",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "woman1",
+"feel": "joy",
+"act": "cheer"
+}
+],
+"title": {
+"text": "A WHOLE COUNTRY",
+"at": "h2:country"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "kid1",
+"feel": "happy"
+}
+],
+"count": 1,
+"label": "MARCH"
+},
+{
+"at": "s1:the",
+"recipe": "close",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "WALES",
+"at": "s1:wales"
+}
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#3a6a4a",
+"cloak": "#5a4a3a",
+"age": 1
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "DAVID, OR DEWI",
+"at": "s2:dewi"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#3a6a4a",
+"cloak": "#5a4a3a",
+"age": 1
+},
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ST DAVIDS",
+"at": "s3:davids"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s4",
+"recipe": "question",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO OXEN",
+"at": "s4:oxen"
+}
+},
+{
+"at": "s4:the",
+"recipe": "march",
+"mood": "day",
+"set": "plain",
+"title": {
+"text": "MONKS PULLED THE PLOUGHS",
+"at": "s4:ploughs"
+}
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#3a6a4a",
+"cloak": "#5a4a3a",
+"age": 1
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE WATERMAN",
+"at": "s5:waterman"
+}
+},
+{
+"at": "s6",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "WRITTEN 500 YEARS LATER",
+"at": "s6:died"
+},
+"prop": "book"
+},
+{
+"at": "s6:so",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "calm",
+"talk": true
+}
+],
+"title": {
+"text": "HISTORY AND LEGEND",
+"at": "s6:legend"
+}
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#3a6a4a",
+"cloak": "#5a4a3a",
+"age": 1
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "A CROWD",
+"at": "s7:crowd"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s7:the",
+"recipe": "rain",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#3a6a4a",
+"cloak": "#5a4a3a",
+"age": 1
+},
+"feel": "happy",
+"look": "up"
+}
+],
+"title": {
+"text": "THE GROUND ROSE",
+"at": "s7:hill"
+},
+"thing": "star"
+},
+{
+"at": "s8",
+"recipe": "shadow",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#3a6a4a",
+"cloak": "#5a4a3a",
+"age": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "HIS LAST WORDS",
+"at": "s8:words"
+}
+},
+{
+"at": "s8:be",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#3a6a4a",
+"cloak": "#5a4a3a",
+"age": 1
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "DO THE LITTLE THINGS",
+"at": "s8:things"
+}
+},
+{
+"at": "s9",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "woman0",
+"feel": "happy"
+},
+{
+"who": "man0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "2 TRIPS = 1 TO ROME",
+"at": "s9:rome"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s10",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "EAT YOUR VEGETABLES",
+"at": "s10:vegetables"
+},
+"prop": "bread"
+}
+]
+}

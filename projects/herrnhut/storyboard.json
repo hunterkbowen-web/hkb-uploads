@@ -1,0 +1,360 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": "A PRAYER MEETING",
+"crowdDo": "murmur"
+},
+{
+"at": "h1:it",
+"recipe": "count",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm"
+}
+],
+"count": 100,
+"label": "YEARS"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "OLDER THAN THE USA",
+"at": "h2:states"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HERRNHUT, GERMANY",
+"at": "s1:germany"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:of",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "curl",
+"tunic": "#3a5a8a",
+"trim": "#e8b53a",
+"cloak": "#2a2a30"
+},
+"feel": "happy",
+"talk": true,
+"act": "open"
+},
+{
+"who": "elder0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "COUNT ZINZENDORF",
+"at": "s1:zinzendorf"
+}
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"act": "welcome"
+}
+],
+"title": {
+"text": "REFUGEES",
+"at": "s2:moravia"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2:but",
+"recipe": "talk",
+"mood": "fire",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man2",
+"feel": "angry"
+}
+],
+"title": {
+"text": "CONSTANT ARGUING",
+"at": "s2:constantly"
+}
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A COMMUNION SERVICE",
+"at": "s3:service"
+},
+"prop": "cup"
+},
+{
+"at": "s3:the",
+"recipe": "close",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "man1",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "THEY MADE PEACE",
+"at": "s3:peace"
+}
+},
+{
+"at": "s4",
+"recipe": "count",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "woman0",
+"feel": "happy"
+}
+],
+"count": 48,
+"label": "VOLUNTEERS"
+},
+{
+"at": "s4:each",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "ONE HOUR EACH",
+"at": "s4:hour"
+},
+"blank": false
+},
+{
+"at": "s5",
+"recipe": "shadow",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DAY AND NIGHT",
+"at": "s5:night"
+}
+},
+{
+"at": "s6",
+"recipe": "rain",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "elder0",
+"feel": "happy",
+"look": "up"
+}
+],
+"title": {
+"text": "ABOUT A CENTURY",
+"at": "s6:century"
+},
+"thing": "star"
+},
+{
+"at": "s7",
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "man0",
+"feel": "happy"
+},
+{
+"who": "man2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "SENT OUT",
+"at": "s7:out"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s7:two",
+"recipe": "march",
+"mood": "gold",
+"set": "plain",
+"title": {
+"text": "TO THE CARIBBEAN, 1732",
+"at": "s7:caribbean"
+}
+},
+{
+"at": "s8",
+"recipe": "rain",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"tunic": "#2a2a30",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A TERRIBLE STORM",
+"at": "s8:storm"
+},
+"thing": "paper"
+},
+{
+"at": "s8:watched",
+"recipe": "crowd",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "SINGING CALMLY",
+"at": "s8:calmly"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"tunic": "#2a2a30",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "JOHN WESLEY",
+"at": "s9:wesley"
+}
+},
+{
+"at": "s10",
+"recipe": "walk",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "happy"
+},
+{
+"who": "man2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "STOP FIGHTING",
+"at": "s10:fighting"
+},
+"style": "walk",
+"crowd": false
+}
+]
+}

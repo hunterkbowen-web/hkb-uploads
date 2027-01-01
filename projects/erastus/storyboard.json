@@ -1,0 +1,318 @@
+{
+"shots": [
+{
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a6a4a",
+"trim": "#e0d8c4",
+"cloak": "#5a3a2a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "ONE LINE",
+"blank": false
+},
+{
+"at": "h1:in",
+"recipe": "reveal",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "HIS NAME IN STONE",
+"at": "h1:stone"
+},
+"prop": "papyrus"
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a6a4a",
+"trim": "#e0d8c4",
+"cloak": "#5a3a2a"
+},
+"feel": "calm"
+},
+{
+"who": "disciple2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "CORINTH, GREECE",
+"at": "s1:greece"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a6a4a",
+"trim": "#e0d8c4",
+"cloak": "#5a3a2a"
+},
+"feel": "happy",
+"talk": true,
+"act": "teach"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#8a2a2a",
+"cloak": "#3a5a8a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "ERASTUS, THE TREASURER",
+"at": "s2:treasurer"
+}
+},
+{
+"at": "s3",
+"recipe": "count",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"count": 1929,
+"label": "AD"
+},
+{
+"at": "s3:found",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A STONE PAVEMENT",
+"at": "s3:pavement"
+},
+"prop": "chest"
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#8a2a2a",
+"cloak": "#3a5a8a"
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "AT HIS OWN EXPENSE",
+"at": "s4:expense"
+}
+},
+{
+"at": "s4:in",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#8a2a2a",
+"cloak": "#3a5a8a"
+},
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "AEDILE",
+"at": "s4:aedile"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s5",
+"recipe": "rain",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "MID-FIRST CENTURY",
+"at": "s5:century"
+},
+"thing": "coin"
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "SAME CITY, SAME NAME",
+"at": "s6:name"
+}
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "THE SAME MAN?",
+"at": "s7:man"
+}
+},
+{
+"at": "s7:others",
+"recipe": "page",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"act": "point"
+}
+],
+"title": {
+"text": "DIFFERENT TITLES",
+"at": "s7:aedile"
+},
+"blank": false
+},
+{
+"at": "s8",
+"recipe": "shadow",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A COMMON NAME",
+"at": "s8:name"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "dawn",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "A REAL CLUE",
+"at": "s9:clue"
+}
+},
+{
+"at": "s10",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "STILL IN CORINTH",
+"at": "s10:corinth"
+},
+"style": "walk",
+"crowd": false
+}
+]
+}

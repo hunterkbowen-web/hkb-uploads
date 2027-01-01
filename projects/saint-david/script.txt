@@ -1,0 +1,13 @@
+# saint-david. Mon Mar 1, 10:00 AM Eastern.
+h1 | His monks pulled their own ploughs, drank only water, and ate bread and vegetables. | pause .3 | speed .95
+h2 | Today, a whole country celebrates him. | pause .45
+s1 | March first is Saint David's Day, the national day of Wales. | pause .35
+s2 | David, or Dewi in Welsh, was a bishop in Wales in the five hundreds AD. | pause .4
+s3 | He founded a monastery in the far west of Wales, at a place now called St Davids. | pause .4
+s4 | His rule was famously strict. No oxen for the fields. The monks pulled the ploughs themselves. | pause .45
+s5 | He was nicknamed the Waterman, because he drank no wine or beer. | pause .4
+s6 | Most of what we know comes from a Life written about five hundred years after he died, so it mixes history and legend. | pause .45
+s7 | One legend says that when he preached to a crowd, the ground rose into a hill so everyone could hear him. | pause .45
+s8 | His last words, it says, were: Be joyful, keep the faith, and do the little things. | pause .45
+s9 | Later, a pope said two pilgrimages to St Davids were worth one to Rome. | pause .4
+s10 | Not bad for a man who ate his vegetables. | pause .2 | speed .95

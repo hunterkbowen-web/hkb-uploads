@@ -1,0 +1,13 @@
+# kells. Thu Mar 4, 10:00 AM Eastern.
+h1 | Thieves stole one of the most beautiful books in the world, tore off its gold cover, and buried it. | pause .3 | speed .95
+h2 | It was found months later, under the dirt. | pause .45
+s1 | The Book of Kells is a hand-painted copy of the four Gospels, in Latin, made around the year eight hundred. | pause .4
+s2 | It was probably made by monks on the island of Iona, off Scotland. | pause .4
+s3 | After Vikings raided Iona, many monks fled to a new monastery at Kells, in Ireland, and the book ended up there. | pause .45
+s4 | The pages are calfskin, likely from well over a hundred calves. | pause .4
+s5 | Its pictures are packed with spirals, knots, and tiny animals, some so small you need a magnifying glass. | pause .45
+s6 | One full page decorates just three Greek letters, the first letters of Christ. | pause .4
+s7 | In ten oh seven, a chronicle says the great Gospel book was stolen from the church at Kells. | pause .45
+s8 | It was found under the sod months later, its precious cover gone. | pause .4
+s9 | In the sixteen hundreds, it went to Trinity College, in Dublin. | pause .4
+s10 | It's still there. They turn one page every so often. | pause .2 | speed .95

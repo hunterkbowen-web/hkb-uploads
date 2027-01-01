@@ -1,0 +1,334 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": "TO GOD JESUS CHRIST",
+"prop": "papyrus"
+},
+{
+"at": "h1:uncovered",
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm"
+},
+{
+"who": "modern3",
+"feel": "calm"
+}
+],
+"title": {
+"text": "PRISONERS DIGGING",
+"at": "h1:jail"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "BEFORE CONSTANTINE?",
+"at": "h2:constantine"
+}
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"count": 2005,
+"label": "AD"
+},
+{
+"at": "s1:was",
+"recipe": "march",
+"mood": "day",
+"set": "plain",
+"title": {
+"text": "A NEW BUILDING",
+"at": "s1:building"
+}
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "YOTAM TEPPER",
+"at": "s2:tepper"
+}
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "modern3",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A MOSAIC",
+"at": "s3:mosaic"
+},
+"prop": "chest"
+},
+{
+"at": "s3:fish",
+"recipe": "rain",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "modern3",
+"feel": "happy"
+}
+],
+"title": {
+"text": "FISH AND GREEK",
+"at": "s3:writing"
+},
+"thing": "paper"
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"tunic": "#8a5a3a",
+"trim": "#e8b53a",
+"cloak": "#5a3a4a"
+},
+"feel": "happy",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"title": {
+"text": "AKEPTOUS",
+"at": "s4:akeptous"
+}
+},
+{
+"at": "s4:to",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"tunic": "#8a5a3a",
+"trim": "#e8b53a",
+"cloak": "#5a3a4a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "TO GOD JESUS CHRIST",
+"at": "s4:christ"
+}
+},
+{
+"at": "s5",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#5a2a2a"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "A ROMAN OFFICER",
+"at": "s5:officer"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s6",
+"recipe": "count",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"count": 230,
+"label": "AD"
+},
+{
+"at": "s6:when",
+"recipe": "shadow",
+"mood": "blood",
+"set": "city",
+"cast": [
+{
+"who": "soldier0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "STILL ILLEGAL",
+"at": "s6:illegal"
+}
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "A LATER DATE?",
+"at": "s7:date"
+}
+},
+{
+"at": "s8",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "OLDEST PRAYER HALLS",
+"at": "s8:halls"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "CALLING JESUS GOD",
+"at": "s9:god"
+}
+},
+{
+"at": "s9:long",
+"recipe": "walk",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+},
+{
+"who": "elder2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BEFORE THE COUNCILS",
+"at": "s9:councils"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s10",
+"recipe": "shadow",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "modern3",
+"feel": "happy"
+}
+],
+"title": {
+"text": "UNDER A PRISON",
+"at": "s10:prison"
+}
+}
+]
+}

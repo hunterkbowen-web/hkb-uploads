@@ -1,0 +1,13 @@
+# herrnhut. Sat Mar 6, 10:00 AM Eastern.
+h1 | In seventeen twenty-seven, a small village started a prayer meeting. It went on, around the clock, for about a hundred years. | pause .3 | speed .95
+h2 | That's a prayer chain older than the United States. | pause .45
+s1 | The village was Herrnhut, in Germany, on the estate of a young nobleman, Count Zinzendorf. | pause .4
+s2 | He let religious refugees from Moravia settle there. But they argued constantly. | pause .4
+s3 | In August seventeen twenty-seven, at a communion service, the quarrels broke. People wept and made peace. | pause .45
+s4 | Two weeks later, twenty-four men and twenty-four women signed up to pray, each taking one hour. | pause .45
+s5 | Day and night, someone was always praying. Then more people joined. | pause .4
+s6 | The hourly prayer is said to have kept going for about a century. | pause .4
+s7 | And it sent people out. In seventeen thirty-two, two Moravians sailed to the Caribbean to reach enslaved people. | pause .45
+s8 | A few years later, on a ship in a terrible storm, a young English minister watched Moravians singing calmly. | pause .45
+s9 | His name was John Wesley. He said it shook him, and it helped lead to his own conversion. | pause .4
+s10 | All from one village that learned to stop fighting. | pause .2 | speed .95
