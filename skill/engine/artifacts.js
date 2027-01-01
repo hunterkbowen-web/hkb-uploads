@@ -61,5 +61,11 @@ export const ART={
   P('M-11 42V25Q-11 19 0 19Q11 19 11 25V42Z','#2a2018',.055,.02)},
  // a big bedsheet banner hung from a pole, with the four words the people on Musa Dagh sewed on it
  banner:g=>{seed(45);part(g,rc(-82,-46,164,5,2),'#6a4a30',-.03,{t:.05,b:.01});part(g,'M-76 -43H76L74 -10L77 20L74 42Q50 36 30 42Q4 47 -22 41Q-50 36 -74 42L-77 12L-74 -14Z','#f0e8d6',-.02,{t:.03,b:.006,g:.2,seg:2});for(const x of[-66,-33,0,33,66])part(g,rc(x-2,-48,4,9,1),'#8a6a48',.02,{t:.03,b:0});
-  word(g,'chrIsTIANs',-61,-32,.94,3.4,'#22201e',.02);word(g,'IN dIsTrEss',-57,-8,.82,3.2,'#22201e',.02);word(g,'rEscuE',-36,17,.96,3.8,'#a02a22',.02)}
+  word(g,'chrIsTIANs',-61,-32,.94,3.4,'#22201e',.02);word(g,'IN dIsTrEss',-57,-8,.82,3.2,'#22201e',.02);word(g,'rEscuE',-36,17,.96,3.8,'#a02a22',.02)},
+ // the Magdala stone: a carved stone block with a seven-branched menorah between two jars, and arches above
+ menorah:g=>{seed(46);const k='#6e5e48',z=.118;slab(g,48,42,'#c8b896',{t:.2,j:1.4});part(g,rc(-43,-37,86,74,1)+rc(-40,-34,80,68,1),k,z,{t:.006,b:0,ns:1});
+  for(const x of[-27,-9,9,27])part(g,`M${x-8} -20V-26Q${x} -35 ${x+8} -26V-20Z`,k,z,{t:.01,b:0,ns:1});
+  ln(g,0,-18,0,22,2.4,k,z);for(const r of[6,12,18]){const P=[];for(let i=0;i<=10;i++){const a=PI*i/10;P.push([-Math.cos(a)*r,-18+2+Math.sin(a)*r*.9])}poly(g,P,2.2,k,z);for(const q of[-1,1])part(g,el(q*r,-19,1.8,2.6),'#8a5a2a',z,{t:.008,b:0,ns:1})}
+  part(g,el(0,-19,1.8,2.6),'#8a5a2a',z,{t:.008,b:0,ns:1});part(g,'M-10 30L-3 22H3L10 30Z',k,z,{t:.012,b:0,ns:1});
+  for(const q of[-1,1])part(g,`M${q*24} 30Q${q*18} 22 ${q*20} 12Q${q*24} 8 ${q*28} 12Q${q*30} 22 ${q*24} 30Z`,k,z,{t:.012,b:0,ns:1})}
 };
