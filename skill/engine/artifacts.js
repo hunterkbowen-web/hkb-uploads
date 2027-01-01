@@ -67,5 +67,10 @@ export const ART={
   for(const x of[-27,-9,9,27])part(g,`M${x-8} -20V-26Q${x} -35 ${x+8} -26V-20Z`,k,z,{t:.01,b:0,ns:1});
   ln(g,0,-18,0,22,2.4,k,z);for(const r of[6,12,18]){const P=[];for(let i=0;i<=10;i++){const a=PI*i/10;P.push([-Math.cos(a)*r,-18+2+Math.sin(a)*r*.9])}poly(g,P,2.2,k,z);for(const q of[-1,1])part(g,el(q*r,-19,1.8,2.6),'#8a5a2a',z,{t:.008,b:0,ns:1})}
   part(g,el(0,-19,1.8,2.6),'#8a5a2a',z,{t:.008,b:0,ns:1});part(g,'M-10 30L-3 22H3L10 30Z',k,z,{t:.012,b:0,ns:1});
-  for(const q of[-1,1])part(g,`M${q*24} 30Q${q*18} 22 ${q*20} 12Q${q*24} 8 ${q*28} 12Q${q*30} 22 ${q*24} 30Z`,k,z,{t:.012,b:0,ns:1})}
+  for(const q of[-1,1])part(g,`M${q*24} 30Q${q*18} 22 ${q*20} 12Q${q*24} 8 ${q*28} 12Q${q*30} 22 ${q*24} 30Z`,k,z,{t:.012,b:0,ns:1})},
+ // the Galilee boat: an old wooden fishing boat's hull, planks and ribs showing
+ boat:g=>{seed(47);const w='#7a5232',d='#4e321e';part(g,'M-62 -6Q-58 24 -30 30H30Q58 24 64 -10L52 -4Q40 14 0 16Q-40 14 -52 -2Z',w,-.06,{t:.3,b:.03,g:.3});
+  for(const y of[2,9,16])part(g,`M-55 ${y-6}Q-40 ${y+10} 0 ${y+11}Q40 ${y+10} 56 ${y-8}`.replace(/Q/g,'Q')+`L56 ${y-6.6}Q40 ${y+11.4} 0 ${y+12.4}Q-40 ${y+11.4} -55 ${y-4.6}Z`,d,.26,{t:.004,b:0,ns:1});
+  for(const x of[-40,-24,-8,8,24,40])ln(g,x,-2+Math.abs(x)*.05,x*.96,22-Math.abs(x)*.12,2.6,d,.27);
+  part(g,'M-62 -6L-66 -14L-58 -8ZM64 -10L70 -20L58 -8Z',w,-.06,{t:.3,b:.02})}
 };
