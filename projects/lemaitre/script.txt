@@ -6,7 +6,7 @@ s2 | In nineteen twenty-seven, he published a paper arguing that the universe is
 s3 | Lemaître later said Einstein told him: your calculations are correct, but your physics is abominable. | pause .45
 s4 | In nineteen thirty-one, he went further. If the universe is expanding, it must have started from one tiny point. He called it the primeval atom. | pause .45
 s5 | Some scientists worried the idea sounded too much like the book of Genesis. | pause .4
-s6 | Lemaître kept science and faith apart. He's said to have urged the Pope not to call the Big Bang proof of creation. | pause .45
+s6 | Lemaître kept science and faith apart. When Pope Pius the Twelfth tied the Big Bang to creation in nineteen fifty-one, Lemaître was unhappy, and he's said to have asked the Vatican to stop. | pause .45
 s7 | In nineteen sixty-five, scientists found the cosmic background radiation, the afterglow a hot beginning would leave behind. | pause .45
 s8 | Lemaître heard the news shortly before he died, in nineteen sixty-six. | pause .4
 s9 | A priest gave science its picture of the beginning. | pause .2 | speed .95

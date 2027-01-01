@@ -332,7 +332,25 @@
 }
 },
 {
-"at": "s6:he's",
+"at": "s6:when",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "proud",
+"act": "bless"
+}
+],
+"title": {
+"text": "PIUS XII, 1951",
+"at": "s6:fifty-one"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s6:was",
 "recipe": "page",
 "mood": "lamp",
 "set": "temple",

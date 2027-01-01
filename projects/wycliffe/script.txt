@@ -1,6 +1,6 @@
 # wycliffe. Sun Jan 24, 5:00 PM Eastern (TikTok only).
 h1 | Forty-four years after he died, they dug up his body and burned it. | pause .3 | speed .95
-h2 | One reason: a Bible in English. | pause .45
+h2 | He'd pushed for a Bible in English. | pause .45
 s1 | John Wycliffe was an Oxford scholar in the thirteen hundreds. | pause .4
 s2 | He attacked church wealth, questioned the pope's power, and said the Bible should be the final authority. | pause .4
 s3 | And he argued that ordinary people should be able to read it in their own language. | pause .4
@@ -9,5 +9,5 @@ s5 | Wycliffe died in thirteen eighty-four, after a stroke, not in prison. | pau
 s6 | But in fourteen fifteen, the Council of Constance condemned him as a heretic. | pause .4
 s7 | In fourteen twenty-eight, his bones were dug up and burned, and the ashes thrown into the River Swift. | pause .45
 s8 | A later writer said the Swift carried his ashes to the sea, and his teaching to the whole world. | pause .4
-s9 | About a century later, William Tyndale would print the Bible in English. | pause .4
+s9 | About a hundred forty years later, William Tyndale printed the New Testament in English. | pause .4
 s10 | They burned his bones. They couldn't burn the idea. | pause .2 | speed .95

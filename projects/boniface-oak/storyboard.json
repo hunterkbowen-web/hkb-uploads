@@ -101,10 +101,27 @@
 }
 ],
 "title": {
-"text": "SACRED TO THOR",
-"at": "s2:thor"
+"text": "A GIANT OAK",
+"at": "s2:oak"
 },
 "thing": "star"
+},
+{
+"at": "s2:willibald",
+"recipe": "close",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "JUPITER, OR THOR",
+"at": "s2:thor"
+}
 },
 {
 "at": "s3",

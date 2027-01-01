@@ -284,6 +284,22 @@
 "prop": "chest"
 },
 {
+"at": "s8:hezekiah's",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "OR EARLIER?",
+"at": "s8:earlier"
+}
+},
+{
 "at": "s9",
 "recipe": "walk",
 "mood": "dawn",

@@ -2,7 +2,7 @@
 h1 | An English missionary walked up to the sacred tree of the god Thor, and started chopping. | pause .3 | speed .95
 h2 | The crowd waited for lightning. | pause .45
 s1 | Around AD seven twenty-three, a monk named Boniface was preaching in Hesse, in what's now central Germany. | pause .4
-s2 | Near the village of Geismar stood a giant oak, sacred to Donar, the German name for Thor. | pause .4
+s2 | Near the village of Geismar stood a giant oak. Willibald calls it the oak of Jupiter, which scholars take to mean Donar, the German Thor. | pause .4
 s3 | His first biographer, Willibald, says a crowd of pagans gathered and cursed him as he swung the axe. | pause .4
 s4 | They expected their god to strike him dead. | pause .4
 s5 | Instead, Willibald writes, the great oak crashed down and split into four pieces. | pause .45
