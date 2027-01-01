@@ -1,0 +1,591 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked",
+"act": "point"
+}
+],
+"title": "1. A STRANGE NOTE",
+"blank": false
+},
+{
+"at": "a1:it",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "NOT IN THE OLDEST COPIES",
+"at": "a1:oldest"
+}
+},
+{
+"at": "a2",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "WERE VERSES ADDED?",
+"at": "a2:added"
+}
+},
+{
+"at": "a2:here",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 3,
+"label": "PASSAGES"
+},
+{
+"at": "b1",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": "2. MARK'S ENDING",
+"prop": "codex"
+},
+{
+"at": "b2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "magdalene",
+"feel": "shocked"
+},
+{
+"who": "woman1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THEY RUN AWAY",
+"at": "b2:run"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "b3",
+"recipe": "shadow",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "IT JUST STOPS",
+"at": "b3:stops"
+}
+},
+{
+"at": "b4",
+"recipe": "talk",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "disciple0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "12 MORE VERSES",
+"at": "b4:twelve"
+}
+},
+{
+"at": "b4:and",
+"recipe": "rain",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": "disciple1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "SNAKES AND POISON?",
+"at": "b4:snakes"
+},
+"thing": "question"
+},
+{
+"at": "b5",
+"recipe": "page",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "QUOTED AROUND AD 180",
+"at": "b5:irenaeus"
+},
+"blank": false
+},
+{
+"at": "b6",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE STYLE CHANGES",
+"at": "b6:style"
+}
+},
+{
+"at": "b6:most",
+"recipe": "question",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "sly"
+}
+],
+"title": {
+"text": "AN ADDED ENDING",
+"at": "b6:ending"
+}
+},
+{
+"at": "c1",
+"recipe": "close",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": "3. THE WOMAN THEY WANTED TO STONE"
+},
+{
+"at": "c2",
+"recipe": "crowd",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "woman0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "CAUGHT",
+"at": "c2:caught"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "c2:jesus",
+"recipe": "talk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "elder0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE FIRST STONE",
+"at": "c2:stone"
+}
+},
+{
+"at": "c3",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOT IN THE OLDEST",
+"at": "c3:oldest"
+},
+"prop": "codex"
+},
+{
+"at": "c3:in",
+"recipe": "rain",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "IT MOVES AROUND",
+"at": "c3:different"
+},
+"thing": "paper"
+},
+{
+"at": "c4",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "worried"
+}
+],
+"title": {
+"text": "JOHN DIDN'T WRITE IT?",
+"at": "c4:write"
+}
+},
+{
+"at": "c4:many",
+"recipe": "talk",
+"mood": "lamp",
+"set": "village",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "kid1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "MAYBE A TRUE MEMORY",
+"at": "c4:memory"
+}
+},
+{
+"at": "d1",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": "4. THE TRINITY VERSE",
+"blank": false
+},
+{
+"at": "d2",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "bless"
+}
+],
+"title": {
+"text": "THESE THREE ARE ONE",
+"at": "d2:three"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "d3",
+"recipe": "shadow",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "sly"
+}
+],
+"title": {
+"text": "IT STARTED IN LATIN",
+"at": "d3:latin"
+}
+},
+{
+"at": "d4",
+"recipe": "reveal",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "LEFT OUT TODAY",
+"at": "d4:leave"
+},
+"prop": "book"
+},
+{
+"at": "d4:christians",
+"recipe": "close",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE BELIEF IS OLDER",
+"at": "d4:before"
+}
+},
+{
+"at": "e1",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "sly"
+}
+],
+"title": "5. HOW WE KNOW"
+},
+{
+"at": "e2",
+"recipe": "count",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"count": 5000,
+"label": "GREEK COPIES"
+},
+{
+"at": "e3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "sly",
+"act": "point"
+}
+],
+"title": {
+"text": "THE CHANGE STANDS OUT",
+"at": "e3:stands"
+},
+"blank": false
+},
+{
+"at": "e4",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "MOSTLY SPELLING",
+"at": "e4:spelling"
+}
+},
+{
+"at": "e4:only",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "ONLY TWO THIS LONG",
+"at": "e4:two"
+}
+},
+{
+"at": "f1",
+"recipe": "shadow",
+"mood": "storm",
+"set": "temple",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": "6. DOES IT MATTER?"
+},
+{
+"at": "f2",
+"recipe": "talk",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "PEOPLE CHANGED IT",
+"at": "f2:changed"
+}
+},
+{
+"at": "f3",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "WE CAN SEE WHERE",
+"at": "f3:where"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "f4",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "IT'S IN THE NOTES",
+"at": "f4:note"
+},
+"prop": "book"
+},
+{
+"at": "f5",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "DID YOU KNOW?",
+"at": "f5:know"
+}
+}
+]
+}

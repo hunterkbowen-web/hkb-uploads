@@ -1,0 +1,629 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "question",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#7a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#7a2a3a",
+"trim": "#e8b53a",
+"cloak": "#4a2050",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"title": "1. LIKE KING ARTHUR?"
+},
+{
+"at": "a2",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#5a3a24",
+"hst": "long",
+"tunic": "#8a7a5a",
+"trim": "#e0d8c0",
+"cloak": "#5a5040"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "WRITING IN A WALL",
+"at": "a2:writing"
+},
+"prop": "scroll"
+},
+{
+"at": "b1",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#7a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#7a2a3a",
+"trim": "#e8b53a",
+"cloak": "#4a2050",
+"crown": 1
+},
+"feel": "proud",
+"act": "open"
+}
+],
+"title": "2. THE DOUBT",
+"crowdDo": "cheer"
+},
+{
+"at": "b1:he",
+"recipe": "shadow",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": "kid1",
+"feel": "angry"
+}
+],
+"title": {
+"text": "GOLIATH, JERUSALEM",
+"at": "b1:jerusalem"
+}
+},
+{
+"at": "b2",
+"recipe": "rain",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOT ONE MENTION",
+"at": "b2:not"
+},
+"thing": "question"
+},
+{
+"at": "b3",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "JUST A LEGEND?",
+"at": "b3:legend"
+}
+},
+{
+"at": "c1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#5a3a24",
+"hst": "long",
+"tunic": "#8a7a5a",
+"trim": "#e0d8c0",
+"cloak": "#5a5040"
+},
+"feel": "calm"
+}
+],
+"title": "3. THE STONE",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "c2",
+"recipe": "close",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#5a3a24",
+"hst": "long",
+"tunic": "#8a7a5a",
+"trim": "#e0d8c0",
+"cloak": "#5a5040"
+},
+"feel": "shocked",
+"look": "down"
+}
+],
+"title": {
+"text": "GILA COOK SEES LETTERS",
+"at": "c2:letters"
+}
+},
+{
+"at": "c3",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "AN ENEMY'S MONUMENT",
+"at": "c3:victory"
+},
+"prop": "scroll"
+},
+{
+"at": "c4",
+"recipe": "close",
+"mood": "blood",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "long",
+"tunic": "#2a4a4a",
+"trim": "#c8a050",
+"cloak": "#1e3434",
+"crown": 1
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "HOUSE OF DAVID",
+"at": "c4:house"
+}
+},
+{
+"at": "c5",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"count": 150,
+"label": "YEARS AFTER DAVID"
+},
+{
+"at": "c5:an",
+"recipe": "talk",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "long",
+"tunic": "#2a4a4a",
+"trim": "#c8a050",
+"cloak": "#1e3434",
+"crown": 1
+},
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HIS NAME LIVED ON",
+"at": "c5:name"
+}
+},
+{
+"at": "d1",
+"recipe": "crowd",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": "4. HOW BIG WAS HE?",
+"crowdDo": "murmur"
+},
+{
+"at": "d2",
+"recipe": "question",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#7a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#7a2a3a",
+"trim": "#e8b53a",
+"cloak": "#4a2050",
+"crown": 1
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "KING OR CHIEF?",
+"at": "d2:chief"
+}
+},
+{
+"at": "d3",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "SMALL AND POOR?",
+"at": "d3:small"
+},
+"blank": false
+},
+{
+"at": "d4",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "KHIRBET QEIYAFA",
+"at": "d4:qeiyafa"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "d4:in",
+"recipe": "shadow",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#7a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#7a2a3a",
+"trim": "#e8b53a",
+"cloak": "#4a2050",
+"crown": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "WHERE GOLIATH FELL",
+"at": "d4:goliath"
+}
+},
+{
+"at": "d5",
+"recipe": "talk",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "man3",
+"feel": "happy",
+"talk": true,
+"act": "open"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ONLY A KINGDOM?",
+"at": "d5:kingdom"
+}
+},
+{
+"at": "d5:critics",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHOSE TOWN?",
+"at": "d5:whose"
+}
+},
+{
+"at": "e1",
+"recipe": "reveal",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "woman2",
+"feel": "happy"
+}
+],
+"title": "5. THE PALACE?",
+"prop": "crown"
+},
+{
+"at": "e2",
+"recipe": "rain",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "EXPERTS DISAGREE",
+"at": "e2:disagree"
+},
+"thing": "paper"
+},
+{
+"at": "e2:no",
+"recipe": "question",
+"mood": "lamp",
+"set": "city",
+"cast": [
+{
+"who": "modern2",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NO NAME FOUND",
+"at": "e2:name"
+}
+},
+{
+"at": "f1",
+"recipe": "page",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": "6. WHAT WE KNOW",
+"blank": false
+},
+{
+"at": "f2",
+"recipe": "march",
+"mood": "gold",
+"set": "city",
+"title": {
+"text": "A ROYAL FAMILY",
+"at": "f2:royal"
+}
+},
+{
+"at": "f3",
+"recipe": "shadow",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#7a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#7a2a3a",
+"trim": "#e8b53a",
+"cloak": "#4a2050",
+"crown": 1
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "NOT EVERY STORY",
+"at": "f3:stories"
+}
+},
+{
+"at": "f4",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "WORTH NOTICING",
+"at": "f4:noticing"
+}
+},
+{
+"at": "f4:it",
+"recipe": "close",
+"mood": "blood",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#7a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#7a2a3a",
+"trim": "#e8b53a",
+"cloak": "#4a2050",
+"crown": 1
+},
+"feel": "sad",
+"look": "down"
+}
+],
+"title": {
+"text": "IT DOESN'T HIDE HIS SIN",
+"at": "f4:killed"
+}
+},
+{
+"at": "f5",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "sly"
+}
+],
+"title": {
+"text": "MOST KINGS WOULD",
+"at": "f5:legends"
+},
+"prop": "crown"
+},
+{
+"at": "g1",
+"recipe": "walk",
+"mood": "grim",
+"set": "desert",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": "7. IN STONE",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "g1:today",
+"recipe": "reveal",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "CARVED IN STONE",
+"at": "g1:carved"
+},
+"prop": "scroll"
+},
+{
+"at": "g2",
+"recipe": "question",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#7a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#7a2a3a",
+"trim": "#e8b53a",
+"cloak": "#4a2050",
+"crown": 1
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "HOW BIG?",
+"at": "g2:big"
+}
+}
+]
+}

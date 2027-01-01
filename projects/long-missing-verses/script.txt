@@ -1,0 +1,26 @@
+# LONG VIDEO, YouTube only, 16:9. Verses that aren't in the oldest copies: Mark's ending, the woman caught in adultery, 1 John 5:7.. Sat Apr 24, 4:00 PM Eastern.
+a1 | Open a modern Bible to the last page of Mark, and you'll find a strange note. It says the oldest copies don't have these verses. | pause .35 | speed .95 | chapter A strange note
+a2 | So were verses added to the Bible? Yes, a few. Here are the three biggest, and how we know. | pause .6
+b1 | Start with Mark, chapter sixteen. | pause .35 | chapter Mark's ending
+b2 | Women find the tomb empty. They run away, and say nothing to anyone, because they're afraid. | pause .4
+b3 | In the two oldest copies of the whole book, from the three hundreds, the book just stops there. | pause .45
+b4 | Most later copies add twelve more verses. Jesus appears, and says his followers will pick up snakes, and not be hurt by poison. | pause .45
+b5 | Those verses are old. A bishop named Irenaeus quoted one around AD one eighty. | pause .4
+b6 | But the style changes, and early writers said many copies didn't have them. Most scholars think someone added an ending. | pause .6
+c1 | Next, one of the most loved stories about Jesus. | pause .35 | chapter The woman they wanted to stone
+c2 | A crowd drags out a woman caught in adultery. Jesus says: let the one without sin throw the first stone. | pause .45
+c3 | But the oldest copies of John don't have it. In some later copies, it turns up in a different place, even in Luke. | pause .45
+c4 | Most scholars think John didn't write it. Many of them still think it may be a true memory of Jesus, passed down by word of mouth. | pause .6
+d1 | The third one is a single sentence, in First John. | pause .35 | chapter The Trinity verse
+d2 | It says: the Father, the Word, and the Holy Ghost, and these three are one. | pause .4
+d3 | No early Greek copy has it. It started in Latin, and slipped into the King James Bible. | pause .45
+d4 | Most modern Bibles leave it out. Christians believed in the Trinity long before that line, and they base it on other verses. | pause .6
+e1 | So how do we catch these? | pause .35 | chapter How we know
+e2 | Because there are more than five thousand handwritten Greek copies, from many places. | pause .4
+e3 | If one copier adds a line, the copies made elsewhere don't have it. So the change stands out. | pause .45
+e4 | Most differences are tiny, like spelling or word order. Only two passages this long are in question in the whole New Testament. | pause .6
+f1 | So does this break the Bible? | pause .35 | chapter Does it matter?
+f2 | Critics say it shows that people changed the text. They're right that some did. | pause .4
+f3 | Christians answer that we can see where, and that no major belief hangs on these verses alone. | pause .4
+f4 | Nobody's hiding it, either. It's printed right there, in the note at the bottom of the page. | pause .45
+f5 | Did you know about these before today? | pause .3 | speed .95
