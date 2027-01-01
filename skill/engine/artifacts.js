@@ -1,6 +1,6 @@
 // artifacts.js: simple paper versions of the real objects, so a film about a thing can show that thing.
 // Each one is about 1 unit tall and centred, like the other props. Use them as "prop" in reveal, slam and talk, or big in the "artifact" recipe.
-import {T,PI,grp,part,el,rc,seed,box,rr} from './eng.js';
+import {T,PI,grp,part,el,rc,seed,box,rr,R} from './eng.js';
 const INK='#4a3426';
 // one scratched or painted line between two points (hundredths of a unit)
 const ln=(g,x1,y1,x2,y2,w=1.6,c=INK,z=.06)=>{const a=Math.atan2(y2-y1,x2-x1),nx=-Math.sin(a)*w/2,ny=Math.cos(a)*w/2,f=v=>v.toFixed(2);return part(g,`M${f(x1+nx)} ${f(y1+ny)}L${f(x2+nx)} ${f(y2+ny)}L${f(x2-nx)} ${f(y2-ny)}L${f(x1-nx)} ${f(y1-ny)}Z`,c,z,{t:.006,b:0,ns:1,edge:0,g:0})};
@@ -40,5 +40,11 @@ export const ART={
  // a thin old ring with an oval face
  ring:g=>{part(g,el(0,14,34,34)+el(0,14,26,26),'#a87a3a',-.05,{t:.12,b:.02,g:.3});part(g,el(0,-24,23,15),'#c0924a',.02,{t:.1,b:.02});part(g,'M-5 -18L-4 -28Q0 -33 4 -28L5 -18Z','#5a3a1a',.135,{t:.006,b:0,ns:1});marks(g,-19,-7,-27,-27,9,'#5a3a1a',.135,1.4,5);marks(g,8,20,-27,-27,9,'#5a3a1a',.135,1.4,5)},
  // a big old book page with two columns of writing and a note at the bottom
- leaf:g=>{seed(38);slab(g,44,56,'#ead9b4',{t:.04,j:1.2});marks(g,-37,-4,-46,30,7.5,'#6a4a30',.012,1.1,4);marks(g,5,38,-46,30,7.5,'#6a4a30',.012,1.1,4);ln(g,-37,40,10,40,.8,'#a83a2a',.012);marks(g,-37,20,44,44,6,'#a83a2a',.012,.9,3)}
+ leaf:g=>{seed(38);slab(g,44,56,'#ead9b4',{t:.04,j:1.2});marks(g,-37,-4,-46,30,7.5,'#6a4a30',.012,1.1,4);marks(g,5,38,-46,30,7.5,'#6a4a30',.012,1.1,4);ln(g,-37,40,10,40,.8,'#a83a2a',.012);marks(g,-37,20,44,44,6,'#a83a2a',.012,.9,3)},
+ // an old silver coin: a head in profile with letters around the edge
+ coin:g=>{seed(40);part(g,'M-44 2Q-45 -30 -18 -43Q14 -50 34 -32Q49 -12 44 14Q34 42 2 45Q-34 42 -44 2Z','#c4c2bc',-.05,{t:.11,b:.02,g:.25});part(g,'M-10 30Q-14 20 -8 14Q-16 12 -15 4L-20 1L-14 -8Q-14 -24 2 -27Q20 -27 21 -8Q21 4 14 12Q14 22 20 30Z','#9a978f',.085,{t:.03,b:.006});ln(g,-13,-13,20,-16,3,'#6e6b64',.13);part(g,el(-8,-6,1.8,1.5),'#5a5750',.13,{t:.004,b:0,ns:1});for(let i=0;i<22;i++){const a=i/22*PI*2-1.9,x=Math.cos(a)*36,y=Math.sin(a)*36;if(y>30)continue;ln(g,x-Math.cos(a)*2.6,y-Math.sin(a)*2.6,x+Math.cos(a)*2.6,y+Math.sin(a)*2.6,1.7,'#6e6b64',.085);if(i%3)ln(g,x,y,x+Math.cos(a+1.6)*3,y+Math.sin(a+1.6)*3,1.5,'#6e6b64',.085)}},
+ // a small clay tablet covered in wedge writing
+ tablet:g=>{seed(41);part(g,'M-36 -44Q0 -50 36 -44Q42 0 36 44Q0 50 -36 44Q-42 0 -36 -44Z','#b08a62',-.07,{t:.15,b:.03,g:.3});for(let y=-35;y<=34;y+=10){ln(g,-34,y+8,34,y+8,.6,'#8a6644',.118);for(let x=-31;x<30;x+=rr(5.5,8)){part(g,`M${x.toFixed(1)} ${y}L${(x+4).toFixed(1)} ${y}L${(x+2).toFixed(1)} ${y+2.6}Z`,'#5e4228',.118,{t:.004,b:0,ns:1});R()<.6?ln(g,x+2,y,x+2,y+6.5,1,'#5e4228',.118):ln(g,x+2,y+1,x+6,y+4,1,'#5e4228',.118)}}},
+ // a rolled-up strip of thin silver with a few letters showing
+ foil:g=>{seed(42);slab(g,52,20,'#c8c8c4',{t:.03,j:1.6});marks(g,-46,46,-14,10,8,'#6a6a66',.02,1,4);part(g,rc(44,-22,13,44,5),'#a8a8a4',-.02,{t:.12,b:.02});part(g,rc(-57,-22,13,44,5),'#a8a8a4',-.02,{t:.12,b:.02})}
 };
