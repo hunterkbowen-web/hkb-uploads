@@ -1,0 +1,14 @@
+# pilates-wife. Around the Cross, episode 4. Fri Feb 19, 10:00 AM Eastern.
+h1 | While Pilate was judging Jesus, his wife sent him an urgent message. | pause .3 | speed .95
+h2 | She'd had a dream. | pause .5
+s1 | It was early morning in Jerusalem. The chief priests had brought Jesus to the Roman governor, Pontius Pilate. | pause .4
+s2 | Pilate sat down on the judgment seat. And Matthew says a message arrived from his wife. | pause .4
+s3 | Have nothing to do with that innocent man, she said. I have suffered much today in a dream because of him. | pause .55
+s4 | Only Matthew mentions her, and he never gives her name. Later tradition called her Procula. | pause .4
+s5 | Pilate looked for a way out. At the feast he would free one prisoner, so he offered the crowd a choice: Jesus, or a prisoner named Barabbas. | pause .45
+s6 | The crowd chose Barabbas. | pause .45
+s7 | So Pilate washed his hands in front of them. I am innocent of this man's blood, he said. | pause .45
+s8 | Then he handed Jesus over to be crucified. | pause .5
+s9 | Centuries later, some churches came to honor Pilate's wife as a saint. The Orthodox Church still keeps a feast day for her. | pause .4
+s10 | We don't know if she ever followed Jesus. But in Matthew, she's the one voice in Pilate's house that spoke up for him. | pause .45
+s11 | Next Friday: Barabbas, the prisoner who walked free. | pause .2 | speed .95

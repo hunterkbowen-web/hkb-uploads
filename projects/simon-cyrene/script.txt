@@ -1,0 +1,14 @@
+# simon-cyrene. Around the Cross, episode 6. Fri Mar 5, 10:00 AM Eastern.
+h1 | On the way to the cross, Roman soldiers grabbed a stranger out of the crowd. | pause .3 | speed .95
+h2 | And made him carry it. | pause .5
+s1 | After the flogging, Jesus was too weak to carry the crossbeam all the way. | pause .4
+s2 | Mark says the soldiers forced a man passing by, coming in from the country, to carry it. His name was Simon, from Cyrene. | pause .4
+s3 | Cyrene was a city in North Africa, in today's Libya. Simon may have come to Jerusalem for Passover. | pause .4
+s4 | Roman soldiers could force anyone to carry their loads. | pause .45
+s5 | So Simon walked behind Jesus, carrying the beam, out of the city to the place called Golgotha. | pause .5
+s6 | Then Mark adds a strange detail. Simon was the father of Alexander and Rufus. | pause .4
+s7 | Mark doesn't explain who they are. That suggests his readers already knew them. | pause .4
+s8 | In his letter to the Romans, Paul greets a Rufus in the church there. Some think it's the same family. | pause .4
+s9 | And in nineteen forty-one, a Jerusalem tomb of a family from Cyrene held a bone box inscribed: Alexander, son of Simon. | pause .4
+s10 | Both names were common, so no one can say it's him. | pause .45
+s11 | Simon came into the city that morning for a festival. He walked out carrying a cross. | pause .2 | speed .95

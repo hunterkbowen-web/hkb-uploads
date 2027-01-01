@@ -1,0 +1,395 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#3a2a1a",
+"cloak": "#2a2a30"
+},
+"feel": "shocked"
+}
+],
+"title": "SET FREE",
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#3a2a1a",
+"cloak": "#2a2a30"
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "BARABBAS",
+"at": "h2:barabbas"
+}
+},
+{
+"at": "s1",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "pilate",
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "ONE PRISONER",
+"at": "s1:prisoner"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2",
+"recipe": "march",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "angry"
+}
+],
+"title": {
+"text": "REBELS",
+"at": "s2:rebels"
+}
+},
+{
+"at": "s2:john",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "disciple2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "A BANDIT",
+"at": "s2:bandit"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "pilate",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "JESUS OR BARABBAS?",
+"at": "s3:barabbas"
+}
+},
+{
+"at": "s3:stirred",
+"recipe": "crowd",
+"mood": "blood",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "angry",
+"act": "cheer"
+}
+],
+"title": {
+"text": "BARABBAS!",
+"at": "s3:barabbas:2"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#3a2a1a",
+"cloak": "#2a2a30"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "FREE",
+"at": "s4:free"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s4:while",
+"recipe": "walk",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "guard0",
+"feel": "angry"
+},
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TO THE CROSS",
+"at": "s4:crucified"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A STRANGE NAME",
+"at": "s5:strange"
+}
+},
+{
+"at": "s5:bar",
+"recipe": "page",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "SON OF THE FATHER",
+"at": "s5:father"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "reveal",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "JESUS BARABBAS",
+"at": "s6:barabbas"
+},
+"prop": "codex"
+},
+{
+"at": "s6:which",
+"recipe": "talk",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "pilate",
+"feel": "sly",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#3a2a1a",
+"cloak": "#2a2a30"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "WHICH JESUS?",
+"at": "s6:christ"
+}
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "calm",
+"talk": true
+}
+],
+"title": {
+"text": "PROBABLY ORIGINAL",
+"at": "s7:original"
+}
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "A PASSOVER CUSTOM?",
+"at": "s8:custom"
+}
+},
+{
+"at": "s9",
+"recipe": "shadow",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#3a2a1a",
+"cloak": "#2a2a30"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "NEVER HEARD OF AGAIN",
+"at": "s9:again"
+}
+},
+{
+"at": "s10",
+"recipe": "rain",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#3a2a1a",
+"cloak": "#2a2a30"
+},
+"feel": "sad",
+"look": "up"
+}
+],
+"title": {
+"text": "THE GUILTY GOES FREE",
+"at": "s10:free"
+},
+"thing": "star"
+},
+{
+"at": "s10:and",
+"recipe": "close",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "IN HIS PLACE",
+"at": "s10:place"
+}
+},
+{
+"at": "s11",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "man3",
+"feel": "worried",
+"act": "point"
+}
+],
+"title": {
+"text": "NEXT: SIMON OF CYRENE",
+"at": "s11:cross"
+},
+"crowdDo": "murmur"
+}
+]
+}

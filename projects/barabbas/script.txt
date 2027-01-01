@@ -1,0 +1,14 @@
+# barabbas. Around the Cross, episode 5. Fri Feb 26, 10:00 AM Eastern.
+h1 | One man walked out of prison free, and Jesus went to the cross in his place. | pause .3 | speed .95
+h2 | His name was Barabbas. | pause .5
+s1 | The Gospels say that at Passover, the Roman governor would release one prisoner the crowd chose. | pause .4
+s2 | Mark says Barabbas was locked up with rebels who had killed in an uprising. John simply calls him a bandit. | pause .45
+s3 | Pilate offered the crowd Jesus or Barabbas. Stirred up by the chief priests, they shouted for Barabbas. | pause .45
+s4 | And Barabbas walked out free, while Jesus went to be crucified. | pause .5
+s5 | His name is strange. Bar Abba, in Aramaic, means son of the father. | pause .45
+s6 | And some old copies of Matthew give his full name as Jesus Barabbas. Which Jesus do you want, Pilate asks. Barabbas, or the one called Christ? | pause .5
+s7 | Many scholars think that reading is original, and later copyists dropped it out of respect. | pause .4
+s8 | No record outside the Gospels mentions this Passover custom, so historians debate it. | pause .45
+s9 | After that day, we never hear of Barabbas again. | pause .45
+s10 | But Christians have long seen the whole story in him. The guilty man goes free, and the innocent one dies in his place. | pause .4
+s11 | Next Friday: the man pulled from the crowd to carry the cross. | pause .2 | speed .95

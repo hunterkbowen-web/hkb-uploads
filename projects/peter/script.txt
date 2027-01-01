@@ -1,0 +1,15 @@
+# peter. Around the Cross, episode 3. Fri Feb 12, 10:00 AM Eastern.
+h1 | Hours after swearing he'd die for Jesus, Peter said he'd never met him. Three times. | pause .3 | speed .95
+h2 | Then a rooster crowed. | pause .5
+s1 | At supper, Jesus told Peter: before the rooster crows, you will deny me three times. | pause .4
+s2 | Peter said: even if I have to die with you, I will never deny you. | pause .45
+s3 | That night, guards arrested Jesus. Most of his friends ran. Peter followed at a distance, into the high priest's courtyard. | pause .4
+s4 | He sat with the guards by a fire, to keep warm. | pause .4
+s5 | A servant girl stared at him. You were with the Nazarene. Peter said: I don't know what you're talking about. | pause .45
+s6 | Then another said it. And he denied it again. | pause .4
+s7 | Later someone said: you must be one of them, your accent gives you away. Peter swore: I don't know the man. | pause .45
+s8 | Right then, the rooster crowed. Luke says Jesus turned and looked at Peter. | pause .55
+s9 | And Peter went out and wept bitterly. | pause .5
+s10 | All four Gospels tell this story. Historians find that striking. Why would the church embarrass its own leader? | pause .45
+s11 | Later, John says, Jesus asked Peter three times: do you love me? Three denials, three answers. | pause .4
+s12 | Next Friday: Pilate's wife, and her dream. | pause .2 | speed .95

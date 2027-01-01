@@ -1,0 +1,386 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "disciple0",
+"feel": "scared"
+}
+],
+"title": "3 TIMES",
+"turn": "h1:never"
+},
+{
+"at": "h2",
+"recipe": "rain",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "disciple0",
+"feel": "shocked",
+"look": "up"
+}
+],
+"title": {
+"text": "THE ROOSTER",
+"at": "h2:rooster"
+},
+"thing": "star"
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "disciple0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "BEFORE THE ROOSTER CROWS",
+"at": "s1:crows"
+}
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "disciple0",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "NEVER",
+"at": "s2:never"
+}
+},
+{
+"at": "s3",
+"recipe": "march",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "guard0",
+"feel": "angry"
+}
+],
+"title": {
+"text": "ARRESTED",
+"at": "s3:arrested"
+}
+},
+{
+"at": "s3:most",
+"recipe": "walk",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "disciple1",
+"feel": "scared"
+},
+{
+"who": "disciple2",
+"feel": "scared"
+}
+],
+"title": {
+"text": "THEY RAN",
+"at": "s3:ran"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "s3:peter",
+"recipe": "walk",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "disciple0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "AT A DISTANCE",
+"at": "s3:distance"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "disciple0",
+"feel": "worried",
+"talk": false
+},
+{
+"who": "guard1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BY THE FIRE",
+"at": "s4:fire"
+}
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "woman1",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "YOU WERE WITH HIM",
+"at": "s5:nazarene"
+}
+},
+{
+"at": "s5:peter",
+"recipe": "shadow",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": "disciple0",
+"feel": "scared",
+"act": "stop"
+}
+],
+"title": {
+"text": "DENIAL 1",
+"at": "s5:talking"
+}
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "man2",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "disciple0",
+"feel": "scared"
+}
+],
+"title": {
+"text": "DENIAL 2",
+"at": "s6:again"
+}
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": "guard2",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "YOUR ACCENT",
+"at": "s7:accent"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s7:peter",
+"recipe": "close",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "disciple0",
+"feel": "angry",
+"look": "camera"
+}
+],
+"title": {
+"text": "I DON'T KNOW THE MAN",
+"at": "s7:man"
+}
+},
+{
+"at": "s8",
+"recipe": "rain",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "disciple0",
+"feel": "shocked",
+"look": "up"
+}
+],
+"title": {
+"text": "THE ROOSTER",
+"at": "s8:crowed"
+},
+"thing": "star"
+},
+{
+"at": "s8:luke",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "jesus",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "HE LOOKED AT PETER",
+"at": "s8:looked"
+}
+},
+{
+"at": "s9",
+"recipe": "walk",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "disciple0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "HE WEPT",
+"at": "s9:wept"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s10",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "ALL FOUR GOSPELS",
+"at": "s10:four"
+},
+"blank": false
+},
+{
+"at": "s10:why",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHY EMBARRASS HIM?",
+"at": "s10:embarrass"
+}
+},
+{
+"at": "s11",
+"recipe": "talk",
+"mood": "dawn",
+"set": "open",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"talk": true,
+"act": "welcome"
+},
+{
+"who": "disciple0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "DO YOU LOVE ME?",
+"at": "s11:me"
+}
+},
+{
+"at": "s11:three",
+"recipe": "close",
+"mood": "gold",
+"set": "open",
+"cast": [
+{
+"who": "disciple0",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THREE ANSWERS",
+"at": "s11:answers"
+}
+},
+{
+"at": "s12",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "pilate",
+"feel": "worried",
+"act": "hold"
+}
+],
+"title": {
+"text": "NEXT: PILATE'S WIFE",
+"at": "s12:wife"
+},
+"crowdDo": "murmur"
+}
+]
+}

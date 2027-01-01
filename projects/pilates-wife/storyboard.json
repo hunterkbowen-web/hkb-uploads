@@ -1,0 +1,429 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "dawn",
+"set": "hall",
+"cast": [
+{
+"who": "man1",
+"feel": "worried"
+}
+],
+"title": "A WARNING",
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "h2",
+"recipe": "shadow",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"tunic": "#ece6d6",
+"trim": "#6a2a5a",
+"cloak": "#8a2a5a"
+},
+"feel": "scared"
+}
+],
+"title": {
+"text": "A DREAM",
+"at": "h2:dream"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "guard0",
+"feel": "angry"
+},
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "EARLY MORNING",
+"at": "s1:morning"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s1:the",
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "pilate",
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "PONTIUS PILATE",
+"at": "s1:pilate"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "pilate",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE JUDGMENT SEAT",
+"at": "s2:seat"
+}
+},
+{
+"at": "s2:and",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "man1",
+"feel": "worried",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "pilate",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "FROM HIS WIFE",
+"at": "s2:wife"
+},
+"prop": "scroll"
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"tunic": "#ece6d6",
+"trim": "#6a2a5a",
+"cloak": "#8a2a5a"
+},
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "THAT INNOCENT MAN",
+"at": "s3:innocent"
+}
+},
+{
+"at": "s3:i",
+"recipe": "rain",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"tunic": "#ece6d6",
+"trim": "#6a2a5a",
+"cloak": "#8a2a5a"
+},
+"feel": "scared"
+}
+],
+"title": {
+"text": "I HAVE SUFFERED",
+"at": "s3:suffered"
+},
+"thing": "star"
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "ONLY MATTHEW",
+"at": "s4:matthew"
+},
+"blank": false
+},
+{
+"at": "s4:later",
+"recipe": "question",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"tunic": "#ece6d6",
+"trim": "#6a2a5a",
+"cloak": "#8a2a5a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "PROCULA?",
+"at": "s4:procula"
+}
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "pilate",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A WAY OUT",
+"at": "s5:way"
+}
+},
+{
+"at": "s5:so",
+"recipe": "crowd",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "pilate",
+"feel": "worried",
+"act": "open"
+}
+],
+"title": {
+"text": "JESUS OR BARABBAS?",
+"at": "s5:barabbas"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "blood",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "angry",
+"act": "cheer"
+}
+],
+"title": {
+"text": "BARABBAS!",
+"at": "s6:barabbas"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "pilate",
+"feel": "worried",
+"talk": true,
+"act": "hold"
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HE WASHED HIS HANDS",
+"at": "s7:hands"
+},
+"prop": "cup"
+},
+{
+"at": "s7:i",
+"recipe": "close",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": "pilate",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "INNOCENT OF THIS BLOOD",
+"at": "s7:blood"
+}
+},
+{
+"at": "s8",
+"recipe": "walk",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "guard1",
+"feel": "angry"
+},
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HANDED OVER",
+"at": "s8:crucified"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s9",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "A SAINT",
+"at": "s9:saint"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s9:the",
+"recipe": "page",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "A FEAST DAY",
+"at": "s9:feast"
+},
+"blank": false
+},
+{
+"at": "s10",
+"recipe": "question",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"tunic": "#ece6d6",
+"trim": "#6a2a5a",
+"cloak": "#8a2a5a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "DID SHE FOLLOW HIM?",
+"at": "s10:followed"
+}
+},
+{
+"at": "s10:but",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"tunic": "#ece6d6",
+"trim": "#6a2a5a",
+"cloak": "#8a2a5a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "SHE SPOKE UP",
+"at": "s10:spoke"
+}
+},
+{
+"at": "s11",
+"recipe": "shadow",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "man3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NEXT: BARABBAS",
+"at": "s11:barabbas"
+}
+}
+]
+}
