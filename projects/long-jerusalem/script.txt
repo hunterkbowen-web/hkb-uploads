@@ -1,0 +1,27 @@
+# LONG VIDEO, YouTube only, 16:9. Jerusalem in Jesus's last week: what archaeologists have found. Tue Mar 16, 4:00 PM Eastern.
+a1 | If you could walk through Jerusalem in the spring when Jesus died, what would you see? | pause .35 | speed .95 | chapter A city of stone
+a2 | Most of that city is gone. But archaeologists have found more of it than you might expect. | pause .35
+a3 | Here's the Jerusalem of his last week, place by place. | pause .6
+b1 | Towering over everything was the Temple, rebuilt on a vast platform by King Herod the Great. | pause .35 | chapter The Temple Mount
+b2 | Some stones in its retaining walls weigh hundreds of tons. The Western Wall is part of that platform today. | pause .4
+b3 | In eighteen seventy-one, a stone turned up with a warning in Greek: no foreigner may go past the barrier around the Temple. | pause .35
+b4 | Whoever is caught will have himself to blame for the death that follows. | pause .6
+c1 | Two pools from the Gospel of John have turned up too. | pause .35 | chapter Two pools
+c2 | John describes the Pool of Bethesda, with five porches, near the sheep gate. Excavations there found two pools side by side, lined with columns. | pause .4
+c3 | And in two thousand four, workers fixing a sewer pipe found the steps of the Pool of Siloam, where John says a blind man washed and could see. | pause .6
+d1 | The Gospels say Jesus was taken to the high priest, Caiaphas. | pause .35 | chapter The high priest
+d2 | In nineteen ninety, workers building a park south of the Old City broke into a burial cave. | pause .35
+d3 | Inside was a decorated bone box carved with the name, Joseph son of Caiaphas. Many scholars think it held the high priest's bones, though some doubt it. | pause .4
+d4 | Rich priestly families lived in the Upper City. Excavators found their mansions there, with ritual baths, burned when the Romans took the city. | pause .6
+e1 | Pilate usually lived on the coast, in Caesarea, and came up to Jerusalem for the big feasts. | pause .35 | chapter The governor
+e2 | In nineteen sixty-one, at Caesarea, archaeologists found a stone with his name and title: prefect of Judea. | pause .35
+e3 | In Jerusalem, many scholars think he held court at Herod's old palace on the west side, not at the Antonia fortress where pilgrims start the Way of the Cross today. | pause .6
+f1 | East of the city, across the Kidron Valley, rises the Mount of Olives. | pause .35 | chapter Gethsemane
+f2 | Gethsemane means oil press. Olive trees still grow there. Some are many centuries old, though probably not from Jesus's time. | pause .6
+g1 | And where was Jesus crucified? The Gospels say outside the city, near a garden with a new tomb. | pause .35 | chapter Golgotha
+g2 | In the three hundreds, Constantine's builders cleared a site that's now inside the Old City, and built the Church of the Holy Sepulchre. | pause .35
+g3 | Digs under and around the church found an old quarry and rock-cut tombs from the first century, which fits a place just outside the walls in Jesus's day. | pause .35
+g4 | It can't be proven. But many archaeologists think it's the strongest candidate we have. | pause .6
+h1 | Much of Jerusalem burned in AD seventy. | pause .35 | chapter What's left
+h2 | But the stones, the pools, and the tombs that survive fit the city the Gospels describe. | pause .4
+h3 | Which of these places would you most want to see in person? | pause .3 | speed .95

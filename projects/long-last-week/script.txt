@@ -1,0 +1,39 @@
+# LONG VIDEO, YouTube only, 16:9. The last week of Jesus, day by day. Sat Mar 20, 4:00 PM Eastern.
+a1 | Jesus's last week takes up about a third of the Gospel of Mark. | pause .3 | speed .95 | chapter The last week
+a2 | It's the story behind Palm Sunday, Good Friday, and Easter. | pause .35
+a3 | Here it is, day by day, as the Gospels tell it, and where they don't quite line up. | pause .6
+b1 | Sunday. Jesus rides into Jerusalem on a young donkey, and crowds spread cloaks and branches on the road. | pause .35 | chapter Sunday
+b2 | They shout hosanna, a Hebrew cry that means, save us, please. | pause .35
+b3 | Matthew points back to the prophet Zechariah: your king comes to you, humble, and riding on a donkey. | pause .35
+b4 | That's why Christians call it Palm Sunday, though only John mentions palm branches. | pause .6
+c1 | Monday. Mark says Jesus curses a fig tree with no fruit, then goes into the Temple courts. | pause .35 | chapter Monday
+c2 | He drives out the people buying and selling there, and overturns the money changers' tables. | pause .35
+c3 | He quotes Isaiah and Jeremiah: my house shall be called a house of prayer, but you have made it a den of robbers. | pause .35
+c4 | Mark says the chief priests started looking for a way to kill him. | pause .6
+d1 | Tuesday. It's a day of arguments in the Temple courts. | pause .35 | chapter Tuesday
+d2 | Leaders ask by what authority he acts. Others try to trap him with a question about paying taxes to Caesar. | pause .35
+d3 | He asks to see a coin, and says, give to Caesar what is Caesar's, and to God what is God's. | pause .4
+d4 | Then, on the Mount of Olives, he tells his disciples the Temple will be torn down, not one stone left on another. | pause .35
+d5 | About forty years later, in AD seventy, Roman soldiers burned it. | pause .6
+e1 | Wednesday. Mark and Matthew tell of a woman in Bethany who pours expensive perfume on his head. | pause .35 | chapter Wednesday
+e2 | John puts a similar anointing before Jesus even enters Jerusalem, so the day isn't certain. | pause .35
+e3 | Around this point, Judas goes to the chief priests, and they promise him money. Matthew says thirty pieces of silver. | pause .35
+e4 | Some churches call this day Spy Wednesday, because of Judas. | pause .6
+f1 | Thursday. Jesus eats a last meal with the twelve in a large upstairs room. | pause .35 | chapter Thursday
+f2 | He breaks bread and says, this is my body. He passes a cup and says, this is my blood of the covenant. | pause .4
+f3 | John adds that he washed his disciples' feet. | pause .35
+f4 | That night, in a garden called Gethsemane, he prays: take this cup from me, yet not what I will, but what you will. | pause .45
+f5 | Judas arrives with an armed crowd sent by the chief priests, and greets him with a kiss. The disciples run. | pause .6
+g1 | Friday. Through the night, Jesus is questioned by the high priest, and Peter denies knowing him three times. | pause .35 | chapter Friday
+g2 | At dawn he's handed over to the Roman governor, Pontius Pilate. | pause .35
+g3 | The crowd asks for a prisoner named Barabbas to go free instead, and Pilate orders Jesus flogged and crucified. | pause .4
+g4 | Mark says he was crucified around nine in the morning and died around three in the afternoon. John times the trial closer to noon. | pause .4
+g5 | Joseph of Arimathea asks Pilate for the body, and lays it in a tomb cut in rock before the Sabbath begins at sunset. | pause .6
+h1 | Saturday. It's the Sabbath, and the Gospels say almost nothing about it. | pause .35 | chapter Saturday
+h2 | Only Matthew says the chief priests asked Pilate for guards, and sealed the stone. | pause .35
+h3 | Luke says the women who watched the burial rested, as the law commanded. | pause .6
+i1 | Sunday again. Early in the morning, women come to the tomb with spices, and find the stone rolled away. | pause .35 | chapter Sunday again
+i2 | The Gospels name different women, but Mary Magdalene is in every account. | pause .35
+i3 | They hear: he has risen. He is not here. | pause .5
+i4 | Historians argue about what happened that morning. But the first Christians built everything on it. | pause .35
+i5 | And that one week still shapes the calendar for Christians around the world every spring. | pause .3 | speed .95

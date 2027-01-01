@@ -1,0 +1,1014 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"act": "bless"
+}
+],
+"title": "1. THE LAST WEEK",
+"crowdDo": "cheer"
+},
+{
+"at": "a2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "PALM SUNDAY TO EASTER",
+"at": "a2:easter"
+},
+"blank": false
+},
+{
+"at": "a3",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "DAY BY DAY",
+"at": "a3:day:2"
+}
+},
+{
+"at": "b1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": "2. SUNDAY",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "b1:crowds",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "kid1",
+"feel": "joy",
+"act": "cheer"
+}
+],
+"title": {
+"text": "CLOAKS AND BRANCHES",
+"at": "b1:branches"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "b2",
+"recipe": "close",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "woman0",
+"feel": "joy",
+"look": "camera"
+}
+],
+"title": {
+"text": "HOSANNA",
+"at": "b2:hosanna"
+}
+},
+{
+"at": "b3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "ZECHARIAH 9:9",
+"at": "b3:zechariah"
+},
+"blank": false
+},
+{
+"at": "b3:humble",
+"recipe": "walk",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ON A DONKEY",
+"at": "b3:donkey"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "b4",
+"recipe": "rain",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "man0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ONLY JOHN SAYS PALMS",
+"at": "b4:palm:2"
+},
+"thing": "star"
+},
+{
+"at": "c1",
+"recipe": "shadow",
+"mood": "grim",
+"set": "garden",
+"cast": [
+{
+"who": "jesus",
+"feel": "sad"
+}
+],
+"title": "3. MONDAY"
+},
+{
+"at": "c1:then",
+"recipe": "crowd",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "worried",
+"act": "open"
+}
+],
+"title": {
+"text": "THE TEMPLE COURTS",
+"at": "c1:courts"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "c2",
+"recipe": "throw",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "jesus",
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": {
+"text": "TABLES OVERTURNED",
+"at": "c2:tables"
+},
+"thing": "coin"
+},
+{
+"at": "c3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "A HOUSE OF PRAYER",
+"at": "c3:prayer"
+},
+"blank": false
+},
+{
+"at": "c3:but",
+"recipe": "close",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": "jesus",
+"feel": "angry",
+"look": "camera"
+}
+],
+"title": {
+"text": "A DEN OF ROBBERS",
+"at": "c3:robbers"
+}
+},
+{
+"at": "c4",
+"recipe": "shadow",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A WAY TO KILL HIM",
+"at": "c4:kill"
+}
+},
+{
+"at": "d1",
+"recipe": "talk",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "elder1",
+"feel": "angry"
+}
+],
+"title": "4. TUESDAY"
+},
+{
+"at": "d2",
+"recipe": "question",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "BY WHAT AUTHORITY?",
+"at": "d2:acts"
+}
+},
+{
+"at": "d2:others",
+"recipe": "talk",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder2",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TAXES TO CAESAR?",
+"at": "d2:caesar"
+}
+},
+{
+"at": "d3",
+"recipe": "rain",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "GIVE TO CAESAR",
+"at": "d3:god's"
+},
+"thing": "coin"
+},
+{
+"at": "d4",
+"recipe": "walk",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "jesus",
+"feel": "sad"
+},
+{
+"who": "disciple0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "THE MOUNT OF OLIVES",
+"at": "d4:olives"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "d4:the:2",
+"recipe": "close",
+"mood": "grim",
+"set": "garden",
+"cast": [
+{
+"who": "disciple1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "NOT ONE STONE",
+"at": "d4:stone"
+}
+},
+{
+"at": "d5",
+"recipe": "count",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"count": 70,
+"label": "AD"
+},
+{
+"at": "d5:roman",
+"recipe": "march",
+"mood": "blood",
+"set": "city",
+"title": {
+"text": "THE TEMPLE BURNS",
+"at": "d5:burned"
+}
+},
+{
+"at": "e1",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "village",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": "5. WEDNESDAY",
+"prop": "cup"
+},
+{
+"at": "e1:who",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "EXPENSIVE PERFUME",
+"at": "e1:perfume"
+}
+},
+{
+"at": "e2",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "JOHN IS EARLIER",
+"at": "e2:before"
+}
+},
+{
+"at": "e2:so",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE DAY ISN'T CERTAIN",
+"at": "e2:certain"
+}
+},
+{
+"at": "e3",
+"recipe": "shadow",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "judas",
+"feel": "sly"
+}
+],
+"title": {
+"text": "JUDAS",
+"at": "e3:judas"
+}
+},
+{
+"at": "e3:matthew",
+"recipe": "rain",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "judas",
+"feel": "sly"
+}
+],
+"title": {
+"text": "30 PIECES OF SILVER",
+"at": "e3:silver"
+},
+"thing": "coin"
+},
+{
+"at": "e4",
+"recipe": "close",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "judas",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "SPY WEDNESDAY",
+"at": "e4:spy"
+}
+},
+{
+"at": "f1",
+"recipe": "walk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+},
+{
+"who": "disciple2",
+"feel": "calm"
+},
+{
+"who": "disciple3",
+"feel": "calm"
+}
+],
+"title": "6. THURSDAY",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "f2",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"act": "offer"
+}
+],
+"title": {
+"text": "MY BODY",
+"at": "f2:body"
+},
+"prop": "bread"
+},
+{
+"at": "f2:he:2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "jesus",
+"feel": "sad",
+"act": "offer"
+}
+],
+"title": {
+"text": "MY BLOOD",
+"at": "f2:blood"
+},
+"prop": "cup"
+},
+{
+"at": "f3",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"act": "welcome"
+},
+{
+"who": "disciple0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "HE WASHED THEIR FEET",
+"at": "f3:feet"
+}
+},
+{
+"at": "f4",
+"recipe": "shadow",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "jesus",
+"feel": "sad",
+"act": "pray"
+}
+],
+"title": {
+"text": "GETHSEMANE",
+"at": "f4:gethsemane"
+}
+},
+{
+"at": "f4:take",
+"recipe": "close",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "jesus",
+"feel": "sad",
+"look": "down",
+"act": "pray"
+}
+],
+"title": {
+"text": "NOT WHAT I WILL",
+"at": "f4:will:2"
+}
+},
+{
+"at": "f5",
+"recipe": "march",
+"mood": "fire",
+"set": "garden",
+"title": {
+"text": "AN ARMED CROWD",
+"at": "f5:crowd"
+}
+},
+{
+"at": "f5:greets",
+"recipe": "talk",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "judas",
+"feel": "sly",
+"act": "welcome"
+},
+{
+"who": "jesus",
+"feel": "sad"
+}
+],
+"title": {
+"text": "A KISS",
+"at": "f5:kiss"
+}
+},
+{
+"at": "g1",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "elder0",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": "7. FRIDAY"
+},
+{
+"at": "g1:peter",
+"recipe": "close",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "disciple0",
+"feel": "scared",
+"look": "camera"
+}
+],
+"title": {
+"text": "THREE DENIALS",
+"at": "g1:times"
+}
+},
+{
+"at": "g2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "soldier0",
+"feel": "calm"
+},
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "PONTIUS PILATE",
+"at": "g2:pilate"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "g3",
+"recipe": "crowd",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": "pilate",
+"feel": "worried",
+"act": "open"
+}
+],
+"title": {
+"text": "BARABBAS",
+"at": "g3:barabbas"
+},
+"crowdDo": "shock"
+},
+{
+"at": "g3:pilate",
+"recipe": "shadow",
+"mood": "blood",
+"set": "rome",
+"cast": [
+{
+"who": "soldier1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "CRUCIFIED",
+"at": "g3:crucified"
+}
+},
+{
+"at": "g4",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 9,
+"label": "IN THE MORNING"
+},
+{
+"at": "g4:died",
+"recipe": "count",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": "woman1",
+"feel": "sad"
+}
+],
+"count": 3,
+"label": "IN THE AFTERNOON"
+},
+{
+"at": "g4:john",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "JOHN: NEAR NOON",
+"at": "g4:noon"
+}
+},
+{
+"at": "g5",
+"recipe": "talk",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "pilate",
+"feel": "calm"
+}
+],
+"title": {
+"text": "JOSEPH OF ARIMATHEA",
+"at": "g5:arimathea"
+}
+},
+{
+"at": "g5:and",
+"recipe": "walk",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": "elder2",
+"feel": "sad"
+},
+{
+"who": "woman0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "A ROCK TOMB",
+"at": "g5:rock"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "h1",
+"recipe": "shadow",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "woman2",
+"feel": "sad"
+}
+],
+"title": "8. SATURDAY"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "guard0",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "GUARDS AT THE TOMB",
+"at": "h2:guards"
+}
+},
+{
+"at": "h3",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "woman0",
+"feel": "sad"
+},
+{
+"who": "woman1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "THEY RESTED",
+"at": "h3:rested"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "i1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "magdalene",
+"feel": "sad"
+},
+{
+"who": "woman1",
+"feel": "sad"
+}
+],
+"title": "9. SUNDAY AGAIN",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "i1:and",
+"recipe": "reveal",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "magdalene",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE STONE ROLLED AWAY",
+"at": "i1:away"
+},
+"prop": "lamp"
+},
+{
+"at": "i2",
+"recipe": "close",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "magdalene",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "MARY MAGDALENE",
+"at": "i2:magdalene"
+}
+},
+{
+"at": "i3",
+"recipe": "rain",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": "woman1",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "HE HAS RISEN",
+"at": "i3:risen"
+},
+"thing": "star"
+},
+{
+"at": "i4",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "STILL ARGUED",
+"at": "i4:argue"
+}
+},
+{
+"at": "i4:but",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "disciple0",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "THE FIRST CHRISTIANS",
+"at": "i4:christians"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "i5",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "EVERY SPRING",
+"at": "i5:spring"
+},
+"crowdDo": "cheer"
+}
+]
+}
