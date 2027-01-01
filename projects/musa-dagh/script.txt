@@ -1,0 +1,13 @@
+# musa-dagh. Sat Apr 24, 10:00 AM Eastern.
+h1 | Trapped on a mountain, thousands of Christians hung up a giant sheet with four words on it. | pause .3 | speed .95
+h2 | Christians in distress: rescue. | pause .45
+s1 | It was nineteen fifteen. The Ottoman Empire was deporting and killing its Armenian people. | pause .45
+s2 | The order reached a few villages by the sea, below a mountain called Musa Dagh. It means the mountain of Moses. | pause .4
+s3 | Many of them refused to go. They drove their animals up the mountain and dug in. | pause .4
+s4 | They had only about a hundred and twenty modern rifles. The army came again and again. | pause .4
+s5 | Their food was running out, and behind them was nothing but the sea. | pause .4
+s6 | So the women sewed two huge flags. One had a red cross. The other had the message, in English. | pause .45
+s7 | They hung them facing the water, and they waited. | pause .45
+s8 | Then a French warship, the Guichen, saw them. | pause .45
+s9 | More ships came. On the fifty-third day, they took more than four thousand people to safety in Egypt. | pause .45
+s10 | Most Armenians had no ship. As many as a million or more died. April twenty-fourth is the day they're remembered. | pause .2 | speed .95

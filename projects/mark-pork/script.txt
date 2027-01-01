@@ -1,0 +1,13 @@
+# mark-pork. Sun Apr 25, 10:00 AM Eastern.
+h1 | Two merchants stole a saint's body and hid it under a pile of pork. | pause .3 | speed .95
+h2 | And they were proud of it. They put it on the wall of their church. | pause .45
+s1 | The body, they said, was Mark, who wrote one of the four Gospels. | pause .4
+s2 | Old tradition says he started the church in Alexandria, in Egypt, and was buried there. | pause .4
+s3 | By the year eight twenty-eight, Egypt was under Muslim rule, and two traders from Venice came to port. | pause .45
+s4 | The story goes that they took the body from its tomb and left another saint's in its place. | pause .4
+s5 | Then they put it in a basket, and covered it with pork. | pause .4
+s6 | Muslim inspectors opened the lid, saw the pig meat, and turned away in disgust. | pause .45
+s7 | Venice built a great church for Mark, and took his lion as its symbol. | pause .4
+s8 | How much is true? The oldest full account was written about two centuries later. And Egypt's Coptic Church says it still has his head. | pause .45
+s9 | In nineteen sixty-eight, the pope gave a piece of the relics back to Egypt. | pause .4
+s10 | The rest is still in Venice, under a mosaic that shows the pork. | pause .2 | speed .95

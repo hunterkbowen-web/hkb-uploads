@@ -1,0 +1,385 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1c14",
+"hst": "long",
+"tunic": "#8a3a3a",
+"trim": "#e0d0a0",
+"cloak": "#5a2a2a"
+},
+"feel": "shocked"
+}
+],
+"title": "FOUR WORDS",
+"prop": "scroll"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "fire",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1c14",
+"hst": "short",
+"beard": "short",
+"tunic": "#3a3a44",
+"trim": "#8a8478",
+"cloak": "#26262e"
+},
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "RESCUE",
+"at": "h2:rescue"
+}
+},
+{
+"at": "s1",
+"recipe": "march",
+"mood": "blood",
+"set": "village",
+"title": {
+"text": "1915",
+"at": "s1:fifteen"
+}
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "grim",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1c14",
+"hst": "short",
+"beard": "short",
+"tunic": "#3a3a44",
+"trim": "#8a8478",
+"cloak": "#26262e"
+},
+"feel": "worried",
+"act": "open"
+}
+],
+"title": {
+"text": "THE ORDER CAME",
+"at": "s2:order"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2:it",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "MOUNTAIN OF MOSES",
+"at": "s2:moses"
+},
+"prop": "lamp"
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1c14",
+"hst": "short",
+"beard": "short",
+"tunic": "#3a3a44",
+"trim": "#8a8478",
+"cloak": "#26262e"
+},
+"feel": "proud"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#2a1c14",
+"hst": "long",
+"tunic": "#8a3a3a",
+"trim": "#e0d0a0",
+"cloak": "#5a2a2a"
+},
+"feel": "calm"
+},
+{
+"who": "kid1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "UP THE MOUNTAIN",
+"at": "s3:mountain"
+},
+"style": "hurry",
+"crowd": true
+},
+{
+"at": "s4",
+"recipe": "count",
+"mood": "lamp",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1c14",
+"hst": "short",
+"beard": "short",
+"tunic": "#3a3a44",
+"trim": "#8a8478",
+"cloak": "#26262e"
+},
+"feel": "worried"
+}
+],
+"count": 120,
+"label": "RIFLES"
+},
+{
+"at": "s4:the",
+"recipe": "shadow",
+"mood": "blood",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1c14",
+"hst": "short",
+"beard": "short",
+"tunic": "#3a3a44",
+"trim": "#8a8478",
+"cloak": "#26262e"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE ARMY KEPT COMING",
+"at": "s4:army"
+}
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": "woman0",
+"feel": "sad",
+"look": "down"
+}
+],
+"title": {
+"text": "FOOD RUNNING OUT",
+"at": "s5:food"
+}
+},
+{
+"at": "s6",
+"recipe": "page",
+"mood": "lamp",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1c14",
+"hst": "long",
+"tunic": "#8a3a3a",
+"trim": "#e0d0a0",
+"cloak": "#5a2a2a"
+},
+"feel": "proud",
+"act": "point"
+}
+],
+"title": {
+"text": "TWO HUGE FLAGS",
+"at": "s6:flags"
+},
+"blank": true
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1c14",
+"hst": "short",
+"beard": "short",
+"tunic": "#3a3a44",
+"trim": "#8a8478",
+"cloak": "#26262e"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "THEY WAITED",
+"at": "s7:waited"
+}
+},
+{
+"at": "s8",
+"recipe": "slam",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3424",
+"hst": "short",
+"tunic": "#1e2a4a",
+"trim": "#e0c070",
+"cloak": "#16203a"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE GUICHEN",
+"at": "s8:guichen"
+},
+"prop": "star",
+"burst": true
+},
+{
+"at": "s9",
+"recipe": "walk",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1c14",
+"hst": "long",
+"tunic": "#8a3a3a",
+"trim": "#e0d0a0",
+"cloak": "#5a2a2a"
+},
+"feel": "happy"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#4a3424",
+"hst": "short",
+"tunic": "#1e2a4a",
+"trim": "#e0c070",
+"cloak": "#16203a"
+},
+"feel": "happy"
+},
+{
+"who": "kid0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "DAY 53",
+"at": "s9:day"
+},
+"style": "walk",
+"crowd": true
+},
+{
+"at": "s9:they",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3424",
+"hst": "short",
+"tunic": "#1e2a4a",
+"trim": "#e0c070",
+"cloak": "#16203a"
+},
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "4,000 SAVED",
+"at": "s9:four"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s10",
+"recipe": "shadow",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "elder0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "MOST HAD NO SHIP",
+"at": "s10:ship"
+}
+},
+{
+"at": "s10:april",
+"recipe": "close",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1c14",
+"hst": "long",
+"tunic": "#8a3a3a",
+"trim": "#e0d0a0",
+"cloak": "#5a2a2a"
+},
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "APRIL 24",
+"at": "s10:april"
+}
+}
+]
+}

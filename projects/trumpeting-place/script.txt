@@ -1,0 +1,13 @@
+# trumpeting-place. Tue Apr 20, 10:00 AM Eastern.
+h1 | The Romans threw this stone off the Temple. It still says where it used to stand. | pause .3 | speed .95
+h2 | It was the spot where a priest blew the trumpet. | pause .45
+s1 | In AD seventy, Roman soldiers burned the Temple in Jerusalem, and pulled down the walls around it. | pause .4
+s2 | The stones crashed onto the street below, and lay there for nineteen hundred years. | pause .4
+s3 | In nineteen sixty-eight, archaeologist Benjamin Mazar was digging at the corner of the Temple Mount. | pause .4
+s4 | He found a large cut stone with Hebrew letters on it: to the place of trumpeting. | pause .45
+s5 | The rest of the line is broken off. | pause .4
+s6 | But a writer named Josephus had described that very job. | pause .4
+s7 | He said a priest stood on top of the Temple and blew a trumpet, to tell the city when the Sabbath was starting, and again when it ended. | pause .45
+s8 | Shops closed. Work stopped. Everyone could hear it. | pause .4
+s9 | That was the Temple Jesus and his disciples knew. They would have heard that trumpet, too. | pause .45
+s10 | You can see the stone today in the Israel Museum. | pause .2 | speed .95

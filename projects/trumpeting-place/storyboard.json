@@ -1,0 +1,264 @@
+{
+"shots": [
+{
+"recipe": "slam",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry"
+}
+],
+"title": "THROWN OFF THE TEMPLE",
+"prop": "scroll",
+"burst": true
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder2",
+"feel": "proud",
+"look": "up"
+}
+],
+"title": {
+"text": "THE TRUMPET SPOT",
+"at": "h2:trumpet"
+}
+},
+{
+"at": "s1",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": {
+"text": "AD 70",
+"at": "s1:seventy"
+}
+},
+{
+"at": "s1:and",
+"recipe": "shadow",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "THE WALLS CAME DOWN",
+"at": "s1:walls"
+}
+},
+{
+"at": "s2",
+"recipe": "count",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"count": 1900,
+"label": "YEARS"
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BENJAMIN MAZAR, 1968",
+"at": "s3:mazar"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3:digging",
+"recipe": "close",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"look": "down"
+}
+],
+"title": {
+"text": "THE CORNER",
+"at": "s3:corner"
+}
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "TO THE PLACE OF TRUMPETING",
+"at": "s4:trumpeting"
+},
+"prop": "scroll"
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "BROKEN OFF",
+"at": "s5:broken"
+}
+},
+{
+"at": "s6",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "JOSEPHUS",
+"at": "s6:josephus"
+},
+"blank": false
+},
+{
+"at": "s7",
+"recipe": "close",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"look": "up"
+}
+],
+"title": {
+"text": "ON TOP OF THE TEMPLE",
+"at": "s7:top"
+}
+},
+{
+"at": "s7:to",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder2",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "THE SABBATH BEGINS",
+"at": "s7:sabbath"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "happy"
+},
+{
+"who": "woman1",
+"feel": "happy",
+"talk": true
+}
+],
+"title": {
+"text": "WORK STOPPED",
+"at": "s8:stopped"
+}
+},
+{
+"at": "s9",
+"recipe": "walk",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+},
+{
+"who": "disciple0",
+"feel": "happy"
+},
+{
+"who": "disciple1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "JESUS HEARD IT TOO",
+"at": "s9:heard"
+},
+"style": "walk",
+"crowd": true
+},
+{
+"at": "s10",
+"recipe": "reveal",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "STILL READABLE",
+"at": "s10:today"
+},
+"prop": "scroll"
+}
+]
+}

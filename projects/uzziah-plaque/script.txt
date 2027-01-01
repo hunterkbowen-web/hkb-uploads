@@ -1,0 +1,13 @@
+# uzziah-plaque. Mon Apr 19, 10:00 AM Eastern.
+h1 | This stone has a warning carved on it about a king from the Bible. It says: do not open. | pause .3 | speed .95
+h2 | And nobody knows where the bones went. | pause .45
+s1 | In nineteen thirty-one, a scholar named Eleazar Sukenik was looking through a collection at a Russian church in Jerusalem. | pause .4
+s2 | He noticed a small stone plaque, about the size of a dinner tray. | pause .4
+s3 | It says: to this place were brought the bones of Uzziah, king of Judah. Do not open. | pause .45
+s4 | The Bible says Uzziah ruled for fifty-two years. Then he got proud, and went into the Temple to burn incense, which only priests could do. | pause .45
+s5 | A skin disease broke out on his forehead. He lived apart from everyone until he died. | pause .4
+s6 | Second Chronicles says he was buried in a field near the other kings, because of his disease. | pause .45
+s7 | But this plaque isn't from his time. It was carved about seven hundred years later, close to the time of Jesus. | pause .45
+s8 | So someone may have moved the old king's bones and marked the new grave. | pause .4
+s9 | Most scholars accept it as ancient. At least one thinks it was a fake made back then, to impress visitors. | pause .45
+s10 | The church had no record of where it was found. The king's bones are still missing. | pause .2 | speed .95

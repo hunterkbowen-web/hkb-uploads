@@ -1,0 +1,309 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "blood",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3020",
+"hst": "curl",
+"tunic": "#8a2a2a",
+"trim": "#e0c070",
+"cloak": "#b03030"
+},
+"feel": "angry"
+}
+],
+"title": "NO DRAGON?"
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHO WAS GEORGE?",
+"at": "h2:george"
+}
+},
+{
+"at": "s1",
+"recipe": "rain",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "WE BARELY KNOW",
+"at": "s1:barely"
+},
+"thing": "question"
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3020",
+"hst": "curl",
+"tunic": "#8a2a2a",
+"trim": "#e0c070",
+"cloak": "#b03030"
+},
+"feel": "proud"
+},
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A ROMAN SOLDIER",
+"at": "s2:soldier"
+},
+"style": "march",
+"crowd": false
+},
+{
+"at": "s2:killed",
+"recipe": "close",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3020",
+"hst": "curl",
+"tunic": "#8a2a2a",
+"trim": "#e0c070",
+"cloak": "#b03030"
+},
+"feel": "calm",
+"look": "up"
+}
+],
+"title": {
+"text": "KILLED FOR HIS FAITH",
+"at": "s2:faith"
+}
+},
+{
+"at": "s3",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "bless"
+}
+],
+"title": {
+"text": "HIS TOMB AT LYDDA",
+"at": "s3:lydda"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "shocked",
+"act": "point"
+}
+],
+"title": {
+"text": "HE DIES THREE TIMES?",
+"at": "s4:three"
+},
+"blank": false
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "KNOWN ONLY TO GOD",
+"at": "s5:known"
+}
+},
+{
+"at": "s5:but",
+"recipe": "close",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3020",
+"hst": "curl",
+"tunic": "#8a2a2a",
+"trim": "#e0c070",
+"cloak": "#b03030"
+},
+"feel": "calm",
+"look": "camera"
+}
+]
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "fire",
+"set": "village",
+"cast": [
+{
+"who": "elder1",
+"feel": "happy",
+"talk": true,
+"act": "open"
+},
+{
+"who": "kid1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A NEW STORY",
+"at": "s6:new"
+}
+},
+{
+"at": "s6:george",
+"recipe": "shadow",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3020",
+"hst": "curl",
+"tunic": "#8a2a2a",
+"trim": "#e0c070",
+"cloak": "#b03030"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "GEORGE AND A DRAGON",
+"at": "s6:dragon"
+}
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "A BESTSELLER",
+"at": "s7:best-selling"
+},
+"blank": false
+},
+{
+"at": "s8",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3020",
+"hst": "curl",
+"tunic": "#8a2a2a",
+"trim": "#e0c070",
+"cloak": "#b03030"
+},
+"feel": "proud",
+"act": "point"
+}
+],
+"title": {
+"text": "BELIEVE, AND I'LL KILL IT",
+"at": "s8:believe"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s9",
+"recipe": "march",
+"mood": "gold",
+"set": "city",
+"title": {
+"text": "ENGLAND, ETHIOPIA, GEORGIA",
+"at": "s9:georgia"
+}
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3020",
+"hst": "curl",
+"tunic": "#8a2a2a",
+"trim": "#e0c070",
+"cloak": "#b03030"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "A REAL SOLDIER?",
+"at": "s10:real"
+}
+}
+]
+}

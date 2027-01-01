@@ -1,0 +1,309 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2418",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a4a5a",
+"trim": "#e0b050",
+"cloak": "#7a2a2a"
+},
+"feel": "sly"
+}
+],
+"title": "UNDER THE PORK",
+"prop": "chest"
+},
+{
+"at": "h2",
+"recipe": "crowd",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#6a4428",
+"hst": "curl",
+"tunic": "#6a3a5a",
+"trim": "#d8c080",
+"cloak": "#3a2a44"
+},
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "ON THEIR CHURCH WALL",
+"at": "h2:wall"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "man3",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "MARK, THE GOSPEL WRITER",
+"at": "s1:mark"
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "man3",
+"feel": "calm"
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ALEXANDRIA, EGYPT",
+"at": "s2:alexandria"
+},
+"style": "walk",
+"crowd": true
+},
+{
+"at": "s3",
+"recipe": "count",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2418",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a4a5a",
+"trim": "#e0b050",
+"cloak": "#7a2a2a"
+},
+"feel": "calm"
+}
+],
+"count": 828,
+"label": "AD"
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2418",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a4a5a",
+"trim": "#e0b050",
+"cloak": "#7a2a2a"
+},
+"feel": "sly"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#6a4428",
+"hst": "curl",
+"tunic": "#6a3a5a",
+"trim": "#d8c080",
+"cloak": "#3a2a44"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "INTO THE TOMB",
+"at": "s4:tomb"
+},
+"style": "sneak",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#6a4428",
+"hst": "curl",
+"tunic": "#6a3a5a",
+"trim": "#d8c080",
+"cloak": "#3a2a44"
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "COVERED WITH PORK",
+"at": "s5:pork"
+},
+"prop": "bag"
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "short",
+"beard": "long",
+"tunic": "#e8e0d0",
+"trim": "#3a6a5a",
+"cloak": "#2a4a42"
+},
+"feel": "shocked",
+"act": "stop",
+"talk": true
+},
+{
+"who": {
+"skin": "a",
+"hair": "#3a2418",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a4a5a",
+"trim": "#e0b050",
+"cloak": "#7a2a2a"
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "THEY TURNED AWAY",
+"at": "s6:turned"
+}
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2418",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a4a5a",
+"trim": "#e0b050",
+"cloak": "#7a2a2a"
+},
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "THE LION OF ST. MARK",
+"at": "s7:lion"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "HOW MUCH IS TRUE?",
+"at": "s8:true"
+}
+},
+{
+"at": "s8:and",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "EGYPT KEEPS THE HEAD",
+"at": "s8:head"
+}
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"talk": true,
+"act": "open"
+},
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A PIECE GOES HOME, 1968",
+"at": "s9:piece"
+}
+},
+{
+"at": "s10",
+"recipe": "rain",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE PORK MOSAIC",
+"at": "s10:mosaic"
+},
+"thing": "star"
+}
+]
+}

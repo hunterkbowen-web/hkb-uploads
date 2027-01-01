@@ -1,0 +1,14 @@
+# anselm. Wed Apr 21, 10:00 AM Eastern.
+h1 | A monk tried to prove God is real with one sentence. People have argued about it for more than nine hundred years. | pause .3 | speed .95
+h2 | See if you can find the mistake. | pause .45
+s1 | His name was Anselm. Around ten seventy-eight, he wanted one simple argument for God. | pause .4
+s2 | He said it bothered him so much he couldn't eat, sleep, or focus on his prayers. | pause .4
+s3 | Then one night, it came to him. | pause .4
+s4 | God, he said, is the greatest thing anyone can think of. | pause .4
+s5 | But something real is greater than something that's only in your head. | pause .4
+s6 | So if God were only an idea, you could think of something greater: a God who is real. | pause .45
+s7 | So the greatest thing you can think of has to be real. | pause .45
+s8 | Another monk, Gaunilo, fired back. By that logic, he said, a perfect island has to exist, too. | pause .4
+s9 | Anselm answered that it only works for God, and not for islands. | pause .4
+s10 | Descartes loved the idea. Kant said it was broken. Thinkers still argue about it today. | pause .45
+s11 | Anselm died on April twenty-first, eleven oh nine. So, did he prove it? | pause .2 | speed .95

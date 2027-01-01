@@ -1,0 +1,355 @@
+{
+"shots": [
+{
+"recipe": "slam",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a8078",
+"hst": "tons",
+"tunic": "#3a342e",
+"trim": "#5a4e40",
+"cloak": "#26221e"
+},
+"feel": "happy"
+}
+],
+"title": "PROOF OF GOD?",
+"prop": "book",
+"burst": true
+},
+{
+"at": "h1:people",
+"recipe": "crowd",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "scholar",
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": {
+"text": "900 YEARS OF ARGUING",
+"at": "h1:nine"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "FIND THE MISTAKE",
+"at": "h2:mistake"
+}
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a8078",
+"hst": "tons",
+"tunic": "#3a342e",
+"trim": "#5a4e40",
+"cloak": "#26221e"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "ANSELM, AROUND 1078",
+"at": "s1:anselm"
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "rain",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a8078",
+"hst": "tons",
+"tunic": "#3a342e",
+"trim": "#5a4e40",
+"cloak": "#26221e"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "COULDN'T SLEEP",
+"at": "s2:sleep"
+},
+"thing": "question"
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a8078",
+"hst": "tons",
+"tunic": "#3a342e",
+"trim": "#5a4e40",
+"cloak": "#26221e"
+},
+"feel": "shocked",
+"look": "up"
+}
+],
+"title": {
+"text": "IT CAME TO HIM",
+"at": "s3:came"
+}
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a8078",
+"hst": "tons",
+"tunic": "#3a342e",
+"trim": "#5a4e40",
+"cloak": "#26221e"
+},
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a20",
+"hst": "tons",
+"tunic": "#4a3a2a",
+"trim": "#6a5a48",
+"cloak": "#3a2e22"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE GREATEST THING",
+"at": "s4:greatest"
+}
+},
+{
+"at": "s5",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "REAL BEATS IMAGINED",
+"at": "s5:real"
+},
+"prop": "crown"
+},
+{
+"at": "s6",
+"recipe": "page",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a8078",
+"hst": "tons",
+"tunic": "#3a342e",
+"trim": "#5a4e40",
+"cloak": "#26221e"
+},
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "ONLY AN IDEA?",
+"at": "s6:idea"
+},
+"blank": false
+},
+{
+"at": "s7",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a8078",
+"hst": "tons",
+"tunic": "#3a342e",
+"trim": "#5a4e40",
+"cloak": "#26221e"
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "HE HAS TO BE REAL",
+"at": "s7:real"
+}
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "fire",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a20",
+"hst": "tons",
+"tunic": "#4a3a2a",
+"trim": "#6a5a48",
+"cloak": "#3a2e22"
+},
+"feel": "sly",
+"talk": true,
+"act": "stop"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#8a8078",
+"hst": "tons",
+"tunic": "#3a342e",
+"trim": "#5a4e40",
+"cloak": "#26221e"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "GAUNILO FIRES BACK",
+"at": "s8:gaunilo"
+}
+},
+{
+"at": "s8:a",
+"recipe": "reveal",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a20",
+"hst": "tons",
+"tunic": "#4a3a2a",
+"trim": "#6a5a48",
+"cloak": "#3a2e22"
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "A PERFECT ISLAND?",
+"at": "s8:island"
+},
+"prop": "star"
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a8078",
+"hst": "tons",
+"tunic": "#3a342e",
+"trim": "#5a4e40",
+"cloak": "#26221e"
+},
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ONLY FOR GOD",
+"at": "s9:god"
+}
+},
+{
+"at": "s10",
+"recipe": "shadow",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "KANT SAID NO",
+"at": "s10:kant"
+}
+},
+{
+"at": "s11",
+"recipe": "question",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "DID HE PROVE IT?",
+"at": "s11:prove"
+}
+}
+]
+}

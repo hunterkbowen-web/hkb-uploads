@@ -1,0 +1,302 @@
+{
+"shots": [
+{
+"recipe": "talk",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#3a2818",
+"hst": "curl",
+"beard": "short",
+"tunic": "#4a6a8a",
+"trim": "#c8b070",
+"cloak": "#2e4458"
+},
+"feel": "shocked"
+}
+],
+"title": "WHY PHILIP?"
+},
+{
+"at": "h2",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked",
+"act": "point"
+}
+],
+"title": {
+"text": "BY ACCIDENT",
+"at": "h2:accident"
+},
+"blank": false
+},
+{
+"at": "s1",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "A HUGE CROWD",
+"at": "s1:crowd"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s1:and",
+"recipe": "close",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2818",
+"hst": "curl",
+"beard": "short",
+"tunic": "#4a6a8a",
+"trim": "#c8b070",
+"cloak": "#2e4458"
+},
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "WHERE CAN WE BUY BREAD?",
+"at": "s1:buy"
+}
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "disciple0",
+"feel": "sly",
+"talk": true
+},
+{
+"who": "judas",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NOT PETER? NOT JUDAS?",
+"at": "s2:judas"
+}
+},
+{
+"at": "s3",
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "JOHN DOESN'T SAY",
+"at": "s3:say"
+}
+},
+{
+"at": "s3:he",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2818",
+"hst": "curl",
+"beard": "short",
+"tunic": "#4a6a8a",
+"trim": "#c8b070",
+"cloak": "#2e4458"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "PHILIP'S HOMETOWN",
+"at": "s3:town"
+},
+"style": "walk",
+"crowd": true
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "man3",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "NOW OPEN LUKE",
+"at": "s4:luke"
+},
+"blank": false
+},
+{
+"at": "s5",
+"recipe": "reveal",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "NEAR BETHSAIDA",
+"at": "s5:bethsaida"
+},
+"prop": "scroll"
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2818",
+"hst": "curl",
+"beard": "short",
+"tunic": "#4a6a8a",
+"trim": "#c8b070",
+"cloak": "#2e4458"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE LOCAL GUY",
+"at": "s6:local"
+}
+},
+{
+"at": "s7",
+"recipe": "rain",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "UNDESIGNED COINCIDENCE",
+"at": "s7:undesigned"
+},
+"thing": "paper"
+},
+{
+"at": "s7:one",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "ONE FILLS THE GAP",
+"at": "s7:gap"
+},
+"blank": false
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "calm",
+"talk": true
+},
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "LIKE REAL WITNESSES",
+"at": "s8:witnesses"
+}
+},
+{
+"at": "s9",
+"recipe": "shadow",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "OR JUST CHANCE?",
+"at": "s9:chance"
+}
+},
+{
+"at": "s10",
+"recipe": "question",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "START LOOKING",
+"at": "s10:looking"
+}
+}
+]
+}

@@ -1,0 +1,13 @@
+# philip-bread. Thu Apr 22, 10:00 AM Eastern.
+h1 | Jesus had twelve disciples standing there. Why did he ask Philip where to buy bread? | pause .3 | speed .95
+h2 | John never explains it. Another Gospel does, by accident. | pause .45
+s1 | John says a huge crowd was coming, and Jesus turned to Philip and asked: where can we buy bread for these people? | pause .45
+s2 | Philip isn't a main character. Peter was there. Judas kept the money. So why him? | pause .4
+s3 | John doesn't say. But chapters earlier, he mentions in passing that Philip came from a town called Bethsaida. | pause .45
+s4 | Now open Luke. He tells the same story, and he never mentions the question to Philip. | pause .4
+s5 | But Luke says where it happened: near Bethsaida. | pause .45
+s6 | So Jesus was asking the local guy. | pause .45
+s7 | Some Christian writers call this an undesigned coincidence. One book leaves a small gap, and another fills it, without seeming to notice. | pause .45
+s8 | They say that's how real witnesses sound. | pause .4
+s9 | Skeptics say a few matches like this could be chance, or shared stories. | pause .45
+s10 | Once you see one, though, you start looking for more. | pause .2 | speed .95

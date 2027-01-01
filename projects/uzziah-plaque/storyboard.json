@@ -1,0 +1,303 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "storm",
+"set": "cave",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": "DO NOT OPEN",
+"prop": "scroll"
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "WHERE ARE THE BONES?",
+"at": "h2:bones"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "JERUSALEM, 1931",
+"at": "s1:thirty-one"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:was",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm",
+"talk": true,
+"act": "open"
+}
+],
+"title": {
+"text": "A RUSSIAN CHURCH",
+"at": "s1:russian"
+}
+},
+{
+"at": "s2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A SMALL STONE",
+"at": "s2:stone"
+},
+"prop": "papyrus"
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"act": "point"
+}
+],
+"title": {
+"text": "UZZIAH, KING OF JUDAH",
+"at": "s3:uzziah"
+},
+"blank": false
+},
+{
+"at": "s4",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#8a8078",
+"hst": "long",
+"beard": "long",
+"tunic": "#5a2a4a",
+"trim": "#e8b53a",
+"cloak": "#3a2040",
+"crown": 1
+},
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "52 YEARS A KING",
+"at": "s4:years"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s4:then",
+"recipe": "shadow",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#8a8078",
+"hst": "long",
+"beard": "long",
+"tunic": "#5a2a4a",
+"trim": "#e8b53a",
+"cloak": "#3a2040",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "INTO THE TEMPLE",
+"at": "s4:temple"
+}
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#8a8078",
+"hst": "long",
+"beard": "long",
+"tunic": "#5a2a4a",
+"trim": "#e8b53a",
+"cloak": "#3a2040",
+"crown": 1
+},
+"feel": "shocked",
+"look": "up"
+}
+],
+"title": {
+"text": "A SKIN DISEASE",
+"at": "s5:disease"
+}
+},
+{
+"at": "s6",
+"recipe": "march",
+"mood": "dawn",
+"set": "plain",
+"title": {
+"text": "BURIED IN A FIELD",
+"at": "s6:field"
+}
+},
+{
+"at": "s7",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 700,
+"label": "YEARS LATER"
+},
+{
+"at": "s7:close",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "NEAR JESUS'S TIME",
+"at": "s7:jesus"
+}
+},
+{
+"at": "s8",
+"recipe": "walk",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "man1",
+"feel": "calm"
+},
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "MOVED AGAIN?",
+"at": "s8:moved"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern2",
+"feel": "sly"
+}
+],
+"title": {
+"text": "MOST SAY ANCIENT",
+"at": "s9:ancient"
+}
+},
+{
+"at": "s9:at",
+"recipe": "shadow",
+"mood": "grim",
+"set": "cave",
+"cast": [
+{
+"who": "man3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "OR AN ANCIENT FAKE?",
+"at": "s9:fake"
+}
+},
+{
+"at": "s10",
+"recipe": "question",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "STILL MISSING",
+"at": "s10:missing"
+}
+}
+]
+}
