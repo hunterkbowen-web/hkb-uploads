@@ -1,0 +1,25 @@
+# LONG VIDEO, YouTube only, 16:9. Galileo and the Church. Sat Feb 27, 4 PM Eastern.
+a1 | You've probably heard the story: Galileo proved the Earth goes around the Sun, and the Church threw him in a dungeon. | pause .35 | speed .95 | chapter The story
+a2 | Part of that is true. A lot of it isn't. | pause .4
+a3 | Here's what actually happened, with the parts that don't make anyone look good. | pause .6
+b1 | In fifteen forty-three, a Polish churchman named Copernicus published a book saying the Earth moves around the Sun. | pause .4 | chapter Copernicus
+b2 | Most scholars, church and otherwise, still followed the ancient view: the Earth sits still at the center. | pause .45
+b3 | After all, you can't feel the Earth moving. | pause .6
+c1 | In sixteen oh nine, Galileo built a telescope, and pointed it at the sky. | pause .35 | chapter The telescope
+c2 | He saw four moons circling Jupiter, mountains on the Moon, and phases of Venus, like a tiny moon. | pause .45
+c3 | Jesuit astronomers in Rome checked his findings, and honored him with a banquet. | pause .6
+d1 | But his discoveries didn't prove the Earth moved. Another model, by Tycho Brahe, fit them too. | pause .4 | chapter The problem
+d2 | And Galileo's favorite proof, the tides, turned out to be wrong. | pause .45
+d3 | Some critics pointed to Bible verses about the Sun moving. Galileo answered that the Bible teaches how to go to heaven, not how the heavens go. | pause .6
+e1 | In sixteen sixteen, church officials ruled the idea of a moving Earth was false, and contrary to Scripture. | pause .4 | chapter The warning
+e2 | Galileo was told not to hold or defend it. Copernicus's book was suspended until corrected. | pause .6
+f1 | In sixteen twenty-three, his friend became Pope Urban the Eighth. Galileo thought he had room to write. | pause .4 | chapter The book
+f2 | In sixteen thirty-two, he published a dialogue that plainly favored the moving Earth. | pause .4
+f3 | Worse, the pope's own argument was given to a character named Simplicio, which sounded like simpleton. | pause .6
+g1 | In sixteen thirty-three, Galileo was put on trial. He was threatened with torture, but not tortured. | pause .4 | chapter The trial
+g2 | He was found vehemently suspect of heresy, made to take back his view, and sentenced to prison. | pause .45
+g3 | That was changed to house arrest, in his villa near Florence, where he kept working until he died in sixteen forty-two. | pause .45
+g4 | The famous line, and yet it moves, first shows up more than a century later. | pause .6
+h1 | So the Church did silence him. But he wasn't in a dungeon, and the fight mixed science, pride, and politics. | pause .4 | chapter What it shows
+h2 | In nineteen ninety-two, Pope John Paul the Second said the Church had been wrong. | pause .4
+h3 | For another book the story gets wrong, watch our Short on the Devil's Bible next. | pause .3

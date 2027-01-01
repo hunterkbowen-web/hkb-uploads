@@ -1,0 +1,25 @@
+# LONG VIDEO, YouTube only, 16:9. Wilberforce and the end of the slave trade. Tue Feb 23, 4 PM Eastern.
+a1 | On February twenty-third, eighteen oh seven, Britain's House of Commons voted to end the slave trade. | pause .35 | speed .95 | chapter The vote
+a2 | Two hundred eighty-three to sixteen. Members stood and cheered. | pause .4
+a3 | It took twenty years of defeats to get there. Here's how. | pause .6
+b1 | William Wilberforce was elected to Parliament in seventeen eighty, at just twenty-one. He was rich, witty, and loved parties. | pause .4 | chapter A young politician
+b2 | In seventeen eighty-five, he became a committed Christian, and thought about quitting politics for the church. | pause .45
+b3 | His friend, the prime minister William Pitt, and the old hymn-writer John Newton both told him to stay. | pause .6
+c1 | At the time, British ships carried tens of thousands of enslaved Africans across the Atlantic every year. | pause .4 | chapter The trade
+c2 | Many died on the voyage. In one case, the crew of the ship Zong threw more than a hundred and thirty captives overboard, to claim insurance. | pause .45
+c3 | A formerly enslaved man, Olaudah Equiano, helped bring that case to public attention. | pause .6
+d1 | In seventeen eighty-seven, a group of campaigners, many of them Quakers, formed a society to end the trade. | pause .4 | chapter The campaign
+d2 | Thomas Clarkson gathered evidence from sailors and ships. Wilberforce agreed to lead the fight in Parliament. | pause .45
+d3 | That year, he wrote in his diary that God had set before him two great goals, and the first was ending the slave trade. | pause .6
+e1 | The campaign used everything. Equiano's life story became a bestseller. | pause .35 | chapter Public pressure
+e2 | A medallion showed a kneeling man in chains, asking: Am I not a man and a brother? | pause .45
+e3 | Hundreds of thousands of people stopped buying sugar grown by slaves. | pause .6
+f1 | And yet Parliament kept saying no. In seventeen ninety-one, his bill lost by seventy-five votes. | pause .4 | chapter Defeat after defeat
+f2 | War with France made reform look dangerous. Year after year, the bills failed. | pause .45
+f3 | Wilberforce was mocked, threatened, and often sick. He kept bringing it back. | pause .6
+g1 | In eighteen oh six, a clever law banning the trade to foreign colonies cut much of it off quietly. | pause .4 | chapter The breakthrough
+g2 | Then in February eighteen oh seven, the full ban came to a vote, and won by a landslide. | pause .45
+g3 | But slavery itself went on in British colonies. Wilberforce kept fighting, even after he retired. | pause .6
+h1 | In July eighteen thirty-three, he heard that the bill to end slavery in the empire would pass. He died three days later. | pause .45 | chapter Three days
+h2 | Many people ended the slave trade, including enslaved people who resisted. But Wilberforce's faith kept him at it for decades. | pause .4
+h3 | For the slave ship captain who wrote Amazing Grace, and pushed Wilberforce to stay, watch the Short next. | pause .3
