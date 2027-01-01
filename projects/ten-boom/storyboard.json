@@ -186,17 +186,25 @@
 "at": "s4:someone",
 "recipe": "shadow",
 "mood": "blood",
-"set": "city",
+"set": "village",
 "cast": [
 {
-"who": "man1",
+"who": {
+"skin": "a",
+"hair": "#b89868",
+"hst": "side",
+"tunic": "#4a4a3a",
+"trim": "#8a8a7a",
+"cloak": "#2e2e26"
+},
 "feel": "sly"
 }
 ],
 "title": {
 "text": "BETRAYED",
 "at": "s4:betrayed"
-}
+},
+"loom": true
 },
 {
 "at": "s5",

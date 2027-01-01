@@ -1,6 +1,6 @@
 # centurion. Fri Mar 12, 10:00 AM Eastern.
 h1 | He was in charge of the soldiers who crucified Jesus. Then he said something no one expected. | pause .3 | speed .95
-h2 | Around the Cross, episode seven. | pause .45
+h2 | And he wasn't the only one watching. | pause .45
 s1 | A centurion commanded about eighty men. This one led the squad at the cross. | pause .35
 s2 | He had likely seen many executions. He stood facing Jesus, and watched him die. | pause .4
 s3 | Mark says when he saw how Jesus breathed his last, he said: truly this man was the Son of God. | pause .45

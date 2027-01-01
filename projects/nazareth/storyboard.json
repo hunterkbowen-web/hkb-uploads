@@ -49,7 +49,7 @@
 "text": "A HOUSE",
 "at": "h2:house"
 },
-"prop": "chest"
+"prop": "lamp"
 },
 {
 "at": "s1",
@@ -324,7 +324,7 @@
 }
 ],
 "title": {
-"text": "TOO SMALL TO BE REAL?",
+"text": "SMALL, BUT REAL",
 "at": "s10:real"
 }
 }

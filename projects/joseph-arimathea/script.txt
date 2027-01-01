@@ -10,4 +10,4 @@ s6 | Pilate agreed. Joseph wrapped the body in linen, and laid it in a new tomb 
 s7 | John says Nicodemus helped, bringing about seventy-five pounds of spices. | pause .4
 s8 | Many historians think the burial story is likely true, because it would be a strange detail to invent: a council member burying Jesus. | pause .45
 s9 | Later legends took Joseph to England with the Holy Grail. Those are medieval stories. | pause .4
-s10 | Next week, Holy Week: what happened to the disciples after the cross. | pause .2 | speed .95
+s10 | Next week: Holy Week, day by day. | pause .2 | speed .95

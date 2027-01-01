@@ -6,11 +6,12 @@
 "set": "cave",
 "cast": [
 {
-"who": "man1",
+"who": "soldier0",
 "feel": "sly"
 }
 ],
-"title": "DEATH FOR TOMB ROBBERS"
+"title": "DEATH FOR TOMB ROBBERS",
+"loom": true
 },
 {
 "at": "h1:someone",
@@ -27,7 +28,7 @@
 "text": "SENT FROM NAZARETH",
 "at": "h1:nazareth"
 },
-"prop": "papyrus"
+"prop": "plaque"
 },
 {
 "at": "h2",
@@ -285,7 +286,7 @@
 "text": "A LOOTED TOMB",
 "at": "s8:looted"
 },
-"prop": "chest"
+"prop": "stone"
 },
 {
 "at": "s8:and",

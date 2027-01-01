@@ -15,26 +15,20 @@
 },
 {
 "at": "h1:and",
-"recipe": "shadow",
+"recipe": "artifact",
 "mood": "blood",
 "set": "hall",
 "cast": [
 {
-"who": {
-"skin": "d",
-"hair": "#1a1410",
-"hst": "tons",
-"tunic": "#2a5a2a",
-"trim": "#a82a2a",
-"cloak": "#1a1a1a"
-},
-"feel": "sly"
+"who": "monk",
+"feel": "shocked"
 }
 ],
 "title": {
 "text": "A FULL-PAGE DEVIL",
 "at": "h1:devil"
-}
+},
+"prop": "devil"
 },
 {
 "at": "h2",
@@ -142,27 +136,21 @@
 },
 {
 "at": "s4",
-"recipe": "close",
-"mood": "blood",
+"recipe": "artifact",
+"mood": "grim",
 "set": "room",
 "cast": [
 {
-"who": {
-"skin": "d",
-"hair": "#1a1410",
-"hst": "tons",
-"tunic": "#2a5a2a",
-"trim": "#a82a2a",
-"cloak": "#1a1a1a"
-},
-"feel": "sly",
-"look": "camera"
+"who": "scholar",
+"feel": "shocked"
 }
 ],
 "title": {
 "text": "THE PAGE",
 "at": "s4:page"
-}
+},
+"prop": "devil",
+"size": 2.5
 },
 {
 "at": "s5",
@@ -184,13 +172,14 @@
 },
 {
 "at": "s5:monk",
-"recipe": "shadow",
+"recipe": "close",
 "mood": "night",
 "set": "room",
 "cast": [
 {
 "who": "monk",
-"feel": "worried"
+"feel": "worried",
+"look": "camera"
 }
 ],
 "title": {
@@ -200,31 +189,20 @@
 },
 {
 "at": "s6",
-"recipe": "talk",
+"recipe": "shadow",
 "mood": "lamp",
 "set": "room",
 "cast": [
 {
 "who": "monk",
-"feel": "worried",
-"talk": true
-},
-{
-"who": {
-"skin": "d",
-"hair": "#1a1410",
-"hst": "tons",
-"tunic": "#2a5a2a",
-"trim": "#a82a2a",
-"cloak": "#1a1a1a"
-},
-"feel": "sly"
+"feel": "worried"
 }
 ],
 "title": {
 "text": "ONE NIGHT",
 "at": "s6:night"
-}
+},
+"loom": true
 },
 {
 "at": "s6:near",
@@ -294,7 +272,7 @@
 "text": "FACING HEAVEN",
 "at": "s8:heaven"
 },
-"prop": "codex"
+"prop": "devil"
 },
 {
 "at": "s9",

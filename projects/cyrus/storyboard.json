@@ -20,7 +20,7 @@
 }
 ],
 "title": "A CLAY CYLINDER",
-"prop": "scroll"
+"prop": "tablet"
 },
 {
 "at": "h1:clay",
@@ -159,7 +159,7 @@
 },
 {
 "at": "s4",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "day",
 "set": "city",
 "cast": [
@@ -172,7 +172,7 @@
 "text": "HORMUZD RASSAM, 1879",
 "at": "s4:rassam"
 },
-"prop": "chest"
+"prop": "tablet"
 },
 {
 "at": "s5",

@@ -11,7 +11,7 @@
 }
 ],
 "title": "HOUSE OF DAVID",
-"prop": "papyrus"
+"prop": "stele"
 },
 {
 "at": "h1:legend",
@@ -224,7 +224,7 @@
 },
 {
 "at": "s6",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "dawn",
 "set": "plain",
 "cast": [
@@ -237,7 +237,7 @@
 "text": "TWO MORE PIECES",
 "at": "s6:pieces"
 },
-"prop": "chest"
+"prop": "stele"
 },
 {
 "at": "s7",

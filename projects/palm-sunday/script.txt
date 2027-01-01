@@ -10,4 +10,4 @@ s6 | Later, during the revolts against Rome, Jewish coins were stamped with palm
 s7 | So the crowd was greeting Jesus like a national king, with Roman soldiers watching. | pause .4
 s8 | But he didn't come on a war horse. He came on a donkey. | pause .4
 s9 | Five days later, the same city saw him crucified under a sign that read: king of the Jews. | pause .45
-s10 | Palm Sunday starts the week that changed everything. | pause .2 | speed .95
+s10 | Tomorrow: the coins on the Temple tables. | pause .2 | speed .95

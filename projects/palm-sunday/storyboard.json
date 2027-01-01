@@ -174,7 +174,7 @@
 },
 {
 "at": "s6",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "lamp",
 "set": "lab",
 "cast": [
@@ -187,7 +187,7 @@
 "text": "PALM TREE COINS",
 "at": "s6:palm"
 },
-"prop": "chest"
+"prop": "coin"
 },
 {
 "at": "s7",
@@ -275,8 +275,8 @@
 }
 ],
 "title": {
-"text": "HOLY WEEK BEGINS",
-"at": "s10:everything"
+"text": "TOMORROW: THE TABLES",
+"at": "s10:tables"
 },
 "crowdDo": "cheer"
 }

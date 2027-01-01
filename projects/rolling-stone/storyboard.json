@@ -11,7 +11,7 @@
 }
 ],
 "title": "A ROLLING STONE",
-"prop": "chest"
+"prop": "stone"
 },
 {
 "at": "h1:only",
@@ -159,7 +159,7 @@
 },
 {
 "at": "s6:like",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "lamp",
 "set": "cave",
 "cast": [
@@ -172,7 +172,7 @@
 "text": "HEROD'S FAMILY TOMB",
 "at": "s6:herod"
 },
-"prop": "crown"
+"prop": "stone"
 },
 {
 "at": "s7",
