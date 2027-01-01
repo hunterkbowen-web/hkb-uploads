@@ -87,7 +87,7 @@
 },
 {
 "at": "b1",
-"recipe": "count",
+"recipe": "close",
 "mood": "gold",
 "set": "desert",
 "cast": [
@@ -101,12 +101,11 @@
 "cloak": "#2a4a8a",
 "crown": 1
 },
-"feel": "proud"
+"feel": "proud",
+"look": "camera"
 }
 ],
-"title": "2. MERNEPTAH",
-"count": 1208,
-"label": "BC"
+"title": "2. MERNEPTAH"
 },
 {
 "at": "b2",
@@ -272,18 +271,22 @@
 },
 {
 "at": "d1",
-"recipe": "count",
+"recipe": "talk",
 "mood": "day",
 "set": "plain",
 "cast": [
 {
 "who": "modern1",
-"feel": "happy"
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "scholar",
+"feel": "calm"
 }
 ],
-"title": "4. TEL DAN",
-"count": 1993,
-"label": "AD"
+"title": "4. TEL DAN"
 },
 {
 "at": "d1:at",

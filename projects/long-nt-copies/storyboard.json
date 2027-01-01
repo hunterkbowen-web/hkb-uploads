@@ -396,21 +396,6 @@
 },
 {
 "at": "e1",
-"recipe": "count",
-"mood": "day",
-"set": "lab",
-"cast": [
-{
-"who": "scholar",
-"feel": "happy"
-}
-],
-"title": "5. HOW MANY",
-"count": 5000,
-"label": "GREEK COPIES"
-},
-{
-"at": "e1:manuscripts",
 "recipe": "talk",
 "mood": "gold",
 "set": "lab",
@@ -426,10 +411,21 @@
 "feel": "shocked"
 }
 ],
-"title": {
-"text": "WHOLE OR IN PART",
-"at": "e1:part"
+"title": "5. HOW MANY"
+},
+{
+"at": "e1:five",
+"recipe": "count",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
 }
+],
+"count": 5000,
+"label": "GREEK COPIES"
 },
 {
 "at": "e2",

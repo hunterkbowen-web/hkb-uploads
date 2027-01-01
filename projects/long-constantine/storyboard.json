@@ -666,7 +666,7 @@
 },
 {
 "at": "g1",
-"recipe": "count",
+"recipe": "close",
 "mood": "gold",
 "set": "hall",
 "cast": [
@@ -681,12 +681,11 @@
 "cloak": "#8a2a2a",
 "crown": 1
 },
-"feel": "proud"
+"feel": "proud",
+"look": "camera"
 }
 ],
-"title": "7. THEODOSIUS",
-"count": 380,
-"label": "AD"
+"title": "7. THEODOSIUS"
 },
 {
 "at": "g2",
