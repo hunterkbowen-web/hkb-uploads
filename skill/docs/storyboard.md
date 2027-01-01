@@ -28,7 +28,7 @@ For a long widescreen video, add `"format":"long"` at the top and read `long.md`
 | `throw` | Someone hurls a bag of silver at the camera | `hit` |
 | `rain` | Things fall on someone and pile up | `thing`: coin, paper, question, star |
 | `reveal` | A lid slides off and something glowing rises | `prop`, `hit` |
-| `shadow` | A dark shape with burning eyes grows behind someone, and sinks into them at `turn` | `turn`, `eyes` |
+| `shadow` | A dark, moody shot of someone. With `loom: true`, a dark shape with burning eyes grows behind them: only for a villain or a real threat, never behind a hero, a holy figure or one side of a fair debate | `turn`, `eyes`, `loom` |
 | `count` | Coins land one by one while the title counts up | `count`, `label` |
 | `question` | Question marks circle a confused person | |
 | `crowd` | A big crowd behind one person | `crowdDo`: murmur, cheer, shock. `turn`, `n` |
@@ -55,7 +55,7 @@ Names: `jesus judas disciple0-7 elder0-2 guard0-2 soldier0-1 man0-4 woman0-2 kid
 | `look` | left, right, up, down, camera. Without it, people look at each other |
 | `x`, `z`, `size` | place by hand. x from -1.5 to 1.5, and lower z is further back |
 
-Make a new person by describing them: `{"who":{"skin":"c","hair":"#2a1c18","hst":"curl","beard":"short","tunic":"#8a3a3a","trim":"#e8b53a","cloak":"#2a2a4a"}}`. Skin a to d, hair style bowl, side, curl, long, bald or tons, beard short or long, plus `crown:1`, `kid:1`, `age:1`, `hat` helm, turban or mitre.
+Make a new person by describing them: `{"who":{"skin":"c","hair":"#2a1c18","hst":"curl","beard":"short","tunic":"#8a3a3a","trim":"#e8b53a","cloak":"#2a2a4a"}}`. Skin a to f (e and f are deep brown), hair style bowl, side, curl, long, bald or tons, beard short or long, plus `crown:1`, `kid:1`, `age:1`, `hat` helm, turban or mitre.
 
 ## Moods
 

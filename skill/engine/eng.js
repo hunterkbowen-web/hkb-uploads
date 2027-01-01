@@ -26,7 +26,7 @@ export const arc=(x0,y0,mx,my,x1,y1,w)=>`M${x0} ${y0}Q${mx} ${my} ${x1} ${y1}Q${
 export const crossP=(x,y,s,w=.24)=>{const a=s*w/2,h=s/2,e=s*.2,p=s*w*.8;return `M${x-a} ${y-a}V${y-h+p}H${x-e}V${y-h}H${x+e}V${y-h+p}H${x+a}V${y-a}H${x+h-p}V${y-e}H${x+h}V${y+e}H${x+h-p}V${y+a}H${x+a}V${y+h-p}H${x+e}V${y+h}H${x-e}V${y+h-p}H${x-a}V${y+a}H${x-h+p}V${y+e}H${x-h}V${y-e}H${x-h+p}V${y-a}Z`};
 export function jeru(p,x,y,s,c,z){part(p,crossP(x,y,s),c,z,{t:.012,b:.003,ns:1});if(s>24)for(const a of[-1,1])for(const b of[-1,1])part(p,rc(x+a*s*.33-s*.035,y+b*s*.33-s*.11,s*.07,s*.22)+rc(x+a*s*.33-s*.11,y+b*s*.33-s*.035,s*.22,s*.07),c,z,{t:.01,b:0,ns:1})}
 // ---- person
-export const SK={a:'#f2bd96',b:'#e6aa80',c:'#c98d62',d:'#b57a50'};
+export const SK={a:'#f2bd96',b:'#e6aa80',c:'#c98d62',d:'#b57a50',e:'#8e5a3a',f:'#6a4028'};
 export function person(o={}){const g=new T.Group(),K={g,o},sk=SK[o.skin||'a'],kid=o.kid?1:0,tu=o.tunic||'#4a72b8',tr=o.trim||'#e8bd55',long=o.long;K.root=grp(g);const B=K.body=grp(K.root,0,.68);
  if(!o.nolegs){K.legs=[-1,1].map(d=>{const l=grp(K.root,d*.17,.74,-.05);part(l,'M-13 -6H13L11 60H-11Z',o.leg||'#7a5a48',0);const bt=part(l,'M-13 54H11Q20 58 21 70Q21 76 16 76H-13Z',o.boot||'#53352a',.012);bt.scale.x=d;return l})}
  // torso, local origin at hips (y=-68)

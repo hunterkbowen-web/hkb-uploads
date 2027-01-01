@@ -72,5 +72,11 @@ export const ART={
  boat:g=>{seed(47);const w='#7a5232',d='#4e321e';part(g,'M-62 -6Q-58 24 -30 30H30Q58 24 64 -10L52 -4Q40 14 0 16Q-40 14 -52 -2Z',w,-.06,{t:.3,b:.03,g:.3});
   for(const y of[2,9,16])part(g,`M-55 ${y-6}Q-40 ${y+10} 0 ${y+11}Q40 ${y+10} 56 ${y-8}`.replace(/Q/g,'Q')+`L56 ${y-6.6}Q40 ${y+11.4} 0 ${y+12.4}Q-40 ${y+11.4} -55 ${y-4.6}Z`,d,.26,{t:.004,b:0,ns:1});
   for(const x of[-40,-24,-8,8,24,40])ln(g,x,-2+Math.abs(x)*.05,x*.96,22-Math.abs(x)*.12,2.6,d,.27);
-  part(g,'M-62 -6L-66 -14L-58 -8ZM64 -10L70 -20L58 -8Z',w,-.06,{t:.3,b:.02})}
+  part(g,'M-62 -6L-66 -14L-58 -8ZM64 -10L70 -20L58 -8Z',w,-.06,{t:.3,b:.02})},
+ // the devil page of the Codex Gigas: a huge old page, two towers at the sides, and a green, horned, crouching figure drawn flat like a painting
+ devil:g=>{seed(48);const k='#6a4a30';slab(g,44,58,'#e8d4ac',{t:.04,j:1.2});for(const q of[-1,1]){part(g,`M${q*40} 52V-20L${q*33} -30L${q*26} -20V52Z`,'#a8823a',.012,{t:.004,b:0,ns:1});part(g,`M${q*37} -14h${q*-7}v8h${q*7}Z`,'#5a3a20',.016,{t:.004,b:0,ns:1})}
+  const G='#4a7a3a',D='#2e4a24',R='#b0302a';part(g,'M-14 44Q-20 20 -12 6Q-4 0 0 0Q4 0 12 6Q20 20 14 44L8 44L4 24L-4 24L-8 44Z',G,.02,{t:.02,b:.004});
+  part(g,'M-15 6Q-30 0 -34 18L-30 20Q-26 10 -14 14ZM15 6Q30 0 34 18L30 20Q26 10 14 14Z',G,.018,{t:.016,b:.004});for(const q of[-1,1])for(const i of[0,1,2])ln(g,q*(30+i*2),19,q*(33+i*2.5),25,1.3,'#e8e0c8',.024);
+  part(g,'M-16 -10Q-18 -34 0 -36Q18 -34 16 -10Q12 2 0 4Q-12 2 -16 -10Z',G,.03,{t:.02,b:.004});for(const q of[-1,1]){part(g,`M${q*10} -32Q${q*20} -48 ${q*12} -54Q${q*16} -44 ${q*5} -34Z`,'#d8c8a0',.034,{t:.012,b:0});part(g,`M${q*3} -20L${q*11} -23L${q*9} -17Z`,R,.036,{t:.008,b:0,ns:1})}
+  part(g,'M-7 -6Q0 -1 7 -6Q4 -3 0 -2Q-4 -3 -7 -6Z',R,.036,{t:.008,b:0,ns:1});for(const x of[-4,4])ln(g,x,-5,x*.8,-1,1,'#f0ece0',.038);part(g,'M-10 -18Q0 -14 10 -18',D,.036,{t:.004,b:0,ns:1})}
 };
