@@ -1,0 +1,13 @@
+# thomas-india. Sun Apr 4, 10:00 AM Eastern.
+h1 | The disciple famous for doubting may have gone farther than any other apostle. | pause .3 | speed .95
+h2 | An old story sent him to India, and to a king named Gondophares. | pause .45
+s1 | Today many churches read the story of Thomas, who wouldn't believe until he saw the wounds. | pause .4
+s2 | A later book, the Acts of Thomas, written around AD two hundred, tells what happened next. | pause .4
+s3 | It says Thomas was sold as a builder to an Indian king called Gudnaphar. | pause .4
+s4 | For a long time, that king looked made up. | pause .35
+s5 | Then coins turned up with the name of Gondophares, a real king who ruled parts of today's Pakistan and Afghanistan in the first century. | pause .45
+s6 | His name also appears in a stone inscription in Pakistan. | pause .35
+s7 | In the three hundreds, Ephrem the Syrian wrote that Thomas was killed in India. | pause .4
+s8 | And the Saint Thomas Christians of Kerala say he landed there around AD fifty-two. | pause .4
+s9 | The Acts of Thomas is full of legend, and another tradition sends him to Parthia instead. A real king doesn't prove the trip. | pause .45
+s10 | But the story got the king right. | pause .2 | speed .95

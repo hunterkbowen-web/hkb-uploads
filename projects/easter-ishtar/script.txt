@@ -1,0 +1,13 @@
+# easter-ishtar. Mon Mar 29, 10:00 AM Eastern.
+h1 | Every Easter, a meme says the holiday is named after Ishtar. It isn't. | pause .3 | speed .95
+h2 | Here's where the word really comes from. | pause .45
+s1 | The claim goes back to an eighteen fifties book called The Two Babylons, by a minister named Alexander Hislop. | pause .4
+s2 | In twenty thirteen, a version of it was shared over two hundred thousand times on one Facebook page alone. | pause .4
+s3 | But Ishtar was a goddess of ancient Mesopotamia. Her name has no link to the English word Easter. | pause .4
+s4 | The English word goes back to the monk Bede, writing in the seven hundreds. | pause .4
+s5 | He says the Anglo-Saxons called April Eosturmonath, after a goddess named Eostre. | pause .4
+s6 | And Bede's two sentences are the only evidence she existed. Some scholars doubt her. Others trust him. | pause .45
+s7 | He never calls her a fertility goddess, and nothing links her to eggs or rabbits. | pause .4
+s8 | Most other languages don't use that word at all. | pause .35
+s9 | Pascha, Pâques, Pascua, Pasqua. They all come from Pesach, the Hebrew word for Passover. | pause .45
+s10 | So for most of the world, Easter is simply called Passover. | pause .2 | speed .95

@@ -1,0 +1,13 @@
+# mara-serapion. Thu Apr 1, 10:00 AM Eastern.
+h1 | A prisoner wrote to his son about three men whose killers came to ruin. The third was a wise king of the Jews. | pause .3 | speed .95
+h2 | He never says the name. | pause .45
+s1 | The writer was Mara bar Serapion, from Syria, writing in Syriac. | pause .4
+s2 | His letter survives in a seventh-century manuscript, now in the British Library. | pause .4
+s3 | He asks his son: what did the Athenians gain by killing Socrates? Famine and plague came on them. | pause .45
+s4 | What did the people of Samos gain by burning Pythagoras? Their land was covered in sand. | pause .4
+s5 | And what did the Jews gain by executing their wise king? Their kingdom was taken away. | pause .45
+s6 | Then he adds: nor did the wise king die for good. He lived on in the teaching he had given. | pause .45
+s7 | Many scholars think he meant Jesus, since the kingdom line fits the fall of Jerusalem in AD seventy. | pause .45
+s8 | But he never names him, and the letter's date is debated, anywhere from the first century to the third. | pause .45
+s9 | Some scholars think the wise king could be someone else. | pause .35
+s10 | If it is Jesus, it's one of the earliest mentions of him by someone who wasn't a Christian. | pause .2 | speed .95

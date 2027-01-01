@@ -1,0 +1,287 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "sad"
+}
+],
+"title": "A WISE KING"
+},
+{
+"at": "h1:the",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "king",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "OF THE JEWS",
+"at": "h1:jews"
+}
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO NAME",
+"at": "h2:name"
+}
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "MARA BAR SERAPION",
+"at": "s1:serapion"
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "BRITISH LIBRARY",
+"at": "s2:library"
+},
+"prop": "codex"
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "elder1",
+"feel": "sad",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "SOCRATES",
+"at": "s3:socrates"
+}
+},
+{
+"at": "s3:famine",
+"recipe": "rain",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "scared"
+}
+],
+"title": {
+"text": "FAMINE AND PLAGUE",
+"at": "s3:plague"
+},
+"thing": "paper"
+},
+{
+"at": "s4",
+"recipe": "throw",
+"mood": "fire",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": {
+"text": "PYTHAGORAS",
+"at": "s4:pythagoras"
+},
+"thing": "paper"
+},
+{
+"at": "s4:their",
+"recipe": "march",
+"mood": "storm",
+"set": "desert",
+"title": {
+"text": "COVERED IN SAND",
+"at": "s4:sand"
+}
+},
+{
+"at": "s5",
+"recipe": "shadow",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "THEIR WISE KING",
+"at": "s5:king"
+}
+},
+{
+"at": "s5:their",
+"recipe": "throw",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": {
+"text": "KINGDOM TAKEN",
+"at": "s5:away"
+},
+"thing": "paper"
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "HE LIVED ON",
+"at": "s6:lived"
+}
+},
+{
+"at": "s7",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 70,
+"label": "AD"
+},
+{
+"at": "s7:since",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "MEANT JESUS?",
+"at": "s7:jesus"
+}
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NEVER NAMED",
+"at": "s8:names"
+}
+},
+{
+"at": "s9",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "SOMEONE ELSE?",
+"at": "s9:else"
+}
+},
+{
+"at": "s10",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "AN EARLY MENTION",
+"at": "s10:earliest"
+},
+"prop": "scroll"
+}
+]
+}

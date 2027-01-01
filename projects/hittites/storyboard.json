@@ -1,0 +1,315 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": "A LOST EMPIRE",
+"prop": "chest"
+},
+{
+"at": "h1:for",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ALMOST NOTHING",
+"at": "h1:nothing"
+}
+},
+{
+"at": "h2",
+"recipe": "march",
+"mood": "dawn",
+"set": "plain",
+"title": {
+"text": "AN EMPIRE",
+"at": "h2:empire"
+}
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "elder2",
+"feel": "sly"
+}
+],
+"title": {
+"text": "EPHRON THE HITTITE",
+"at": "s1:ephron"
+}
+},
+{
+"at": "s1:king",
+"recipe": "close",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "soldier0",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "URIAH",
+"at": "s1:uriah"
+}
+},
+{
+"at": "s2",
+"recipe": "shadow",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": "elder1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "FORGOTTEN",
+"at": "s2:memory"
+}
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "KHETA",
+"at": "s3:kheta"
+},
+"blank": false
+},
+{
+"at": "s3:the",
+"recipe": "march",
+"mood": "fire",
+"set": "plain",
+"title": {
+"text": "KADESH",
+"at": "s3:kadesh"
+}
+},
+{
+"at": "s4",
+"recipe": "count",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"count": 1906,
+"label": "AD"
+},
+{
+"at": "s4:village",
+"recipe": "reveal",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "HATTUSA",
+"at": "s4:hattusa"
+},
+"prop": "chest"
+},
+{
+"at": "s5",
+"recipe": "rain",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THOUSANDS OF TABLETS",
+"at": "s5:tablets"
+},
+"thing": "paper"
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "king",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A PEACE TREATY",
+"at": "s6:treaty"
+}
+},
+{
+"at": "s6:egypt",
+"recipe": "page",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "KARNAK",
+"at": "s6:karnak"
+},
+"blank": false
+},
+{
+"at": "s7",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 1915,
+"label": "AD"
+},
+{
+"at": "s7:it",
+"recipe": "rain",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "OLDEST INDO-EUROPEAN",
+"at": "s7:indo-european"
+},
+"thing": "paper"
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "THE HITTITES OF GENESIS?",
+"at": "s8:genesis"
+}
+},
+{
+"at": "s8:are",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "OR A SMALLER GROUP",
+"at": "s8:group"
+},
+"blank": false
+},
+{
+"at": "s9",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "A GREAT POWER",
+"at": "s9:powers"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s10",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "THE BIBLE DIDN'T",
+"at": "s10:didn't"
+},
+"blank": false
+}
+]
+}

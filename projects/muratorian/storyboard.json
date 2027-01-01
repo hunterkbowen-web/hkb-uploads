@@ -1,0 +1,323 @@
+{
+"shots": [
+{
+"recipe": "slam",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": "MID-SENTENCE",
+"prop": "codex",
+"burst": false
+},
+{
+"at": "h1:it",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "A NEW TESTAMENT LIST",
+"at": "h1:lists"
+},
+"blank": false
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NEVER READ IT",
+"at": "h2:read"
+}
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm"
+}
+],
+"count": 1740,
+"label": "MILAN"
+},
+{
+"at": "s1:ludovico",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "elder2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "MURATORI",
+"at": "s1:muratori"
+},
+"prop": "codex"
+},
+{
+"at": "s2",
+"recipe": "rain",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ROUGH LATIN",
+"at": "s2:latin"
+},
+"thing": "paper"
+},
+{
+"at": "s2:its",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "FIRST LINES MISSING",
+"at": "s2:missing"
+}
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "disciple0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ABOUT MARK?",
+"at": "s3:mark"
+}
+},
+{
+"at": "s3:calls",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "disciple1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "LUKE THIRD, JOHN FOURTH",
+"at": "s3:fourth"
+}
+},
+{
+"at": "s4",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "ACTS, PAUL, JUDE",
+"at": "s4:jude"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s5",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WISDOM OF SOLOMON",
+"at": "s5:solomon"
+},
+"prop": "scroll"
+},
+{
+"at": "s5:and",
+"recipe": "shadow",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "APOCALYPSE OF PETER",
+"at": "s5:peter"
+}
+},
+{
+"at": "s6",
+"recipe": "throw",
+"mood": "fire",
+"set": "room",
+"cast": [
+{
+"who": "bishop",
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": {
+"text": "FORGERIES OUT",
+"at": "s6:forged"
+},
+"thing": "paper"
+},
+{
+"at": "s6:and",
+"recipe": "page",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "HERMAS",
+"at": "s6:hermas"
+},
+"blank": false
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "WHY?",
+"at": "s7:why"
+}
+},
+{
+"at": "s7:because",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "TOO RECENT",
+"at": "s7:recently"
+}
+},
+{
+"at": "s8",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 180,
+"label": "AD, ROUGHLY"
+},
+{
+"at": "s9",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "OR THE 300S",
+"at": "s9:hundreds"
+}
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "proud",
+"act": "bless"
+}
+],
+"title": {
+"text": "BEFORE ANY COUNCIL",
+"at": "s10:council"
+},
+"crowdDo": "cheer"
+}
+]
+}

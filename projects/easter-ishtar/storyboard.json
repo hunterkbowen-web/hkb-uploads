@@ -1,0 +1,316 @@
+{
+"shots": [
+{
+"recipe": "slam",
+"mood": "fire",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": "NOT ISHTAR",
+"prop": "portrait",
+"burst": false
+},
+{
+"at": "h1:named",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly",
+"act": "point"
+}
+],
+"title": {
+"text": "NAMED AFTER ISHTAR?",
+"at": "h1:ishtar"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "h2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THE REAL STORY",
+"at": "h2:word"
+},
+"blank": false
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm"
+}
+],
+"count": 1853,
+"label": "THE TWO BABYLONS"
+},
+{
+"at": "s1:by",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "proud",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ALEXANDER HISLOP",
+"at": "s1:hislop"
+}
+},
+{
+"at": "s2",
+"recipe": "rain",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "220,000 SHARES",
+"at": "s2:thousand"
+},
+"thing": "paper"
+},
+{
+"at": "s2:on",
+"recipe": "close",
+"mood": "lamp",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "ONE PAGE",
+"at": "s2:facebook"
+}
+},
+{
+"at": "s3",
+"recipe": "shadow",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "queen",
+"feel": "sly"
+}
+],
+"title": {
+"text": "MESOPOTAMIA",
+"at": "s3:mesopotamia"
+}
+},
+{
+"at": "s3:her",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO LINK",
+"at": "s3:link"
+}
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BEDE, 700S",
+"at": "s4:bede"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "EOSTURMONATH",
+"at": "s5:eosturmonath"
+},
+"blank": false
+},
+{
+"at": "s5:after",
+"recipe": "shadow",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "woman2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "EOSTRE",
+"at": "s5:eostre"
+}
+},
+{
+"at": "s6",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ONLY BEDE",
+"at": "s6:existed"
+}
+},
+{
+"at": "s6:some",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DOUBT OR TRUST",
+"at": "s6:doubt"
+}
+},
+{
+"at": "s7",
+"recipe": "rain",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": "kid0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "NO EGGS, NO RABBITS",
+"at": "s7:eggs"
+},
+"thing": "question"
+},
+{
+"at": "s8",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "OTHER LANGUAGES",
+"at": "s8:languages"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s9",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "PESACH",
+"at": "s9:pesach"
+},
+"prop": "scroll"
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "joy",
+"act": "bless"
+}
+],
+"title": {
+"text": "PASSOVER",
+"at": "s10:passover"
+},
+"crowdDo": "cheer"
+}
+]
+}

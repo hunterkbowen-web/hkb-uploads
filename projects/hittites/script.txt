@@ -1,0 +1,13 @@
+# hittites. Tue Mar 30, 10:00 AM Eastern.
+h1 | The Bible mentions the Hittites dozens of times. For centuries, history had almost nothing else on them. | pause .3 | speed .95
+h2 | Then a whole empire turned up. | pause .45
+s1 | Abraham buys a burial cave from Ephron the Hittite. King David's soldier Uriah is a Hittite too. | pause .4
+s2 | But the Greek and Roman writers barely knew the name, and the Hittite empire had been lost to memory. | pause .45
+s3 | Egyptian records knew them, though, as Kheta, the enemy Ramesses the Second fought at Kadesh. | pause .4
+s4 | Then in nineteen oh six, digs at a village in Turkey, Boğazköy, hit the ruins of Hattusa, the Hittite capital. | pause .45
+s5 | They found thousands of clay tablets, a whole royal archive. | pause .4
+s6 | Among them was the Hittite copy of a peace treaty with Ramesses. Egypt carved its own copy at Karnak. | pause .45
+s7 | In nineteen fifteen, a Czech scholar named Bedřich Hrozný cracked their language. It turned out to be the oldest known written Indo-European language. | pause .45
+s8 | Scholars still debate whether the Hittites living in Canaan in Genesis are the same people as this empire, or a smaller group with a similar name. | pause .45
+s9 | But the name the Bible kept turned out to belong to one of the great powers of the ancient world. | pause .4
+s10 | History forgot them. The Bible didn't. | pause .2 | speed .95

@@ -1,0 +1,13 @@
+# shishak. Fri Apr 2, 10:00 AM Eastern.
+h1 | The Bible says an Egyptian pharaoh raided Jerusalem and took Solomon's gold shields. | pause .3 | speed .95
+h2 | Egypt carved its own version on a temple wall. | pause .45
+s1 | First Kings says that in the fifth year of King Rehoboam, Solomon's son, Shishak king of Egypt came up against Jerusalem. | pause .45
+s2 | He carried off the treasures of the Temple and the palace, including the gold shields Solomon had made. | pause .4
+s3 | Rehoboam replaced them with bronze. | pause .35
+s4 | Most historians identify Shishak with Shoshenq the First, the pharaoh who founded a new dynasty around nine forty-five BC. | pause .45
+s5 | At the great temple of Karnak, Shoshenq carved a victory scene with a long list of towns he claimed to have taken. | pause .45
+s6 | Many are in Israel and Judah. Megiddo is on it. | pause .35
+s7 | And at Megiddo itself, diggers found a broken piece of a stone monument with Shoshenq's name. | pause .4
+s8 | Jerusalem isn't on the surviving list, though parts of it are damaged. Some think Rehoboam paid to keep the city safe. | pause .45
+s9 | A few scholars question the match between Shishak and Shoshenq, but most accept it. | pause .4
+s10 | One raid, remembered from both sides. | pause .2 | speed .95

@@ -1,0 +1,304 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "disciple2",
+"feel": "proud"
+}
+],
+"title": "THOMAS IN INDIA?",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "h1:may",
+"recipe": "close",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "disciple2",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "FARTHER THAN ANY",
+"at": "h1:farther"
+}
+},
+{
+"at": "h2",
+"recipe": "march",
+"mood": "dawn",
+"set": "desert",
+"title": {
+"text": "INDIA",
+"at": "h2:india"
+}
+},
+{
+"at": "h2:and",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "proud"
+}
+],
+"title": {
+"text": "KING GONDOPHARES",
+"at": "h2:gondophares"
+},
+"prop": "crown"
+},
+{
+"at": "s1",
+"recipe": "shadow",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "disciple2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "DOUBTING THOMAS",
+"at": "s1:thomas"
+}
+},
+{
+"at": "s1:who",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE WOUNDS",
+"at": "s1:wounds"
+}
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THE ACTS OF THOMAS",
+"at": "s2:acts"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "disciple2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "SOLD AS A BUILDER",
+"at": "s3:builder"
+}
+},
+{
+"at": "s4",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "MADE UP?",
+"at": "s4:up"
+}
+},
+{
+"at": "s5",
+"recipe": "rain",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "HIS COINS",
+"at": "s5:coins"
+},
+"thing": "coin"
+},
+{
+"at": "s5:a",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "A REAL KING",
+"at": "s5:real"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s6",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "IN STONE",
+"at": "s6:inscription"
+},
+"prop": "chest"
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "sad",
+"act": "teach"
+}
+],
+"title": {
+"text": "EPHREM THE SYRIAN",
+"at": "s7:ephrem"
+},
+"blank": false
+},
+{
+"at": "s8",
+"recipe": "crowd",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "bishop",
+"feel": "joy",
+"act": "bless"
+}
+],
+"title": {
+"text": "KERALA, AD 52",
+"at": "s8:kerala"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s9",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "LEGEND",
+"at": "s9:legend"
+}
+},
+{
+"at": "s9:and",
+"recipe": "march",
+"mood": "storm",
+"set": "desert",
+"title": {
+"text": "OR PARTHIA",
+"at": "s9:parthia"
+}
+},
+{
+"at": "s9:a",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NOT PROOF",
+"at": "s9:trip"
+}
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "RIGHT KING",
+"at": "s10:right"
+}
+}
+]
+}

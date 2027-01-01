@@ -1,0 +1,13 @@
+# muratorian. Sat Apr 3, 10:00 AM Eastern.
+h1 | This is one of the oldest lists of New Testament books ever found. It starts in the middle of a sentence. | pause .3 | speed .95
+h2 | And it includes a book you've never read. | pause .45
+s1 | In seventeen forty, an Italian scholar named Ludovico Muratori published a page he found in a library in Milan. | pause .45
+s2 | The manuscript was copied around the seven hundreds, in rough Latin. Its first lines are missing. | pause .4
+s3 | What survives begins with a line that seems to be about Mark, then calls Luke the third book of the Gospel, and John the fourth. | pause .45
+s4 | It goes on to Acts, thirteen letters of Paul, Jude, two letters of John, and Revelation. | pause .45
+s5 | It also accepts the Wisdom of Solomon, and an Apocalypse of Peter that some, it says, won't let be read in church. | pause .45
+s6 | It rejects letters forged in Paul's name, and says the Shepherd of Hermas can be read privately, but not in church. | pause .45
+s7 | Why? Because Hermas was written, it says, very recently, in our own times. | pause .4
+s8 | That's why most scholars date the list to the late one hundreds. | pause .35
+s9 | A few argue it's from the three hundreds instead. | pause .35
+s10 | Either way, it shows churches sorting their books long before any council. | pause .2 | speed .95

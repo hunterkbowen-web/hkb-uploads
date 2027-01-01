@@ -1,0 +1,286 @@
+{
+"shots": [
+{
+"recipe": "march",
+"mood": "fire",
+"set": "desert",
+"title": "PHARAOH'S RAID"
+},
+{
+"at": "h1:raided",
+"recipe": "throw",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "king",
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": {
+"text": "GOLD SHIELDS",
+"at": "h1:shields"
+},
+"thing": "coin"
+},
+{
+"at": "h2",
+"recipe": "page",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "EGYPT'S VERSION",
+"at": "h2:wall"
+},
+"blank": false
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "king",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "REHOBOAM",
+"at": "s1:rehoboam"
+}
+},
+{
+"at": "s1:shishak",
+"recipe": "march",
+"mood": "dawn",
+"set": "plain",
+"title": {
+"text": "SHISHAK",
+"at": "s1:shishak"
+}
+},
+{
+"at": "s2",
+"recipe": "rain",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "man1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "TEMPLE TREASURES",
+"at": "s2:treasures"
+},
+"thing": "coin"
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "sad"
+}
+],
+"title": {
+"text": "BRONZE INSTEAD",
+"at": "s3:bronze"
+},
+"prop": "chest"
+},
+{
+"at": "s4",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 945,
+"label": "BC"
+},
+{
+"at": "s4:the",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "SHOSHENQ I",
+"at": "s4:shoshenq"
+}
+},
+{
+"at": "s5",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "KARNAK",
+"at": "s5:karnak"
+},
+"prop": "portrait"
+},
+{
+"at": "s5:with",
+"recipe": "page",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "A LIST OF TOWNS",
+"at": "s5:towns"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "shocked",
+"act": "open"
+}
+],
+"title": {
+"text": "MEGIDDO",
+"at": "s6:megiddo"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s7",
+"recipe": "slam",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "HIS NAME, AT MEGIDDO",
+"at": "s7:name"
+},
+"prop": "chest",
+"burst": false
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO JERUSALEM?",
+"at": "s8:list"
+}
+},
+{
+"at": "s8:some",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "worried",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "elder1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "PAID HIM OFF?",
+"at": "s8:paid"
+}
+},
+{
+"at": "s9",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "MOST ACCEPT IT",
+"at": "s9:accept"
+}
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "BOTH SIDES",
+"at": "s10:sides"
+},
+"crowdDo": "cheer"
+}
+]
+}

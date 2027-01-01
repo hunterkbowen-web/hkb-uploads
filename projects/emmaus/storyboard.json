@@ -1,0 +1,323 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "disciple0",
+"feel": "worried"
+},
+{
+"who": "disciple1",
+"feel": "worried"
+}
+],
+"title": "WHERE WAS IT?",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "h1:nobody",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOBODY AGREES",
+"at": "h1:agree"
+}
+},
+{
+"at": "h2",
+"recipe": "rain",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "FIVE CANDIDATES",
+"at": "h2:five"
+},
+"thing": "question"
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "disciple2",
+"feel": "calm"
+},
+{
+"who": "disciple3",
+"feel": "calm"
+}
+],
+"title": {
+"text": "LUKE 24",
+"at": "s1:twenty-four"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s1:and",
+"recipe": "shadow",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A STRANGER",
+"at": "s1:stranger"
+}
+},
+{
+"at": "s2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "disciple0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "IT'S JESUS",
+"at": "s2:jesus"
+},
+"prop": "bread"
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "60 STADIA",
+"at": "s3:stadia"
+},
+"blank": false
+},
+{
+"at": "s4",
+"recipe": "slam",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "OR 160?",
+"at": "s4:sixty"
+},
+"prop": "codex",
+"burst": false
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "bishop",
+"feel": "proud",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "EMMAUS NICOPOLIS",
+"at": "s5:nicopolis"
+}
+},
+{
+"at": "s5:but",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "TOO FAR",
+"at": "s5:out"
+}
+},
+{
+"at": "s6",
+"recipe": "march",
+"mood": "dawn",
+"set": "plain",
+"title": {
+"text": "ROMAN VETERANS",
+"at": "s6:veterans"
+}
+},
+{
+"at": "s6:at",
+"recipe": "shadow",
+"mood": "night",
+"set": "village",
+"cast": [
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "MOTZA",
+"at": "s6:motza"
+}
+},
+{
+"at": "s7",
+"recipe": "reveal",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "KIRIATH-JEARIM",
+"at": "s7:kiriath-jearim"
+},
+"prop": "chest"
+},
+{
+"at": "s7:where",
+"recipe": "rain",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "WALLS, 100S BC",
+"at": "s7:walls"
+},
+"thing": "paper"
+},
+{
+"at": "s8",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "1 MACCABEES",
+"at": "s8:maccabees"
+},
+"blank": false
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "SOME CLUES",
+"at": "s9:clues"
+}
+},
+{
+"at": "s9:even",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "CAN'T BE SURE",
+"at": "s9:sure"
+}
+},
+{
+"at": "s10",
+"recipe": "walk",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+},
+{
+"who": "disciple1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "STILL A MYSTERY",
+"at": "s10:know"
+},
+"style": "walk",
+"crowd": false
+}
+]
+}

@@ -1,0 +1,13 @@
+# emmaus. Wed Mar 31, 10:00 AM Eastern.
+h1 | Luke names the village where Jesus appeared on the first Easter evening. Nobody can agree where it was. | pause .3 | speed .95
+h2 | There are at least five candidates. | pause .45
+s1 | In Luke twenty-four, two followers walk from Jerusalem to a village called Emmaus, and a stranger joins them. | pause .4
+s2 | Only at supper, when he breaks the bread, do they realize it's Jesus. | pause .4
+s3 | Luke says Emmaus was sixty stadia from Jerusalem, about seven miles. | pause .4
+s4 | But some old manuscripts, including Codex Sinaiticus, say one hundred sixty. | pause .4
+s5 | The oldest guess is Emmaus Nicopolis, backed by the church historian Eusebius. But it's about a hundred sixty stadia out. | pause .45
+s6 | Josephus mentions an Emmaus settled by Roman veterans, thirty stadia away, at a place now called Motza. | pause .45
+s7 | More recently, two archaeologists proposed Kiriath-Jearim, where digs found walls rebuilt in the second century BC. | pause .45
+s8 | That fits a list of fortified towns in First Maccabees that includes Emmaus. | pause .4
+s9 | Each site fits some clues and misses others. Even the Kiriath-Jearim team says they can't be sure. | pause .45
+s10 | The most famous walk of Easter, and we still don't know where it ended. | pause .2 | speed .95
