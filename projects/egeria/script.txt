@@ -1,6 +1,6 @@
 # egeria. Tue Feb 16, 10:00 AM Eastern.
 h1 | Around AD three eighty, a woman traveled to Jerusalem and wrote letters home about everything she saw. | pause .3 | speed .95
-h2 | Her diary was lost for fifteen hundred years. | pause .45
+h2 | Then her diary was lost for centuries. | pause .45
 s1 | Her name was Egeria. She probably came from Gaul or Spain, and she wrote to a group of women she called her sisters. | pause .4
 s2 | She climbed Mount Sinai, visited Egypt and Mesopotamia, and stayed in Jerusalem for about three years. | pause .4
 s3 | She described how Christians there kept the week before Easter. | pause .4

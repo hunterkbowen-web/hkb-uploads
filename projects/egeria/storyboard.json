@@ -48,17 +48,19 @@
 },
 {
 "at": "h2",
-"recipe": "count",
+"recipe": "shadow",
 "mood": "night",
 "set": "room",
 "cast": [
 {
 "who": "monk",
-"feel": "calm"
+"feel": "worried"
 }
 ],
-"count": 1500,
-"label": "YEARS LOST"
+"title": {
+"text": "LOST FOR CENTURIES",
+"at": "h2:lost"
+}
 },
 {
 "at": "s1",
