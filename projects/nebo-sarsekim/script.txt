@@ -1,0 +1,13 @@
+# nebo-sarsekim. Mon Apr 5, 10:00 AM Eastern.
+h1 | A name from the book of Jeremiah sat in the British Museum for almost ninety years before anyone noticed. | pause .3 | speed .95
+h2 | It was on a receipt. | pause .45
+s1 | In five eighty-seven BC, Babylon's army broke into Jerusalem. | pause .4
+s2 | Jeremiah thirty-nine names the officers who sat down in the city's gate. One of them is a chief official called Nebo-Sarsekim. | pause .45
+s3 | Nobody outside the Bible seemed to mention him. | pause .4
+s4 | Then in two thousand seven, a scholar named Michael Jursa was reading Babylonian tablets at the British Museum. | pause .4
+s5 | One small clay tablet, about the size of a matchbox, recorded a gift of gold to a temple in Babylon. | pause .45
+s6 | The giver was Nabu-sharrussu-ukin, chief eunuch of King Nebuchadnezzar. | pause .4
+s7 | The date was around five ninety-five BC, about eight years before Jerusalem fell. | pause .4
+s8 | Same name, same kind of title, same king. Jursa called the match very likely. | pause .45
+s9 | Others are more careful, because Bible translations split up the names in that verse in different ways. | pause .4
+s10 | But one line on a receipt may have put a face on a name from Jeremiah. | pause .2 | speed .95

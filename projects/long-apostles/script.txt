@@ -1,7 +1,7 @@
 # LONG VIDEO, YouTube only, 16:9. What happened to the twelve apostles. Tue Mar 30, 4:00 PM Eastern.
 a1 | Jesus chose twelve men. Church tradition says almost all of them died for what they preached. | pause .35 | speed .95 | chapter Twelve men
 a2 | But how much of that is history, and how much is legend? Let's go through what the sources actually say. | pause .6
-b1 | The New Testament itself records only one apostle's death. | pause .35 | chapter What the Bible says
+b1 | The New Testament itself records only one apostle being killed for his faith. | pause .35 | chapter What the Bible says
 b2 | Acts twelve says King Herod Agrippa had James, the brother of John, killed with the sword, around AD forty-four. | pause .4
 b3 | Judas, the betrayer, died before that. Acts says the others chose Matthias to take his place. | pause .6
 c1 | Next, Peter. | pause .35 | chapter Peter
@@ -11,13 +11,13 @@ c4 | Later writers place his death in Rome, under Nero. The detail that he was c
 d1 | Paul wasn't one of the twelve, but he's often counted with them. | pause .35 | chapter Paul
 d2 | The same letter says Paul was a witness before rulers, and tradition says he was beheaded in Rome. | pause .6
 e1 | John is the exception. | pause .35 | chapter John
-e2 | Revelation says its writer, John, was on the island of Patmos because of the word of God. | pause .4
+e2 | Revelation was written by a John on the island of Patmos. Tradition identifies him with the apostle. | pause .4
 e3 | Early writers like Irenaeus say John lived into old age at Ephesus. Most traditions say he died naturally. | pause .6
 f1 | For the rest, the trail gets thin. | pause .35 | chapter The others
 f2 | Thomas is linked to India, Andrew to Greece. The story that Andrew died on an X-shaped cross appears centuries later. | pause .4
 f3 | Bartholomew is placed in Armenia or India. Others, like Thaddeus and Simon the Zealot, have several competing stories. | pause .6
 g1 | So how sure can we be? | pause .35 | chapter How sure are we?
-g2 | Scholar Sean McDowell studied every apostle's fate. He concluded the martyrdoms of Peter, Paul, and James the son of Zebedee are very probable. | pause .45
+g2 | Scholar Sean McDowell studied every apostle's fate. He concluded the martyrdoms of Peter, Paul, and James the son of Zebedee have the highest possible probability. | pause .45
 g3 | For most of the others, he found the evidence possible, or no more than plausible. | pause .4
 g4 | One more James matters here: James, the brother of Jesus. The Jewish historian Josephus says he was stoned in Jerusalem in AD sixty-two. | pause .6
 h1 | Why does any of this matter? | pause .35 | chapter Why it matters

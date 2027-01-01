@@ -1,0 +1,13 @@
+# ambrose. Thu Apr 8, 10:00 AM Eastern.
+h1 | A bishop told the most powerful man in the Roman world that he couldn't take communion. | pause .3 | speed .95
+h2 | It was over a massacre. | pause .45
+s1 | In three ninety, a mob in Thessalonica killed one of Emperor Theodosius's commanders. | pause .4
+s2 | In revenge, his soldiers were turned loose on a crowd at the city's circus. One later writer says seven thousand people died. | pause .45
+s3 | Ambrose, the bishop of Milan, heard about it, and avoided meeting the emperor. | pause .4
+s4 | Instead he wrote him a private letter, which still survives. | pause .4
+s5 | He told Theodosius he couldn't offer communion in his presence until he repented. | pause .4
+s6 | And he reminded him of King David, who had Uriah killed, and then admitted: I have sinned. | pause .45
+s7 | You may have seen paintings of Ambrose blocking the emperor at the church door. Historians think that scene was invented later. | pause .45
+s8 | What did happen is that Theodosius came to church without his imperial robes, and wept and did penance in public. | pause .45
+s9 | At Christmas, Ambrose welcomed him back. | pause .35
+s10 | No army, no threat. Just a letter that said even an emperor answers to God. | pause .2 | speed .95

@@ -1,0 +1,13 @@
+# chrestus. Wed Apr 7, 10:00 AM Eastern.
+h1 | Around AD forty-nine, the emperor Claudius threw Jews out of Rome. A Roman historian says it was over someone named Chrestus. | pause .3 | speed .95
+h2 | So who was Chrestus? | pause .45
+s1 | The book of Acts mentions the expulsion in passing. | pause .35
+s2 | Paul meets a couple in Corinth, Aquila and Priscilla, who'd just come from Italy because Claudius had ordered the Jews to leave Rome. | pause .45
+s3 | About seventy years later, the historian Suetonius wrote a life of Claudius. | pause .4
+s4 | He says the Jews were making constant disturbances at the instigation of Chrestus. | pause .45
+s5 | Many scholars think that's a misspelling of Christus, Latin for Christ. The two sounded almost the same. | pause .45
+s6 | If so, the trouble may have been arguments in Rome's synagogues over whether Jesus was the Messiah. | pause .45
+s7 | But Chrestus was also a common name, especially for slaves. Some scholars think he was just a local troublemaker. | pause .45
+s8 | And Suetonius writes as if Chrestus was there in person, which doesn't fit Jesus. | pause .4
+s9 | Either way, a Bible verse and a Roman historian remember the same order from the same emperor. | pause .45
+s10 | Christ, or a stranger? What's your guess? | pause .2 | speed .95

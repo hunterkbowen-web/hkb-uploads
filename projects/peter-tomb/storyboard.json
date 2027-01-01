@@ -1,0 +1,343 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": "A HIDDEN GRAVEYARD",
+"prop": "lamp"
+},
+{
+"at": "h1:diggers",
+"recipe": "close",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "modern2",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "LOOKING FOR PETER",
+"at": "h2:peter"
+}
+},
+{
+"at": "s1",
+"recipe": "shadow",
+"mood": "blood",
+"set": "rome",
+"cast": [
+{
+"who": "disciple0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "KILLED UNDER NERO",
+"at": "s1:nero"
+}
+},
+{
+"at": "s1:and",
+"recipe": "walk",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "man0",
+"feel": "sad"
+},
+{
+"who": "woman1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "VATICAN HILL",
+"at": "s1:hill"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": "man1",
+"feel": "proud",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "GAIUS, AD 200",
+"at": "s2:gaius"
+}
+},
+{
+"at": "s2:that",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "man1",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "PETER'S MONUMENT",
+"at": "s2:monument"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "CONSTANTINE BUILDS",
+"at": "s3:constantine"
+}
+},
+{
+"at": "s3:to",
+"recipe": "throw",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "man4",
+"feel": "worried",
+"act": "hold"
+}
+],
+"title": {
+"text": "A CEMETERY, BURIED",
+"at": "s3:cemetery"
+},
+"thing": "paper"
+},
+{
+"at": "s4",
+"recipe": "question",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHY HERE?",
+"at": "s4:unless"
+}
+},
+{
+"at": "s5",
+"recipe": "count",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"count": 1940,
+"label": "AD"
+},
+{
+"at": "s5:under",
+"recipe": "shadow",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "sly"
+}
+],
+"title": {
+"text": "IN SECRET",
+"at": "s5:secret"
+}
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+},
+{
+"who": "modern2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A STREET OF TOMBS",
+"at": "s6:tombs"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s6:and",
+"recipe": "slam",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "AD 160",
+"at": "s6:monument"
+},
+"prop": "lamp",
+"burst": false
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "SCRATCHED PRAYERS",
+"at": "s7:prayers"
+},
+"blank": false
+},
+{
+"at": "s7:the",
+"recipe": "close",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "modern3",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "BONES",
+"at": "s7:bones"
+}
+},
+{
+"at": "s8",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "THE POPE, 1968",
+"at": "s8:paul"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s8:in:2",
+"recipe": "close",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "CONVINCING",
+"at": "s8:convincing"
+}
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "angry",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOT CONVINCED",
+"at": "s9:agreed"
+}
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "man0",
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "THAT EXACT SPOT",
+"at": "s10:exact"
+},
+"crowdDo": "murmur"
+}
+]
+}

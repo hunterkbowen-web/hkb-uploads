@@ -1,0 +1,280 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": "HIDDEN 90 YEARS",
+"prop": "papyrus"
+},
+{
+"at": "h1:for",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "NOBODY NOTICED",
+"at": "h1:noticed"
+}
+},
+{
+"at": "h2",
+"recipe": "rain",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "man1",
+"feel": "shocked"
+}
+],
+"thing": "coin"
+},
+{
+"at": "s1:babylon's",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": {
+"text": "587 BC",
+"at": "s1:broke"
+}
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "JEREMIAH 39",
+"at": "s2:officers"
+},
+"blank": false
+},
+{
+"at": "s2:one",
+"recipe": "shadow",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "guard0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NEBO-SARSEKIM",
+"at": "s2:called"
+}
+},
+{
+"at": "s3",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOWHERE ELSE?",
+"at": "s3:mention"
+}
+},
+{
+"at": "s4",
+"recipe": "count",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 2007,
+"label": "AD"
+},
+{
+"at": "s4:named",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "MICHAEL JURSA",
+"at": "s4:jursa"
+}
+},
+{
+"at": "s5",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "MATCHBOX-SIZED",
+"at": "s5:matchbox"
+},
+"prop": "papyrus"
+},
+{
+"at": "s5:recorded",
+"recipe": "rain",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "proud"
+}
+],
+"title": {
+"text": "A GIFT OF GOLD",
+"at": "s5:gold"
+},
+"thing": "coin"
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "man3",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE CHIEF EUNUCH",
+"at": "s6:eunuch"
+}
+},
+{
+"at": "s7",
+"recipe": "count",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm"
+}
+],
+"count": 595,
+"label": "BC"
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "SAME NAME, SAME KING",
+"at": "s8:king"
+}
+},
+{
+"at": "s9",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOT EVERYONE AGREES",
+"at": "s9:careful"
+}
+},
+{
+"at": "s9:because",
+"recipe": "page",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "SPLIT DIFFERENTLY",
+"at": "s9:split"
+},
+"blank": false
+},
+{
+"at": "s10",
+"recipe": "shadow",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "man3",
+"feel": "proud"
+}
+],
+"title": {
+"text": "A NAME AND A RECEIPT",
+"at": "s10:face"
+}
+}
+]
+}

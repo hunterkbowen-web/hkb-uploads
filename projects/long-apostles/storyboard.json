@@ -305,7 +305,7 @@
 "crowd": false
 },
 {
-"at": "e2:was",
+"at": "e2:a",
 "recipe": "reveal",
 "mood": "gold",
 "set": "plain",
@@ -460,6 +460,28 @@
 },
 {
 "at": "g2:he",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "PETER, PAUL, JAMES",
+"at": "g2:james"
+}
+},
+{
+"at": "g2:have",
 "recipe": "reveal",
 "mood": "gold",
 "set": "lab",
@@ -470,8 +492,8 @@
 }
 ],
 "title": {
-"text": "VERY PROBABLE",
-"at": "g2:probable"
+"text": "HIGHEST PROBABILITY",
+"at": "g2:probability"
 },
 "prop": "book"
 },

@@ -1,0 +1,13 @@
+# jehucal. Tue Apr 6, 10:00 AM Eastern.
+h1 | The book of Jeremiah names the men who threw him in a pit. Archaeologists found two of their seals. | pause .3 | speed .95
+h2 | In the same dig. | pause .45
+s1 | Jerusalem was under siege by Babylon, and Jeremiah kept telling people to surrender. | pause .4
+s2 | Four officials went to King Zedekiah and said: this man should be put to death. | pause .4
+s3 | The king gave in. They lowered Jeremiah into a muddy cistern and left him there. | pause .45
+s4 | He sank in the mud, until a palace servant named Ebed-Melech pulled him out with ropes. | pause .45
+s5 | Jeremiah thirty-eight gives the officials' names. Two of them are Jehucal son of Shelemiah, and Gedaliah son of Pashhur. | pause .45
+s6 | In two thousand five, Eilat Mazar was digging in the oldest part of Jerusalem, and found a tiny lump of clay stamped with a name. | pause .45
+s7 | Jehucal, son of Shelemiah. | pause .4
+s8 | Three years later, in the same dig, she found a second one: Gedaliah, son of Pashhur. | pause .4
+s9 | Clay lumps like these once sealed rolled-up documents. Scholars debate how she dated the building nearby, but the names are clear. | pause .45
+s10 | Two men who wanted Jeremiah silenced, still signing their names. | pause .2 | speed .95

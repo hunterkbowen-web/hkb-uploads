@@ -1,0 +1,288 @@
+{
+"shots": [
+{
+"recipe": "throw",
+"mood": "fire",
+"set": "rome",
+"cast": [
+{
+"who": "king",
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": "OUT OF ROME",
+"thing": "paper"
+},
+{
+"at": "h1:a",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "sly",
+"act": "teach"
+}
+],
+"title": {
+"text": "OVER SOMEONE",
+"at": "h1:someone"
+},
+"blank": false
+},
+{
+"at": "h1:named",
+"recipe": "question",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHO WAS CHRESTUS?",
+"at": "h2:who"
+}
+},
+{
+"at": "s1",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ACTS 18",
+"at": "s1:mentions"
+},
+"prop": "book"
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "calm"
+},
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "AQUILA AND PRISCILLA",
+"at": "s2:priscilla"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2:because",
+"recipe": "crowd",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "ALL JEWS OUT",
+"at": "s2:leave"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "SUETONIUS",
+"at": "s3:suetonius"
+},
+"blank": false
+},
+{
+"at": "s4",
+"recipe": "crowd",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "angry",
+"act": "open"
+}
+],
+"title": {
+"text": "DISTURBANCES",
+"at": "s4:disturbances"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "CHRISTUS?",
+"at": "s5:christus"
+}
+},
+{
+"at": "s5:the",
+"recipe": "rain",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "ONE LETTER APART",
+"at": "s5:sounded"
+},
+"thing": "question"
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ARGUING OVER JESUS",
+"at": "s6:synagogues"
+}
+},
+{
+"at": "s7",
+"recipe": "shadow",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "man4",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A COMMON NAME",
+"at": "s7:slaves"
+}
+},
+{
+"at": "s7:some",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "A TROUBLEMAKER?",
+"at": "s7:troublemaker"
+}
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "elder2",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "THERE IN PERSON?",
+"at": "s8:person"
+}
+},
+{
+"at": "s9",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "TWO SOURCES, ONE ORDER",
+"at": "s9:order"
+},
+"prop": "scroll"
+},
+{
+"at": "s10",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "YOUR GUESS?",
+"at": "s10:guess"
+}
+}
+]
+}

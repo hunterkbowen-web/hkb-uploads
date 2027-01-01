@@ -1,0 +1,303 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "scared",
+"act": "stop"
+}
+],
+"title": "ONE WORD",
+"crowdDo": "shock"
+},
+{
+"at": "h1:and",
+"recipe": "question",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A PLANT?",
+"at": "h2:plant"
+}
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "JEROME",
+"at": "s1:jerome"
+}
+},
+{
+"at": "s1:there",
+"recipe": "rain",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "worried"
+}
+],
+"title": {
+"text": "THEY DIDN'T MATCH",
+"at": "s1:match"
+},
+"thing": "paper"
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BETHLEHEM",
+"at": "s2:bethlehem"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2:studied",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "LEARNING HEBREW",
+"at": "s2:hebrew"
+}
+},
+{
+"at": "s3",
+"recipe": "crowd",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "furious",
+"act": "point"
+}
+],
+"title": {
+"text": "FURIOUS",
+"at": "s3:furious"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "worried",
+"act": "teach"
+}
+],
+"title": {
+"text": "AUGUSTINE WRITES",
+"at": "s4:wrote"
+},
+"blank": false
+},
+{
+"at": "s4:who",
+"recipe": "crowd",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "THE NEW JONAH",
+"at": "s4:jonah"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "elder0",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "A GOURD",
+"at": "s5:gourd"
+}
+},
+{
+"at": "s5:jerome",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "proud"
+}
+],
+"title": {
+"text": "IVY",
+"at": "s5:ivy"
+},
+"prop": "book"
+},
+{
+"at": "s6",
+"recipe": "throw",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "scared",
+"act": "stop"
+}
+],
+"title": {
+"text": "WRONG!",
+"at": "s6:wrong"
+},
+"thing": "paper"
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "sly",
+"act": "teach"
+}
+],
+"title": {
+"text": "NEITHER ONE",
+"at": "s7:neither"
+},
+"blank": false
+},
+{
+"at": "s7:so",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "OLDER TRANSLATORS",
+"at": "s7:older"
+}
+},
+{
+"at": "s8",
+"recipe": "count",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"count": 405,
+"label": "AD"
+},
+{
+"at": "s9",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "proud",
+"act": "bless"
+}
+],
+"title": {
+"text": "A THOUSAND YEARS",
+"at": "s9:thousand"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s10",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "man3",
+"feel": "happy"
+}
+],
+"title": {
+"text": "GUTENBERG'S FIRST",
+"at": "s10:gutenberg"
+},
+"prop": "book"
+}
+]
+}

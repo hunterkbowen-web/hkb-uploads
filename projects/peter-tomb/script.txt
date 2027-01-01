@@ -1,0 +1,13 @@
+# peter-tomb. Fri Apr 9, 10:00 AM Eastern.
+h1 | Under the altar of the biggest church in the world, diggers found a graveyard. | pause .3 | speed .95
+h2 | They were looking for Peter. | pause .45
+s1 | Tradition says the apostle Peter was killed in Rome under Nero, and buried on Vatican Hill. | pause .4
+s2 | Around AD two hundred, a Christian named Gaius wrote that he could point out Peter's monument there. | pause .45
+s3 | In the three hundreds, Constantine built a huge church on that hill. To do it, he buried a whole cemetery, on a steep slope. | pause .45
+s4 | That's a strange place to build, unless the exact spot mattered. | pause .4
+s5 | In nineteen forty, the Vatican began digging under Saint Peter's Basilica, mostly in secret. | pause .4
+s6 | They found a street of Roman tombs. And right below the altar, a small monument from around AD one sixty. | pause .45
+s7 | Nearby were scratched prayers and, in a hollow in a wall, the bones of a sturdy older man. | pause .45
+s8 | In nineteen sixty-eight, Pope Paul the Sixth said Peter's bones had been identified, in a way he found convincing. | pause .45
+s9 | Not everyone agreed. One of the lead diggers never did, and no test can put a name on a bone. | pause .45
+s10 | But by AD one sixty, Christians in Rome were already marking that exact spot. | pause .2 | speed .95

@@ -1,0 +1,13 @@
+# jerome-vulgate. Sat Apr 10, 10:00 AM Eastern.
+h1 | A new Bible translation changed one word, and the church nearly rioted. | pause .3 | speed .95
+h2 | The word was the name of a plant. | pause .45
+s1 | In three eighty-two, the bishop of Rome asked a scholar named Jerome to fix the Latin Bible. There were many versions, and they didn't match. | pause .45
+s2 | Jerome moved to Bethlehem, studied Hebrew with Jewish teachers, and translated the Old Testament from the original language. | pause .45
+s3 | Most Christians were used to versions made from the Greek. Some were furious. | pause .4
+s4 | Augustine wrote to him about a bishop in North Africa who read Jerome's new Jonah aloud in church. | pause .4
+s5 | In the old version, the plant that shaded Jonah was a gourd. Jerome called it ivy. | pause .45
+s6 | The crowd shouted that it was wrong, and the bishop almost lost his congregation. | pause .4
+s7 | Jerome wrote back that the Hebrew word meant neither one. So he followed older translators who wrote ivy. | pause .45
+s8 | He kept going, and finished around four oh five. | pause .35
+s9 | His work became the heart of the Vulgate, the Bible of Western Europe for a thousand years. | pause .45
+s10 | And it was the first major book Gutenberg printed. | pause .2 | speed .95

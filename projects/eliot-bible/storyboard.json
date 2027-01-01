@@ -1,0 +1,296 @@
+{
+"shots": [
+{
+"recipe": "slam",
+"mood": "fire",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": "NOT ENGLISH",
+"prop": "book",
+"burst": false
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": "man3",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "A NATIVE LANGUAGE",
+"at": "h2:native"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "JOHN ELIOT",
+"at": "s1:eliot"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:began",
+"recipe": "talk",
+"mood": "day",
+"set": "garden",
+"cast": [
+{
+"who": "man3",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "man0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "LEARNING WAMPANOAG",
+"at": "s1:wampanoag"
+}
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "man3",
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "JOHN NESUTAN",
+"at": "s2:nesutan"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "man3",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "NO ENGLISH SPELLING",
+"at": "s3:alphabet"
+},
+"blank": false
+},
+{
+"at": "s3:they",
+"recipe": "question",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "man0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "HOW DO YOU SPELL IT?",
+"at": "s3:spell"
+}
+},
+{
+"at": "s4",
+"recipe": "rain",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "man4",
+"feel": "proud"
+}
+],
+"title": {
+"text": "JAMES PRINTER",
+"at": "s4:printer"
+},
+"thing": "paper"
+},
+{
+"at": "s5",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "man4",
+"feel": "joy"
+}
+],
+"title": {
+"text": "1663",
+"at": "s5:sixty-three"
+},
+"prop": "book"
+},
+{
+"at": "s6",
+"recipe": "count",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 1782,
+"label": "FIRST IN ENGLISH"
+},
+{
+"at": "s6:more",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "A CENTURY LATER",
+"at": "s6:century"
+}
+},
+{
+"at": "s7",
+"recipe": "march",
+"mood": "blood",
+"set": "village",
+"title": {
+"text": "KING PHILIP'S WAR",
+"at": "s7:war"
+}
+},
+{
+"at": "s7:many",
+"recipe": "shadow",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": "woman1",
+"feel": "sad"
+},
+{
+"who": "kid1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "SENT TO AN ISLAND",
+"at": "s7:island"
+}
+},
+{
+"at": "s8",
+"recipe": "throw",
+"mood": "fire",
+"set": "village",
+"cast": [
+{
+"who": "man3",
+"feel": "sad",
+"act": "stop"
+}
+],
+"title": {
+"text": "MOST COPIES LOST",
+"at": "s8:lost"
+},
+"thing": "paper"
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern2",
+"feel": "sad"
+}
+],
+"title": {
+"text": "STILL DEBATED",
+"at": "s9:argue"
+}
+},
+{
+"at": "s9:and",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "OR THE COLONY?",
+"at": "s9:colony"
+}
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "woman1",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "BRINGING IT BACK",
+"at": "s10:back"
+},
+"crowdDo": "cheer"
+}
+]
+}

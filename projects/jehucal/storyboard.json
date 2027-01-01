@@ -1,0 +1,311 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "storm",
+"set": "cave",
+"cast": [
+{
+"who": "elder1",
+"feel": "scared"
+}
+],
+"title": "THROWN IN A PIT"
+},
+{
+"at": "h1:archaeologists",
+"recipe": "slam",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "TWO SEALS",
+"at": "h1:seals"
+},
+"prop": "papyrus",
+"burst": false
+},
+{
+"at": "s1",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": {
+"text": "UNDER SIEGE",
+"at": "s1:siege"
+}
+},
+{
+"at": "s1:and",
+"recipe": "talk",
+"mood": "lamp",
+"set": "city",
+"cast": [
+{
+"who": "elder1",
+"feel": "sad",
+"talk": true,
+"act": "open"
+},
+{
+"who": "man0",
+"feel": "angry"
+}
+],
+"title": {
+"text": "SURRENDER",
+"at": "s1:surrender"
+}
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": "elder0",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "PUT HIM TO DEATH",
+"at": "s2:death"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "ZEDEKIAH GAVE IN",
+"at": "s3:in"
+}
+},
+{
+"at": "s3:muddy",
+"recipe": "shadow",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "elder1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "LEFT THERE",
+"at": "s3:left"
+}
+},
+{
+"at": "s4",
+"recipe": "leave",
+"mood": "storm",
+"set": "cave",
+"cast": [
+{
+"who": "elder1",
+"feel": "scared"
+}
+],
+"title": {
+"text": "SINKING",
+"at": "s4:mud"
+}
+},
+{
+"at": "s4:named",
+"recipe": "talk",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "man3",
+"feel": "happy",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "elder1",
+"feel": "joy"
+}
+],
+"title": {
+"text": "EBED-MELECH",
+"at": "s4:pulled"
+}
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THE OFFICIALS' NAMES",
+"at": "s5:names"
+},
+"blank": false
+},
+{
+"at": "s5:jehucal",
+"recipe": "shadow",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": "elder0",
+"feel": "sly"
+},
+{
+"who": "man4",
+"feel": "sly"
+}
+],
+"title": {
+"text": "TWO OF THEM",
+"at": "s5:gedaliah"
+}
+},
+{
+"at": "s6",
+"recipe": "count",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"count": 2005,
+"label": "AD"
+},
+{
+"at": "s6:was",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "EILAT MAZAR",
+"at": "s6:digging"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s6:tiny",
+"recipe": "reveal",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "JEHUCAL",
+"at": "s7:jehucal"
+},
+"prop": "papyrus"
+},
+{
+"at": "s8",
+"recipe": "slam",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "GEDALIAH",
+"at": "s8:gedaliah"
+},
+"prop": "papyrus",
+"burst": false
+},
+{
+"at": "s9",
+"recipe": "page",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THEY SEALED DOCUMENTS",
+"at": "s9:documents"
+},
+"blank": false
+},
+{
+"at": "s9:scholars",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "THE NAMES ARE CLEAR",
+"at": "s9:clear"
+}
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "elder1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "STILL SIGNED",
+"at": "s10:signing"
+}
+}
+]
+}

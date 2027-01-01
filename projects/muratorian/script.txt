@@ -10,4 +10,4 @@ s6 | It rejects letters forged in Paul's name, and says the Shepherd of Hermas c
 s7 | Why? Because Hermas was written, it says, very recently, in our own times. | pause .4
 s8 | That's why most scholars date the list to the late one hundreds. | pause .35
 s9 | A few argue it's from the three hundreds instead. | pause .35
-s10 | Either way, it shows churches sorting their books long before any council. | pause .2 | speed .95
+s10 | If the early date is right, churches were sorting their books long before any council. | pause .2 | speed .95

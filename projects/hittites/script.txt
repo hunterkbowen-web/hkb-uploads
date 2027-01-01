@@ -4,7 +4,7 @@ h2 | Then a whole empire turned up. | pause .45
 s1 | Abraham buys a burial cave from Ephron the Hittite. King David's soldier Uriah is a Hittite too. | pause .4
 s2 | But the Greek and Roman writers barely knew the name, and the Hittite empire had been lost to memory. | pause .45
 s3 | Egyptian records knew them, though, as Kheta, the enemy Ramesses the Second fought at Kadesh. | pause .4
-s4 | Then in nineteen oh six, digs at a village in Turkey, Boğazköy, hit the ruins of Hattusa, the Hittite capital. | pause .45
+s4 | Then in nineteen oh six, digs at ruins near a village in Turkey, Boğazköy, proved they were Hattusa, the Hittite capital. | pause .45
 s5 | They found thousands of clay tablets, a whole royal archive. | pause .4
 s6 | Among them was the Hittite copy of a peace treaty with Ramesses. Egypt carved its own copy at Karnak. | pause .45
 s7 | In nineteen fifteen, a Czech scholar named Bedřich Hrozný cracked their language. It turned out to be the oldest known written Indo-European language. | pause .45

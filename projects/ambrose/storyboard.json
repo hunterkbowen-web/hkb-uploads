@@ -1,0 +1,278 @@
+{
+"shots": [
+{
+"recipe": "talk",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "angry",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "king",
+"feel": "shocked"
+}
+],
+"title": "NO COMMUNION"
+},
+{
+"at": "h1:couldn't",
+"recipe": "close",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "king",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE EMPEROR",
+"at": "h2:over"
+}
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "lamp",
+"set": "city",
+"cast": [
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"count": 390,
+"label": "AD"
+},
+{
+"at": "s1:thessalonica",
+"recipe": "crowd",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "A COMMANDER KILLED",
+"at": "s1:commanders"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s2",
+"recipe": "march",
+"mood": "blood",
+"set": "city",
+"title": {
+"text": "REVENGE",
+"at": "s2:revenge"
+}
+},
+{
+"at": "s2:one",
+"recipe": "rain",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "woman1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "7,000 DEAD?",
+"at": "s2:thousand"
+},
+"thing": "paper"
+},
+{
+"at": "s3",
+"recipe": "shadow",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "sad"
+}
+],
+"title": {
+"text": "AMBROSE OF MILAN",
+"at": "s3:ambrose"
+}
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "A PRIVATE LETTER",
+"at": "s4:letter"
+},
+"blank": false
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "bishop",
+"feel": "angry",
+"look": "camera"
+}
+],
+"title": {
+"text": "REPENT FIRST",
+"at": "s5:repented"
+}
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "sad",
+"talk": true,
+"act": "grief"
+},
+{
+"who": "elder1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "I HAVE SINNED",
+"at": "s6:sinned"
+}
+},
+{
+"at": "s7",
+"recipe": "slam",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE FAMOUS PAINTING",
+"at": "s7:paintings"
+},
+"prop": "portrait",
+"burst": false
+},
+{
+"at": "s7:historians",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "INVENTED LATER",
+"at": "s7:invented"
+}
+},
+{
+"at": "s8",
+"recipe": "walk",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "king",
+"crown": 0,
+"feel": "sad"
+}
+],
+"title": {
+"text": "NO IMPERIAL ROBES",
+"at": "s8:robes"
+},
+"style": "solemn",
+"crowd": true
+},
+{
+"at": "s8:and",
+"recipe": "close",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "king",
+"crown": 0,
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "IN PUBLIC",
+"at": "s8:public"
+}
+},
+{
+"at": "s9",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "welcome"
+}
+],
+"title": {
+"text": "CHRISTMAS",
+"at": "s9:welcomed"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s10:just",
+"recipe": "page",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "bishop",
+"feel": "proud",
+"act": "teach"
+}
+],
+"title": {
+"text": "JUST A LETTER",
+"at": "s10:letter"
+},
+"blank": false
+}
+]
+}
