@@ -1,0 +1,13 @@
+# gethsemane-olives. Mon Mar 15, 10:00 AM Eastern.
+h1 | These olive trees grow in the garden where Jesus prayed the night he was arrested. Some are about nine hundred years old. | pause .3 | speed .95
+h2 | Their roots may be older still. | pause .45
+s1 | Gethsemane sits at the foot of the Mount of Olives, across the valley from the old city of Jerusalem. | pause .4
+s2 | The name means oil press. Olives grew there in Jesus's day. | pause .4
+s3 | The Gospels say he prayed there in anguish, then was arrested by a crowd sent by the chief priests. | pause .45
+s4 | Today, eight ancient olive trees still grow in the garden. | pause .4
+s5 | In twenty twelve, Italian researchers tested wood from three of them. It dated to around the eleven hundreds. | pause .45
+s6 | That makes them some of the oldest olive trees known anywhere. | pause .4
+s7 | And DNA tests showed all eight came from the same parent tree, likely grown from cuttings. | pause .45
+s8 | Olive trees can regrow from their roots after being cut down, so the roots could be older than the trunks. | pause .45
+s9 | Josephus says the Romans cut down the trees around Jerusalem in AD seventy. So these probably aren't the trees Jesus saw. | pause .45
+s10 | But they may have grown from the same ground. | pause .2 | speed .95

@@ -1,0 +1,289 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "dawn",
+"set": "cave",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": "A ROLLING STONE",
+"prop": "chest"
+},
+{
+"at": "h1:only",
+"recipe": "count",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 900,
+"label": "TOMBS"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "magdalene",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "JESUS'S TOMB HAD ONE",
+"at": "h2:one"
+}
+},
+{
+"at": "s1",
+"recipe": "shadow",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A LARGE STONE",
+"at": "s1:stone"
+}
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "magdalene",
+"feel": "worried"
+},
+{
+"who": "woman1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "WHO WILL ROLL IT?",
+"at": "s2:us"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "AMOS KLONER",
+"at": "s3:kloner"
+}
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "SQUARE PLUG STONES",
+"at": "s4:plugs"
+},
+"blank": false
+},
+{
+"at": "s5",
+"recipe": "rain",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "ONLY 4 OF 900",
+"at": "s5:stones"
+},
+"thing": "question"
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"act": "point"
+}
+],
+"title": {
+"text": "RICH FAMILIES",
+"at": "s6:families"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s6:like",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "king",
+"feel": "proud"
+}
+],
+"title": {
+"text": "HEROD'S FAMILY TOMB",
+"at": "s6:herod"
+},
+"prop": "crown"
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A DIFFERENT TOMB?",
+"at": "s7:different"
+}
+},
+{
+"at": "s7:the",
+"recipe": "close",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "A RICH MAN'S TOMB",
+"at": "s7:man"
+}
+},
+{
+"at": "s8",
+"recipe": "walk",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm"
+},
+{
+"who": "soldier1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A COSTLY STONE",
+"at": "s8:stone"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true
+},
+{
+"who": "modern2",
+"feel": "calm",
+"talk": true
+}
+],
+"title": {
+"text": "MAYBE SQUARE",
+"at": "s9:square"
+}
+},
+{
+"at": "s9:since",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "ROLLED OR MOVED?",
+"at": "s9:moved"
+},
+"blank": false
+},
+{
+"at": "s10",
+"recipe": "shadow",
+"mood": "dawn",
+"set": "cave",
+"cast": [
+{
+"who": "magdalene",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "TOO HEAVY TO MOVE",
+"at": "s10:move"
+}
+}
+]
+}

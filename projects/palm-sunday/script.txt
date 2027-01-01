@@ -1,0 +1,13 @@
+# palm-sunday. Sun Mar 21, 10:00 AM Eastern.
+h1 | When Jesus rode into Jerusalem, the crowd waved palm branches. To the Romans, that may have looked like the start of a revolt. | pause .3 | speed .95
+h2 | Here's why. | pause .45
+s1 | It was the week of Passover. Jerusalem was packed with pilgrims. | pause .35
+s2 | Jesus rode in on a donkey, and crowds shouted Hosanna, which means save us. | pause .4
+s3 | The Gospels connect it to the prophet Zechariah: your king comes to you, humble, riding on a donkey. | pause .45
+s4 | John says they waved palm branches. And palms meant something. | pause .4
+s5 | About two hundred years earlier, when Jewish rebels drove out a foreign king, they entered Jerusalem waving palms. | pause .45
+s6 | Later, during the revolts against Rome, Jewish coins were stamped with palm trees. | pause .4
+s7 | So the crowd was greeting Jesus like a national king, with Roman soldiers watching. | pause .4
+s8 | But he didn't come on a war horse. He came on a donkey. | pause .4
+s9 | Five days later, the same city saw him crucified under a sign that read: king of the Jews. | pause .45
+s10 | Palm Sunday starts the week that changed everything. | pause .2 | speed .95

@@ -1,0 +1,284 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "jesus",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": "PALM BRANCHES",
+"crowdDo": "cheer"
+},
+{
+"at": "h1:to",
+"recipe": "shadow",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "soldier0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A REVOLT?",
+"at": "h1:revolt"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "woman0",
+"feel": "happy"
+},
+{
+"who": "man0",
+"feel": "happy"
+},
+{
+"who": "kid1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "PASSOVER",
+"at": "s1:passover"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"act": "bless"
+}
+],
+"title": {
+"text": "HOSANNA",
+"at": "s2:hosanna"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s2:hosanna",
+"recipe": "close",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "kid1",
+"feel": "joy",
+"look": "camera"
+}
+],
+"title": {
+"text": "SAVE US",
+"at": "s2:us"
+}
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "ZECHARIAH 9:9",
+"at": "s3:zechariah"
+},
+"blank": false
+},
+{
+"at": "s3:humble",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ON A DONKEY",
+"at": "s3:donkey"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s4",
+"recipe": "rain",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "PALMS MEANT SOMETHING",
+"at": "s4:something"
+},
+"thing": "star"
+},
+{
+"at": "s5",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": {
+"text": "JEWISH REBELS",
+"at": "s5:rebels"
+}
+},
+{
+"at": "s5:they",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "elder0",
+"feel": "proud",
+"act": "cheer"
+}
+],
+"title": {
+"text": "WAVING PALMS",
+"at": "s5:palms"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s6",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "PALM TREE COINS",
+"at": "s6:palm"
+},
+"prop": "chest"
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"act": "bless"
+}
+],
+"title": {
+"text": "LIKE A KING",
+"at": "s7:king"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s7:with",
+"recipe": "shadow",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "soldier1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "ROMANS WATCHING",
+"at": "s7:watching"
+}
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "NOT A WAR HORSE",
+"at": "s8:horse"
+}
+},
+{
+"at": "s9",
+"recipe": "walk",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "soldier0",
+"feel": "calm"
+},
+{
+"who": "soldier1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "KING OF THE JEWS",
+"at": "s9:jews"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "HOLY WEEK BEGINS",
+"at": "s10:everything"
+},
+"crowdDo": "cheer"
+}
+]
+}

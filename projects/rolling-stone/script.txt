@@ -1,0 +1,13 @@
+# rolling-stone. Sat Mar 20, 10:00 AM Eastern.
+h1 | Archaeologists have found about nine hundred tombs around Jerusalem from Jesus's time. Only a handful had a round rolling stone. | pause .3 | speed .95
+h2 | The Gospels say Jesus's tomb had one. | pause .45
+s1 | The Gospels say a large stone was rolled across the entrance to Jesus's tomb. | pause .35
+s2 | Mark says the women on Easter morning asked: who will roll away the stone for us? | pause .4
+s3 | Archaeologist Amos Kloner studied the tombs around Jerusalem from that period. | pause .4
+s4 | Most were closed with square stones, like plugs pushed into the doorway. | pause .4
+s5 | Only four of about nine hundred had round, rolling stones. | pause .4
+s6 | Those were expensive, and usually belonged to rich families, like the family tomb of King Herod. | pause .45
+s7 | So was Jesus's tomb different? The Gospels say it belonged to Joseph of Arimathea, a rich man. | pause .45
+s8 | That would fit a rare, costly stone. | pause .35
+s9 | Kloner himself thought Jesus's tomb more likely had a square stone, since the Greek word for rolled can mean moved. | pause .45
+s10 | Either way, it took more than a few women to move it. | pause .2 | speed .95

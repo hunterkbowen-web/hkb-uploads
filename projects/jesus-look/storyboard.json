@@ -1,0 +1,304 @@
+{
+"shots": [
+{
+"recipe": "question",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "worried"
+}
+],
+"title": "WHAT DID HE LOOK LIKE?"
+},
+{
+"at": "h1:not",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "sly",
+"act": "point"
+}
+],
+"title": {
+"text": "THE BIBLE NEVER SAYS",
+"at": "h1:face"
+},
+"blank": false
+},
+{
+"at": "h2",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "WHAT HISTORIANS SAY",
+"at": "h2:say"
+}
+},
+{
+"at": "s1",
+"recipe": "rain",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "disciple2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NO DESCRIPTION",
+"at": "s1:appearance"
+},
+"thing": "question"
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "JOAN TAYLOR",
+"at": "s2:taylor"
+}
+},
+{
+"at": "s3",
+"recipe": "count",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"count": 165,
+"label": "CM TALL"
+},
+{
+"at": "s3:with",
+"recipe": "walk",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+},
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DARK HAIR, BROWN EYES",
+"at": "s3:eyes"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s4",
+"recipe": "crowd",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "HARD TO PICK OUT",
+"at": "s4:out"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s4:which",
+"recipe": "shadow",
+"mood": "grim",
+"set": "garden",
+"cast": [
+{
+"who": "judas",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A KISS",
+"at": "s4:kiss"
+}
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "SHORT HAIR",
+"at": "s5:disgrace"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "A SHORT BEARD",
+"at": "s6:beard"
+}
+},
+{
+"at": "s7",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "jesus",
+"feel": "happy"
+},
+{
+"who": "disciple0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "STRONG AND LEAN",
+"at": "s7:lean"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s8",
+"recipe": "reveal",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE GOOD SHEPHERD",
+"at": "s8:shepherd"
+},
+"prop": "lamp"
+},
+{
+"at": "s8:show",
+"recipe": "close",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "shepherd0",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "YOUNG, NO BEARD",
+"at": "s8:beardless"
+}
+},
+{
+"at": "s9",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"act": "bless"
+}
+],
+"title": {
+"text": "LONG HAIR CAME LATER",
+"at": "s9:later"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s9:modeled",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "KINGS AND GODS",
+"at": "s9:gods"
+},
+"blank": false
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "jesus",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "ORDINARY-LOOKING",
+"at": "s10:point"
+}
+}
+]
+}

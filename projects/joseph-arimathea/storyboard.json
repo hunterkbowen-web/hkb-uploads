@@ -1,0 +1,431 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a",
+"age": 1
+},
+"feel": "worried"
+}
+],
+"title": "HE ASKED FOR THE BODY",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "h1:walked",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "pilate",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "TO PILATE",
+"at": "h1:pilate"
+}
+},
+{
+"at": "h2",
+"recipe": "march",
+"mood": "dawn",
+"set": "city",
+"title": {
+"text": "AROUND THE CROSS, EP. 8",
+"at": "h2:eight"
+}
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a",
+"age": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "JOSEPH OF ARIMATHEA",
+"at": "s1:arimathea"
+}
+},
+{
+"at": "s1:he",
+"recipe": "crowd",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a",
+"age": 1
+},
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "RICH AND RESPECTED",
+"at": "s1:respected"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a",
+"age": 1
+},
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "ON THE COUNCIL",
+"at": "s2:council"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a",
+"age": 1
+},
+"feel": "worried",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "elder0",
+"feel": "angry"
+}
+],
+"title": {
+"text": "HE DIDN'T AGREE",
+"at": "s3:decision"
+}
+},
+{
+"at": "s3:john",
+"recipe": "shadow",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a",
+"age": 1
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "A SECRET DISCIPLE",
+"at": "s3:secret"
+}
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "storm",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a",
+"age": 1
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "HE TOOK COURAGE",
+"at": "s4:courage"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a",
+"age": 1
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "A RISKY ASK",
+"at": "s5:risky"
+}
+},
+{
+"at": "s5:crucified",
+"recipe": "rain",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A COMMON GRAVE",
+"at": "s5:grave"
+},
+"thing": "paper"
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "pilate",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a",
+"age": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "PILATE AGREED",
+"at": "s6:agreed"
+}
+},
+{
+"at": "s6:laid",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "cave",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a",
+"age": 1
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "A NEW TOMB",
+"at": "s6:tomb"
+},
+"prop": "lamp"
+},
+{
+"at": "s7",
+"recipe": "walk",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8a8a",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44",
+"age": 1
+},
+"feel": "sad"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a",
+"age": 1
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "NICODEMUS",
+"at": "s7:nicodemus"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "LIKELY TRUE",
+"at": "s8:true"
+}
+},
+{
+"at": "s8:because",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "STRANGE TO INVENT",
+"at": "s8:invent"
+}
+},
+{
+"at": "s9",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "knight",
+"feel": "proud",
+"act": "hold"
+}
+],
+"title": {
+"text": "THE HOLY GRAIL?",
+"at": "s9:grail"
+},
+"blank": false
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "disciple0",
+"feel": "worried",
+"act": "open"
+}
+],
+"title": {
+"text": "NEXT: HOLY WEEK",
+"at": "s10:week"
+},
+"crowdDo": "murmur"
+}
+]
+}

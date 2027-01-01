@@ -1,0 +1,13 @@
+# jesus-look. Wed Mar 17, 10:00 AM Eastern.
+h1 | The Bible never says what Jesus looked like. Not his height, his hair, or his face. | pause .3 | speed .95
+h2 | So what can historians actually say? | pause .45
+s1 | The Gospels describe what Jesus did and said, but never his appearance. | pause .35
+s2 | Historian Joan Taylor studied skeletons and records of Jewish men in Judea at the time. | pause .4
+s3 | The average man was about five foot five, with brown eyes, dark hair, and olive to brown skin. | pause .45
+s4 | Jesus was probably a lot like that. Most people in the crowd couldn't pick him out, which may be why Judas had to point him out with a kiss. | pause .45
+s5 | His hair was probably fairly short. Paul says long hair on a man was a disgrace. | pause .4
+s6 | He likely had a short beard, like most Jewish men of the time. | pause .4
+s7 | And as a carpenter or builder who walked everywhere, he was probably strong and lean. | pause .4
+s8 | The earliest Christian pictures of Jesus, from the two hundreds, show him young and beardless, often as a shepherd. | pause .45
+s9 | The long-haired, bearded Jesus mostly came later, modeled partly on images of kings and gods. | pause .4
+s10 | An ordinary-looking man. Which might be the point. | pause .2 | speed .95

@@ -1,0 +1,348 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "blood",
+"set": "cave",
+"cast": [
+{
+"who": "man1",
+"feel": "sly"
+}
+],
+"title": "DEATH FOR TOMB ROBBERS"
+},
+{
+"at": "h1:someone",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "village",
+"cast": [
+{
+"who": "monk",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "SENT FROM NAZARETH",
+"at": "h1:nazareth"
+},
+"prop": "papyrus"
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "ABOUT JESUS?",
+"at": "h2:jesus"
+}
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"count": 1878,
+"label": "AD"
+},
+{
+"at": "s1:was",
+"recipe": "walk",
+"mood": "modern",
+"set": "city",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "TO PARIS",
+"at": "s1:paris"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "EDICT OF CAESAR",
+"at": "s2:caesar"
+}
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "TOMBS UNDISTURBED",
+"at": "s3:forever"
+},
+"blank": false
+},
+{
+"at": "s3:anyone",
+"recipe": "rain",
+"mood": "blood",
+"set": "cave",
+"cast": [
+{
+"who": "man1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "FACE DEATH",
+"at": "s3:death"
+},
+"thing": "paper"
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "UNUSUALLY HARSH",
+"at": "s4:harsh"
+}
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "sly",
+"act": "point"
+}
+],
+"title": {
+"text": "THE STOLEN BODY STORY",
+"at": "s5:body"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s5:that",
+"recipe": "walk",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "disciple0",
+"feel": "worried"
+},
+{
+"who": "disciple1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "STOLE THE BODY?",
+"at": "s5:stole"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "s6",
+"recipe": "shadow",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "CLAUDIUS?",
+"at": "s6:claudius"
+}
+},
+{
+"at": "s7",
+"recipe": "rain",
+"mood": "dawn",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "MARBLE TESTS, 2020",
+"at": "s7:twenty:2"
+},
+"thing": "question"
+},
+{
+"at": "s7:came",
+"recipe": "walk",
+"mood": "day",
+"set": "open",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+},
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "FROM KOS",
+"at": "s7:kos"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s8",
+"recipe": "reveal",
+"mood": "grim",
+"set": "cave",
+"cast": [
+{
+"who": "man0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A LOOTED TOMB",
+"at": "s8:looted"
+},
+"prop": "chest"
+},
+{
+"at": "s8:and",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "LATER, NAZARETH",
+"at": "s8:nazareth"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "PROBABLY NOT JESUS",
+"at": "s9:jesus"
+}
+},
+{
+"at": "s10",
+"recipe": "walk",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "magdalene",
+"feel": "shocked"
+},
+{
+"who": "woman1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "AN EMPTY TOMB",
+"at": "s10:empty"
+},
+"style": "hurry",
+"crowd": false
+}
+]
+}

@@ -1,0 +1,13 @@
+# upper-room. Tue Mar 16, 10:00 AM Eastern.
+h1 | Millions of pilgrims visit the room where the Last Supper is said to have happened. But the room they see was built over a thousand years later. | pause .3 | speed .95
+h2 | The story of the building is wild. | pause .45
+s1 | The Gospels say Jesus ate his last meal with his disciples in a large upstairs room in Jerusalem. | pause .4
+s2 | Acts says the disciples gathered in an upper room after he was gone. | pause .4
+s3 | Christians have pointed to one spot on Mount Zion for a very long time. A fourth-century writer says a small church stood there early on. | pause .45
+s4 | The room you can visit today, called the Cenacle, was built by Crusaders and Franciscan friars, in the Gothic style, with pointed arches. | pause .45
+s5 | Underneath it, a medieval tradition placed the tomb of King David. | pause .4
+s6 | That made the building holy to Jews and Muslims too. | pause .4
+s7 | In the fifteen twenties, the Ottomans turned the Upper Room into a mosque. You can still see the prayer niche in the wall. | pause .45
+s8 | For centuries, Christians weren't allowed to hold services there. | pause .4
+s9 | Today, all three faiths still share the building, and argue over it. | pause .4
+s10 | Not the original room. But maybe the original spot. | pause .2 | speed .95

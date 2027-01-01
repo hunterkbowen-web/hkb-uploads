@@ -1,0 +1,300 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "jesus",
+"feel": "sad"
+}
+],
+"title": "WHERE JESUS PRAYED",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "h1:some",
+"recipe": "count",
+"mood": "lamp",
+"set": "garden",
+"cast": [
+{
+"who": "monk",
+"feel": "shocked"
+}
+],
+"count": 900,
+"label": "YEARS OLD"
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "monk",
+"feel": "sly"
+}
+],
+"title": {
+"text": "OLDER ROOTS?",
+"at": "h2:older"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "MOUNT OF OLIVES",
+"at": "s1:olives"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:across",
+"recipe": "close",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "ACROSS FROM JERUSALEM",
+"at": "s1:jerusalem"
+}
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "OIL PRESS",
+"at": "s2:press"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "jesus",
+"feel": "sad",
+"look": "up"
+}
+],
+"title": {
+"text": "HE PRAYED",
+"at": "s3:anguish"
+}
+},
+{
+"at": "s3:then",
+"recipe": "march",
+"mood": "night",
+"set": "garden",
+"title": {
+"text": "ARRESTED",
+"at": "s3:arrested"
+}
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "8 ANCIENT TREES",
+"at": "s4:trees"
+},
+"prop": "lamp"
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ITALIAN RESEARCHERS",
+"at": "s5:researchers"
+}
+},
+{
+"at": "s5:it",
+"recipe": "count",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 1100,
+"label": "AD"
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "day",
+"set": "garden",
+"cast": [
+{
+"who": "monk",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "AMONG THE OLDEST",
+"at": "s6:oldest"
+}
+},
+{
+"at": "s7",
+"recipe": "rain",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "ONE PARENT TREE",
+"at": "s7:tree"
+},
+"thing": "paper"
+},
+{
+"at": "s8",
+"recipe": "shadow",
+"mood": "grim",
+"set": "garden",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "REGROW FROM ROOTS",
+"at": "s8:roots"
+}
+},
+{
+"at": "s8:so",
+"recipe": "rain",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "OLDER ROOTS",
+"at": "s8:trunks"
+},
+"thing": "star"
+},
+{
+"at": "s9",
+"recipe": "march",
+"mood": "fire",
+"set": "garden",
+"title": {
+"text": "CUT DOWN, AD 70",
+"at": "s9:seventy"
+}
+},
+{
+"at": "s9:so",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOT THE SAME TREES",
+"at": "s9:saw"
+}
+},
+{
+"at": "s10",
+"recipe": "walk",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm"
+},
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE SAME GROUND",
+"at": "s10:ground"
+},
+"style": "solemn",
+"crowd": false
+}
+]
+}

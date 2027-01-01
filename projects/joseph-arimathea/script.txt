@@ -1,0 +1,13 @@
+# joseph-arimathea. Fri Mar 19, 10:00 AM Eastern.
+h1 | A member of the council that condemned Jesus walked up to Pilate and asked for his body. | pause .3 | speed .95
+h2 | Around the Cross, episode eight. | pause .45
+s1 | His name was Joseph, from a town called Arimathea. He was rich, and respected. | pause .35
+s2 | Mark says he was on the council, and was waiting for the kingdom of God. | pause .4
+s3 | Luke adds that he hadn't agreed with their decision. John says he was a disciple, but in secret, out of fear. | pause .45
+s4 | When Jesus died, Mark says Joseph took courage and went to Pilate. | pause .4
+s5 | Asking for the body of a man executed for treason was risky. Crucified bodies were often left on the cross, or thrown in a common grave. | pause .45
+s6 | Pilate agreed. Joseph wrapped the body in linen, and laid it in a new tomb cut into the rock. | pause .45
+s7 | John says Nicodemus helped, bringing about seventy-five pounds of spices. | pause .4
+s8 | Many historians think the burial story is likely true, because it would be a strange detail to invent: a council member burying Jesus. | pause .45
+s9 | Later legends took Joseph to England with the Holy Grail. Those are medieval stories. | pause .4
+s10 | Next week, Holy Week: what happened to the disciples after the cross. | pause .2 | speed .95

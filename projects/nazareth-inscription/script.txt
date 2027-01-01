@@ -1,0 +1,13 @@
+# nazareth-inscription. Thu Mar 18, 10:00 AM Eastern.
+h1 | A Roman emperor ordered death for anyone who moved bodies out of tombs. Someone sent that order from Nazareth. | pause .3 | speed .95
+h2 | Was it about Jesus? | pause .45
+s1 | In eighteen seventy-eight, a marble slab from Nazareth was sent to a collector in Paris. | pause .4
+s2 | Its Greek inscription is titled: edict of Caesar. | pause .4
+s3 | It says tombs must stay undisturbed forever. Anyone who moves a body with bad intent, or breaks the sealing stones, should face death. | pause .45
+s4 | That's unusually harsh. Tomb robbing was normally punished with a fine. | pause .4
+s5 | Matthew's Gospel says the priests spread a story that Jesus's disciples stole his body from the tomb. | pause .45
+s6 | So some wondered if an emperor, maybe Claudius, was reacting to that rumor. | pause .4
+s7 | But in twenty twenty, tests on the marble showed it came from the Greek island of Kos, not from Galilee. | pause .45
+s8 | It may have been set up on Kos after a tomb was looted there, and only later ended up in Nazareth. | pause .45
+s9 | So it probably isn't about Jesus. But it shows how seriously Romans took a disturbed tomb. | pause .4
+s10 | Which is why an empty one would have caused such a stir. | pause .2 | speed .95
