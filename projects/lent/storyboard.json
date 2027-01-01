@@ -1,17 +1,18 @@
 {
 "shots": [
 {
-"recipe": "count",
-"mood": "lamp",
+"recipe": "crowd",
+"mood": "gold",
 "set": "temple",
 "cast": [
 {
 "who": "bishop",
-"feel": "calm"
+"feel": "sly",
+"act": "open"
 }
 ],
-"count": 46,
-"label": "DAYS"
+"title": "46, NOT 40",
+"crowdDo": "murmur"
 },
 {
 "at": "h1:count",
