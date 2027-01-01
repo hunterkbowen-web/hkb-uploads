@@ -1,0 +1,27 @@
+# LONG VIDEO, YouTube only, 16:9. The Shroud of Turin, fairly. Sat Apr 3, 4:00 PM Eastern.
+a1 | This cloth has the faint image of a man who seems to have been beaten and crucified. Millions believe it's the burial cloth of Jesus. | pause .35 | speed .95 | chapter The cloth
+a2 | In nineteen eighty-eight, three labs tested it. Here's what they found, and why the argument isn't over. | pause .6
+b1 | The Shroud of Turin is a linen cloth about four and a half meters long. | pause .35 | chapter What it is
+b2 | On it is a faint, straw-colored image of a man, front and back, with marks like wounds on the wrists, feet, and side. | pause .6
+c1 | Its clear history begins in the thirteen fifties, in the French village of Lirey. | pause .35 | chapter First records
+c2 | Around thirteen eighty-nine, the local bishop wrote that an artist had confessed to painting it. | pause .4
+c3 | Supporters answer that no copy of that confession survives, and that the bishop had his own reasons to object. | pause .6
+d1 | In fifteen thirty-two, the cloth was nearly destroyed in a chapel fire. Nuns sewed patches over the burn holes. | pause .6 | chapter Fire
+e1 | Then in eighteen ninety-eight, a lawyer named Secondo Pia photographed it. | pause .35 | chapter The negative
+e2 | On his glass negative, the image looked clearer, like a photograph. That surprised everyone. | pause .6
+f1 | In nineteen eighty-eight, the Church allowed a small strip to be cut from one corner. | pause .35 | chapter The test
+f2 | Labs in Arizona, Oxford, and Zurich carbon-dated pieces of it. | pause .4
+f3 | Their result, published in Nature, put the linen between twelve sixty and thirteen ninety, with ninety-five percent confidence. | pause .4
+f4 | That matches the date of its first records. | pause .6
+g1 | But critics push back. | pause .35 | chapter The critics
+g2 | In two thousand five, chemist Raymond Rogers argued the sample came from a repaired area, mixed with newer thread. | pause .4
+g3 | Others who studied the labs' raw data said the results weren't as even as reported. | pause .4
+g4 | But a textile expert who restored the cloth, Mechthild Flury-Lemberg, found no sign of such a repair. | pause .6
+h1 | There's another open question: how the image got there. | pause .35 | chapter The image
+h2 | A team of American scientists in nineteen seventy-eight reported they found no paint that explained the main image. | pause .4
+h3 | Skeptics, like microscopist Walter McCrone, said they did find pigment. | pause .4
+h4 | Artists and scientists have made images like it, but none that everyone accepts as a full match. | pause .6
+i1 | So where does the Church stand? | pause .35 | chapter The Church's view
+i2 | The Catholic Church has never officially said it's real or fake. Pope Francis called it an icon of a man scourged and crucified. | pause .4
+i3 | The faith never rested on it. But it's one of the most studied objects in the world. | pause .45
+i4 | What do you think it is? | pause .3 | speed .95

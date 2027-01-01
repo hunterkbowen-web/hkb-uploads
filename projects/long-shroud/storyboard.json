@@ -1,0 +1,574 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "man1",
+"feel": "shocked"
+}
+],
+"title": "1. THE CLOTH",
+"prop": "scroll"
+},
+{
+"at": "a1:millions",
+"recipe": "crowd",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "MILLIONS BELIEVE",
+"at": "a1:believe"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "a2",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 1988,
+"label": "THE TEST"
+},
+{
+"at": "a2:here's",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOT OVER",
+"at": "a2:over"
+}
+},
+{
+"at": "b1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "2. WHAT IT IS",
+"blank": false
+},
+{
+"at": "b2",
+"recipe": "shadow",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A FAINT IMAGE",
+"at": "b2:image"
+}
+},
+{
+"at": "b2:with",
+"recipe": "close",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "man1",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "WOUNDS",
+"at": "b2:wrists"
+}
+},
+{
+"at": "c1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"title": "3. FIRST RECORDS",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "c2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "PAINTED?",
+"at": "c2:painting"
+}
+},
+{
+"at": "c3",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO CONFESSION SURVIVES",
+"at": "c3:survives"
+}
+},
+{
+"at": "c3:and",
+"recipe": "shadow",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "sly"
+}
+],
+"title": {
+"text": "HIS OWN REASONS",
+"at": "c3:reasons"
+}
+},
+{
+"at": "d1",
+"recipe": "throw",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "monk",
+"feel": "scared",
+"act": "stop"
+}
+],
+"title": "4. FIRE",
+"thing": "paper"
+},
+{
+"at": "d1:nuns",
+"recipe": "rain",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "PATCHES",
+"at": "d1:patches"
+},
+"thing": "paper"
+},
+{
+"at": "e1",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+}
+],
+"title": "5. THE NEGATIVE",
+"prop": "portrait"
+},
+{
+"at": "e2",
+"recipe": "slam",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "LIKE A PHOTO",
+"at": "e2:photograph"
+},
+"prop": "portrait",
+"burst": false
+},
+{
+"at": "f1",
+"recipe": "crowd",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": "6. THE TEST",
+"crowdDo": "murmur"
+},
+{
+"at": "f2",
+"recipe": "march",
+"mood": "dawn",
+"set": "plain",
+"title": {
+"text": "THREE LABS",
+"at": "f2:labs"
+}
+},
+{
+"at": "f3",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "NATURE, 1989",
+"at": "f3:nature"
+},
+"blank": false
+},
+{
+"at": "f3:between",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 1260,
+"label": "TO 1390 AD"
+},
+{
+"at": "f4",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "MATCHES THE RECORDS",
+"at": "f4:records"
+}
+},
+{
+"at": "g1",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": "7. THE CRITICS"
+},
+{
+"at": "g2:chemist",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A REPAIRED CORNER?",
+"at": "g2:repaired"
+},
+"prop": "book"
+},
+{
+"at": "g3",
+"recipe": "page",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THE RAW DATA",
+"at": "g3:data"
+},
+"blank": false
+},
+{
+"at": "g4",
+"recipe": "rain",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "SHE RESTORED IT",
+"at": "g4:restored"
+},
+"thing": "paper"
+},
+{
+"at": "g4:found",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "NO REPAIR FOUND",
+"at": "g4:repair"
+}
+},
+{
+"at": "h1",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": "8. THE IMAGE"
+},
+{
+"at": "h2",
+"recipe": "count",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"count": 1978,
+"label": "AD"
+},
+{
+"at": "h2:reported",
+"recipe": "crowd",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "NO PAINT FOUND",
+"at": "h2:paint"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "h3",
+"recipe": "shadow",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "PIGMENT",
+"at": "h3:pigment"
+}
+},
+{
+"at": "h4",
+"recipe": "talk",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "COPIES MADE",
+"at": "h4:made"
+}
+},
+{
+"at": "h4:but",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO FULL MATCH",
+"at": "h4:match"
+}
+},
+{
+"at": "i1",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "bless"
+}
+],
+"title": "9. THE CHURCH'S VIEW",
+"crowdDo": "murmur"
+},
+{
+"at": "i2:pope",
+"recipe": "close",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "AN ICON",
+"at": "i2:icon"
+}
+},
+{
+"at": "i3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "NOT THE FOUNDATION",
+"at": "i3:faith"
+},
+"blank": false
+},
+{
+"at": "i3:but",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHAT DO YOU THINK?",
+"at": "i4:think"
+}
+}
+]
+}

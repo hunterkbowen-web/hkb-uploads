@@ -1,0 +1,612 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "crowd",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": "1. TWELVE MEN",
+"crowdDo": "murmur"
+},
+{
+"at": "a1:church",
+"recipe": "shadow",
+"mood": "blood",
+"set": "rome",
+"cast": [
+{
+"who": "soldier0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "DIED FOR IT?",
+"at": "a1:died"
+}
+},
+{
+"at": "a2",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "HISTORY OR LEGEND?",
+"at": "a2:legend"
+}
+},
+{
+"at": "a2:let's",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THE SOURCES",
+"at": "a2:sources"
+},
+"blank": false
+},
+{
+"at": "b1",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm"
+}
+],
+"title": "2. WHAT THE BIBLE SAYS",
+"prop": "book"
+},
+{
+"at": "b2",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "HEROD AGRIPPA",
+"at": "b2:agrippa"
+}
+},
+{
+"at": "b2:had",
+"recipe": "throw",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "soldier1",
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": {
+"text": "BY THE SWORD, AD 44",
+"at": "b2:sword"
+},
+"thing": "paper"
+},
+{
+"at": "b3",
+"recipe": "shadow",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "judas",
+"feel": "sad"
+}
+],
+"title": {
+"text": "JUDAS",
+"at": "b3:judas"
+}
+},
+{
+"at": "b3:acts",
+"recipe": "crowd",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "disciple3",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "MATTHIAS CHOSEN",
+"at": "b3:matthias"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "c1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "disciple0",
+"feel": "calm"
+}
+],
+"title": "3. PETER",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "c2:the",
+"recipe": "close",
+"mood": "lamp",
+"set": "garden",
+"cast": [
+{
+"who": "disciple0",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "STRETCHED-OUT HANDS",
+"at": "c2:hands"
+}
+},
+{
+"at": "c3",
+"recipe": "count",
+"mood": "lamp",
+"set": "rome",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm"
+}
+],
+"count": 96,
+"label": "AD"
+},
+{
+"at": "c3:from",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "1 CLEMENT",
+"at": "c3:clement"
+},
+"blank": false
+},
+{
+"at": "c4",
+"recipe": "shadow",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": "soldier0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NERO'S ROME",
+"at": "c4:nero"
+}
+},
+{
+"at": "c4:the",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "UPSIDE DOWN?",
+"at": "c4:upside"
+}
+},
+{
+"at": "d1",
+"recipe": "march",
+"mood": "dawn",
+"set": "plain",
+"title": "4. PAUL"
+},
+{
+"at": "d2",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "disciple4",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "king",
+"feel": "sly"
+}
+],
+"title": {
+"text": "BEFORE RULERS",
+"at": "d2:rulers"
+}
+},
+{
+"at": "d2:and",
+"recipe": "shadow",
+"mood": "blood",
+"set": "rome",
+"cast": [
+{
+"who": "soldier1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "BEHEADED",
+"at": "d2:beheaded"
+}
+},
+{
+"at": "e1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "disciple1",
+"feel": "calm"
+}
+],
+"title": "5. JOHN",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "e2:was",
+"recipe": "reveal",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "disciple1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "PATMOS",
+"at": "e2:patmos"
+},
+"prop": "scroll"
+},
+{
+"at": "e3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "IRENAEUS",
+"at": "e3:irenaeus"
+},
+"blank": false
+},
+{
+"at": "e3:most",
+"recipe": "close",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "disciple1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "DIED OLD",
+"at": "e3:naturally"
+}
+},
+{
+"at": "f1",
+"recipe": "crowd",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "disciple2",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": "6. THE OTHERS",
+"crowdDo": "murmur"
+},
+{
+"at": "f2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "disciple2",
+"feel": "proud"
+}
+],
+"title": {
+"text": "THOMAS TO INDIA",
+"at": "f2:india"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "f2:the",
+"recipe": "shadow",
+"mood": "grim",
+"set": "village",
+"cast": [
+{
+"who": "disciple3",
+"feel": "sad"
+}
+],
+"title": {
+"text": "AN X-SHAPED CROSS?",
+"at": "f2:x-shaped"
+}
+},
+{
+"at": "f3",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ARMENIA OR INDIA",
+"at": "f3:armenia"
+}
+},
+{
+"at": "f3:others",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "COMPETING STORIES",
+"at": "f3:stories"
+}
+},
+{
+"at": "g1",
+"recipe": "slam",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": "7. HOW SURE ARE WE?",
+"prop": "book",
+"burst": false
+},
+{
+"at": "g2:he",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "VERY PROBABLE",
+"at": "g2:probable"
+},
+"prop": "book"
+},
+{
+"at": "g3",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "POSSIBLE, OR PLAUSIBLE",
+"at": "g3:plausible"
+}
+},
+{
+"at": "g4",
+"recipe": "close",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "JAMES, BROTHER OF JESUS",
+"at": "g4:brother"
+}
+},
+{
+"at": "g4:the:2",
+"recipe": "throw",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "elder0",
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": {
+"text": "STONED, AD 62",
+"at": "g4:stoned"
+},
+"thing": "paper"
+},
+{
+"at": "h1",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": "8. WHY IT MATTERS",
+"crowdDo": "cheer"
+},
+{
+"at": "h2:the",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THEY KEPT SAYING IT",
+"at": "h2:cost"
+},
+"blank": false
+},
+{
+"at": "h3",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOT PROOF",
+"at": "h3:true"
+}
+},
+{
+"at": "h4",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THEY BELIEVED IT",
+"at": "h4:believed"
+}
+},
+{
+"at": "h5",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHO'S NEXT?",
+"at": "h5:next"
+}
+}
+]
+}
