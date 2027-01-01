@@ -1,0 +1,14 @@
+# Caiaphas. Around the Cross, episode 2. Fri Jan 8, 10 AM Eastern.
+h1 | The man who put Jesus on trial may have turned up in a box of bones. | pause .3 | speed .95
+h2 | But first, the night he met Jesus. | pause .45
+s1 | His name was Joseph Caiaphas, high priest in Jerusalem for about eighteen years. | pause .35
+s2 | Weeks earlier, John says, Caiaphas told the council: better one man die than the whole nation perish. | pause .45
+s3 | Then came the night of the arrest. Guards brought Jesus from the garden to the high priest's house. | pause .4
+s4 | The council gathered. Witnesses spoke against him. But Mark says their stories didn't agree. | pause .4
+s5 | Jesus said nothing. So Caiaphas asked him straight out: are you the Messiah, the Son of the Blessed One? | pause .5
+s6 | Jesus answered: I am. And you will see the Son of Man seated at the right hand of power. | pause .55 | speed .92
+s7 | Caiaphas tore his robes. Why do we need witnesses? You've heard the blasphemy. | pause .45
+s8 | By morning they took Jesus to Pilate. And out in the courtyard, one of his friends was about to deny him. | pause .45
+s9 | In nineteen ninety, workers in Jerusalem broke into a burial cave. Inside was a bone box, inscribed: Joseph, son of Caiaphas. | pause .4
+s10 | Many scholars think it belonged to the high priest's family. Some disagree. | pause .35
+s11 | Either way, the man who judged Jesus was real. | pause .2 | speed .95

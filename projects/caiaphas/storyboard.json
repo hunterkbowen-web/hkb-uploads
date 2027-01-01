@@ -1,0 +1,479 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "grim",
+"set": "cave",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": "A BOX OF BONES",
+"prop": "chest"
+},
+{
+"at": "h1:may",
+"recipe": "close",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "elder1",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE HIGH PRIEST",
+"at": "h1:trial"
+}
+},
+{
+"at": "h2",
+"recipe": "walk",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "guard0",
+"feel": "angry"
+},
+{
+"who": "jesus",
+"feel": "calm"
+},
+{
+"who": "guard1",
+"feel": "angry"
+}
+],
+"title": {
+"text": "THAT NIGHT",
+"at": "h2:night"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s1",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "JOSEPH CAIAPHAS",
+"at": "s1:caiaphas"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s1:for",
+"recipe": "count",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "proud"
+}
+],
+"count": 18,
+"label": "YEARS"
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": "elder1",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "elder0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ONE MAN",
+"at": "s2:man"
+}
+},
+{
+"at": "s2:than",
+"recipe": "close",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE WHOLE NATION",
+"at": "s2:nation"
+}
+},
+{
+"at": "s3",
+"recipe": "march",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "guard2",
+"feel": "angry"
+}
+],
+"title": {
+"text": "THE ARREST",
+"at": "s3:arrest"
+}
+},
+{
+"at": "s3:guards",
+"recipe": "walk",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "guard0",
+"feel": "angry"
+},
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE HIGH PRIEST'S HOUSE",
+"at": "s3:house"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s4",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm",
+"act": "stop"
+}
+],
+"title": {
+"text": "THE COUNCIL",
+"at": "s4:council"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s4:spoke",
+"recipe": "talk",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "man1",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man3",
+"feel": "angry",
+"talk": true
+}
+],
+"title": {
+"text": "WITNESSES",
+"at": "s4:against"
+}
+},
+{
+"at": "s4:but",
+"recipe": "question",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "elder0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "THEY DIDN'T AGREE",
+"at": "s4:agree"
+}
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"look": "down"
+}
+],
+"title": {
+"text": "SILENCE",
+"at": "s5:nothing"
+}
+},
+{
+"at": "s5:asked",
+"recipe": "shadow",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "elder1",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "ARE YOU THE MESSIAH?",
+"at": "s5:messiah"
+}
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "I AM",
+"at": "s6:am"
+}
+},
+{
+"at": "s6:and",
+"recipe": "rain",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE RIGHT HAND OF POWER",
+"at": "s6:power"
+},
+"thing": "star"
+},
+{
+"at": "s7",
+"recipe": "slam",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "elder1",
+"feel": "furious",
+"act": "stop"
+},
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TORE HIS ROBES",
+"at": "s7:robes"
+}
+},
+{
+"at": "s7:you've",
+"recipe": "crowd",
+"mood": "blood",
+"set": "hall",
+"cast": [
+{
+"who": "elder1",
+"feel": "furious",
+"act": "point"
+}
+],
+"title": {
+"text": "BLASPHEMY",
+"at": "s7:blasphemy"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s8",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "guard1",
+"feel": "angry"
+},
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TO PILATE",
+"at": "s8:pilate"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s8:and",
+"recipe": "shadow",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "disciple0",
+"feel": "scared"
+}
+],
+"title": {
+"text": "THE COURTYARD",
+"at": "s8:courtyard"
+}
+},
+{
+"at": "s9",
+"recipe": "count",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"count": 1990,
+"label": "AD"
+},
+{
+"at": "s9:broke",
+"recipe": "walk",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "modern1",
+"feel": "scared"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A BURIAL CAVE",
+"at": "s9:cave"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s9:inside",
+"recipe": "reveal",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "SON OF CAIAPHAS",
+"at": "s9:caiaphas"
+},
+"prop": "chest"
+},
+{
+"at": "s10",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "sly",
+"talk": true
+}
+],
+"title": {
+"text": "MANY SAY YES",
+"at": "s10:family"
+}
+},
+{
+"at": "s10:some",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "SOME DISAGREE",
+"at": "s10:disagree"
+}
+},
+{
+"at": "s11",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "HE WAS REAL",
+"at": "s11:real"
+}
+}
+]
+}
