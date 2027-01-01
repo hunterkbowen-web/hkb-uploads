@@ -1,0 +1,12 @@
+# politarchs. Fri Jan 29, 5:00 PM Eastern (TikTok only).
+h1 | The book of Acts uses a job title found in no other ancient book. | pause .3 | speed .95
+h2 | Then archaeologists found it carved in stone. | pause .45
+s1 | In Acts seventeen, Paul preaches in Thessalonica, in northern Greece, and a riot breaks out. | pause .4
+s2 | A mob drags a man named Jason before the city's rulers. Luke calls them politarchs. | pause .4
+s3 | The word doesn't appear anywhere else in the ancient books that survive. | pause .4
+s4 | So some readers wondered if Luke had the title wrong. | pause .35
+s5 | But inscriptions with the word have turned up across Macedonia, several from Thessalonica itself. | pause .4
+s6 | One, from an old Roman arch called the Vardar Gate, is now in the British Museum. It lists the city's politarchs by name. | pause .45
+s7 | That one is from about a century after Paul. Others show politarchs in Thessalonica in Paul's own time. | pause .45
+s8 | Luke gets other local titles right too, like proconsul in Corinth, and Asiarchs in Ephesus. | pause .4
+s9 | It's a small detail. But it's the kind a writer gets right when he knows the place. | pause .2 | speed .95

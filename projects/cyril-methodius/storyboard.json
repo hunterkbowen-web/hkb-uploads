@@ -1,0 +1,388 @@
+{
+"shots": [
+{
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"tunic": "#2a2a3a",
+"trim": "#c8a46a",
+"cloak": "#2a2a3a",
+"beard": "#3a2a1a"
+},
+"feel": "happy",
+"act": "point"
+}
+],
+"title": "A NEW ALPHABET",
+"blank": false
+},
+{
+"at": "h1:so",
+"recipe": "crowd",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "THE SLAVS",
+"at": "h1:slavic"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "h2",
+"recipe": "rain",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "STILL IN USE",
+"at": "h2:them"
+},
+"thing": "paper"
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "dawn",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "calm"
+}
+],
+"count": 862,
+"label": "AD"
+},
+{
+"at": "s1:asked",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "worried",
+"talk": true,
+"act": "open"
+},
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TEACHERS, PLEASE",
+"at": "s1:teachers"
+}
+},
+{
+"at": "s1:could",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "IN THEIR LANGUAGE",
+"at": "s1:language"
+}
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"tunic": "#2a2a3a",
+"trim": "#c8a46a",
+"cloak": "#2a2a3a",
+"beard": "#3a2a1a"
+},
+"feel": "calm"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#8a7a6a",
+"hst": "bald",
+"tunic": "#2a2a3a",
+"trim": "#c8a46a",
+"cloak": "#2a2a3a",
+"beard": "#8a7a6a",
+"age": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "TWO BROTHERS",
+"at": "s2:brothers"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2:constantine",
+"recipe": "close",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"tunic": "#2a2a3a",
+"trim": "#c8a46a",
+"cloak": "#2a2a3a",
+"beard": "#3a2a1a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "CYRIL AND METHODIUS",
+"at": "s2:methodius"
+}
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"tunic": "#2a2a3a",
+"trim": "#c8a46a",
+"cloak": "#2a2a3a",
+"beard": "#3a2a1a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "GLAGOLITIC",
+"at": "s3:glagolitic"
+},
+"prop": "codex"
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"tunic": "#2a2a3a",
+"trim": "#c8a46a",
+"cloak": "#2a2a3a",
+"beard": "#3a2a1a"
+},
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#8a7a6a",
+"hst": "bald",
+"tunic": "#2a2a3a",
+"trim": "#c8a46a",
+"cloak": "#2a2a3a",
+"beard": "#8a7a6a",
+"age": 1
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE GOSPELS",
+"at": "s4:gospels"
+}
+},
+{
+"at": "s5",
+"recipe": "shadow",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "angry"
+}
+],
+"title": {
+"text": "ONLY THREE LANGUAGES?",
+"at": "s5:latin"
+}
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "ROME APPROVED",
+"at": "s6:services"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s7",
+"recipe": "close",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"tunic": "#2a2a3a",
+"trim": "#c8a46a",
+"cloak": "#2a2a3a",
+"beard": "#3a2a1a"
+},
+"feel": "sad",
+"look": "down"
+}
+],
+"title": {
+"text": "CYRIL DIED, 869",
+"at": "s7:sixty-nine"
+}
+},
+{
+"at": "s7:methodius",
+"recipe": "shadow",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a7a6a",
+"hst": "bald",
+"tunic": "#2a2a3a",
+"trim": "#c8a46a",
+"cloak": "#2a2a3a",
+"beard": "#8a7a6a",
+"age": 1
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "JAILED",
+"at": "s7:jailed"
+}
+},
+{
+"at": "s8",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "CYRILLIC",
+"at": "s8:cyrillic"
+},
+"blank": false
+},
+{
+"at": "s9",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "RUSSIAN, BULGARIAN, SERBIAN",
+"at": "s9:serbian"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s10",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a7a6a",
+"hst": "bald",
+"tunic": "#2a2a3a",
+"trim": "#c8a46a",
+"cloak": "#2a2a3a",
+"beard": "#8a7a6a",
+"age": 1
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "MADE FOR THE BIBLE",
+"at": "s10:bible"
+},
+"prop": "book"
+}
+]
+}

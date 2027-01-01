@@ -1,0 +1,368 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "bald",
+"tunic": "#8a6a4a",
+"trim": "#8a6a4a",
+"cloak": "#8a6a4a",
+"beard": "#6a4a2a"
+},
+"feel": "calm"
+}
+],
+"title": "ACROSS THE LINES",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "h2",
+"recipe": "crowd",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "bald",
+"tunic": "#8a6a4a",
+"trim": "#8a6a4a",
+"cloak": "#8a6a4a",
+"beard": "#6a4a2a"
+},
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "HE CAME BACK",
+"at": "h2:alive"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s1",
+"recipe": "march",
+"mood": "fire",
+"set": "desert",
+"title": {
+"text": "DAMIETTA, 1219",
+"at": "s1:damietta"
+}
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "bald",
+"tunic": "#8a6a4a",
+"trim": "#8a6a4a",
+"cloak": "#8a6a4a",
+"beard": "#6a4a2a"
+},
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "knight",
+"feel": "worried"
+}
+],
+"title": {
+"text": "FRANCIS OF ASSISI",
+"at": "s2:assisi"
+}
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "night",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "bald",
+"tunic": "#8a6a4a",
+"trim": "#8a6a4a",
+"cloak": "#8a6a4a",
+"beard": "#6a4a2a"
+},
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "worried"
+}
+],
+"title": {
+"text": "TO THE OTHER SIDE",
+"at": "s3:side"
+},
+"style": "sneak",
+"crowd": false
+},
+{
+"at": "s4",
+"recipe": "shadow",
+"mood": "grim",
+"set": "desert",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry"
+}
+],
+"title": {
+"text": "SEIZED",
+"at": "s4:seized"
+}
+},
+{
+"at": "s4:to",
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a1a",
+"hst": "bowl",
+"tunic": "#e0d8c4",
+"trim": "#c8a46a",
+"cloak": "#2a5a3a",
+"beard": "#2a1a1a",
+"crown": 1
+},
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "AL-KAMIL",
+"at": "s4:saladin"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "bald",
+"tunic": "#8a6a4a",
+"trim": "#8a6a4a",
+"cloak": "#8a6a4a",
+"beard": "#6a4a2a"
+},
+"feel": "happy",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a1a",
+"hst": "bowl",
+"tunic": "#e0d8c4",
+"trim": "#c8a46a",
+"cloak": "#2a5a3a",
+"beard": "#2a1a1a",
+"crown": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "HE LISTENED",
+"at": "s5:listened"
+}
+},
+{
+"at": "s6",
+"recipe": "rain",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "bald",
+"tunic": "#8a6a4a",
+"trim": "#8a6a4a",
+"cloak": "#8a6a4a",
+"beard": "#6a4a2a"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "THROUGH FIRE?",
+"at": "s6:fire"
+},
+"thing": "star"
+},
+{
+"at": "s6:that:2",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "MAYBE LATER LEGEND",
+"at": "s6:time"
+}
+},
+{
+"at": "s7",
+"recipe": "close",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a1a",
+"hst": "bowl",
+"tunic": "#e0d8c4",
+"trim": "#c8a46a",
+"cloak": "#2a5a3a",
+"beard": "#2a1a1a",
+"crown": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "NO CONVERSION",
+"at": "s7:convert"
+}
+},
+{
+"at": "s7:but",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "bald",
+"tunic": "#8a6a4a",
+"trim": "#8a6a4a",
+"cloak": "#8a6a4a",
+"beard": "#6a4a2a"
+},
+"feel": "happy"
+},
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "SENT BACK SAFELY",
+"at": "s7:safely"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s8",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "JACQUES DE VITRY",
+"at": "s8:vitry"
+},
+"blank": false
+},
+{
+"at": "s9",
+"recipe": "march",
+"mood": "blood",
+"set": "desert",
+"title": {
+"text": "THE CRUSADE FAILED",
+"at": "s9:collapsed"
+}
+},
+{
+"at": "s10",
+"recipe": "talk",
+"mood": "dawn",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "bald",
+"tunic": "#8a6a4a",
+"trim": "#8a6a4a",
+"cloak": "#8a6a4a",
+"beard": "#6a4a2a"
+},
+"feel": "happy",
+"talk": true,
+"act": "welcome"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a1a",
+"hst": "bowl",
+"tunic": "#e0d8c4",
+"trim": "#c8a46a",
+"cloak": "#2a5a3a",
+"beard": "#2a1a1a",
+"crown": 1
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "A CONVERSATION",
+"at": "s10:conversation"
+}
+}
+]
+}

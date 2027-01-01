@@ -1,0 +1,303 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": "BETHLEHEM",
+"prop": "chest"
+},
+{
+"at": "h1:names",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "700 YEARS BEFORE JESUS",
+"at": "h1:him"
+}
+},
+{
+"at": "h2",
+"recipe": "rain",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A TAX RECEIPT",
+"at": "h2:receipt"
+},
+"thing": "coin"
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"count": 2012,
+"label": "AD"
+},
+{
+"at": "s1:found",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A BULLA",
+"at": "s1:bulla"
+},
+"prop": "book"
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "1.5 CENTIMETERS",
+"at": "s2:across"
+}
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "THE SEVENTH YEAR",
+"at": "s3:year"
+},
+"blank": false
+},
+{
+"at": "s3:bethlehem",
+"recipe": "rain",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "TO THE KING",
+"at": "s3:king"
+},
+"thing": "star"
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A TAX SHIPMENT",
+"at": "s4:shipment"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s4:sent",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "TO JERUSALEM",
+"at": "s4:jerusalem"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE KINGS OF JUDAH",
+"at": "s5:judah"
+}
+},
+{
+"at": "s6",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "WHICH KING?",
+"at": "s6:say"
+}
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "MICAH 5:2",
+"at": "s7:micah"
+},
+"blank": false
+},
+{
+"at": "s7:and",
+"recipe": "close",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "elder2",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "A RULER FROM THERE",
+"at": "s7:there"
+}
+},
+{
+"at": "s8",
+"recipe": "walk",
+"mood": "night",
+"set": "village",
+"cast": [
+{
+"who": "mary",
+"feel": "calm"
+},
+{
+"who": "joseph",
+"feel": "calm"
+}
+],
+"title": {
+"text": "MATTHEW AND LUKE",
+"at": "s8:luke"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE FIRST MENTION",
+"at": "s9:mention"
+}
+},
+{
+"at": "s10",
+"recipe": "rain",
+"mood": "night",
+"set": "village",
+"cast": [
+{
+"who": "shepherd0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "LITTLE TOWN OF BETHLEHEM",
+"at": "s10:bethlehem"
+},
+"thing": "star"
+}
+]
+}

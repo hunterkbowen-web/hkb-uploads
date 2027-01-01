@@ -1,0 +1,13 @@
+# bethlehem-bulla. Tue Jan 26, 5:00 PM Eastern (TikTok only).
+h1 | A clay seal the size of a fingernail names the town where Jesus was born, about seven hundred years before him. | pause .3 | speed .95
+h2 | It's a tax receipt. | pause .45
+s1 | In twenty twelve, archaeologists sifting soil from the City of David, in Jerusalem, found a tiny clay seal impression, called a bulla. | pause .4
+s2 | It's about a centimeter and a half across. | pause .35
+s3 | It carries three lines of ancient Hebrew: in the seventh year, Bethlehem, and a word read as, to the king. | pause .45
+s4 | Scholars think it sealed a tax shipment, of silver or produce, sent from Bethlehem to the king in Jerusalem. | pause .4
+s5 | It dates to the seven or eight hundreds BC, the time of the kings of Judah. | pause .4
+s6 | Which king's seventh year? It doesn't say. It could be Hezekiah, Manasseh, or Josiah. | pause .4
+s7 | The Bible calls Bethlehem the hometown of David, and the prophet Micah says a ruler would come from there. | pause .4
+s8 | Matthew and Luke say Jesus was born there. | pause .35
+s9 | It's the first known mention of Bethlehem outside the Bible from the time of Judah's kings. | pause .4
+s10 | A tax receipt from the little town of Bethlehem. | pause .2 | speed .95

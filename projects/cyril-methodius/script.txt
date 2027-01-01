@@ -1,0 +1,13 @@
+# cyril-methodius. Sat Jan 30, 5:00 PM Eastern (TikTok only).
+h1 | Two brothers invented an alphabet so the Slavic peoples could read the Bible in their own language. | pause .3 | speed .95
+h2 | Hundreds of millions of people still use a script named after one of them. | pause .45
+s1 | In eight sixty-two, the ruler of Great Moravia, in central Europe, asked the Byzantine emperor for teachers who could preach in the Slavic language. | pause .45
+s2 | The emperor sent two brothers from Thessalonica: Constantine, later called Cyril, and Methodius. | pause .4
+s3 | The Slavs had no alphabet of their own. So Cyril created one, now called Glagolitic. | pause .4
+s4 | The brothers translated the Gospels and the church services into Slavonic. | pause .35
+s5 | Some Western clergy objected. They said only Hebrew, Greek, and Latin were fit for worship. | pause .4
+s6 | So the brothers went to Rome, and the pope approved the Slavonic services. | pause .4
+s7 | Cyril died in Rome in eight sixty-nine. Methodius kept working for years, even after rival bishops had him jailed. | pause .45
+s8 | After their deaths, their students created a simpler script, later named Cyrillic, in Cyril's honor. | pause .4
+s9 | Russian, Ukrainian, Bulgarian, and Serbian are still written in it today. | pause .4
+s10 | An alphabet made for the Bible. | pause .2 | speed .95

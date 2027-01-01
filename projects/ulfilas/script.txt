@@ -1,0 +1,13 @@
+# ulfilas. Wed Jan 27, 5:00 PM Eastern (TikTok only).
+h1 | To translate the Bible, one bishop had to invent an alphabet first. | pause .3 | speed .95
+h2 | And he may have left out the war stories, on purpose. | pause .45
+s1 | In the three hundreds, the Goths were a Germanic people north of the Danube, with only a few runes for writing. | pause .4
+s2 | A Goth named Ulfilas was made their bishop around three forty-one. | pause .4
+s3 | He created a new alphabet, mostly from Greek letters, with some Latin letters and runes mixed in. | pause .4
+s4 | Then he translated the Bible into Gothic. | pause .35
+s5 | An old church historian, Philostorgius, says he left out the books of Kings, because the Goths were warlike enough already. | pause .45
+s6 | His Bible is the oldest long text we have in any Germanic language, the family that includes English and German. | pause .45
+s7 | The most famous copy, the Silver Bible, was made in the five hundreds, in silver and gold ink on purple parchment. | pause .45
+s8 | It was carried off in the Thirty Years' War, and today it's in Uppsala, Sweden. | pause .4
+s9 | Ulfilas held an Arian view of Christ, which the wider church rejected. | pause .4
+s10 | But his alphabet carried the Bible to a whole people. | pause .2 | speed .95

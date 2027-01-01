@@ -1,0 +1,332 @@
+{
+"shots": [
+{
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8a46a",
+"hst": "long",
+"tunic": "#ece6d6",
+"trim": "#8a2a2a",
+"cloak": "#5a3a2a",
+"beard": "#c8a46a"
+},
+"feel": "calm",
+"act": "point"
+}
+],
+"title": "A NEW ALPHABET",
+"blank": false
+},
+{
+"at": "h1:one",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8a46a",
+"hst": "long",
+"tunic": "#ece6d6",
+"trim": "#8a2a2a",
+"cloak": "#5a3a2a",
+"beard": "#c8a46a"
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "INVENTED FIRST",
+"at": "h1:first"
+}
+},
+{
+"at": "h2",
+"recipe": "march",
+"mood": "fire",
+"set": "plain",
+"title": {
+"text": "NO WAR STORIES?",
+"at": "h2:stories"
+}
+},
+{
+"at": "s1",
+"recipe": "crowd",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "man1",
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "THE GOTHS",
+"at": "s1:goths"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s1:with",
+"recipe": "rain",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ONLY RUNES",
+"at": "s1:runes"
+},
+"thing": "paper"
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8a46a",
+"hst": "long",
+"tunic": "#ece6d6",
+"trim": "#8a2a2a",
+"cloak": "#5a3a2a",
+"beard": "#c8a46a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "ULFILAS",
+"at": "s2:ulfilas"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8a46a",
+"hst": "long",
+"tunic": "#ece6d6",
+"trim": "#8a2a2a",
+"cloak": "#5a3a2a",
+"beard": "#c8a46a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "GREEK, LATIN AND RUNES",
+"at": "s3:runes"
+},
+"prop": "codex"
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8a46a",
+"hst": "long",
+"tunic": "#ece6d6",
+"trim": "#8a2a2a",
+"cloak": "#5a3a2a",
+"beard": "#c8a46a"
+},
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "man1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE GOTHIC BIBLE",
+"at": "s4:gothic"
+}
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "PHILOSTORGIUS",
+"at": "s5:philostorgius"
+},
+"blank": false
+},
+{
+"at": "s5:because",
+"recipe": "shadow",
+"mood": "blood",
+"set": "plain",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry"
+}
+],
+"title": {
+"text": "WARLIKE ENOUGH",
+"at": "s5:already"
+}
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE OLDEST GERMANIC BOOK",
+"at": "s6:language"
+}
+},
+{
+"at": "s6:the:2",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "ENGLISH AND GERMAN",
+"at": "s6:german"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s7",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "monk",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE SILVER BIBLE",
+"at": "s7:bible"
+},
+"prop": "book"
+},
+{
+"at": "s7:in",
+"recipe": "rain",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "SILVER AND GOLD INK",
+"at": "s7:ink"
+},
+"thing": "star"
+},
+{
+"at": "s8",
+"recipe": "march",
+"mood": "storm",
+"set": "city",
+"title": {
+"text": "UPPSALA, SWEDEN",
+"at": "s8:sweden"
+}
+},
+{
+"at": "s9",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "AN ARIAN",
+"at": "s9:arian"
+}
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8a46a",
+"hst": "long",
+"tunic": "#ece6d6",
+"trim": "#8a2a2a",
+"cloak": "#5a3a2a",
+"beard": "#c8a46a"
+},
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "A BIBLE FOR A PEOPLE",
+"at": "s10:people"
+},
+"crowdDo": "cheer"
+}
+]
+}

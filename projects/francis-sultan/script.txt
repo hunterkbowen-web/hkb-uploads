@@ -1,0 +1,13 @@
+# francis-sultan. Sun Jan 31, 5:00 PM Eastern (TikTok only).
+h1 | In the middle of a crusade, a barefoot friar walked across the battle lines to meet the sultan. | pause .3 | speed .95
+h2 | And he came back alive. | pause .45
+s1 | In twelve nineteen, the Fifth Crusade was besieging the city of Damietta, in Egypt. | pause .4
+s2 | Francis of Assisi was in the crusader camp, and he wanted to preach to the sultan himself. | pause .4
+s3 | With one companion, he crossed over to the Muslim side. | pause .35
+s4 | Soldiers seized them and brought them to Sultan al-Kamil, the nephew of Saladin. | pause .4
+s5 | Francis preached. According to the Christian accounts, the sultan listened and treated him kindly. | pause .45
+s6 | Later biographers add that Francis offered to walk through fire to prove his faith. That part may have grown over time. | pause .45
+s7 | The sultan didn't convert. But he let Francis go back safely. | pause .4
+s8 | A bishop in the crusader camp, Jacques de Vitry, wrote about the meeting within a few years. | pause .4
+s9 | The crusade itself collapsed two years later. | pause .35
+s10 | A friar, a sultan, and a conversation instead of a battle. | pause .2 | speed .95

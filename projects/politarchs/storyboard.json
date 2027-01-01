@@ -1,0 +1,277 @@
+{
+"shots": [
+{
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "sly",
+"act": "point"
+}
+],
+"title": "ONE WORD",
+"blank": false
+},
+{
+"at": "h1:found",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOWHERE ELSE",
+"at": "h1:book"
+}
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "CARVED IN STONE",
+"at": "h2:stone"
+},
+"prop": "scroll"
+},
+{
+"at": "s1",
+"recipe": "crowd",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "man3",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "THESSALONICA",
+"at": "s1:thessalonica"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "elder2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "JASON",
+"at": "s2:jason"
+}
+},
+{
+"at": "s2:luke",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "elder1",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "POLITARCHS",
+"at": "s2:politarchs"
+}
+},
+{
+"at": "s3",
+"recipe": "rain",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOT IN OTHER BOOKS",
+"at": "s3:survive"
+},
+"thing": "question"
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "A MISTAKE?",
+"at": "s4:wrong"
+}
+},
+{
+"at": "s5",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern3",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ACROSS MACEDONIA",
+"at": "s5:macedonia"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s6",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE VARDAR GATE",
+"at": "s6:gate"
+},
+"prop": "book"
+},
+{
+"at": "s6:is",
+"recipe": "page",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "NAMES LISTED",
+"at": "s6:name"
+},
+"blank": false
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A CENTURY LATER",
+"at": "s7:paul"
+}
+},
+{
+"at": "s7:others",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "IN PAUL'S TIME",
+"at": "s7:time"
+}
+},
+{
+"at": "s8",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "elder0",
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "PROCONSUL, ASIARCHS",
+"at": "s8:asiarchs"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "HE KNEW THE PLACE",
+"at": "s9:place"
+}
+}
+]
+}

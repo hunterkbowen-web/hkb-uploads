@@ -1,0 +1,349 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ece6d6",
+"cloak": "#222222"
+},
+"feel": "happy"
+}
+],
+"title": "A MONK'S PEAS",
+"prop": "bread"
+},
+{
+"at": "h2",
+"recipe": "count",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ece6d6",
+"cloak": "#222222"
+},
+"feel": "sad"
+}
+],
+"count": 35,
+"label": "YEARS UNNOTICED"
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ece6d6",
+"cloak": "#222222"
+},
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "GREGOR MENDEL",
+"at": "s1:mendel"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "count",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ece6d6",
+"cloak": "#222222"
+},
+"feel": "calm"
+}
+],
+"count": 1856,
+"label": "AD"
+},
+{
+"at": "s2:growing",
+"recipe": "rain",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ece6d6",
+"cloak": "#222222"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "TENS OF THOUSANDS",
+"at": "s2:thousands"
+},
+"thing": "star"
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ece6d6",
+"cloak": "#222222"
+},
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "COLOR, SHAPE, HEIGHT",
+"at": "s3:height"
+},
+"blank": false
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "day",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ece6d6",
+"cloak": "#222222"
+},
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "monk",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "ONE FROM EACH PARENT",
+"at": "s4:parent"
+}
+},
+{
+"at": "s4:and",
+"recipe": "question",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ece6d6",
+"cloak": "#222222"
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "HIDDEN, THEN BACK",
+"at": "s4:back"
+}
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ece6d6",
+"cloak": "#222222"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "1865",
+"at": "s5:sixty-five"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s6",
+"recipe": "shadow",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NOBODY NOTICED",
+"at": "s6:attention"
+}
+},
+{
+"at": "s7",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ece6d6",
+"cloak": "#222222"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "THE ABBOT",
+"at": "s7:abbot"
+},
+"prop": "crown"
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ece6d6",
+"cloak": "#222222"
+},
+"feel": "sad",
+"look": "down"
+}
+],
+"title": {
+"text": "1884",
+"at": "s8:eighty-four"
+}
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "REDISCOVERED",
+"at": "s9:rediscovered"
+}
+},
+{
+"at": "s9:and",
+"recipe": "crowd",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "joy",
+"act": "cheer"
+}
+],
+"title": {
+"text": "GENETICS",
+"at": "s9:genetics"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s10",
+"recipe": "rain",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ece6d6",
+"cloak": "#222222"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "GENES",
+"at": "s10:genes"
+},
+"thing": "star"
+}
+]
+}

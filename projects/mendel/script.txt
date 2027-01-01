@@ -1,0 +1,13 @@
+# mendel. Thu Jan 28, 5:00 PM Eastern (TikTok only).
+h1 | The father of genetics was a monk who grew peas in his monastery garden. | pause .3 | speed .95
+h2 | Almost nobody noticed for thirty-five years. | pause .45
+s1 | Gregor Mendel joined the Augustinian abbey of Saint Thomas, in Brno, in eighteen forty-three. | pause .4
+s2 | Starting in eighteen fifty-six, he spent about eight years growing and testing tens of thousands of pea plants. | pause .4
+s3 | He tracked traits like flower color, seed shape, and plant height, across generations. | pause .4
+s4 | He found that traits are passed on in units, one from each parent, and that some hide for a generation, then come back. | pause .45
+s5 | In eighteen sixty-five, he presented his results, and published them the next year. | pause .4
+s6 | Hardly anyone paid attention. | pause .35
+s7 | In eighteen sixty-eight he became the abbot, and spent his later years running the monastery. | pause .4
+s8 | He died in eighteen eighty-four. | pause .35
+s9 | In nineteen hundred, three scientists rediscovered his work, and the science of genetics took off. | pause .45
+s10 | Those units he described, we now call genes. | pause .2 | speed .95

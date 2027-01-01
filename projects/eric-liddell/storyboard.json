@@ -1,0 +1,371 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "side",
+"tunic": "#ffffff",
+"trim": "#2a3a8a",
+"cloak": "#ffffff"
+},
+"feel": "proud"
+}
+],
+"title": "HE WOULDN'T RUN",
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "h1:because",
+"recipe": "close",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "side",
+"tunic": "#ffffff",
+"trim": "#2a3a8a",
+"cloak": "#ffffff"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "IT WAS SUNDAY",
+"at": "h1:sunday"
+}
+},
+{
+"at": "h2",
+"recipe": "crowd",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "side",
+"tunic": "#ffffff",
+"trim": "#2a3a8a",
+"cloak": "#ffffff"
+},
+"feel": "joy",
+"act": "cheer"
+}
+],
+"title": {
+"text": "THEN HE WON ANOTHER",
+"at": "h2:one"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "side",
+"tunic": "#ffffff",
+"trim": "#2a3a8a",
+"cloak": "#ffffff"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "ERIC LIDDELL",
+"at": "s1:liddell"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "count",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "side",
+"tunic": "#ffffff",
+"trim": "#2a3a8a",
+"cloak": "#ffffff"
+},
+"feel": "calm"
+}
+],
+"count": 1924,
+"label": "PARIS"
+},
+{
+"at": "s2:he",
+"recipe": "rain",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "side",
+"tunic": "#ffffff",
+"trim": "#2a3a8a",
+"cloak": "#ffffff"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "HEATS ON A SUNDAY",
+"at": "s2:sunday"
+},
+"thing": "paper"
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "side",
+"tunic": "#ffffff",
+"trim": "#2a3a8a",
+"cloak": "#ffffff"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "REST AND WORSHIP",
+"at": "s3:worship"
+},
+"prop": "book"
+},
+{
+"at": "s4",
+"recipe": "crowd",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "man3",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "LETTING HIS COUNTRY DOWN?",
+"at": "s4:down"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s5",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "side",
+"tunic": "#ffffff",
+"trim": "#2a3a8a",
+"cloak": "#ffffff"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "THE 400 METERS",
+"at": "s5:meters"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "side",
+"tunic": "#ffffff",
+"trim": "#2a3a8a",
+"cloak": "#ffffff"
+},
+"feel": "joy",
+"act": "cheer"
+}
+],
+"title": {
+"text": "47.6 SECONDS",
+"at": "s6:seconds"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s7",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "side",
+"tunic": "#ffffff",
+"trim": "#2a3a8a",
+"cloak": "#ffffff"
+},
+"feel": "happy"
+},
+{
+"who": "kid0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "TO CHINA",
+"at": "s7:china"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s7:as",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "side",
+"tunic": "#ffffff",
+"trim": "#2a3a8a",
+"cloak": "#ffffff"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "MISSIONARY TEACHER",
+"at": "s7:teacher"
+}
+},
+{
+"at": "s8",
+"recipe": "shadow",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": "soldier0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "AN INTERNMENT CAMP",
+"at": "s8:camp"
+}
+},
+{
+"at": "s8:there",
+"recipe": "crowd",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "side",
+"tunic": "#ffffff",
+"trim": "#2a3a8a",
+"cloak": "#ffffff"
+},
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "HE RAN THEIR GAMES",
+"at": "s8:games"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "side",
+"tunic": "#ffffff",
+"trim": "#2a3a8a",
+"cloak": "#ffffff"
+},
+"feel": "sad",
+"look": "down"
+}
+],
+"title": {
+"text": "1945",
+"at": "s9:forty-five"
+}
+},
+{
+"at": "s10",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "CHARIOTS OF FIRE",
+"at": "s10:fire"
+},
+"prop": "book"
+}
+]
+}
