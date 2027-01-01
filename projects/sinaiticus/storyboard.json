@@ -15,7 +15,7 @@
 },
 {
 "at": "h2",
-"recipe": "slam",
+"recipe": "talk",
 "mood": "fire",
 "set": "desert",
 "cast": [
@@ -29,11 +29,13 @@
 "trim": "#e0d8c4",
 "cloak": "#3a3a44"
 },
-"feel": "sly"
+"feel": "sly",
+"talk": true
 },
 {
 "who": "monk",
-"feel": "angry"
+"feel": "angry",
+"talk": true
 }
 ],
 "title": {

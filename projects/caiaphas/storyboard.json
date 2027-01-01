@@ -292,18 +292,14 @@
 },
 {
 "at": "s7",
-"recipe": "slam",
+"recipe": "close",
 "mood": "fire",
 "set": "hall",
 "cast": [
 {
 "who": "elder1",
 "feel": "furious",
-"act": "stop"
-},
-{
-"who": "jesus",
-"feel": "calm"
+"look": "camera"
 }
 ],
 "title": {

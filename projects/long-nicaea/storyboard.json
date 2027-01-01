@@ -90,7 +90,7 @@
 },
 {
 "at": "a2:that:3",
-"recipe": "slam",
+"recipe": "shadow",
 "mood": "fire",
 "set": "temple",
 "cast": [
@@ -107,18 +107,6 @@
 },
 "feel": "furious",
 "act": "point"
-},
-{
-"who": {
-"skin": "b",
-"hair": "#4a3a2a",
-"hst": "bowl",
-"beard": "short",
-"tunic": "#2a2a30",
-"trim": "#8a8a8a",
-"cloak": "#3a3a44"
-},
-"feel": "shocked"
 }
 ],
 "title": {
@@ -708,7 +696,7 @@
 },
 {
 "at": "g1",
-"recipe": "slam",
+"recipe": "talk",
 "mood": "fire",
 "set": "temple",
 "cast": [
@@ -724,6 +712,7 @@
 "cloak": "#a82a2a"
 },
 "feel": "furious",
+"talk": true,
 "act": "point"
 },
 {
