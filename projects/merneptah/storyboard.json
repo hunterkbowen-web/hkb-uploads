@@ -61,7 +61,7 @@
 "text": "OLDEST MENTION",
 "at": "h2:oldest"
 },
-"prop": "papyrus"
+"prop": "stele"
 },
 {
 "at": "s1",
@@ -115,7 +115,7 @@
 },
 {
 "at": "s1:found",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "gold",
 "set": "temple",
 "cast": [
@@ -135,7 +135,7 @@
 "text": "A GRANITE SLAB",
 "at": "s1:slab"
 },
-"prop": "papyrus"
+"prop": "stele"
 },
 {
 "at": "s2",

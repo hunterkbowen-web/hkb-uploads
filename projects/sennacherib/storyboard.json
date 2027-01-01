@@ -155,7 +155,7 @@
 },
 {
 "at": "s3:one",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "lamp",
 "set": "lab",
 "cast": [
@@ -168,7 +168,7 @@
 "text": "BRITISH MUSEUM",
 "at": "s3:museum"
 },
-"prop": "papyrus"
+"prop": "tablet"
 },
 {
 "at": "s4",

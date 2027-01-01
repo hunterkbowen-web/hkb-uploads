@@ -45,7 +45,7 @@
 "text": "CARVED IN STONE",
 "at": "h2:stone"
 },
-"prop": "scroll"
+"prop": "plaque"
 },
 {
 "at": "s1",
@@ -167,7 +167,7 @@
 },
 {
 "at": "s6",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "lamp",
 "set": "hall",
 "cast": [
@@ -180,7 +180,7 @@
 "text": "THE VARDAR GATE",
 "at": "s6:gate"
 },
-"prop": "book"
+"prop": "plaque"
 },
 {
 "at": "s6:is",

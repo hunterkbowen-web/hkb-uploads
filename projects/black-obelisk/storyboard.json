@@ -130,7 +130,7 @@
 },
 {
 "at": "s2",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "gold",
 "set": "lab",
 "cast": [
@@ -150,7 +150,7 @@
 "text": "A BLACK STONE",
 "at": "s2:black"
 },
-"prop": "papyrus"
+"prop": "stele"
 },
 {
 "at": "s3",
@@ -458,7 +458,7 @@
 "text": "BRITISH MUSEUM",
 "at": "s10:museum"
 },
-"prop": "papyrus"
+"prop": "stele"
 }
 ]
 }

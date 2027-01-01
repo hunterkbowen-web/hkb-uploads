@@ -18,7 +18,7 @@
 }
 ],
 "title": "OLDEST VERSE",
-"prop": "scroll"
+"prop": "foil"
 },
 {
 "at": "h1:smaller",
@@ -160,7 +160,7 @@
 },
 {
 "at": "s2:but",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "fire",
 "set": "cave",
 "cast": [
@@ -180,7 +180,7 @@
 "text": "UNDER THE CEILING",
 "at": "s2:ceiling"
 },
-"prop": "chest"
+"prop": "foil"
 },
 {
 "at": "s3",
@@ -387,7 +387,7 @@
 "text": "400 YEARS OLDER",
 "at": "s10:older"
 },
-"prop": "scroll"
+"prop": "foil"
 },
 {
 "at": "s11",

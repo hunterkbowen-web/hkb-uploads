@@ -44,7 +44,7 @@
 "text": "A NOTE",
 "at": "h2:note"
 },
-"prop": "scroll"
+"prop": "plaque"
 },
 {
 "at": "s1",
@@ -146,7 +146,7 @@
 },
 {
 "at": "s4:spotted",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "gold",
 "set": "cave",
 "cast": [
@@ -159,7 +159,7 @@
 "text": "WRITING ON THE WALL",
 "at": "s4:wall"
 },
-"prop": "book"
+"prop": "plaque"
 },
 {
 "at": "s5",
@@ -281,7 +281,7 @@
 "text": "ABOUT 700 BC",
 "at": "s8:seven"
 },
-"prop": "chest"
+"prop": "plaque"
 },
 {
 "at": "s8:hezekiah's",

@@ -11,7 +11,7 @@
 }
 ],
 "title": "BETHLEHEM",
-"prop": "chest"
+"prop": "seal"
 },
 {
 "at": "h1:names",
@@ -63,7 +63,7 @@
 },
 {
 "at": "s1:found",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "lamp",
 "set": "city",
 "cast": [
@@ -76,7 +76,7 @@
 "text": "A BULLA",
 "at": "s1:bulla"
 },
-"prop": "book"
+"prop": "seal"
 },
 {
 "at": "s2",
