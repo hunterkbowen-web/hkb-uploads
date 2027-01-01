@@ -39,8 +39,21 @@ def align(x,a,t,sr=24000):                       # split at the silences, then s
             if j-s0>1400 and s0>2000:sil.append((s0,j))
             s0=None
     cl=[c.strip() for c in re.findall(r"[^,.?!:]+[,.?!:]*",x) if c.strip()];w=[len(c)+3 for c in cl]
-    ends=[i for i,c in enumerate(cl[:-1]) if c[-1] in '.?!:'];top=sorted(sorted(sil,key=lambda s:s[0]-s[1])[:len(ends)])
-    while len(top)<len(ends):top.append((n-1,n-1))
+    ends=[i for i,c in enumerate(cl[:-1]) if c[-1] in '.?!:'];k,S=len(ends),len(sil);top=[]
+    if k and S>=k:                                 # one pause per sentence end, in order: long pauses near where the text puts them
+        tot=sum(w);exp=[n*sum(w[:i+1])/tot for i in ends];sc=lambda j,i:(sil[j][1]-sil[j][0])-.35*abs((sil[j][0]+sil[j][1])/2-exp[i])
+        D=[[-1e18]*S for _ in range(k)];Pk=[[-1]*S for _ in range(k)]
+        for j in range(S):D[0][j]=sc(j,0)
+        for i in range(1,k):
+            best,bj=-1e18,-1
+            for j in range(S):
+                if j>=1 and D[i-1][j-1]>best:best,bj=D[i-1][j-1],j-1
+                if bj>=0:D[i][j]=best+sc(j,i);Pk[i][j]=bj
+        j=max(range(S),key=lambda j:D[k-1][j]);ch=[]
+        for i in range(k-1,-1,-1):ch.append(j);j=Pk[i][j]
+        top=[sil[j] for j in reversed(ch)]
+    elif k:top=sorted(sorted(sil,key=lambda s:s[0]-s[1])[:k])
+    while len(top)<k:top.append((n-1,n-1))
     B={-1:(0,0),len(cl)-1:(n,n)}
     for i,s in zip(ends,top):B[i]=s
     ks=sorted(B)
