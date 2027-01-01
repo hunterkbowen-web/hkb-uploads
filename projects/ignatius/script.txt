@@ -1,0 +1,14 @@
+# Ignatius. Wed Jan 20, 10 AM Eastern. Replaces born-bc (same topic as the Jan 3 Jesus Short).
+h1 | Under armed guard, on his way to be thrown to wild animals, a bishop wrote seven letters. | pause .3 | speed .95
+h2 | In one, he begged his friends not to save him. | pause .45
+s1 | His name was Ignatius, bishop of Antioch, in Syria, one of the first great Christian cities. | pause .35
+s2 | Around AD one ten, under Emperor Trajan, he was arrested and sent to Rome to die in the arena. | pause .4
+s3 | Ten soldiers guarded him. He called them ten leopards, who only got worse when they were treated kindly. | pause .45
+s4 | Along the way, churches sent people out to meet him. And he wrote to them. | pause .4
+s5 | Seven letters survive: to churches in what's now Turkey, to his friend Polycarp, and one to the Christians in Rome. | pause .4
+s6 | That one is startling. He asks them not to try to get him freed. | pause .45
+s7 | I am God's wheat, he wrote, ground by the teeth of wild beasts, so I may be found pure bread of Christ. | pause .55 | speed .92
+s8 | His letters are some of the oldest Christian writing outside the New Testament. One is the first known to call the church catholic, meaning universal. | pause .4
+s9 | Later copyists added fake letters under his name. But most scholars accept these seven as his. | pause .4
+s10 | We don't know exactly how he died. Tradition says Rome. | pause .4
+s11 | He could have stayed quiet. Instead, he wrote. | pause .2 | speed .95

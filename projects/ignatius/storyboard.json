@@ -1,0 +1,583 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "fire",
+"set": "desert",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#8a8a8a",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "calm"
+},
+{
+"who": "soldier1",
+"feel": "angry"
+}
+],
+"title": "7 LETTERS",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "h1:a",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8a8a",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "TO THE LIONS",
+"at": "h1:letters"
+},
+"blank": false
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8a8a",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "DON'T SAVE ME",
+"at": "h2:save"
+}
+},
+{
+"at": "s1",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8a8a",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "IGNATIUS",
+"at": "s1:ignatius"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s1:one",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man0",
+"feel": "happy"
+},
+{
+"who": "woman1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ANTIOCH",
+"at": "s1:cities"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "count",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"count": 110,
+"label": "AD"
+},
+{
+"at": "s2:he",
+"recipe": "march",
+"mood": "storm",
+"set": "city",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry"
+}
+],
+"title": {
+"text": "ARRESTED",
+"at": "s2:arrested"
+}
+},
+{
+"at": "s2:die",
+"recipe": "shadow",
+"mood": "blood",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8a8a",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE ARENA",
+"at": "s2:arena"
+}
+},
+{
+"at": "s3",
+"recipe": "count",
+"mood": "night",
+"set": "desert",
+"cast": [
+{
+"who": "soldier1",
+"feel": "angry"
+}
+],
+"count": 10,
+"label": "SOLDIERS"
+},
+{
+"at": "s3:he",
+"recipe": "talk",
+"mood": "fire",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8a8a",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "sly",
+"talk": true
+},
+{
+"who": "soldier0",
+"feel": "angry"
+}
+],
+"title": {
+"text": "TEN LEOPARDS",
+"at": "s3:leopards"
+}
+},
+{
+"at": "s4",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "welcome"
+}
+],
+"title": {
+"text": "CHURCHES CAME OUT",
+"at": "s4:meet"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s4:and",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8a8a",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "happy",
+"act": "hold"
+}
+],
+"title": {
+"text": "HE WROTE",
+"at": "s4:wrote"
+},
+"blank": false
+},
+{
+"at": "s5:survive",
+"recipe": "rain",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8a8a",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "SEVEN LETTERS",
+"at": "s5:letters"
+},
+"thing": "paper"
+},
+{
+"at": "s5:his",
+"recipe": "talk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "elder2",
+"feel": "happy",
+"talk": true,
+"act": "open"
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "POLYCARP",
+"at": "s5:polycarp"
+}
+},
+{
+"at": "s5:one",
+"recipe": "walk",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": "woman0",
+"feel": "worried"
+},
+{
+"who": "man2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ROME",
+"at": "s5:rome"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s6",
+"recipe": "question",
+"mood": "lamp",
+"set": "rome",
+"cast": [
+{
+"who": "woman0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "STARTLING",
+"at": "s6:startling"
+}
+},
+{
+"at": "s6:he",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8a8a",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "DON'T FREE ME",
+"at": "s6:freed"
+}
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8a8a",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"talk": true,
+"act": "hold"
+},
+{
+"who": "man0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "GOD'S WHEAT",
+"at": "s7:wheat"
+},
+"prop": "bread"
+},
+{
+"at": "s7:so",
+"recipe": "rain",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8a8a",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "PURE BREAD OF CHRIST",
+"at": "s7:christ"
+},
+"thing": "star"
+},
+{
+"at": "s8",
+"recipe": "reveal",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "OLDEST WRITINGS",
+"at": "s8:oldest"
+},
+"prop": "scroll"
+},
+{
+"at": "s8:one",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "CATHOLIC = UNIVERSAL",
+"at": "s8:universal"
+},
+"blank": false
+},
+{
+"at": "s9",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "FAKE LETTERS",
+"at": "s9:fake"
+}
+},
+{
+"at": "s9:but",
+"recipe": "talk",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THESE 7 ARE HIS",
+"at": "s9:his"
+}
+},
+{
+"at": "s10",
+"recipe": "shadow",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8a8a",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "HOW HE DIED?",
+"at": "s10:died"
+}
+},
+{
+"at": "s11",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8a8a",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#3a3a44"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "HE WROTE",
+"at": "s11:wrote"
+}
+}
+]
+}
