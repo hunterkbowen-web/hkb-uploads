@@ -1,0 +1,32 @@
+# LONG VIDEO, YouTube only, 16:9. The trials of Jesus, step by step. Tue Mar 23, 4:00 PM Eastern.
+a1 | Jesus was arrested at night and crucified the next morning. In between, the Gospels describe as many as six hearings. | pause .35 | speed .95 | chapter Arrested at night
+a2 | Here's each one, in order, and the questions historians still ask about them. | pause .6
+b1 | First, John says the arresting party took Jesus to Annas, a former high priest. | pause .35 | chapter Annas
+b2 | Rome had removed Annas years earlier. But five of his sons became high priest, and so did his son-in-law, Caiaphas. | pause .4
+b3 | Annas questions Jesus about his followers and his teaching, and an officer strikes him in the face. | pause .6
+c1 | Then Annas sends him, tied up, to Caiaphas. | pause .35 | chapter Caiaphas at night
+c2 | Mark says the chief priests and the council gathered that night, looking for testimony against him. But the witnesses didn't agree. | pause .4
+c3 | Finally the high priest asks: are you the Messiah, the Son of the Blessed One? | pause .4
+c4 | In Mark, Jesus answers, I am, and speaks of the Son of Man coming with the clouds of heaven. | pause .4
+c5 | The high priest tears his clothes and calls it blasphemy. They say he deserves death. | pause .4
+c6 | Out in the courtyard, Peter denies knowing him three times. | pause .6
+d1 | At daybreak, Mark says, the council met again and reached a decision. | pause .35 | chapter The morning council
+d2 | Luke describes this morning meeting as the main hearing. | pause .35
+d3 | Historians have long asked whether a trial at night fits Jewish rules. But those rules were written down in the Mishnah about two centuries later, and may not show how things worked in Jesus's day. | pause .6
+e1 | Then they took him to the Roman governor, Pontius Pilate. | pause .35 | chapter Pilate
+e2 | John says the council told Pilate they weren't allowed to put anyone to death. Scholars debate how strict that rule was. | pause .4
+e3 | In front of Pilate, the charge changes. Luke says they accused him of forbidding taxes to Caesar, and calling himself a king. | pause .4
+e4 | Pilate asks: are you the king of the Jews? Jesus answers, you say so. | pause .6
+f1 | Only Luke adds a side trip. | pause .35 | chapter Herod Antipas
+f2 | When Pilate learns Jesus is from Galilee, he sends him to Herod Antipas, the ruler of Galilee, who was in Jerusalem for the feast. | pause .4
+f3 | Herod hopes to see a miracle. Jesus says nothing. Herod's soldiers mock him, dress him in a fine robe, and send him back. | pause .4
+f4 | Luke says Pilate and Herod became friends that day. | pause .6
+g1 | Back in front of Pilate, the Gospels say he tried to let Jesus go. | pause .35 | chapter Pilate again
+g2 | He offered to release a prisoner, as was the custom at Passover. The crowd chose Barabbas. No source outside the Gospels mentions that custom. | pause .4
+g3 | Pilate had Jesus flogged. Soldiers pressed a crown of thorns on his head and mocked him as a king. | pause .4
+g4 | John says the crowd shouted: if you release this man, you're no friend of Caesar. | pause .4
+g5 | Pilate gave the order. The charge posted on the cross read: the King of the Jews. | pause .6
+h1 | Outside the Gospels, the Roman historian Tacitus confirms the outcome: Christ was executed by Pontius Pilate while Tiberius was emperor. | pause .4 | chapter What others wrote
+h2 | Josephus says something similar, in a passage that Christian copyists later added to. | pause .4
+h3 | Six hearings in about twelve hours. And by nine in the morning, Mark says, he was on the cross. | pause .4
+h4 | Which part of the trials surprises you most? | pause .3 | speed .95

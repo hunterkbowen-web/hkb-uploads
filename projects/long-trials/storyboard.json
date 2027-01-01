@@ -1,0 +1,738 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "shadow",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "soldier0",
+"feel": "sly"
+}
+],
+"title": "1. ARRESTED AT NIGHT"
+},
+{
+"at": "a1:in",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 6,
+"label": "HEARINGS"
+},
+{
+"at": "a2",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "IN ORDER",
+"at": "a2:order"
+}
+},
+{
+"at": "b1",
+"recipe": "walk",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "soldier1",
+"feel": "calm"
+},
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": "2. ANNAS",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "b2",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "elder2",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "REMOVED BY ROME",
+"at": "b2:earlier"
+}
+},
+{
+"at": "b2:but",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder2",
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "FIVE SONS AND CAIAPHAS",
+"at": "b2:caiaphas"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "b3",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "elder2",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "STRUCK IN THE FACE",
+"at": "b3:face"
+}
+},
+{
+"at": "c1",
+"recipe": "walk",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": "soldier0",
+"feel": "calm"
+},
+{
+"who": "jesus",
+"feel": "sad"
+}
+],
+"title": "3. CAIAPHAS AT NIGHT",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "c2",
+"recipe": "crowd",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": "elder0",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "THE COUNCIL",
+"at": "c2:council"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "c2:but",
+"recipe": "question",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "elder1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "THEY DIDN'T AGREE",
+"at": "c2:agree"
+}
+},
+{
+"at": "c3",
+"recipe": "close",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "elder0",
+"feel": "angry",
+"look": "camera"
+}
+],
+"title": {
+"text": "ARE YOU THE MESSIAH?",
+"at": "c3:messiah"
+}
+},
+{
+"at": "c4",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "elder0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "I AM",
+"at": "c4:am"
+}
+},
+{
+"at": "c5",
+"recipe": "shadow",
+"mood": "blood",
+"set": "hall",
+"cast": [
+{
+"who": "elder0",
+"feel": "furious"
+}
+],
+"title": {
+"text": "BLASPHEMY",
+"at": "c5:blasphemy"
+}
+},
+{
+"at": "c6",
+"recipe": "close",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "disciple0",
+"feel": "scared",
+"look": "camera"
+}
+],
+"title": {
+"text": "PETER DENIES HIM",
+"at": "c6:times"
+}
+},
+{
+"at": "d1",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "hall",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": "4. THE MORNING COUNCIL",
+"crowdDo": "murmur"
+},
+{
+"at": "d2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "LUKE 22",
+"at": "d2:hearing"
+},
+"blank": false
+},
+{
+"at": "d3",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "A TRIAL AT NIGHT?",
+"at": "d3:night"
+}
+},
+{
+"at": "d3:but",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "THE MISHNAH",
+"at": "d3:mishnah"
+},
+"blank": false
+},
+{
+"at": "d3:and",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "LATER RULES",
+"at": "d3:day"
+}
+},
+{
+"at": "e1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "soldier0",
+"feel": "calm"
+},
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": "5. PILATE",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "e2",
+"recipe": "talk",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "elder0",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "pilate",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOT ALLOWED TO EXECUTE",
+"at": "e2:death"
+}
+},
+{
+"at": "e2:scholars",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "HOW STRICT?",
+"at": "e2:strict"
+}
+},
+{
+"at": "e3",
+"recipe": "shadow",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": "elder1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A NEW CHARGE",
+"at": "e3:changes"
+}
+},
+{
+"at": "e3:luke",
+"recipe": "rain",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": "elder2",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "A KING?",
+"at": "e3:king"
+},
+"thing": "coin"
+},
+{
+"at": "e4",
+"recipe": "close",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": "pilate",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "KING OF THE JEWS?",
+"at": "e4:jews"
+}
+},
+{
+"at": "f1",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "king",
+"feel": "sly",
+"act": "open"
+}
+],
+"title": "6. HEROD ANTIPAS",
+"crowdDo": "murmur"
+},
+{
+"at": "f2",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "soldier1",
+"feel": "calm"
+},
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "FROM GALILEE",
+"at": "f2:galilee"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "f2:he",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "HEROD",
+"at": "f2:antipas"
+}
+},
+{
+"at": "f3",
+"recipe": "question",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A MIRACLE?",
+"at": "f3:miracle"
+}
+},
+{
+"at": "f3:jesus",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "soldier0",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "jesus",
+"feel": "sad"
+}
+],
+"title": {
+"text": "MOCKED",
+"at": "f3:mock"
+}
+},
+{
+"at": "f4",
+"recipe": "talk",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": "pilate",
+"feel": "happy",
+"talk": true,
+"act": "welcome"
+},
+{
+"who": "king",
+"feel": "happy"
+}
+],
+"title": {
+"text": "FRIENDS",
+"at": "f4:friends"
+}
+},
+{
+"at": "g1",
+"recipe": "crowd",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": "pilate",
+"feel": "worried",
+"act": "open"
+}
+],
+"title": "7. PILATE AGAIN",
+"crowdDo": "shock"
+},
+{
+"at": "g2",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "rome",
+"cast": [
+{
+"who": "pilate",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A PASSOVER CUSTOM",
+"at": "g2:custom"
+},
+"prop": "crown"
+},
+{
+"at": "g2:no",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO OTHER SOURCE",
+"at": "g2:source"
+}
+},
+{
+"at": "g3",
+"recipe": "shadow",
+"mood": "blood",
+"set": "rome",
+"cast": [
+{
+"who": "soldier1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A CROWN OF THORNS",
+"at": "g3:thorns"
+}
+},
+{
+"at": "g4",
+"recipe": "crowd",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": "man3",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "NO FRIEND OF CAESAR",
+"at": "g4:caesar"
+},
+"crowdDo": "shock"
+},
+{
+"at": "g5",
+"recipe": "page",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": "soldier0",
+"feel": "calm",
+"act": "hold"
+}
+],
+"title": {
+"text": "THE KING OF THE JEWS",
+"at": "g5:jews"
+},
+"blank": false
+},
+{
+"at": "h1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "8. WHAT OTHERS WROTE",
+"blank": false
+},
+{
+"at": "h1:christ",
+"recipe": "close",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "TACITUS",
+"at": "h1:tiberius"
+}
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "JOSEPHUS",
+"at": "h2:josephus"
+},
+"prop": "book"
+},
+{
+"at": "h3",
+"recipe": "count",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "woman1",
+"feel": "sad"
+}
+],
+"count": 12,
+"label": "HOURS"
+},
+{
+"at": "h4",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHAT SURPRISED YOU?",
+"at": "h4:most"
+}
+}
+]
+}

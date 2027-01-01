@@ -1,0 +1,738 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "walk",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "magdalene",
+"feel": "worried"
+},
+{
+"who": "woman1",
+"feel": "worried"
+}
+],
+"title": "1. THE QUESTION",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "a2",
+"recipe": "shadow",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "disciple0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "WHAT HAPPENED NEXT?",
+"at": "a2:next"
+}
+},
+{
+"at": "a3",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NO LAB TEST",
+"at": "a3:miracle"
+}
+},
+{
+"at": "a3:but",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE EARLIEST SOURCES",
+"at": "a3:sources"
+}
+},
+{
+"at": "b1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "2. THE EARLIEST REPORT",
+"blank": false
+},
+{
+"at": "b1:written",
+"recipe": "count",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"count": 55,
+"label": "AD"
+},
+{
+"at": "b2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "disciple0",
+"feel": "joy"
+}
+],
+"title": {
+"text": "RAISED ON THE THIRD DAY",
+"at": "b2:raised"
+},
+"prop": "book"
+},
+{
+"at": "b2:and",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "disciple0",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "CEPHAS AND THE TWELVE",
+"at": "b2:twelve"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "b3",
+"recipe": "crowd",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "man0",
+"feel": "shocked",
+"act": "open"
+}
+],
+"title": {
+"text": "MORE THAN 500",
+"at": "b3:hundred"
+},
+"crowdDo": "shock"
+},
+{
+"at": "b3:then",
+"recipe": "close",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "JAMES, THEN PAUL",
+"at": "b3:himself"
+}
+},
+{
+"at": "b4",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "SKEPTICS TOO",
+"at": "b4:skeptics"
+}
+},
+{
+"at": "b4:received",
+"recipe": "rain",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "WITHIN A FEW YEARS",
+"at": "b4:years"
+},
+"thing": "star"
+},
+{
+"at": "c1",
+"recipe": "close",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "elder2",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": "3. THE BURIAL"
+},
+{
+"at": "c2:joseph",
+"recipe": "walk",
+"mood": "grim",
+"set": "garden",
+"cast": [
+{
+"who": "elder2",
+"feel": "sad"
+},
+{
+"who": "woman0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "JOSEPH OF ARIMATHEA",
+"at": "c2:arimathea"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "c3",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "SOME DOUBT IT",
+"at": "c3:doubt"
+}
+},
+{
+"at": "c3:others",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "BURIED BEFORE SUNSET",
+"at": "c3:sunset"
+},
+"blank": false
+},
+{
+"at": "c3:and",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "cave",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE HEEL BONE, 1968",
+"at": "c3:sixty-eight"
+},
+"prop": "chest"
+},
+{
+"at": "d1",
+"recipe": "reveal",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "magdalene",
+"feel": "shocked"
+}
+],
+"title": "4. THE EMPTY TOMB",
+"prop": "lamp"
+},
+{
+"at": "d2",
+"recipe": "close",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "magdalene",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "WOMEN FIRST",
+"at": "d2:first"
+}
+},
+{
+"at": "d2:women:2",
+"recipe": "shadow",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": "elder0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "AN ODD CHOICE",
+"at": "d2:choice"
+}
+},
+{
+"at": "d3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "MATTHEW 28",
+"at": "d3:counter-claim"
+},
+"blank": false
+},
+{
+"at": "d3:that",
+"recipe": "talk",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "guard0",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "guard1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "THE BODY WAS STOLEN?",
+"at": "d3:body"
+}
+},
+{
+"at": "d4",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WRITTEN LATER",
+"at": "d4:later"
+}
+},
+{
+"at": "d4:which",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "NO TOMB IN THE CREED",
+"at": "d4:describe"
+},
+"blank": false
+},
+{
+"at": "e1",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "disciple1",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": "5. THE APPEARANCES",
+"crowdDo": "cheer"
+},
+{
+"at": "e2",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "MOST HISTORIANS",
+"at": "e2:historians"
+}
+},
+{
+"at": "e2:sincerely",
+"recipe": "rain",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "disciple0",
+"feel": "joy"
+}
+],
+"title": {
+"text": "SEEN ALIVE",
+"at": "e2:alive"
+},
+"thing": "star"
+},
+{
+"at": "e3",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "EVEN SKEPTICS",
+"at": "e3:ehrman"
+}
+},
+{
+"at": "e3:some",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "disciple1",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "THEY SAW HIM",
+"at": "e3:saw"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "e4",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "elder1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "PAUL",
+"at": "e4:persecuted"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "e4:and",
+"recipe": "shadow",
+"mood": "lamp",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "JAMES, HIS BROTHER",
+"at": "e4:brother"
+}
+},
+{
+"at": "e5",
+"recipe": "crowd",
+"mood": "blood",
+"set": "city",
+"cast": [
+{
+"who": "elder0",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "STONED, AD 62",
+"at": "e5:sixty-two"
+},
+"crowdDo": "shock"
+},
+{
+"at": "f1",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": "6. THE EXPLANATIONS"
+},
+{
+"at": "f2",
+"recipe": "rain",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "disciple0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "GRIEF VISIONS?",
+"at": "f2:visions"
+},
+"thing": "question"
+},
+{
+"at": "f2:others",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "LEGEND? A MOVED BODY?",
+"at": "f2:moved"
+}
+},
+{
+"at": "f3",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "WHOLE GROUPS",
+"at": "f3:groups"
+}
+},
+{
+"at": "f3:and",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "LITTLE TIME FOR LEGEND",
+"at": "f3:legend"
+}
+},
+{
+"at": "f4",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern2",
+"feel": "worried",
+"act": "open"
+}
+],
+"title": {
+"text": "2,000 YEARS OF DEBATE",
+"at": "f4:years"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "g1",
+"recipe": "march",
+"mood": "dawn",
+"set": "city",
+"title": "7. WHAT CAME NEXT"
+},
+{
+"at": "g2",
+"recipe": "walk",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": "disciple0",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "TO ROME",
+"at": "g2:rome"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "g2:and",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "THE FIRST DAY OF THE WEEK",
+"at": "g2:week"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "g3",
+"recipe": "rain",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": "magdalene",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "WHAT DO YOU THINK?",
+"at": "g3:sunday"
+},
+"thing": "star"
+}
+]
+}

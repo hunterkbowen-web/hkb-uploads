@@ -1,0 +1,27 @@
+# LONG VIDEO, YouTube only, 16:9. What historians can and can't say about the resurrection. Sat Mar 27, 4:00 PM Eastern.
+a1 | Almost every historian who studies Jesus agrees that he was crucified. | pause .35 | speed .95 | chapter The question
+a2 | What happened next is the biggest question in Christianity. | pause .35
+a3 | A historian can't test a miracle. But they can ask what the earliest sources claim, and what best explains it. | pause .6
+b1 | Start with the earliest source: a creed that Paul quotes in First Corinthians, written around AD fifty-five. | pause .35 | chapter The earliest report
+b2 | Christ died for our sins, was buried, was raised on the third day, and appeared to Cephas, then to the twelve. | pause .4
+b3 | Paul adds that he appeared to more than five hundred at once, most of them still alive, then to James, and last of all to Paul himself. | pause .4
+b4 | Many scholars, skeptics included, think Paul received this creed within a few years of the crucifixion. | pause .6
+c1 | Next, the burial. | pause .35 | chapter The burial
+c2 | All four Gospels say a council member, Joseph of Arimathea, laid Jesus in a tomb. | pause .35
+c3 | Some scholars doubt it, since Romans often left the crucified unburied. Others point to the Jewish custom of burying the dead before sunset, and to the heel bone of a crucified man found in a family tomb in nineteen sixty-eight. | pause .6
+d1 | Then, the empty tomb. | pause .35 | chapter The empty tomb
+d2 | The Gospels say women found it empty first. Women were weak legal witnesses in that world, an odd choice for an invented story. | pause .4
+d3 | Matthew also reports the earliest counter-claim: that the disciples stole the body. That story assumes the tomb was empty. | pause .4
+d4 | Skeptical scholars reply that the empty tomb stories were written down later than Paul's creed, which doesn't describe the tomb. | pause .6
+e1 | Then, the appearances. | pause .35 | chapter The appearances
+e2 | Most historians accept that the first disciples sincerely believed they had seen Jesus alive. | pause .35
+e3 | Even skeptical scholars like Bart Ehrman accept that some of his followers believed they saw him after his death. | pause .4
+e4 | Two converts stand out: Paul, who had persecuted the church, and James, Jesus's brother, who the Gospels say didn't believe in him. | pause .4
+e5 | Josephus records that James was stoned to death in Jerusalem, in AD sixty-two. | pause .6
+f1 | So how do skeptics explain it? | pause .35 | chapter The explanations
+f2 | Some suggest grief visions. Others suggest the story grew into legend over time, or that the body was moved. | pause .4
+f3 | Christians reply that visions rarely come to whole groups, and that there was little time for legend before Paul's creed. | pause .4
+f4 | Each side finds the other's answer weak. That's why the debate hasn't ended in two thousand years. | pause .6
+g1 | What's not in doubt is what happened next. | pause .35 | chapter What came next
+g2 | Within a few decades, the movement had spread from Jerusalem to Rome, and its followers met on the first day of the week, to remember that morning. | pause .4
+g3 | Tomorrow is Easter. What do you think happened that Sunday? | pause .3 | speed .95
