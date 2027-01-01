@@ -1,0 +1,622 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "question",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": "1. TWO TOMBS"
+},
+{
+"at": "a2",
+"recipe": "shadow",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DARK AND GOLD",
+"at": "a2:gold"
+}
+},
+{
+"at": "a2:the",
+"recipe": "walk",
+"mood": "day",
+"set": "garden",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+},
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "OR A QUIET GARDEN",
+"at": "a2:garden"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "b1",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": "2. THE GARDEN TOMB",
+"prop": "lamp"
+},
+{
+"at": "b2",
+"recipe": "talk",
+"mood": "day",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a48",
+"hst": "side",
+"beard": "short",
+"tunic": "#7a2a24",
+"trim": "#e0c070",
+"cloak": "#4a1c18"
+},
+"feel": "proud",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "GENERAL GORDON",
+"at": "b2:gordon"
+}
+},
+{
+"at": "b2:because",
+"recipe": "shadow",
+"mood": "storm",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a48",
+"hst": "side",
+"beard": "short",
+"tunic": "#7a2a24",
+"trim": "#e0c070",
+"cloak": "#4a1c18"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A CLIFF LIKE A SKULL",
+"at": "b2:skull"
+}
+},
+{
+"at": "b3",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "GABRIEL BARKAY",
+"at": "b3:barkay"
+},
+"blank": false
+},
+{
+"at": "b3:and",
+"recipe": "count",
+"mood": "grim",
+"set": "cave",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"count": 700,
+"label": "YEARS TOO OLD"
+},
+{
+"at": "b4",
+"recipe": "close",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "woman0",
+"feel": "sad",
+"look": "down"
+}
+],
+"title": {
+"text": "A NEW TOMB",
+"at": "b4:new"
+}
+},
+{
+"at": "b4:even",
+"recipe": "talk",
+"mood": "day",
+"set": "garden",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "THEY DON'T CLAIM IT",
+"at": "b4:claim"
+}
+},
+{
+"at": "c1",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": "3. THE OLD CHURCH",
+"crowdDo": "murmur"
+},
+{
+"at": "c2",
+"recipe": "question",
+"mood": "lamp",
+"set": "city",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "INSIDE THE CITY?",
+"at": "c2:inside"
+}
+},
+{
+"at": "c3",
+"recipe": "march",
+"mood": "dawn",
+"set": "city",
+"title": {
+"text": "THE WALLS MOVED",
+"at": "c3:moved"
+}
+},
+{
+"at": "c3:in",
+"recipe": "reveal",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "IT WAS OUTSIDE",
+"at": "c3:outside"
+},
+"prop": "lamp"
+},
+{
+"at": "c4",
+"recipe": "close",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked",
+"look": "up"
+}
+],
+"title": {
+"text": "MORE TOMBS",
+"at": "c4:tombs"
+}
+},
+{
+"at": "d1",
+"recipe": "question",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": "4. UNDER THE TEMPLE"
+},
+{
+"at": "d2",
+"recipe": "talk",
+"mood": "fire",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3a2a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8c860",
+"cloak": "#8a2a2a"
+},
+"feel": "proud",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "elder0",
+"feel": "angry"
+}
+],
+"title": {
+"text": "HADRIAN, AD 135",
+"at": "d2:hadrian"
+}
+},
+{
+"at": "d3",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "village",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "IT'S UNDER THERE",
+"at": "d3:under"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "d3:so",
+"recipe": "walk",
+"mood": "storm",
+"set": "temple",
+"cast": [
+{
+"who": "soldier0",
+"feel": "calm"
+},
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TEAR IT DOWN",
+"at": "d3:tore"
+},
+"style": "hurry",
+"crowd": true
+},
+{
+"at": "d4",
+"recipe": "reveal",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "man0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THEY FOUND A TOMB",
+"at": "d4:tomb"
+},
+"prop": "lamp"
+},
+{
+"at": "e1",
+"recipe": "slam",
+"mood": "storm",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "shocked"
+}
+],
+"title": "5. WHAT SURVIVED",
+"prop": "plaque",
+"burst": true
+},
+{
+"at": "e2",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": {
+"text": "AD 1009",
+"at": "e2:nine"
+}
+},
+{
+"at": "e3",
+"recipe": "question",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ANYTHING LEFT?",
+"at": "e3:left"
+}
+},
+{
+"at": "e4",
+"recipe": "walk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+},
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "2016",
+"at": "e4:sixteen"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "e4:underneath",
+"recipe": "reveal",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE SHELF WAS THERE",
+"at": "e4:shelf"
+},
+"prop": "plaque"
+},
+{
+"at": "e5",
+"recipe": "page",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "TESTING THE MORTAR",
+"at": "e5:mortar"
+},
+"blank": true
+},
+{
+"at": "e5:it",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"count": 345,
+"label": "AD"
+},
+{
+"at": "f1",
+"recipe": "close",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": "6. A GARDEN"
+},
+{
+"at": "f2",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "disciple1",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "JOHN 19:41",
+"at": "f2:john's"
+},
+"blank": false
+},
+{
+"at": "f3",
+"recipe": "talk",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "UNDER THE FLOOR",
+"at": "f3:floor"
+}
+},
+{
+"at": "f3:traces",
+"recipe": "reveal",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "OLIVES AND GRAPES",
+"at": "f3:olive"
+},
+"prop": "jar"
+},
+{
+"at": "g1",
+"recipe": "question",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": "7. NO NAME ON THE WALL"
+},
+{
+"at": "g2",
+"recipe": "crowd",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "THE BEST GUESS WE HAVE",
+"at": "g2:crowded"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "g3",
+"recipe": "close",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "woman1",
+"feel": "joy",
+"look": "up"
+}
+],
+"title": {
+"text": "NOBODY",
+"at": "g3:nobody"
+}
+},
+{
+"at": "g4",
+"recipe": "walk",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+},
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "WATCH NEXT",
+"at": "g4:next"
+},
+"style": "walk",
+"crowd": false
+}
+]
+}

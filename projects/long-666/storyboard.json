@@ -1,0 +1,621 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "shadow",
+"mood": "blood",
+"set": "cave",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": "1. 666"
+},
+{
+"at": "a1:but",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "WORK IT OUT",
+"at": "a1:work"
+}
+},
+{
+"at": "a2",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "REVELATION 13:18",
+"at": "a2:revelation"
+},
+"blank": false
+},
+{
+"at": "a2:for",
+"recipe": "count",
+"mood": "storm",
+"set": "cave",
+"cast": [
+{
+"who": "elder0",
+"feel": "worried"
+}
+],
+"count": 666,
+"label": "A MAN'S NUMBER"
+},
+{
+"at": "a3",
+"recipe": "question",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHO?",
+"at": "a3:man"
+}
+},
+{
+"at": "b1",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": "2. NAMES AS NUMBERS"
+},
+{
+"at": "b2",
+"recipe": "artifact",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "LETTERS WERE NUMBERS",
+"at": "b2:numbers"
+},
+"prop": "leaf"
+},
+{
+"at": "b3",
+"recipe": "close",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": "man1",
+"feel": "joy",
+"look": "up"
+}
+],
+"title": {
+"text": "IN POMPEII",
+"at": "b3:pompeii"
+}
+},
+{
+"at": "b3:i",
+"recipe": "artifact",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "man1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "HER NUMBER IS 545",
+"at": "b3:forty-five"
+},
+"prop": "sherd"
+},
+{
+"at": "c1",
+"recipe": "reveal",
+"mood": "fire",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#a8602a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a2a7a",
+"trim": "#e8c860",
+"cloak": "#8a2a3a"
+},
+"feel": "proud"
+}
+],
+"title": "3. NERO",
+"prop": "crown"
+},
+{
+"at": "c2",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"act": "point"
+}
+],
+"title": {
+"text": "NERO CAESAR = 666",
+"at": "c2:six"
+},
+"blank": false
+},
+{
+"at": "c3",
+"recipe": "shadow",
+"mood": "fire",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#a8602a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a2a7a",
+"trim": "#e8c860",
+"cloak": "#8a2a3a"
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "HE HUNTED CHRISTIANS",
+"at": "c3:christians"
+}
+},
+{
+"at": "c4",
+"recipe": "crowd",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": "man2",
+"feel": "scared",
+"act": "point"
+}
+],
+"title": {
+"text": "HE'S COMING BACK",
+"at": "c4:back"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "c4:revelation",
+"recipe": "close",
+"mood": "storm",
+"set": "cave",
+"cast": [
+{
+"who": "elder0",
+"feel": "shocked",
+"look": "up"
+}
+],
+"title": {
+"text": "A WOUND THAT HEALED",
+"at": "c4:healed"
+}
+},
+{
+"at": "d1",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": "4. THE OTHER NUMBER"
+},
+{
+"at": "d2",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "PAPYRUS 115",
+"at": "d2:egypt"
+},
+"prop": "papyrus"
+},
+{
+"at": "d2:it",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"count": 616,
+"label": "NOT 666"
+},
+{
+"at": "d3",
+"recipe": "talk",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": "man0",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NERO, WITHOUT THE N",
+"at": "d3:without"
+}
+},
+{
+"at": "d3:spell",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "NOW IT'S 616",
+"at": "d3:sixteen"
+},
+"blank": false
+},
+{
+"at": "d4",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE SAME MAN?",
+"at": "d4:same"
+},
+"prop": "coin"
+},
+{
+"at": "e1",
+"recipe": "question",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": "5. OTHER ANSWERS"
+},
+{
+"at": "e2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8478",
+"hst": "short",
+"beard": "long",
+"tunic": "#4a5a3a",
+"trim": "#d8c890",
+"cloak": "#2e3a24"
+},
+"feel": "calm",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "man3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "IRENAEUS, AD 180",
+"at": "e2:irenaeus"
+}
+},
+{
+"at": "e2:he:2",
+"recipe": "close",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8478",
+"hst": "short",
+"beard": "long",
+"tunic": "#4a5a3a",
+"trim": "#d8c890",
+"cloak": "#2e3a24"
+},
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "DON'T GUESS",
+"at": "e2:guess"
+}
+},
+{
+"at": "e3",
+"recipe": "rain",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "SEVEN IS COMPLETE",
+"at": "e3:completeness"
+},
+"thing": "star"
+},
+{
+"at": "e3:six",
+"recipe": "shadow",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": "man1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "SIX FALLS SHORT",
+"at": "e3:short"
+}
+},
+{
+"at": "e4",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "modern0",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "OR STILL TO COME",
+"at": "e4:come"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "f1",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": "6. BAD GUESSES"
+},
+{
+"at": "f2",
+"recipe": "rain",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "bishop",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "ALMOST EVERYONE",
+"at": "f2:presidents"
+},
+"thing": "question"
+},
+{
+"at": "f3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly",
+"act": "point"
+}
+],
+"title": {
+"text": "ANY NAME CAN FIT",
+"at": "f3:fit"
+},
+"blank": true
+},
+{
+"at": "g1",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"look": "up"
+}
+],
+"title": "7. WHAT IT MEANT"
+},
+{
+"at": "g2",
+"recipe": "march",
+"mood": "fire",
+"set": "rome",
+"title": {
+"text": "WORSHIP THE EMPEROR",
+"at": "g2:emperor"
+}
+},
+{
+"at": "g2:saying",
+"recipe": "shadow",
+"mood": "blood",
+"set": "rome",
+"cast": [
+{
+"who": "woman1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "OR LOSE EVERYTHING",
+"at": "g2:lives"
+}
+},
+{
+"at": "g3",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "proud"
+}
+],
+"title": {
+"text": "HE WOULD LOSE",
+"at": "g3:lose"
+},
+"prop": "scroll"
+},
+{
+"at": "g4",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "village",
+"cast": [
+{
+"who": "woman0",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "HOLD ON",
+"at": "g4:hold"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "g5",
+"recipe": "walk",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "WATCH NEXT",
+"at": "g5:next"
+},
+"style": "walk",
+"crowd": false
+}
+]
+}
