@@ -2,7 +2,7 @@
 "format": "long",
 "shots": [
 {
-"recipe": "page",
+"recipe": "artifact",
 "mood": "gold",
 "set": "room",
 "cast": [
@@ -13,7 +13,7 @@
 }
 ],
 "title": "1. A STRANGE NOTE",
-"blank": false
+"prop": "leaf"
 },
 {
 "at": "a1:it",
@@ -74,7 +74,7 @@
 }
 ],
 "title": "2. MARK'S ENDING",
-"prop": "codex"
+"prop": "leaf"
 },
 {
 "at": "b2",
@@ -264,7 +264,7 @@
 },
 {
 "at": "c3",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "lamp",
 "set": "lab",
 "cast": [
@@ -277,7 +277,7 @@
 "text": "NOT IN THE OLDEST",
 "at": "c3:oldest"
 },
-"prop": "codex"
+"prop": "leaf"
 },
 {
 "at": "c3:in",
@@ -398,7 +398,7 @@
 "text": "LEFT OUT TODAY",
 "at": "d4:leave"
 },
-"prop": "book"
+"prop": "leaf"
 },
 {
 "at": "d4:christians",
@@ -556,7 +556,7 @@
 },
 {
 "at": "f4",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "gold",
 "set": "room",
 "cast": [
@@ -569,7 +569,7 @@
 "text": "IT'S IN THE NOTES",
 "at": "f4:note"
 },
-"prop": "book"
+"prop": "leaf"
 },
 {
 "at": "f5",

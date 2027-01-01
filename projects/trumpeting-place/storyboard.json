@@ -11,7 +11,7 @@
 }
 ],
 "title": "THROWN OFF THE TEMPLE",
-"prop": "scroll",
+"prop": "plaque",
 "burst": true
 },
 {
@@ -112,7 +112,7 @@
 },
 {
 "at": "s4",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "gold",
 "set": "city",
 "cast": [
@@ -125,7 +125,7 @@
 "text": "TO THE PLACE OF TRUMPETING",
 "at": "s4:trumpeting"
 },
-"prop": "scroll"
+"prop": "plaque"
 },
 {
 "at": "s5",
@@ -258,7 +258,7 @@
 "text": "STILL READABLE",
 "at": "s10:today"
 },
-"prop": "scroll"
+"prop": "plaque"
 }
 ]
 }

@@ -11,11 +11,11 @@
 }
 ],
 "title": "PILATE'S RING?",
-"prop": "chest"
+"prop": "ring"
 },
 {
 "at": "h1:then",
-"recipe": "slam",
+"recipe": "artifact",
 "mood": "lamp",
 "set": "lab",
 "cast": [
@@ -28,8 +28,7 @@
 "text": "A NAME APPEARS",
 "at": "h1:name"
 },
-"prop": "portrait",
-"burst": false
+"prop": "ring"
 },
 {
 "at": "s1",
@@ -102,7 +101,7 @@
 },
 {
 "at": "s4",
-"recipe": "page",
+"recipe": "artifact",
 "mood": "lamp",
 "set": "lab",
 "cast": [
@@ -116,7 +115,7 @@
 "text": "PILATO",
 "at": "s4:pilato"
 },
-"blank": false
+"prop": "ring"
 },
 {
 "at": "s5",
@@ -222,7 +221,7 @@
 "text": "THE PILATE STONE",
 "at": "s9:stone"
 },
-"prop": "papyrus"
+"prop": "plaque"
 },
 {
 "at": "s9:already",

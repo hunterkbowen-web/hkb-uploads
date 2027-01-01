@@ -44,7 +44,7 @@
 "text": "WRITING IN A WALL",
 "at": "a2:writing"
 },
-"prop": "scroll"
+"prop": "stele"
 },
 {
 "at": "b1",
@@ -177,7 +177,7 @@
 },
 {
 "at": "c3",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "lamp",
 "set": "lab",
 "cast": [
@@ -190,7 +190,7 @@
 "text": "AN ENEMY'S MONUMENT",
 "at": "c3:victory"
 },
-"prop": "scroll"
+"prop": "stele"
 },
 {
 "at": "c4",
@@ -585,7 +585,7 @@
 },
 {
 "at": "g1:today",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "day",
 "set": "lab",
 "cast": [
@@ -598,7 +598,7 @@
 "text": "CARVED IN STONE",
 "at": "g1:carved"
 },
-"prop": "scroll"
+"prop": "stele"
 },
 {
 "at": "g2",

@@ -11,7 +11,7 @@
 }
 ],
 "title": "DO NOT OPEN",
-"prop": "scroll"
+"prop": "plaque"
 },
 {
 "at": "h2",
@@ -84,11 +84,11 @@
 "text": "A SMALL STONE",
 "at": "s2:stone"
 },
-"prop": "papyrus"
+"prop": "plaque"
 },
 {
 "at": "s3",
-"recipe": "page",
+"recipe": "artifact",
 "mood": "lamp",
 "set": "lab",
 "cast": [
@@ -102,7 +102,7 @@
 "text": "UZZIAH, KING OF JUDAH",
 "at": "s3:uzziah"
 },
-"blank": false
+"prop": "plaque"
 },
 {
 "at": "s4",

@@ -11,7 +11,7 @@
 }
 ],
 "title": "A PROPHET'S SEAL?",
-"prop": "papyrus"
+"prop": "seal"
 },
 {
 "at": "h1:one",
@@ -150,12 +150,12 @@
 "text": "TEN FEET AWAY",
 "at": "s4:away"
 },
-"prop": "papyrus",
+"prop": "seal",
 "burst": false
 },
 {
 "at": "s5",
-"recipe": "page",
+"recipe": "artifact",
 "mood": "day",
 "set": "lab",
 "cast": [
@@ -169,7 +169,7 @@
 "text": "BELONGING TO ISAIAH",
 "at": "s5:isaiah"
 },
-"blank": false
+"prop": "seal"
 },
 {
 "at": "s6",
@@ -291,7 +291,7 @@
 "text": "YOUR GUESS?",
 "at": "s10:think"
 },
-"prop": "papyrus"
+"prop": "seal"
 }
 ]
 }

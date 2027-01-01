@@ -221,7 +221,7 @@
 "text": "AVARIS",
 "at": "c3:avaris"
 },
-"prop": "cup"
+"prop": "jar"
 },
 {
 "at": "c4",
@@ -444,7 +444,7 @@
 },
 {
 "at": "e3",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "gold",
 "set": "hall",
 "cast": [
@@ -465,7 +465,7 @@
 "text": "A PHARAOH'S STONE",
 "at": "e3:stone"
 },
-"prop": "scroll"
+"prop": "stele"
 },
 {
 "at": "e3:already",
