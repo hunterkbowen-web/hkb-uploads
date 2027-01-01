@@ -1,0 +1,13 @@
+# codex-gigas. Thu Feb 25, 10:00 AM Eastern.
+h1 | This Bible weighs about as much as a grown man. And inside, there's a full-page picture of the devil. | pause .3 | speed .95
+h2 | People call it the Devil's Bible. | pause .45
+s1 | It's the Codex Gigas, the giant book, made in a monastery in Bohemia in the early twelve hundreds. | pause .4
+s2 | It's almost a meter tall, and weighs about seventy-five kilos. | pause .4
+s3 | Inside is the whole Latin Bible, plus history, medicine, and a calendar. | pause .4
+s4 | Then there's the page. A huge, green-faced devil, with claws, alone on the page. | pause .45
+s5 | A legend grew up. A monk was going to be walled up alive for breaking his vows. | pause .4
+s6 | He promised to write a book in one night. Near midnight, he asked the devil for help, and drew him in thanks. | pause .45
+s7 | The truth is less spooky. Experts think one scribe wrote it all, taking maybe twenty years or more. | pause .45
+s8 | And the devil sits across from a picture of heaven, a reminder of the choice in front of every reader. | pause .45
+s9 | In sixteen forty-eight, Swedish soldiers took it from Prague. Decades later, it was thrown out a window to save it from a fire. | pause .45
+s10 | It's still in Stockholm, in the National Library of Sweden. | pause .2 | speed .95

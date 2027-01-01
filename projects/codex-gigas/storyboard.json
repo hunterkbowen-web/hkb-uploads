@@ -1,0 +1,350 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "monk",
+"feel": "shocked"
+}
+],
+"title": "THE DEVIL'S BIBLE",
+"prop": "book"
+},
+{
+"at": "h1:and",
+"recipe": "shadow",
+"mood": "blood",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "tons",
+"tunic": "#2a5a2a",
+"trim": "#a82a2a",
+"cloak": "#1a1a1a"
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "A FULL-PAGE DEVIL",
+"at": "h1:devil"
+}
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "THE DEVIL'S BIBLE",
+"at": "h2:bible"
+}
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "CODEX GIGAS",
+"at": "s1:gigas"
+}
+},
+{
+"at": "s1:made",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+},
+{
+"who": "elder2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BOHEMIA, 1200S",
+"at": "s1:bohemia"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "count",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "shocked"
+}
+],
+"count": 75,
+"label": "KILOS"
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "THE WHOLE BIBLE",
+"at": "s3:bible"
+},
+"blank": false
+},
+{
+"at": "s3:plus",
+"recipe": "rain",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "HISTORY AND MEDICINE",
+"at": "s3:medicine"
+},
+"thing": "paper"
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "blood",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "tons",
+"tunic": "#2a5a2a",
+"trim": "#a82a2a",
+"cloak": "#1a1a1a"
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE PAGE",
+"at": "s4:page"
+}
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "A LEGEND",
+"at": "s5:legend"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s5:monk",
+"recipe": "shadow",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "worried"
+}
+],
+"title": {
+"text": "WALLED UP ALIVE",
+"at": "s5:alive"
+}
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "worried",
+"talk": true
+},
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "tons",
+"tunic": "#2a5a2a",
+"trim": "#a82a2a",
+"cloak": "#1a1a1a"
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "ONE NIGHT",
+"at": "s6:night"
+}
+},
+{
+"at": "s6:near",
+"recipe": "rain",
+"mood": "fire",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE DEVIL'S HELP",
+"at": "s6:help"
+},
+"thing": "paper"
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ONE SCRIBE",
+"at": "s7:scribe"
+}
+},
+{
+"at": "s7:taking",
+"recipe": "count",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"count": 20,
+"label": "YEARS"
+},
+{
+"at": "s8",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "joy"
+}
+],
+"title": {
+"text": "FACING HEAVEN",
+"at": "s8:heaven"
+},
+"prop": "codex"
+},
+{
+"at": "s9",
+"recipe": "march",
+"mood": "storm",
+"set": "city",
+"title": {
+"text": "PRAGUE, 1648",
+"at": "s9:prague"
+}
+},
+{
+"at": "s9:decades",
+"recipe": "walk",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "man0",
+"feel": "worried"
+},
+{
+"who": "man1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "OUT THE WINDOW",
+"at": "s9:window"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "modern",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "STOCKHOLM",
+"at": "s10:stockholm"
+},
+"crowdDo": "murmur"
+}
+]
+}

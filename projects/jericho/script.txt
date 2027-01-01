@@ -1,0 +1,13 @@
+# jericho. Sun Feb 28, 10:00 AM Eastern.
+h1 | Archaeologists found the walls of Jericho collapsed. They still argue about when it happened. | pause .3 | speed .95
+h2 | Here's the fight, honestly. | pause .45
+s1 | The book of Joshua says Israel marched around Jericho, and its walls fell down. | pause .35
+s2 | In the nineteen thirties, John Garstang dug there and found fallen walls and a burned city. He dated it to about fourteen hundred BC. | pause .45
+s3 | That seemed to fit a common date for Joshua. | pause .4
+s4 | Then in the nineteen fifties, Kathleen Kenyon dug again. She said the city was destroyed around fifteen fifty BC. | pause .45
+s5 | By Joshua's time, she said, Jericho was hardly there at all. | pause .4
+s6 | In nineteen ninety, Bryant Wood looked at the pottery again and argued for Garstang's date. | pause .4
+s7 | Then radiocarbon tests on burned grain pointed back to the fifteen hundreds. | pause .4
+s8 | So most archaeologists side with Kenyon. Some disagree, and it also depends on when you date the Exodus. | pause .45
+s9 | What everyone agrees on: the walls came down, and the city burned, with jars still full of grain. | pause .4
+s10 | The question is just when. | pause .2 | speed .95

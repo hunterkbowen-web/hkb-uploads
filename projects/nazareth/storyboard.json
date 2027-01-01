@@ -1,0 +1,332 @@
+{
+"shots": [
+{
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": "NAZARETH?"
+},
+{
+"at": "h1:when",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+},
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NOT EVEN THERE?",
+"at": "h1:alive"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A HOUSE",
+"at": "h2:house"
+},
+"prop": "chest"
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "kid1",
+"feel": "happy"
+},
+{
+"who": "joseph",
+"feel": "calm"
+}
+],
+"title": {
+"text": "GALILEE",
+"at": "s1:galilee"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "NO EARLY MENTION",
+"at": "s2:mentions"
+},
+"blank": false
+},
+{
+"at": "s2:so",
+"recipe": "talk",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A LATER INVENTION?",
+"at": "s2:invention"
+}
+},
+{
+"at": "s3",
+"recipe": "count",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"count": 2009,
+"label": "AD"
+},
+{
+"at": "s3:announced",
+"recipe": "close",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "YARDENNA ALEXANDRE",
+"at": "s3:alexandre"
+}
+},
+{
+"at": "s4",
+"recipe": "rain",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "WALLS AND POTTERY",
+"at": "s4:pottery"
+},
+"thing": "paper"
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "KEN DARK",
+"at": "s5:dark"
+}
+},
+{
+"at": "s5:cut",
+"recipe": "shadow",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "CUT INTO THE ROCK",
+"at": "s5:rock"
+}
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "A CHURCH ON TOP",
+"at": "s6:church"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s6:pilgrims",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "WHERE JESUS GREW UP?",
+"at": "s6:raised"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "CAN'T BE PROVEN",
+"at": "s7:proven"
+}
+},
+{
+"at": "s7:but",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THIS EXACT SPOT",
+"at": "s7:spot"
+}
+},
+{
+"at": "s8",
+"recipe": "reveal",
+"mood": "grim",
+"set": "cave",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "ROMAN-ERA TOMBS",
+"at": "s8:tombs"
+},
+"prop": "lamp"
+},
+{
+"at": "s9",
+"recipe": "walk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+},
+{
+"who": "kid0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A TINY FARMING VILLAGE",
+"at": "s9:village"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "TOO SMALL TO BE REAL?",
+"at": "s10:real"
+}
+}
+]
+}

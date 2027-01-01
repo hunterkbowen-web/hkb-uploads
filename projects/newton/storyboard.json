@@ -1,0 +1,469 @@
+{
+"shots": [
+{
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "side",
+"tunic": "#2a2a30",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30",
+"age": 1
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "AMAZING GRACE",
+"blank": false
+},
+{
+"at": "h1:captain",
+"recipe": "shadow",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "side",
+"tunic": "#2a3a5a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "A SLAVE SHIP CAPTAIN",
+"at": "h1:ship"
+}
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "EVEN AFTER",
+"at": "h2:christian"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "side",
+"tunic": "#2a3a5a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "happy"
+},
+{
+"who": "man1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "JOHN NEWTON",
+"at": "s1:newton"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "s1:he",
+"recipe": "talk",
+"mood": "fire",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "side",
+"tunic": "#2a3a5a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "WILD AND CRUDE",
+"at": "s1:swearing"
+}
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": "man1",
+"feel": "sly",
+"act": "point"
+}
+],
+"title": {
+"text": "WEST AFRICA",
+"at": "s2:africa"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2:and",
+"recipe": "close",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "side",
+"tunic": "#2a3a5a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "MISTREATED",
+"at": "s2:mistreated"
+}
+},
+{
+"at": "s3",
+"recipe": "rain",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "side",
+"tunic": "#2a3a5a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "shocked",
+"look": "up"
+}
+],
+"title": {
+"text": "A STORM, 1748",
+"at": "s3:ship"
+},
+"thing": "paper"
+},
+{
+"at": "s3:he",
+"recipe": "close",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "side",
+"tunic": "#2a3a5a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"look": "up"
+}
+],
+"title": {
+"text": "HE PRAYED",
+"at": "s3:prayed"
+}
+},
+{
+"at": "s4",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "THE HARD PART",
+"at": "s4:part"
+}
+},
+{
+"at": "s4:he",
+"recipe": "march",
+"mood": "night",
+"set": "plain",
+"title": {
+"text": "MORE SLAVE VOYAGES",
+"at": "s4:ships"
+}
+},
+{
+"at": "s5",
+"recipe": "shadow",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "side",
+"tunic": "#2a3a5a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "HE HADN'T SEEN IT YET",
+"at": "s5:evil"
+}
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "side",
+"tunic": "#2a2a30",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30",
+"age": 1
+},
+"feel": "calm"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "OLNEY",
+"at": "s6:olney"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "side",
+"tunic": "#2a2a30",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30",
+"age": 1
+},
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "NEW YEAR'S DAY, 1773",
+"at": "s7:day"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s7:it",
+"recipe": "rain",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "side",
+"tunic": "#2a2a30",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30",
+"age": 1
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "AMAZING GRACE",
+"at": "s7:grace"
+},
+"thing": "star"
+},
+{
+"at": "s8",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "side",
+"tunic": "#2a2a30",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30",
+"age": 1
+},
+"feel": "sad",
+"act": "hold"
+}
+],
+"title": {
+"text": "A CONFESSION",
+"at": "s8:confessing"
+},
+"blank": false
+},
+{
+"at": "s8:and",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "side",
+"tunic": "#2a2a30",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30",
+"age": 1
+},
+"feel": "proud",
+"act": "point"
+}
+],
+"title": {
+"text": "END THE TRADE",
+"at": "s8:trade"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "side",
+"tunic": "#2a2a30",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30",
+"age": 1
+},
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "WILLIAM WILBERFORCE",
+"at": "s9:wilberforce"
+}
+},
+{
+"at": "s9:stay",
+"recipe": "walk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "man2",
+"feel": "proud"
+}
+],
+"title": {
+"text": "STAY AND FIGHT",
+"at": "s9:fight"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "side",
+"tunic": "#2a2a30",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30",
+"age": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "HE LIVED TO SEE IT",
+"at": "s10:banned"
+}
+}
+]
+}

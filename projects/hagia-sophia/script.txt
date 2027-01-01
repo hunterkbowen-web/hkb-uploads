@@ -1,0 +1,13 @@
+# hagia-sophia. Sat Feb 27, 10:00 AM Eastern.
+h1 | Rioters burned down the emperor's great church. He rebuilt it in under six years. | pause .3 | speed .95
+h2 | It stayed the biggest church on earth for nearly a thousand years. | pause .45
+s1 | In five thirty-two, riots in Constantinople left much of the city in ashes, including the church of Hagia Sophia. | pause .4
+s2 | Emperor Justinian ordered a new one, bigger than anything before it. | pause .4
+s3 | He hired two mathematicians, not master builders, Anthemius and Isidore. | pause .4
+s4 | Thousands of workers finished it in five thirty-seven. | pause .4
+s5 | The dome was over thirty meters across. A writer of the time said it looked like it hung from heaven on a golden chain. | pause .45
+s6 | A later legend says Justinian walked in and cried: Solomon, I have outdone you. | pause .45
+s7 | Twenty years later, an earthquake brought the dome down. It was rebuilt, taller. | pause .4
+s8 | For nearly a thousand years, no cathedral in the world was bigger. | pause .4
+s9 | In fourteen fifty-three, the Ottomans took the city, and it became a mosque. Later a museum, and since twenty twenty, a mosque again. | pause .45
+s10 | Fifteen centuries later, Justinian's dome still stands. | pause .2 | speed .95

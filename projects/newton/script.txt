@@ -1,0 +1,13 @@
+# newton. Wed Feb 24, 10:00 AM Eastern.
+h1 | The man who wrote Amazing Grace was the captain of a slave ship. | pause .3 | speed .95
+h2 | And he kept sailing after he became a Christian. | pause .45
+s1 | John Newton went to sea as a boy. He was wild, and famous for his swearing. | pause .35
+s2 | He ended up working for slave traders in West Africa, and for a time, was badly mistreated himself. | pause .45
+s3 | In seventeen forty-eight, a storm nearly sank his ship. He prayed, and later marked that day as his turning to God. | pause .45
+s4 | But here's the hard part. He went on to captain slave ships for several more years. | pause .45
+s5 | He left the sea because of a stroke, not his conscience. He later said he hadn't seen the evil of it yet. | pause .45
+s6 | He became a minister in the village of Olney, and wrote hymns for his church. | pause .4
+s7 | One was for New Year's Day, seventeen seventy-three. It was Amazing Grace. | pause .4
+s8 | Years later, he published a pamphlet confessing what he'd taken part in, and backed the fight to end the slave trade. | pause .45
+s9 | He encouraged a young politician named William Wilberforce to stay in Parliament and lead that fight. | pause .4
+s10 | Newton died in December eighteen oh seven, months after the slave trade was banned. | pause .2 | speed .95

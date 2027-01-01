@@ -1,0 +1,13 @@
+# gutenberg. Tue Feb 23, 10:00 AM Eastern.
+h1 | Before this book, every Bible in Europe was copied by hand. | pause .3 | speed .95
+h2 | Tradition says it was finished on this day, in fourteen fifty-five. | pause .45
+s1 | In the German city of Mainz, a goldsmith named Johannes Gutenberg had an idea. | pause .35
+s2 | He made single letters out of metal, set them in lines, and pressed ink onto paper. | pause .4
+s3 | His biggest project was a Latin Bible, with forty-two lines on each page. | pause .4
+s4 | A churchman who later became pope saw pages in fourteen fifty-five. He wrote that you could read them without glasses. | pause .45
+s5 | Gutenberg printed somewhere around a hundred and eighty copies. Some on paper, some on calfskin. | pause .4
+s6 | Each calfskin copy needed the skins of about a hundred and seventy calves. | pause .4
+s7 | But the project cost a fortune. His partner sued him, and took over the business. | pause .45
+s8 | Within fifty years, printing presses had spread across Europe, and Bibles got cheaper and cheaper. | pause .4
+s9 | Only forty-nine of his Bibles are known to survive, whole or in part. | pause .4
+s10 | The first great book printed in Europe was the Bible. | pause .2 | speed .95

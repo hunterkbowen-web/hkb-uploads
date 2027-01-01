@@ -1,0 +1,13 @@
+# nazareth. Mon Feb 22, 10:00 AM Eastern.
+h1 | Some skeptics have claimed Nazareth didn't even exist when Jesus was alive. | pause .3 | speed .95
+h2 | Then archaeologists found a house. | pause .45
+s1 | The Gospels say Jesus grew up in Nazareth, a small village in Galilee. | pause .35
+s2 | But outside the Bible, no ancient writer mentions it until centuries later. So a few writers argued it was a later invention. | pause .45
+s3 | In two thousand nine, archaeologist Yardenna Alexandre announced the remains of a house from the time of Jesus, right in the old town. | pause .4
+s4 | Walls, a courtyard, and simple pottery from a small Jewish village. | pause .4
+s5 | Then British archaeologist Ken Dark studied a house under a convent, cut partly into the rock, also from the first century. | pause .45
+s6 | Later, Byzantine Christians built a church over it, and decorated it. Pilgrims were told it was where Jesus was raised. | pause .45
+s7 | Dark says that can't be proven. But it shows early Christians cared about this exact spot. | pause .4
+s8 | Tombs cut into the hillside from the Roman period were found nearby too. | pause .4
+s9 | The picture fits the Gospels: a tiny, unimportant farming village, maybe a few hundred people. | pause .4
+s10 | Too small to be written about. But not too small to be real. | pause .2 | speed .95

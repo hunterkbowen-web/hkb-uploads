@@ -1,0 +1,350 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": "RIOTS",
+"crowdDo": "shock"
+},
+{
+"at": "h1:he",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "UNDER 6 YEARS",
+"at": "h1:years"
+}
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "joy"
+}
+],
+"title": {
+"text": "THE BIGGEST CHURCH",
+"at": "h2:church"
+},
+"prop": "crown"
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "angry"
+}
+],
+"count": 532,
+"label": "AD"
+},
+{
+"at": "s1:left",
+"recipe": "rain",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "HAGIA SOPHIA BURNS",
+"at": "s1:sophia"
+},
+"thing": "paper"
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "proud",
+"talk": true,
+"act": "point"
+},
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BIGGER THAN ANYTHING",
+"at": "s2:bigger"
+}
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "TWO MATHEMATICIANS",
+"at": "s3:mathematicians"
+},
+"blank": false
+},
+{
+"at": "s3:anthemius",
+"recipe": "talk",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "elder2",
+"feel": "happy",
+"talk": true
+}
+],
+"title": {
+"text": "ANTHEMIUS AND ISIDORE",
+"at": "s3:isidore"
+}
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man0",
+"feel": "happy"
+},
+{
+"who": "man2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THOUSANDS OF WORKERS",
+"at": "s4:workers"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "rain",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "shocked",
+"look": "up"
+}
+],
+"title": {
+"text": "A 30-METER DOME",
+"at": "s5:across"
+},
+"thing": "star"
+},
+{
+"at": "s5:a",
+"recipe": "close",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "elder2",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "ON A GOLDEN CHAIN",
+"at": "s5:chain"
+}
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "SOLOMON, I HAVE OUTDONE YOU",
+"at": "s6:you"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s7",
+"recipe": "shadow",
+"mood": "storm",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "worried"
+}
+],
+"title": {
+"text": "AN EARTHQUAKE",
+"at": "s7:earthquake"
+}
+},
+{
+"at": "s7:it",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "REBUILT TALLER",
+"at": "s7:taller"
+},
+"prop": "crown"
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "1,000 YEARS ON TOP",
+"at": "s8:bigger"
+}
+},
+{
+"at": "s9",
+"recipe": "march",
+"mood": "night",
+"set": "city",
+"title": {
+"text": "1453",
+"at": "s9:fifty-three"
+}
+},
+{
+"at": "s9:later",
+"recipe": "walk",
+"mood": "modern",
+"set": "city",
+"cast": [
+{
+"who": "modern0",
+"feel": "calm"
+},
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "MUSEUM, THEN MOSQUE",
+"at": "s9:again"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "STILL STANDING",
+"at": "s10:stands"
+}
+}
+]
+}

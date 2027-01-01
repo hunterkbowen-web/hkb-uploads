@@ -1,0 +1,311 @@
+{
+"shots": [
+{
+"recipe": "rain",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "soldier0",
+"feel": "shocked"
+}
+],
+"title": "THE WALLS FELL",
+"thing": "paper"
+},
+{
+"at": "h1:they",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "BUT WHEN?",
+"at": "h1:argue"
+}
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE FIGHT",
+"at": "h2:fight"
+}
+},
+{
+"at": "s1",
+"recipe": "march",
+"mood": "dawn",
+"set": "city",
+"title": {
+"text": "AROUND JERICHO",
+"at": "s1:jericho"
+}
+},
+{
+"at": "s1:and",
+"recipe": "shadow",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "king",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE WALLS FELL",
+"at": "s1:down"
+}
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm"
+},
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "JOHN GARSTANG, 1930S",
+"at": "s2:garstang"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2:found",
+"recipe": "reveal",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "elder2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A BURNED CITY",
+"at": "s2:city"
+},
+"prop": "chest"
+},
+{
+"at": "s2:he",
+"recipe": "count",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "elder2",
+"feel": "proud"
+}
+],
+"count": 1400,
+"label": "BC"
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "disciple1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "JOSHUA'S TIME?",
+"at": "s3:joshua"
+}
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm"
+},
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "KATHLEEN KENYON",
+"at": "s4:kenyon"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s4:she",
+"recipe": "count",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"count": 1550,
+"label": "BC"
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": "woman1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "HARDLY THERE",
+"at": "s5:hardly"
+}
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BRYANT WOOD, 1990",
+"at": "s6:wood"
+}
+},
+{
+"at": "s7",
+"recipe": "rain",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "RADIOCARBON",
+"at": "s7:radiocarbon"
+},
+"thing": "question"
+},
+{
+"at": "s8",
+"recipe": "crowd",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "MOST SIDE WITH KENYON",
+"at": "s8:kenyon"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s8:some",
+"recipe": "talk",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true
+},
+{
+"who": "modern2",
+"feel": "calm",
+"talk": true
+}
+],
+"title": {
+"text": "THE EXODUS DATE",
+"at": "s8:exodus"
+}
+},
+{
+"at": "s9",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "JARS FULL OF GRAIN",
+"at": "s9:grain"
+},
+"prop": "bread"
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "JUST WHEN",
+"at": "s10:when"
+}
+}
+]
+}

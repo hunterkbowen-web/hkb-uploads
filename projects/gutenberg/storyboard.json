@@ -1,0 +1,401 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "long",
+"beard": "long",
+"tunic": "#5a3a2a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "proud"
+}
+],
+"title": "BEFORE THIS BOOK",
+"prop": "book"
+},
+{
+"at": "h2",
+"recipe": "count",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "long",
+"beard": "long",
+"tunic": "#5a3a2a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "happy"
+}
+],
+"count": 1455,
+"label": "AD"
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "long",
+"beard": "long",
+"tunic": "#5a3a2a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "MAINZ, GERMANY",
+"at": "s1:mainz"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:named",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "long",
+"beard": "long",
+"tunic": "#5a3a2a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "JOHANNES GUTENBERG",
+"at": "s1:gutenberg"
+}
+},
+{
+"at": "s2",
+"recipe": "rain",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "long",
+"beard": "long",
+"tunic": "#5a3a2a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "METAL LETTERS",
+"at": "s2:metal"
+},
+"thing": "paper"
+},
+{
+"at": "s2:and",
+"recipe": "talk",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "long",
+"beard": "long",
+"tunic": "#5a3a2a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "INK ON PAPER",
+"at": "s2:paper"
+}
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "long",
+"beard": "long",
+"tunic": "#5a3a2a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "proud",
+"act": "hold"
+}
+],
+"title": {
+"text": "42 LINES A PAGE",
+"at": "s3:page"
+},
+"blank": false
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A FUTURE POPE",
+"at": "s4:pope"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s4:he",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "NO GLASSES NEEDED",
+"at": "s4:glasses"
+}
+},
+{
+"at": "s5",
+"recipe": "count",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "long",
+"beard": "long",
+"tunic": "#5a3a2a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "calm"
+}
+],
+"count": 180,
+"label": "COPIES"
+},
+{
+"at": "s5:some",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "long",
+"beard": "long",
+"tunic": "#5a3a2a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "PAPER AND CALFSKIN",
+"at": "s5:calfskin"
+},
+"prop": "book"
+},
+{
+"at": "s6",
+"recipe": "rain",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "shepherd1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "170 CALVES",
+"at": "s6:calves"
+},
+"thing": "paper"
+},
+{
+"at": "s7",
+"recipe": "shadow",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "man1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A FORTUNE",
+"at": "s7:fortune"
+}
+},
+{
+"at": "s7:his",
+"recipe": "talk",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "man1",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "long",
+"beard": "long",
+"tunic": "#5a3a2a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "SUED BY HIS PARTNER",
+"at": "s7:sued"
+}
+},
+{
+"at": "s8",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+},
+{
+"who": "man0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "PRESSES EVERYWHERE",
+"at": "s8:europe"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s8:and",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "monk",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "CHEAPER BIBLES",
+"at": "s8:cheaper:2"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s9",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "49 SURVIVE",
+"at": "s9:survive"
+}
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "dawn",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE BIBLE CAME FIRST",
+"at": "s10:bible"
+}
+}
+]
+}
