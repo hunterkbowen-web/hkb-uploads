@@ -1,0 +1,466 @@
+{
+"shots": [
+{
+"recipe": "rain",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44",
+"crown": 1
+},
+"feel": "shocked"
+}
+],
+"title": "RECEIPTS",
+"thing": "paper"
+},
+{
+"at": "h2",
+"recipe": "shadow",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44",
+"crown": 1
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "A PRISONER",
+"at": "h2:prisoner"
+}
+},
+{
+"at": "h2:and",
+"recipe": "page",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "hold"
+}
+],
+"title": {
+"text": "WHAT HE ATE",
+"at": "h2:ate"
+},
+"blank": false,
+"prop": "bread"
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#2a4a8a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"count": 597,
+"label": "BC"
+},
+{
+"at": "s1:nebuchadnezzar",
+"recipe": "march",
+"mood": "storm",
+"set": "city",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry"
+}
+],
+"title": {
+"text": "JERUSALEM FALLS",
+"at": "s1:jerusalem"
+}
+},
+{
+"at": "s1:carried",
+"recipe": "walk",
+"mood": "grim",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44",
+"crown": 1
+},
+"feel": "sad"
+},
+{
+"who": "soldier1",
+"feel": "angry"
+}
+],
+"title": {
+"text": "JEHOIACHIN",
+"at": "s1:jehoiachin"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44",
+"crown": 1
+},
+"feel": "sad",
+"look": "down"
+}
+],
+"title": {
+"text": "A CAPTIVE",
+"at": "s2:captive"
+}
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "GERMAN DIG",
+"at": "s3:german"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3:near",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#2a4a8a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "proud",
+"act": "welcome"
+}
+],
+"title": {
+"text": "THE ISHTAR GATE",
+"at": "s3:gate"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "CLAY TABLETS",
+"at": "s4:tablets"
+},
+"prop": "papyrus"
+},
+{
+"at": "s4:who",
+"recipe": "talk",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "man2",
+"feel": "calm",
+"talk": true,
+"act": "offer"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44",
+"crown": 1
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "OIL AND BARLEY",
+"at": "s4:barley"
+},
+"prop": "cup"
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "KING OF YAHUDU",
+"at": "s5:yahudu"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44",
+"crown": 1
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "KING OF JUDAH",
+"at": "s6:judah"
+}
+},
+{
+"at": "s6:the",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "kid0",
+"feel": "happy"
+},
+{
+"who": "kid1",
+"feel": "happy"
+},
+{
+"who": "kid2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "FIVE SONS",
+"at": "s6:sons"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s7",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 592,
+"label": "BC"
+},
+{
+"at": "s8",
+"recipe": "page",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "disciple2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "2 KINGS 25",
+"at": "s8:second"
+},
+"blank": false
+},
+{
+"at": "s8:a",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#2a4a8a",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "happy",
+"talk": true,
+"act": "welcome"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44",
+"crown": 1
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "FREED",
+"at": "s8:freed"
+}
+},
+{
+"at": "s9",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "DECADES EARLIER",
+"at": "s9:decades"
+}
+},
+{
+"at": "s9:but",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#3a3a44",
+"crown": 1
+},
+"feel": "calm",
+"act": "hold"
+}
+],
+"title": {
+"text": "RIGHT WHERE THE BIBLE PUTS HIM",
+"at": "s9:puts"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s10",
+"recipe": "rain",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "joy"
+}
+],
+"title": {
+"text": "PAPERWORK",
+"at": "s10:paperwork"
+},
+"thing": "paper"
+}
+]
+}

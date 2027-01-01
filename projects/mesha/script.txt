@@ -1,0 +1,13 @@
+# mesha. Mon Feb 1, 10:00 AM Eastern. Apologetics.
+h1 | In eighteen sixty-nine, villagers heated an ancient stone in a fire, poured cold water on it, and smashed it to pieces. | pause .3 | speed .95
+h2 | Luckily, someone had already copied it. | pause .45
+s1 | The stone had been found the year before at Dhiban, in what's now Jordan. It's almost four feet tall, and covered in writing. | pause .35
+s2 | Before it broke, someone had pressed wet paper onto it to copy the letters. | pause .35
+s3 | That paper copy let the French scholar Charles Clermont-Ganneau piece the text back together. Today the stone is in the Louvre. | pause .4
+s4 | It was carved for Mesha, king of Moab, around eight forty BC. | pause .35
+s5 | And it names Omri, king of Israel, who it says oppressed Moab for many years. | pause .4
+s6 | Omri is in First Kings. And Second Kings names Mesha too, a sheep breeder who rebelled against Israel. | pause .45
+s7 | The stone even names Israel's God, Yahweh. It's the earliest sure mention of that name outside the Bible. | pause .4
+s8 | Some scholars think one damaged line also says House of David. Others disagree, so that part is still argued over. | pause .4
+s9 | But an enemy king, bragging in stone, confirmed a king of Israel the Bible names. | pause .4
+s10 | Smashed to pieces, and it still speaks. | pause .2 | speed .95

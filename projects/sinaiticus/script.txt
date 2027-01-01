@@ -1,0 +1,13 @@
+# sinaiticus. Fri Feb 5, 10:00 AM Eastern. 
+h1 | One of the oldest Bibles in the world sat in a desert monastery for centuries. | pause .3 | speed .95
+h2 | And how it left is still a fight. | pause .45
+s1 | Saint Catherine's Monastery sits at the foot of Mount Sinai, in Egypt, where monks have lived for fifteen hundred years. | pause .35
+s2 | In eighteen forty-four, a German scholar named Constantin Tischendorf visited, looking for old manuscripts. | pause .35
+s3 | He later said he saw old pages in a basket, about to be burned. He left with forty-three of them. | pause .4
+s4 | The monks have always said they weren't burning anything. Historians still aren't sure who to believe. | pause .45
+s5 | In eighteen fifty-nine, Tischendorf came back and was shown the rest: a huge book handwritten in Greek in the three hundreds AD. | pause .35
+s6 | It's Codex Sinaiticus. And it holds the oldest complete New Testament anywhere. | pause .45
+s7 | Tischendorf took it to the Russian tsar. The monks say it was a loan. Russia called it a gift. | pause .4
+s8 | In nineteen thirty-three, the Soviet Union sold most of it to the British Museum, for a hundred thousand pounds. | pause .4
+s9 | Today its pages are split between London, Leipzig, Russia, and Sinai, where more turned up in nineteen seventy-five. | pause .4
+s10 | And you can read every page online, sixteen hundred years later. | pause .2 | speed .95

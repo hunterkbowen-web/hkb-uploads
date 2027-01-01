@@ -1,0 +1,13 @@
+# constantine. Sat Feb 6, 10:00 AM Eastern. 
+h1 | Constantine saw a cross in the sky and won a battle. That's the famous story. | pause .3 | speed .95
+h2 | But the two men who wrote it down tell it differently. | pause .45
+s1 | In three twelve AD, Constantine marched on Rome to fight his rival, Maxentius, at the Milvian Bridge. | pause .35
+s2 | Lactantius, a Christian teacher who knew Constantine, wrote about it within a few years. | pause .35
+s3 | He says Constantine was told in a dream to mark a heavenly sign of God on his soldiers' shields. He did, and he won. | pause .45
+s4 | Decades later, Bishop Eusebius told a bigger version, which he says Constantine swore to him was true. | pause .4
+s5 | In Eusebius, Constantine and his whole army saw a cross of light in the midday sky, with the words: by this, conquer. | pause .45
+s6 | Then Christ appeared to him in a dream and told him to make the sign into a battle standard. | pause .4
+s7 | So was it a dream, or a vision in broad daylight? Historians still argue. | pause .45
+s8 | What's certain is what came next. A year later, Rome agreed to tolerate Christians across the empire. | pause .4
+s9 | And the Chi-Rho, the first two letters of Christ in Greek, began turning up on shields, helmets and coins. | pause .4
+s10 | One battle, two stories, and an empire changed. | pause .2 | speed .95

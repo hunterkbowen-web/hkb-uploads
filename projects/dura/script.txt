@@ -1,0 +1,13 @@
+# dura. Sun Feb 7, 10:00 AM Eastern. 
+h1 | One of the oldest churches ever found survived because Roman soldiers buried it in dirt. | pause .3 | speed .95
+h2 | They were trying to save their city. | pause .45
+s1 | Dura-Europos was a Roman frontier town on the Euphrates River, in what's now Syria. | pause .35
+s2 | Around AD two thirty-two, Christians there turned part of an ordinary house into a church. | pause .4
+s3 | They added a room with a pool for baptisms, and painted its walls. | pause .4
+s4 | Around two fifty-six, Persia was about to attack. The Romans piled earth against the city wall to make it stronger, burying the houses along it. | pause .4
+s5 | The city fell anyway, and was abandoned. But the buried rooms stayed sealed in the desert. | pause .45
+s6 | In the nineteen thirties, archaeologists from Yale and France dug them out. | pause .35
+s7 | On the walls were some of the oldest Christian paintings ever found: Jesus healing a paralyzed man, walking on water, and women coming to his tomb. | pause .45
+s8 | A few streets away, the same earth had buried a synagogue, painted with Bible scenes too. | pause .4
+s9 | Today the church paintings are at Yale University. | pause .4
+s10 | Ordinary Christians, a few generations after the apostles, painting the stories they believed. | pause .2 | speed .95

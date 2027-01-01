@@ -1,0 +1,13 @@
+# gallio. Thu Feb 4, 10:00 AM Eastern. Apologetics.
+h1 | One stone found at Delphi lets us date the apostle Paul to within a year or two. | pause .3 | speed .95
+h2 | Because it names a governor from the book of Acts. | pause .45
+s1 | Acts says that in Corinth, Jewish leaders dragged Paul before the Roman governor of Greece, a man named Gallio. | pause .35
+s2 | Gallio threw the case out. He said it was an argument about words and names, not a crime. | pause .4
+s3 | Gallio was real. He was the older brother of the famous Roman writer Seneca. | pause .4
+s4 | In the early nineteen hundreds, French archaeologists at Delphi, in Greece, found pieces of a stone inscription. | pause .35
+s5 | Put back together, it's a letter from the emperor Claudius. And it names Gallio: my friend, and proconsul. | pause .45
+s6 | The letter lists Claudius's titles, which date it to AD fifty-two. | pause .35
+s7 | Governors usually served one year. So Gallio was in Corinth around AD fifty-one. | pause .4
+s8 | Some scholars put his year a little later. But either way, it pins Paul's stay in Corinth to the early fifties. | pause .4
+s9 | That makes it one of the firmest dates in the whole New Testament. | pause .4
+s10 | An emperor's letter, and it helps us date Paul. | pause .2 | speed .95

@@ -1,0 +1,460 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "fire",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": "SMASHED",
+"turn": "h1:heated"
+},
+{
+"at": "h1:poured",
+"recipe": "rain",
+"mood": "night",
+"set": "village",
+"cast": [
+{
+"who": "man2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "CRACK",
+"at": "h1:smashed"
+},
+"thing": "paper"
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a2a30",
+"trim": "#e0d8c4"
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "A COPY",
+"at": "h2:copied"
+},
+"prop": "papyrus"
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"count": 1868,
+"label": "AD"
+},
+{
+"at": "s1:in",
+"recipe": "walk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "man0",
+"feel": "happy"
+},
+{
+"who": "man3",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DHIBAN, JORDAN",
+"at": "s1:jordan"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:it's",
+"recipe": "close",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "man3",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "ALMOST 4 FEET",
+"at": "s1:four"
+}
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "village",
+"cast": [
+{
+"who": "man2",
+"feel": "calm",
+"act": "hold"
+}
+],
+"title": {
+"text": "WET PAPER",
+"at": "s2:paper"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a2a30",
+"trim": "#e0d8c4"
+},
+"feel": "happy",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "CLERMONT-GANNEAU",
+"at": "s3:clermont-ganneau"
+}
+},
+{
+"at": "s3:today",
+"recipe": "reveal",
+"mood": "modern",
+"set": "hall",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE LOUVRE",
+"at": "s3:louvre"
+},
+"prop": "papyrus"
+},
+{
+"at": "s4",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#a8946a",
+"trim": "#8a2a2a",
+"cloak": "#5a3a2a",
+"crown": 1
+},
+"feel": "proud",
+"act": "cheer"
+}
+],
+"title": {
+"text": "KING MESHA",
+"at": "s4:mesha"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s4:around",
+"recipe": "count",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#a8946a",
+"trim": "#8a2a2a",
+"cloak": "#5a3a2a",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"count": 840,
+"label": "BC"
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "OMRI, KING OF ISRAEL",
+"at": "s5:omri"
+}
+},
+{
+"at": "s5:who",
+"recipe": "march",
+"mood": "storm",
+"set": "desert",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry"
+}
+],
+"title": {
+"text": "OPPRESSED MOAB",
+"at": "s5:oppressed"
+}
+},
+{
+"at": "s6",
+"recipe": "page",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "disciple2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "1 KINGS 16",
+"at": "s6:first"
+},
+"blank": false
+},
+{
+"at": "s6:and",
+"recipe": "talk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#a8946a",
+"trim": "#8a2a2a",
+"cloak": "#5a3a2a",
+"crown": 1
+},
+"feel": "angry",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "man1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "A SHEEP BREEDER",
+"at": "s6:sheep"
+}
+},
+{
+"at": "s7",
+"recipe": "rain",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "YAHWEH",
+"at": "s7:yahweh"
+},
+"thing": "star"
+},
+{
+"at": "s7:it's",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "EARLIEST SURE MENTION",
+"at": "s7:earliest"
+},
+"prop": "papyrus"
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "HOUSE OF DAVID?",
+"at": "s8:david"
+}
+},
+{
+"at": "s8:others",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "worried",
+"talk": true
+}
+],
+"title": {
+"text": "STILL ARGUED",
+"at": "s8:argued"
+}
+},
+{
+"at": "s9",
+"recipe": "shadow",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#a8946a",
+"trim": "#8a2a2a",
+"cloak": "#5a3a2a",
+"crown": 1
+},
+"feel": "proud",
+"act": "point"
+}
+],
+"title": {
+"text": "AN ENEMY KING",
+"at": "s9:enemy"
+}
+},
+{
+"at": "s9:confirmed",
+"recipe": "close",
+"mood": "dawn",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#6a2a5a",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "CONFIRMED",
+"at": "s9:confirmed"
+}
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "IT STILL SPEAKS",
+"at": "s10:speaks"
+},
+"crowdDo": "cheer"
+}
+]
+}

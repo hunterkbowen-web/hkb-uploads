@@ -1,0 +1,13 @@
+# nicholas. Wed Feb 3, 10:00 AM Eastern. 
+h1 | The internet loves this story: Santa Claus punched a heretic at a church council. | pause .3 | speed .95
+h2 | Here's what the sources actually say. | pause .45
+s1 | The council was Nicaea, in three twenty-five AD. It met to settle a fight over Arius, a priest who taught that the Son of God was created. | pause .35
+s2 | The story goes that Saint Nicholas, bishop of Myra, got so angry he struck Arius in the face. | pause .4
+s3 | It's a great story. The problem is where it comes from. | pause .4
+s4 | None of the early accounts of Nicaea mention it. And the earliest lists of bishops at the council don't include Nicholas at all. | pause .4
+s5 | The earliest source for the slap is a Venetian bishop writing around fourteen hundred, more than a thousand years later. | pause .4
+s6 | And he doesn't even say Arius. He says Nicholas struck a certain Arian. | pause .4
+s7 | The version that names Arius shows up later still, in a life of Nicholas printed in the fifteen hundreds. | pause .4
+s8 | So did it happen? There's no early evidence either way. It's a legend, not history. | pause .45
+s9 | The real Nicholas was a bishop in what's now Turkey, remembered in stories for secret gifts to the poor. | pause .4
+s10 | Which is how he became Santa Claus. No punching needed. | pause .2 | speed .95

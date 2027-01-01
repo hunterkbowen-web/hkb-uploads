@@ -1,0 +1,13 @@
+# rations. Tue Feb 2, 10:00 AM Eastern. Apologetics.
+h1 | Archaeologists found the grocery receipts for a king from the Bible. | pause .3 | speed .95
+h2 | He was a prisoner in Babylon, and Babylon wrote down what he ate. | pause .45
+s1 | In five ninety-seven BC, Nebuchadnezzar of Babylon captured Jerusalem and carried off its young king, Jehoiachin. | pause .35
+s2 | The Bible says he spent the rest of his life as a captive in Babylon. | pause .4
+s3 | In the early nineteen hundreds, German archaeologists dug up a royal storehouse in Babylon, near the famous Ishtar Gate. | pause .35
+s4 | Among the clay tablets were ration lists: who got how much oil and barley from the king's stores. | pause .4
+s5 | And one name stands out: the king of the land of Yahudu. | pause .35
+s6 | That's Jehoiachin, king of Judah. The tablets list his five sons too. | pause .4
+s7 | One tablet is dated to Nebuchadnezzar's thirteenth year, about five ninety-two BC. | pause .35
+s8 | Second Kings says that, much later, a new king of Babylon freed Jehoiachin and gave him a regular allowance. | pause .4
+s9 | The tablets come from decades before that. But they show a captive king of Judah, fed by Babylon, right where the Bible puts him. | pause .4
+s10 | Even prisoners leave paperwork. | pause .2 | speed .95

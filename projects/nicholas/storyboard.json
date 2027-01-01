@@ -1,0 +1,434 @@
+{
+"shots": [
+{
+"recipe": "slam",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "furious",
+"act": "point"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a2a30",
+"trim": "#8a8a8a",
+"cloak": "#3a3a44"
+},
+"feel": "shocked"
+}
+],
+"title": "SANTA PUNCH?"
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "THE SOURCES",
+"at": "h2:sources"
+}
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"count": 325,
+"label": "AD"
+},
+{
+"at": "s1:it",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "worried",
+"act": "stop"
+}
+],
+"title": {
+"text": "NICAEA",
+"at": "s1:nicaea"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s1:arius",
+"recipe": "talk",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a2a30",
+"trim": "#8a8a8a",
+"cloak": "#3a3a44"
+},
+"feel": "proud",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "bishop",
+"feel": "angry"
+}
+],
+"title": {
+"text": "ARIUS",
+"at": "s1:arius"
+}
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "angry",
+"look": "camera"
+}
+],
+"title": {
+"text": "NICHOLAS OF MYRA",
+"at": "s2:myra"
+}
+},
+{
+"at": "s2:struck",
+"recipe": "rain",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#2a2a30",
+"trim": "#8a8a8a",
+"cloak": "#3a3a44"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "SLAP",
+"at": "s2:face"
+},
+"thing": "star"
+},
+{
+"at": "s3",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHERE FROM?",
+"at": "s3:comes"
+}
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "NOT MENTIONED",
+"at": "s4:mention"
+},
+"blank": false
+},
+{
+"at": "s4:and",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "NOT ON THE LISTS",
+"at": "s4:include"
+}
+},
+{
+"at": "s5",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A VENETIAN BISHOP",
+"at": "s5:venetian"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s5:more",
+"recipe": "count",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"count": 1000,
+"label": "YEARS LATER"
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "A CERTAIN ARIAN",
+"at": "s6:arian"
+}
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "LATER STILL",
+"at": "s7:later"
+},
+"blank": false
+},
+{
+"at": "s7:life",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "ARIUS, NAMED",
+"at": "s7:printed"
+}
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "DID IT HAPPEN?",
+"at": "s8:happen"
+}
+},
+{
+"at": "s8:it's",
+"recipe": "shadow",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "LEGEND",
+"at": "s8:legend"
+}
+},
+{
+"at": "s9",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE REAL NICHOLAS",
+"at": "s9:real"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s9:remembered",
+"recipe": "talk",
+"mood": "lamp",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "joy",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "kid1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "SECRET GIFTS",
+"at": "s9:gifts"
+},
+"prop": "bag"
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "joy",
+"act": "bless"
+}
+],
+"title": {
+"text": "SANTA CLAUS",
+"at": "s10:santa"
+},
+"crowdDo": "cheer"
+}
+]
+}

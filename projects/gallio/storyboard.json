@@ -1,0 +1,423 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": "ONE STONE",
+"prop": "papyrus"
+},
+{
+"at": "h1:to",
+"recipe": "close",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "DATING PAUL",
+"at": "h1:paul"
+}
+},
+{
+"at": "h2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "disciple2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THE BOOK OF ACTS",
+"at": "h2:acts"
+},
+"blank": false
+},
+{
+"at": "s1",
+"recipe": "crowd",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "elder0",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "CORINTH",
+"at": "s1:corinth"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s1:dragged",
+"recipe": "talk",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": "elder0",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "BEFORE GALLIO",
+"at": "s1:gallio"
+}
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#3a5a8a",
+"cloak": "#6a2a5a"
+},
+"feel": "sly",
+"act": "stop"
+}
+],
+"title": {
+"text": "CASE DISMISSED",
+"at": "s2:case"
+}
+},
+{
+"at": "s2:he",
+"recipe": "question",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#3a5a8a",
+"cloak": "#6a2a5a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "WORDS AND NAMES",
+"at": "s2:names"
+}
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#3a5a8a",
+"cloak": "#6a2a5a"
+},
+"feel": "happy"
+},
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "SENECA'S BROTHER",
+"at": "s3:seneca"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DELPHI",
+"at": "s4:delphi"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s4:found",
+"recipe": "rain",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "PIECES",
+"at": "s4:pieces"
+},
+"thing": "paper"
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "EMPEROR CLAUDIUS",
+"at": "s5:claudius"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s5:and",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "MY FRIEND, PROCONSUL",
+"at": "s5:proconsul"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "count",
+"mood": "dawn",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 52,
+"label": "AD"
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#3a5a8a",
+"cloak": "#6a2a5a"
+},
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ONE YEAR",
+"at": "s7:year"
+}
+},
+{
+"at": "s7:so",
+"recipe": "close",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "bowl",
+"tunic": "#ece6d6",
+"trim": "#3a5a8a",
+"cloak": "#6a2a5a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "ABOUT AD 51",
+"at": "s7:fifty-one"
+}
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A LITTLE LATER?",
+"at": "s8:later"
+}
+},
+{
+"at": "s8:but",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "happy"
+},
+{
+"who": "disciple1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "EARLY 50s",
+"at": "s8:fifties"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s9",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "joy"
+}
+],
+"title": {
+"text": "A FIRM DATE",
+"at": "s9:firmest"
+},
+"prop": "papyrus"
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a2018",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#4a5a7a"
+},
+"feel": "joy",
+"act": "bless"
+}
+],
+"title": {
+"text": "DATING PAUL",
+"at": "s10:paul"
+},
+"crowdDo": "cheer"
+}
+]
+}

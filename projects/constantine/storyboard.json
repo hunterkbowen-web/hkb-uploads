@@ -1,0 +1,488 @@
+{
+"shots": [
+{
+"recipe": "rain",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "shocked",
+"look": "up"
+}
+],
+"title": "A CROSS IN THE SKY?",
+"thing": "star"
+},
+{
+"at": "h2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a8a8a",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#3a5a8a"
+},
+"feel": "calm",
+"talk": true
+},
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#5a4a3a"
+},
+"feel": "sly",
+"talk": true
+}
+],
+"title": {
+"text": "TWO STORIES",
+"at": "h2:differently"
+}
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"count": 312,
+"label": "AD"
+},
+{
+"at": "s1:marched",
+"recipe": "march",
+"mood": "fire",
+"set": "plain",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry"
+}
+],
+"title": {
+"text": "TO ROME",
+"at": "s1:rome"
+}
+},
+{
+"at": "s1:maxentius",
+"recipe": "close",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#2a2018",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#3a3a44",
+"trim": "#e8b53a",
+"cloak": "#2a2a30",
+"crown": 1
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE MILVIAN BRIDGE",
+"at": "s1:bridge"
+}
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a8a8a",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#3a5a8a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "LACTANTIUS",
+"at": "s2:lactantius"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "shadow",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "asleep"
+}
+],
+"title": {
+"text": "A DREAM",
+"at": "s3:dream"
+}
+},
+{
+"at": "s3:mark",
+"recipe": "talk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "proud",
+"talk": true,
+"act": "point"
+},
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "MARK THE SHIELDS",
+"at": "s3:shields"
+}
+},
+{
+"at": "s3:did",
+"recipe": "crowd",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "joy",
+"act": "cheer"
+}
+],
+"title": {
+"text": "VICTORY",
+"at": "s3:won"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"age": 1,
+"tunic": "#e8e0cc",
+"trim": "#8a2a2a",
+"cloak": "#5a4a3a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "EUSEBIUS",
+"at": "s4:eusebius"
+},
+"blank": false
+},
+{
+"at": "s4:which",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "HE SWORE IT",
+"at": "s4:swore"
+}
+},
+{
+"at": "s5",
+"recipe": "rain",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "soldier1",
+"feel": "shocked",
+"look": "up"
+}
+],
+"title": {
+"text": "A CROSS OF LIGHT",
+"at": "s5:light"
+},
+"thing": "star"
+},
+{
+"at": "s5:with",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "BY THIS, CONQUER",
+"at": "s5:conquer"
+},
+"prop": "sword"
+},
+{
+"at": "s6",
+"recipe": "shadow",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "asleep"
+}
+],
+"title": {
+"text": "THEN A DREAM",
+"at": "s6:dream"
+}
+},
+{
+"at": "s6:told",
+"recipe": "march",
+"mood": "day",
+"set": "plain",
+"title": {
+"text": "A BATTLE STANDARD",
+"at": "s6:standard"
+}
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "DREAM OR VISION?",
+"at": "s7:vision"
+}
+},
+{
+"at": "s8",
+"recipe": "count",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "calm"
+}
+],
+"count": 313,
+"label": "AD"
+},
+{
+"at": "s8:rome",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "bishop",
+"feel": "joy",
+"act": "bless"
+}
+],
+"title": {
+"text": "TOLERATED",
+"at": "s8:tolerate"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s9",
+"recipe": "page",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "THE CHI-RHO",
+"at": "s9:chi-rho"
+},
+"blank": false
+},
+{
+"at": "s9:began",
+"recipe": "rain",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "ON COINS",
+"at": "s9:coins"
+},
+"thing": "coin"
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "AN EMPIRE CHANGED",
+"at": "s10:changed"
+}
+}
+]
+}
