@@ -11,7 +11,7 @@
 }
 ],
 "title": "A HOTEL DIG",
-"prop": "chest"
+"prop": "menorah"
 },
 {
 "at": "h1:hit",
@@ -121,7 +121,7 @@
 },
 {
 "at": "s4",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "lamp",
 "set": "temple",
 "cast": [
@@ -134,7 +134,7 @@
 "text": "A MENORAH",
 "at": "s4:menorah"
 },
-"prop": "lamp"
+"prop": "menorah"
 },
 {
 "at": "s5",
