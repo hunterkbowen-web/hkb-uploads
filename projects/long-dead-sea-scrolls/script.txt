@@ -33,7 +33,7 @@ f1 | That's the headline. But it isn't the whole story. | pause .4 | chapter Wha
 f2 | Not every scroll matches that closely. Some books, like Jeremiah, show up in more than one version, a longer one and a shorter one. | pause .4
 f3 | And who wrote and hid the scrolls is still debated. Many scholars think a Jewish group called the Essenes lived at Qumran. Others think the scrolls came from Jerusalem, hidden before the Romans destroyed the city in AD seventy. | pause .5
 f4 | And be careful with fragments for sale. In twenty twenty, the Museum of the Bible found that all sixteen of its Dead Sea Scroll fragments were modern fakes. | pause .6
-g1 | Today, most of the scrolls are in Jerusalem, in the Shrine of the Book, a white dome shaped like the lid of one of those clay jars. | pause .4 | chapter Where they are now
+g1 | Today, most of the scrolls are in Jerusalem, and the most famous are shown in the Shrine of the Book, a white dome shaped like the lid of one of those clay jars. | pause .4 | chapter Where they are now
 g2 | And you can read many of them online, in high resolution, for free. | pause .5
 g3 | So, has the Bible changed? For Isaiah, the answer from that cave is: much less than people feared. | pause .5
 g4 | A shepherd, a stone, and a cave. And a scroll of Isaiah that still says, two thousand years later, almost exactly what it says today. | pause .5 | speed .95

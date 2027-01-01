@@ -2,7 +2,7 @@
 h1 | The hospital as we know it may have started with a bishop who took in the people nobody else would touch. | pause .3 | speed .95
 h2 | His friend called it a new city. | pause .45
 s1 | Around AD three seventy, in Caesarea, in what's now central Turkey, a famine hit. | pause .35
-s2 | The local bishop, Basil, sold off his family's land and used the money to feed the hungry. | pause .4
+s2 | Basil, a priest who soon became bishop, sold off his family's land and used the money to feed the hungry. | pause .4
 s3 | Then he built something bigger, just outside the city. | pause .35
 s4 | It had rooms for the sick, the old, the poor, and travelers. Monks and doctors cared for patients who stayed there. | pause .4
 s5 | And it had a house for lepers, the people most of the ancient world pushed out of town. | pause .45

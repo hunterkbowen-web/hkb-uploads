@@ -1,13 +1,13 @@
 # enoch. Sun Mar 14, 10:00 AM Eastern.
 h1 | The Bible quotes this book. So why isn't it in most Bibles? | pause .3 | speed .95
-h2 | One church still has it. | pause .45
+h2 | One ancient church still has it. | pause .45
 s1 | Genesis says Enoch walked with God, and then he was not, for God took him. | pause .35
 s2 | That short line inspired a whole book: the Book of Enoch, about angels who fell, giants, and a coming judgment. | pause .45
 s3 | It was written in pieces, mostly in the last few centuries before Jesus. | pause .4
 s4 | Pieces of it in Aramaic turned up among the Dead Sea Scrolls, so it was read by Jews in Jesus's day. | pause .45
-s5 | And the New Testament letter of Jude quotes it, word for word, as a prophecy. | pause .4
+s5 | And the New Testament letter of Jude quotes it almost word for word, as a prophecy. | pause .4
 s6 | Some early Christians treated it as scripture. But most Jewish and Christian leaders did not. | pause .45
 s7 | In the West, it was mostly lost for over a thousand years. | pause .4
 s8 | Except in Ethiopia. The Ethiopian Orthodox Church kept the whole book, in the ancient language Ge'ez, as part of its Bible. | pause .45
 s9 | An explorer, James Bruce, brought copies to Europe in seventeen seventy-three. | pause .4
-s10 | Quoted in the Bible, but only in one church's Bible. | pause .2 | speed .95
+s10 | Quoted in the Bible, but only in a few ancient churches' Bibles. | pause .2 | speed .95

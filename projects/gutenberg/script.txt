@@ -4,7 +4,7 @@ h2 | Tradition says it was finished on this day, in fourteen fifty-five. | pause
 s1 | In the German city of Mainz, a goldsmith named Johannes Gutenberg had an idea. | pause .35
 s2 | He made single letters out of metal, set them in lines, and pressed ink onto paper. | pause .4
 s3 | His biggest project was a Latin Bible, with forty-two lines on each page. | pause .4
-s4 | A churchman who later became pope saw pages in fourteen fifty-five. He wrote that you could read them without glasses. | pause .45
+s4 | A churchman who later became pope saw pages in fourteen fifty-four. He wrote that you could read them without glasses. | pause .45
 s5 | Gutenberg printed somewhere around a hundred and eighty copies. Some on paper, some on calfskin. | pause .4
 s6 | Each calfskin copy needed the skins of about a hundred and seventy calves. | pause .4
 s7 | But the project cost a fortune. His partner sued him, and took over the business. | pause .45

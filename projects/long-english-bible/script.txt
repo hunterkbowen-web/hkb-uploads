@@ -15,7 +15,7 @@ d1 | William Tyndale did exactly that. | pause .3 | chapter Tyndale
 d2 | He told a priest he would make a boy who drives the plough know more Scripture than he did. | pause .35
 d3 | In fifteen twenty-six, his New Testament, from the Greek, came off a press in Germany and was smuggled into England. | pause .35
 d4 | The Bishop of London bought up copies and burned them. | pause .35
-d5 | In fifteen thirty-six, Tyndale was betrayed, strangled, and burned. His last words, as John Foxe records them, were a prayer: Lord, open the King of England's eyes. | pause .7 | speed .95
+d5 | Betrayed in fifteen thirty-five, Tyndale was strangled and burned in fifteen thirty-six. His last words, as John Foxe records them, were a prayer: Lord, open the King of England's eyes. | pause .7 | speed .95
 e1 | And then, almost at once, things changed. | pause .35 | chapter The king's Bible
 e2 | King Henry the Eighth had broken with Rome. In fifteen thirty-five, Miles Coverdale published the first complete printed Bible in English. | pause .35
 e3 | In fifteen thirty-nine, the king approved the Great Bible for every church in England. | pause .35

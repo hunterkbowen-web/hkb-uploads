@@ -7,7 +7,7 @@ s3 | A builder put a false brick wall in Corrie ten Boom's bedroom, with a tiny 
 s4 | On February twenty-eighth, nineteen forty-four, someone betrayed them. Police raided the house. | pause .45
 s5 | The six people inside the hiding place waited for almost two days. Then the resistance got them out. | pause .45
 s6 | Corrie's father, Casper, died ten days after his arrest. Her sister Betsie died in the Ravensbrück camp. | pause .45
-s7 | Corrie was released, she later said, because of a clerical error. A week later, the women her age were killed. | pause .45
+s7 | Corrie was released, she later said, because of a clerical error, and the women her age were killed a week later. | pause .45
 s8 | After the war, a former Ravensbrück guard asked her to forgive him. She says she couldn't, until she prayed, and took his hand. | pause .45
 s9 | Her book, The Hiding Place, has sold millions. Israel honored her as Righteous Among the Nations. | pause .4
 s10 | The hiding place is still there, in Haarlem. | pause .2 | speed .95

@@ -19,7 +19,7 @@ f3 | Worse, the pope's own argument was given to a character named Simplicio, wh
 g1 | In sixteen thirty-three, Galileo was put on trial. He was threatened with torture, but not tortured. | pause .4 | chapter The trial
 g2 | He was found vehemently suspect of heresy, made to take back his view, and sentenced to prison. | pause .45
 g3 | That was changed to house arrest, in his villa near Florence, where he kept working until he died in sixteen forty-two. | pause .45
-g4 | The famous line, and yet it moves, first shows up more than a century later. | pause .6
+g4 | The famous line, and yet it moves, first shows up in print more than a century later. | pause .6
 h1 | So the Church did silence him. But he wasn't in a dungeon, and the fight mixed science, pride, and politics. | pause .4 | chapter What it shows
 h2 | In nineteen ninety-two, Pope John Paul the Second said the Church had been wrong. | pause .4
 h3 | For another book the story gets wrong, watch our Short on the Devil's Bible next. | pause .3

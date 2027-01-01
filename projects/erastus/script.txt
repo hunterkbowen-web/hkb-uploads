@@ -5,7 +5,7 @@ s1 | Paul wrote his letter to the Romans while staying in Corinth, in Greece. | 
 s2 | Near the end, he passes on greetings, including one from Erastus, the city's treasurer. | pause .4
 s3 | In nineteen twenty-nine, archaeologists digging near Corinth's theater found a stone pavement with a Latin inscription. | pause .45
 s4 | It says Erastus laid this pavement at his own expense, in return for becoming aedile, a city official. | pause .45
-s5 | It dates to around the middle of the first century, the same time Paul was there. | pause .4
+s5 | It is usually dated to around the middle of the first century, the same time Paul was there. | pause .4
 s6 | Same city, same name, same era, and both hold public office. | pause .4
 s7 | But is it the same man? Some scholars say yes. Others point out that Paul's word for treasurer isn't the same title as aedile. | pause .45
 s8 | And Erastus wasn't a rare name. | pause .4

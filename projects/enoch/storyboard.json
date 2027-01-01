@@ -43,7 +43,7 @@
 }
 ],
 "title": {
-"text": "ONE CHURCH HAS IT",
+"text": "AN ANCIENT CHURCH KEPT IT",
 "at": "h2:church"
 },
 "crowdDo": "cheer"
@@ -337,8 +337,8 @@
 }
 ],
 "title": {
-"text": "ONE CHURCH'S BIBLE",
-"at": "s10:bible:2"
+"text": "A FEW CHURCHES' BIBLES",
+"at": "s10:bibles"
 }
 }
 ]
