@@ -11,7 +11,7 @@
 }
 ],
 "title": "CHRISTIANS IN CHINA",
-"prop": "scroll"
+"prop": "stele"
 },
 {
 "at": "h1:reached",
@@ -212,7 +212,7 @@
 },
 {
 "at": "s8",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "day",
 "set": "plain",
 "cast": [
@@ -225,7 +225,7 @@
 "text": "DUG UP, 1620S",
 "at": "s8:twenties"
 },
-"prop": "scroll"
+"prop": "stele"
 },
 {
 "at": "s8:some",

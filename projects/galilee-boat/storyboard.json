@@ -20,7 +20,7 @@
 },
 {
 "at": "h1:outline",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "gold",
 "set": "plain",
 "cast": [
@@ -33,7 +33,7 @@
 "text": "A BOAT",
 "at": "h1:boat"
 },
-"prop": "chest"
+"prop": "boat"
 },
 {
 "at": "h2",
@@ -183,7 +183,7 @@
 "text": "FLOATED TO SHORE",
 "at": "s5:shore"
 },
-"prop": "chest"
+"prop": "boat"
 },
 {
 "at": "s6",

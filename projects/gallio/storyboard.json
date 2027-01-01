@@ -11,7 +11,7 @@
 }
 ],
 "title": "ONE STONE",
-"prop": "papyrus"
+"prop": "plaque"
 },
 {
 "at": "h1:to",
@@ -378,7 +378,7 @@
 },
 {
 "at": "s9",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "gold",
 "set": "lab",
 "cast": [
@@ -391,7 +391,7 @@
 "text": "A FIRM DATE",
 "at": "s9:firmest"
 },
-"prop": "papyrus"
+"prop": "plaque"
 },
 {
 "at": "s10",
