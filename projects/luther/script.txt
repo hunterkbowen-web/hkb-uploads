@@ -9,5 +9,5 @@ s6 | In nineteen sixty-two, a Catholic historian named Erwin Iserloh argued it n
 s7 | Then, in two thousand seven, a researcher found a handwritten note by Luther's assistant, Georg Rorer. | pause .35
 s8 | It says the theses were posted on the doors of Wittenberg's churches, on the eve of All Saints' Day. | pause .45
 s9 | Rorer wasn't there either. Historians still argue. | pause .4
-s10 | And the hammer? The first picture of it is from sixteen ninety-seven. If he posted them, he may have used paste. | pause .45
+s10 | And the hammer? It only shows up in pictures about two hundred years later. If he posted them, he may have used paste. | pause .45
 s11 | Nail, paste, or a letter in the mail. Which version did you learn? | pause .2

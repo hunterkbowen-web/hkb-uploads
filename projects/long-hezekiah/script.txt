@@ -27,10 +27,10 @@ f1 | So why did he leave? | pause .3 | chapter Why he left
 f2 | Second Kings says the angel of the Lord struck the Assyrian camp in the night, and Sennacherib went home. | pause .4
 f3 | The Greek historian Herodotus tells a strange story about an Assyrian army whose bowstrings were eaten by mice in the night. | pause .4
 f4 | Historians still debate what really happened: disease, a payoff, or trouble back home. | pause .35
-f5 | The prism doesn't explain it. It just doesn't say he won. | pause .6
+f5 | The prism doesn't explain it. It just never says he took Jerusalem. | pause .6
 g1 | Second Kings adds one more detail. Sennacherib was killed by his own sons. | pause .35 | chapter The end of Sennacherib
 g2 | Assyrian records agree that he was murdered, in six eighty-one BC. | pause .6
-h1 | And in two thousand fifteen, archaeologists sifting soil near the Temple Mount found a tiny clay seal impression. | pause .35 | chapter The king's seal
+h1 | And in two thousand fifteen, archaeologists announced that soil sifted near the Temple Mount held a tiny clay seal impression. | pause .35 | chapter The king's seal
 h2 | It reads: belonging to Hezekiah, son of Ahaz, king of Judah. | pause .45 | speed .95
 h3 | A tunnel, a wall, a ruined city, an enemy's boast, and the king's own seal. | pause .45
 h4 | Few stories in the Bible have this much in the ground to compare. | pause .45

@@ -1,6 +1,6 @@
 # The Dead Sea Scrolls. Thu Jan 7, 10 AM Eastern. Sets up Saturday's long video.
 h1 | In nineteen forty-seven, shepherds near the Dead Sea found the oldest Bible manuscripts we had ever seen. | pause .3 | speed .95
-h2 | And they were a thousand years older than anything scholars had before. | pause .45
+h2 | And they were a thousand years older than the oldest full Hebrew Bibles we had. | pause .45
 s1 | The story goes that one of them threw a stone into a cave, looking for a lost goat, and heard pottery shatter. | pause .35
 s2 | Inside were clay jars, holding scrolls wrapped in linen. | pause .45
 s4 | Years later, four of them showed up for sale in a New York newspaper ad. | pause .4

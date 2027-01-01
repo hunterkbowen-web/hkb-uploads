@@ -917,8 +917,8 @@
 }
 ],
 "title": {
-"text": "NEVER SAYS HE WON",
-"at": "f5:won"
+"text": "NEVER CLAIMS JERUSALEM",
+"at": "f5:took"
 }
 },
 {
@@ -996,7 +996,7 @@
 "crowd": false
 },
 {
-"at": "h1:found",
+"at": "h1:announced",
 "recipe": "reveal",
 "mood": "gold",
 "set": "lab",

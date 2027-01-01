@@ -1,5 +1,5 @@
 # LONG VIDEO, YouTube only, 16:9. Ten plagues, ten gods. Tue Jan 5, 4 PM Eastern.
-a1 | Before the first plague ever struck Egypt, God made a promise. | pause .3 | speed .95 | chapter The promise
+a1 | Before the last plague struck Egypt, God made a promise. | pause .3 | speed .95 | chapter The promise
 a2 | On all the gods of Egypt, I will execute judgment. | pause .5 | speed .92
 a3 | So what if the ten plagues weren't random disasters? What if each one was aimed at something Egypt worshipped? | pause .45
 a4 | Let's go through all ten, and keep score. | pause .4
@@ -45,7 +45,7 @@ g2 | Israelite families had been told to kill a lamb, and mark their doors with 
 g3 | That night is the first Passover, still remembered by Jewish families every spring. | pause .35
 g4 | Pharaoh was treated as a god on earth. His firstborn son was meant to be the next god-king. Now Pharaoh's own house was in mourning. | pause .5
 g5 | And finally, in the middle of the night, Pharaoh lets them go. | pause .7
-h1 | Ten plagues. The river, the frogs, the earth, the cattle, the healers, the sky, the harvest, the sun, and Pharaoh himself. | pause .5 | chapter What it meant
+h1 | Ten plagues. The river, the frogs, the earth, the flies, the cattle, the healers, the sky, the harvest, the sun, and Pharaoh himself. | pause .5 | chapter What it meant
 h2 | Historians still debate when, or whether, the Exodus happened as the Bible tells it, and no Egyptian record mentions it. | pause .4
 h3 | But to the people who first heard this story, the message was clear. | pause .4
 h4 | Every plague answered the question Pharaoh asked at the start. Who is the Lord? | pause .5 | speed .95

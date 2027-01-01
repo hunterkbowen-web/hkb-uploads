@@ -336,7 +336,7 @@
 }
 },
 {
-"at": "s10:first",
+"at": "s10:only",
 "recipe": "count",
 "mood": "lamp",
 "set": "lab",
@@ -346,8 +346,8 @@
 "feel": "happy"
 }
 ],
-"count": 1697,
-"label": "FIRST HAMMER"
+"count": 200,
+"label": "YEARS LATER"
 },
 {
 "at": "s10:if",

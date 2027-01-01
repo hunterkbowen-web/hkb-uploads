@@ -11,5 +11,5 @@ s7 | So he wrote to a pagan high priest, Arsacius. | pause .3
 s8 | The impious Galileans, he said, feed our poor as well as their own. | pause .3
 s9 | And everyone can see our people get no help from us. | pause .5
 s10 | He ordered pagan priests to start feeding the poor too. | pause .35
-s11 | But two years later, he died fighting in Persia. Legend says his last words were, you have won, Galilean. | pause .45
+s11 | But a year later, he died fighting in Persia. Legend says his last words were, you have won, Galilean. | pause .45
 s12 | His plan died with him. But his letter survived, the enemy who admitted what Christians did best. | pause .2 | speed .95

@@ -10,5 +10,5 @@ s6 | He even lists the payment Hezekiah sent him: thirty talents of gold. Second
 s7 | The silver doesn't match. The prism says eight hundred talents, the Bible says three hundred. | pause .4
 s8 | But here's the part that matters. He brags about every city he took. He never says he took Jerusalem. | pause .5
 s9 | Instead, he carved a giant picture of a different city he captured, Lachish, on his palace walls. | pause .4
-s10 | Second Kings says an angel struck his army. The prism never says why he left. It just never says he won. | pause .5
+s10 | Second Kings says an angel struck his army. The prism never says why he left. It just never says he took the city. | pause .5
 s11 | Forty-six cities. Not the forty-seventh. | pause .2 | speed .95

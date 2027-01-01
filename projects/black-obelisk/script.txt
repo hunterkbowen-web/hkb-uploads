@@ -1,5 +1,5 @@
 # Black Obelisk, Jehu. Tue Jan 26, 10 AM Eastern. Apologetics.
-h1 | This is probably the earliest picture of a king from the Bible. And he's bowing. | pause .3 | speed .95
+h1 | This is probably the earliest picture of a king of Israel. And he's bowing. | pause .3 | speed .95
 h2 | Carved by his enemy, almost three thousand years ago. | pause .45
 s1 | In eighteen forty-six, the explorer Austen Henry Layard was digging at Nimrud, in Iraq, an old capital of Assyria. | pause .35
 s2 | He found a tall black stone, covered on all four sides with carvings and writing. | pause .35

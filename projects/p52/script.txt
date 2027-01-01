@@ -1,5 +1,5 @@
 # P52, the oldest New Testament scrap. Tue Jan 5, 10 AM Eastern.
-h1 | The oldest piece of the New Testament we know of is smaller than a credit card. | pause .25 | speed .95
+h1 | The oldest piece of the New Testament we know of is about the size of a credit card. | pause .25 | speed .95
 h2 | And of all the lines it could have saved, it kept Pilate asking Jesus: what is truth? | pause .5
 s1 | It's called P fifty-two. A scrap of papyrus with Greek on both sides. | pause .3
 s2 | Writing on both sides means it came from a book, not a scroll. | pause .4

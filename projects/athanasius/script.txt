@@ -10,4 +10,4 @@ s6 | His stubbornness became a saying: Athanasius against the world. | pause .45
 s7 | And in three sixty-seven, he sent an Easter letter to his churches listing the books of the New Testament. | pause .4
 s8 | It's the earliest known list of exactly the twenty-seven books we have today. | pause .4
 s9 | Other churches took years longer to agree. But his list is the one that stuck. | pause .4
-s10 | Five exiles, and he outlasted every emperor who sent him away. | pause .2 | speed .95
+s10 | Five exiles, and he died at home, still bishop of Alexandria. | pause .2 | speed .95
