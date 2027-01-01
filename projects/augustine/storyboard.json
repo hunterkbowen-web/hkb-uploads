@@ -1,0 +1,407 @@
+{
+"shots": [
+{
+"recipe": "rain",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "kid2",
+"feel": "sly"
+}
+],
+"title": "STOLEN PEARS",
+"thing": "star"
+},
+{
+"at": "h2",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "proud",
+"act": "bless"
+}
+],
+"title": {
+"text": "HUGE INFLUENCE",
+"at": "h2:influential"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a6a4a",
+"cloak": "#5a3a2a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "AUGUSTINE",
+"at": "s1:augustine"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:in",
+"recipe": "count",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a6a4a",
+"cloak": "#5a3a2a"
+},
+"feel": "calm"
+}
+],
+"count": 354,
+"label": "AD"
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a6a4a",
+"cloak": "#5a3a2a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "CONFESSIONS",
+"at": "s2:confessions"
+},
+"blank": false
+},
+{
+"at": "s2:threw",
+"recipe": "talk",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "kid2",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "kid0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "TO THE PIGS",
+"at": "s2:pigs"
+}
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a6a4a",
+"cloak": "#5a3a2a"
+},
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "NOT HUNGRY",
+"at": "s3:hungry"
+}
+},
+{
+"at": "s3:and",
+"recipe": "shadow",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a6a4a",
+"cloak": "#5a3a2a"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "IT BOTHERED HIM",
+"at": "s3:bothered"
+}
+},
+{
+"at": "s4",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a6a4a",
+"cloak": "#5a3a2a"
+},
+"feel": "proud",
+"act": "teach"
+}
+],
+"title": {
+"text": "SUCCESS",
+"at": "s4:success"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"tunic": "#8a5a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44",
+"age": 1
+},
+"feel": "calm",
+"talk": true,
+"act": "pray"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a6a4a",
+"cloak": "#5a3a2a"
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "MONICA PRAYED",
+"at": "s5:prayed"
+}
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a6a4a",
+"cloak": "#5a3a2a"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "MILAN, 386",
+"at": "s6:milan"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s6:then",
+"recipe": "rain",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a6a4a",
+"cloak": "#5a3a2a"
+},
+"feel": "shocked",
+"look": "up"
+}
+],
+"title": {
+"text": "TAKE UP AND READ",
+"at": "s6:read"
+},
+"thing": "star"
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "day",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a6a4a",
+"cloak": "#5a3a2a"
+},
+"feel": "calm",
+"act": "hold"
+}
+],
+"title": {
+"text": "ROMANS 13",
+"at": "s7:thirteen"
+},
+"blank": false
+},
+{
+"at": "s7:and",
+"recipe": "close",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a6a4a",
+"cloak": "#5a3a2a"
+},
+"feel": "joy",
+"look": "camera"
+}
+],
+"title": {
+"text": "DOUBT GONE",
+"at": "s7:gone"
+}
+},
+{
+"at": "s8",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "BAPTIZED",
+"at": "s8:baptized"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s9",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "FIRST GREAT AUTOBIOGRAPHY",
+"at": "s9:autobiography"
+},
+"prop": "book"
+},
+{
+"at": "s10",
+"recipe": "rain",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a6a4a",
+"cloak": "#5a3a2a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "A FEW PEARS",
+"at": "s10:pears"
+},
+"thing": "star"
+}
+]
+}

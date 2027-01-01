@@ -1,0 +1,335 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "man0",
+"feel": "shocked"
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": "A DROUGHT",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "h1:outline",
+"recipe": "reveal",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "man0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A BOAT",
+"at": "h1:boat"
+},
+"prop": "chest"
+},
+{
+"at": "h2",
+"recipe": "count",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "man1",
+"feel": "happy"
+}
+],
+"count": 2000,
+"label": "YEARS OLD"
+},
+{
+"at": "s1",
+"recipe": "rain",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "man0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "JANUARY 1986",
+"at": "s1:january"
+},
+"thing": "paper"
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "man0",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE LUFAN BROTHERS",
+"at": "s2:lufan"
+}
+},
+{
+"at": "s2:saw",
+"recipe": "close",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "man1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "OLD NAILS AND WOOD",
+"at": "s2:wood"
+}
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ARCHAEOLOGISTS",
+"at": "s3:archaeologists"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3:it",
+"recipe": "count",
+"mood": "lamp",
+"set": "plain",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"count": 27,
+"label": "FEET LONG"
+},
+{
+"at": "s4",
+"recipe": "rain",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "RAIN COMING",
+"at": "s4:rain"
+},
+"thing": "paper"
+},
+{
+"at": "s5",
+"recipe": "march",
+"mood": "night",
+"set": "plain",
+"title": {
+"text": "DAY AND NIGHT",
+"at": "s5:night"
+}
+},
+{
+"at": "s5:packed",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "FLOATED TO SHORE",
+"at": "s5:shore"
+},
+"prop": "chest"
+},
+{
+"at": "s6",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "FIRST CENTURY",
+"at": "s6:century"
+},
+"blank": false
+},
+{
+"at": "s6:put",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "AROUND THE TIME OF JESUS",
+"at": "s6:century:2"
+}
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "dawn",
+"set": "open",
+"cast": [
+{
+"who": "disciple0",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "disciple1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "FISHERMEN",
+"at": "s7:fish"
+}
+},
+{
+"at": "s7:using",
+"recipe": "walk",
+"mood": "gold",
+"set": "open",
+"cast": [
+{
+"who": "disciple1",
+"feel": "happy"
+},
+{
+"who": "disciple2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THIS VERY LAKE",
+"at": "s7:lake"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NOT THEIR BOAT",
+"at": "s8:evidence"
+}
+},
+{
+"at": "s8:but",
+"recipe": "close",
+"mood": "gold",
+"set": "open",
+"cast": [
+{
+"who": "disciple0",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "PATCHED AND REPAIRED",
+"at": "s8:repaired"
+}
+},
+{
+"at": "s9",
+"recipe": "crowd",
+"mood": "modern",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "ON DISPLAY",
+"at": "s9:display"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "man0",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "FROM THE TIME OF JESUS",
+"at": "s10:jesus"
+}
+}
+]
+}

@@ -1,0 +1,416 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "angry",
+"act": "point"
+}
+],
+"title": "EXILED",
+"crowdDo": "shock"
+},
+{
+"at": "h2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "HE CAME BACK",
+"at": "h2:back"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "ATHANASIUS",
+"at": "s1:athanasius"
+}
+},
+{
+"at": "s1:at",
+"recipe": "count",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"count": 325,
+"label": "AD"
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "BISHOP OF ALEXANDRIA",
+"at": "s2:alexandria"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s2:one",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "man0",
+"feel": "happy"
+},
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A GREAT CHURCH",
+"at": "s2:important"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "angry",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "man1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NOT AN INCH",
+"at": "s3:inch"
+}
+},
+{
+"at": "s4",
+"recipe": "shadow",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "EMPERORS",
+"at": "s4:emperors"
+}
+},
+{
+"at": "s4:he",
+"recipe": "walk",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "sad"
+},
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TO GERMANY",
+"at": "s4:germany"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s4:later",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HIDING WITH MONKS",
+"at": "s4:monks"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "count",
+"mood": "grim",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "calm"
+}
+],
+"count": 17,
+"label": "YEARS IN EXILE"
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "AGAINST THE WORLD",
+"at": "s6:world"
+}
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "AN EASTER LETTER, 367",
+"at": "s7:letter"
+},
+"blank": false
+},
+{
+"at": "s7:listing",
+"recipe": "rain",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE NEW TESTAMENT",
+"at": "s7:testament"
+},
+"thing": "paper"
+},
+{
+"at": "s8",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE 27 BOOKS",
+"at": "s8:books"
+},
+"prop": "codex"
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "happy",
+"talk": true
+}
+],
+"title": {
+"text": "THE LIST STUCK",
+"at": "s9:stuck"
+}
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "HE OUTLASTED THEM",
+"at": "s10:emperor"
+},
+"crowdDo": "cheer"
+}
+]
+}

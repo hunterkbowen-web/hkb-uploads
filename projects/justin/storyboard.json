@@ -1,0 +1,355 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": "SUNDAY, AD 155",
+"crowdDo": "murmur"
+},
+{
+"at": "h2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#ece6d6",
+"trim": "#3a3a44",
+"cloak": "#5a4a3a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "FOR THE EMPEROR",
+"at": "h2:emperor"
+},
+"blank": false
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#ece6d6",
+"trim": "#3a3a44",
+"cloak": "#5a4a3a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "JUSTIN",
+"at": "s1:justin"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:to",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a8a8a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1,
+"age": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "ANTONINUS PIUS",
+"at": "s1:pius"
+}
+},
+{
+"at": "s2",
+"recipe": "shadow",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "RUMORS",
+"at": "s2:rumors"
+}
+},
+{
+"at": "s2:so",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#ece6d6",
+"trim": "#3a3a44",
+"cloak": "#5a4a3a"
+},
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#8a8a8a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#6a2a5a",
+"crown": 1,
+"age": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "EXACTLY WHAT THEY DID",
+"at": "s2:exactly"
+}
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy"
+},
+{
+"who": "man0",
+"feel": "happy"
+},
+{
+"who": "kid1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE DAY CALLED SUNDAY",
+"at": "s3:sunday"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "disciple2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "READINGS",
+"at": "s4:read"
+},
+"blank": false
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "A SERMON, THEN PRAYER",
+"at": "s5:prays"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BREAD AND WINE",
+"at": "s6:wine"
+},
+"prop": "bread"
+},
+{
+"at": "s6:deacons",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TO THE ABSENT",
+"at": "s6:absent"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s7",
+"recipe": "rain",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "man2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "AN OFFERING",
+"at": "s7:give"
+},
+"thing": "coin"
+},
+{
+"at": "s7:the",
+"recipe": "talk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "kid0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ORPHANS, WIDOWS, PRISONERS",
+"at": "s7:prisoners"
+},
+"prop": "bread"
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "HE ROSE ON SUNDAY",
+"at": "s8:rose"
+}
+},
+{
+"at": "s9",
+"recipe": "shadow",
+"mood": "blood",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#ece6d6",
+"trim": "#3a3a44",
+"cloak": "#5a4a3a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "BEHEADED",
+"at": "s9:beheaded"
+}
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "SOUND FAMILIAR?",
+"at": "s10:familiar"
+},
+"crowdDo": "cheer"
+}
+]
+}

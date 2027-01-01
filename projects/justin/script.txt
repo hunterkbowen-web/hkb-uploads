@@ -1,0 +1,13 @@
+# justin. Thu Feb 11, 10:00 AM Eastern.
+h1 | This is what a Christian church service looked like about a hundred and twenty years after Jesus. | pause .3 | speed .95
+h2 | A Christian wrote it down for the emperor. | pause .45
+s1 | Around AD one fifty-five, a philosopher named Justin wrote a defense of Christianity to Emperor Antoninus Pius. | pause .35
+s2 | Rumors said Christians did terrible things in secret. So Justin described exactly what they did. | pause .45
+s3 | On the day called Sunday, he wrote, everyone in the city or the country gathers in one place. | pause .4
+s4 | The memoirs of the apostles or the writings of the prophets are read, as long as time allows. | pause .4
+s5 | Then the leader speaks, urging people to live out what they heard. Everyone stands and prays. | pause .4
+s6 | Bread, and wine mixed with water, are brought, prayed over, and shared. Deacons carry some to those who are absent. | pause .45
+s7 | And those who can give, give. The money goes to orphans and widows, the sick, prisoners and strangers. | pause .45
+s8 | Why Sunday? Because Jesus rose from the dead that day, Justin says. | pause .45
+s9 | About ten years later, Justin was beheaded in Rome for refusing to sacrifice to the gods. | pause .4
+s10 | Readings, a sermon, prayer, communion, and an offering. Does that sound familiar? | pause .2 | speed .95

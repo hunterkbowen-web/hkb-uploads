@@ -1,0 +1,13 @@
+# valentine. Sun Feb 14, 10:00 AM Eastern.
+h1 | Happy Valentine's Day. Here's the problem: we know almost nothing about Saint Valentine. | pause .3 | speed .95
+h2 | Not even which one he was. | pause .45
+s1 | Early church records name at least two martyrs called Valentine, both remembered on February fourteenth. | pause .35
+s2 | One was a priest in Rome. The other was a bishop of Terni, in Italy. Both are said to have died in the two hundreds, and been buried on the same road north of Rome. | pause .45
+s3 | Some historians think they might even be the same man, remembered twice. | pause .4
+s4 | The famous stories, like secretly marrying soldiers, or signing a letter from your Valentine, show up much later. | pause .45
+s5 | There's no early evidence for any of them. | pause .4
+s6 | In nineteen sixty-nine, the Catholic Church took his feast off its general calendar, because so little was known. He's still a saint. | pause .45
+s7 | So where does romance come in? The first clear link is in a poem by Geoffrey Chaucer, in the thirteen eighties. | pause .4
+s8 | On Saint Valentine's day, he wrote, every bird comes there to choose his mate. | pause .45
+s9 | After that, the idea caught on, and lovers started sending Valentines. | pause .4
+s10 | A martyr we barely know, and a medieval poem about birds. Happy Valentine's Day. | pause .2 | speed .95

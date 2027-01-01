@@ -1,0 +1,356 @@
+{
+"shots": [
+{
+"recipe": "rain",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy"
+}
+],
+"title": "SAINT VALENTINE?",
+"thing": "star"
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "WHICH ONE?",
+"at": "h2:one"
+}
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "TWO MARTYRS",
+"at": "s1:martyrs"
+},
+"blank": false
+},
+{
+"at": "s1:both",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "FEBRUARY 14",
+"at": "s1:fourteenth"
+}
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#a82a2a",
+"cloak": "#5a3a2a"
+},
+"feel": "calm",
+"act": "bless"
+}
+],
+"title": {
+"text": "A PRIEST IN ROME",
+"at": "s2:rome"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2:the",
+"recipe": "close",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "A BISHOP OF TERNI",
+"at": "s2:terni"
+}
+},
+{
+"at": "s2:both",
+"recipe": "walk",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "sad"
+},
+{
+"who": "man0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "THE SAME ROAD",
+"at": "s2:road"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "shocked",
+"talk": true
+}
+],
+"title": {
+"text": "THE SAME MAN?",
+"at": "s3:same"
+}
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#a82a2a",
+"cloak": "#5a3a2a"
+},
+"feel": "happy",
+"talk": true,
+"act": "bless"
+},
+{
+"who": "soldier0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "SECRET WEDDINGS?",
+"at": "s4:marrying"
+}
+},
+{
+"at": "s4:or",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#a82a2a",
+"cloak": "#5a3a2a"
+},
+"feel": "happy",
+"act": "hold"
+}
+],
+"title": {
+"text": "FROM YOUR VALENTINE?",
+"at": "s4:valentine"
+},
+"blank": false
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO EARLY EVIDENCE",
+"at": "s5:evidence"
+}
+},
+{
+"at": "s6",
+"recipe": "count",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"count": 1969,
+"label": "AD"
+},
+{
+"at": "s6:because",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "STILL A SAINT",
+"at": "s6:saint"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s7",
+"recipe": "walk",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "man2",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ROMANCE?",
+"at": "s7:romance"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s7:the",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "GEOFFREY CHAUCER",
+"at": "s7:chaucer"
+},
+"blank": false
+},
+{
+"at": "s8",
+"recipe": "rain",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": "woman1",
+"feel": "joy",
+"look": "up"
+}
+],
+"title": {
+"text": "EVERY BIRD CHOOSES HIS MATE",
+"at": "s8:mate"
+},
+"thing": "star"
+},
+{
+"at": "s9",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "happy"
+},
+{
+"who": "woman1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "VALENTINES",
+"at": "s9:valentines"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": "woman0",
+"feel": "joy",
+"look": "camera"
+}
+],
+"title": {
+"text": "HAPPY VALENTINE'S DAY",
+"at": "s10:day"
+}
+}
+]
+}

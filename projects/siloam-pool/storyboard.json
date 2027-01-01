@@ -1,0 +1,295 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": "A BROKEN PIPE",
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "h1:hit",
+"recipe": "reveal",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "STONE STEPS",
+"at": "h1:steps"
+},
+"prop": "papyrus"
+},
+{
+"at": "h2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "disciple2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THE GOSPEL OF JOHN",
+"at": "h2:john"
+},
+"blank": false
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"talk": true,
+"act": "bless"
+},
+{
+"who": "man3",
+"feel": "calm",
+"look": "down"
+}
+],
+"title": {
+"text": "A MAN BORN BLIND",
+"at": "s1:blind"
+}
+},
+{
+"at": "s1:go",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "man3",
+"feel": "calm"
+}
+],
+"title": {
+"text": "WASH IN SILOAM",
+"at": "s1:siloam"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "man3",
+"feel": "joy",
+"look": "camera"
+}
+],
+"title": {
+"text": "HE CAN SEE",
+"at": "s2:seeing"
+}
+},
+{
+"at": "s3",
+"recipe": "crowd",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "THE WRONG POOL?",
+"at": "s3:pool"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s3:some",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "DID JOHN KNOW?",
+"at": "s3:place"
+}
+},
+{
+"at": "s4",
+"recipe": "count",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"count": 2004,
+"label": "AD"
+},
+{
+"at": "s4:uncovered",
+"recipe": "rain",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "STEPS GOING DOWN",
+"at": "s4:down"
+},
+"thing": "paper"
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "SHUKRON AND REICH",
+"at": "s5:reich"
+}
+},
+{
+"at": "s5:they",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "scholar",
+"feel": "joy"
+}
+],
+"title": {
+"text": "A LARGE POOL",
+"at": "s5:pool"
+},
+"prop": "chest"
+},
+{
+"at": "s6",
+"recipe": "rain",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE TIME OF JESUS",
+"at": "s6:jesus"
+},
+"thing": "coin"
+},
+{
+"at": "s7",
+"recipe": "walk",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy"
+},
+{
+"who": "man0",
+"feel": "calm"
+},
+{
+"who": "kid1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "PILGRIMS",
+"at": "s7:pilgrims"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "STILL DIGGING",
+"at": "s8:excavation"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "RIGHT WHERE JOHN SAID",
+"at": "s9:said"
+}
+}
+]
+}

@@ -1,0 +1,13 @@
+# galilee-boat. Sat Feb 13, 10:00 AM Eastern.
+h1 | A drought dried up the Sea of Galilee, and two brothers spotted the outline of a boat in the mud. | pause .3 | speed .95
+h2 | It was about two thousand years old. | pause .45
+s1 | In January nineteen eighty-six, the lake was so low that parts of its bed were exposed. | pause .35
+s2 | Brothers Moshe and Yuval Lufan, from a kibbutz on the shore, were walking the mud when they saw old nails and wood. | pause .4
+s3 | Archaeologists came. It was an ancient wooden fishing boat, about twenty-seven feet long. | pause .4
+s4 | They had to move fast. Rain was coming, and the lake would rise again. | pause .4
+s5 | Working day and night, they dug it out in about eleven days, packed it in foam, and floated it to shore. | pause .45
+s6 | Carbon dating and pottery found nearby put it in the first century BC or the first century AD. | pause .4
+s7 | That's the kind of boat the Gospels describe Peter, Andrew, James and John using to fish this very lake. | pause .45
+s8 | There's no evidence it belonged to any of them. But it shows what their boats looked like: patched, repaired, used for years. | pause .45
+s9 | After years soaking in a preserving chemical bath, it's now on display near where it was found. | pause .4
+s10 | The lake dried up, and gave back a boat from the time of Jesus. | pause .2 | speed .95

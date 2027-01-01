@@ -1,0 +1,12 @@
+# siloam-pool. Mon Feb 8, 10:00 AM Eastern.
+h1 | Workers fixing a broken sewer pipe in Jerusalem hit a set of ancient stone steps. | pause .3 | speed .95
+h2 | They'd found a pool from the Gospel of John. | pause .45
+s1 | John nine tells of a man born blind. Jesus put mud on his eyes and told him: go, wash in the Pool of Siloam. | pause .4
+s2 | The man went, washed, and came back seeing. | pause .45
+s3 | For centuries, visitors were shown a small pool from the four hundreds AD. Some scholars doubted John knew the real place at all. | pause .45
+s4 | Then, in two thousand four, city workers repairing a sewer line uncovered wide stone steps going down. | pause .4
+s5 | Archaeologists Eli Shukron and Ronny Reich were called in. The steps kept going. They belonged to a large pool. | pause .4
+s6 | Coins in the plaster and the ground dated it to the time of Jesus, in the Second Temple period. | pause .4
+s7 | It was fed by Hezekiah's tunnel, and pilgrims likely washed there on their way up to the Temple. | pause .4
+s8 | Only part of it has been dug so far. Excavation is still going on. | pause .4
+s9 | John's detail turned out to be right where he said, under a modern street. | pause .2 | speed .95

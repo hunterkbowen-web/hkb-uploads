@@ -1,0 +1,13 @@
+# athanasius. Wed Feb 10, 10:00 AM Eastern.
+h1 | Four emperors sent this bishop into exile. Five times. | pause .3 | speed .95
+h2 | He kept coming back. | pause .45
+s1 | His name was Athanasius. As a young man, he was at the Council of Nicaea, in three twenty-five. | pause .35
+s2 | Three years later he became bishop of Alexandria, in Egypt, one of the most important churches in the world. | pause .4
+s3 | He fought Arius's teaching that the Son of God was created. And he would not give an inch. | pause .4
+s4 | That made him enemies, including emperors. He was exiled to what's now Germany, and later hid in the Egyptian desert with monks. | pause .45
+s5 | Over forty-five years as bishop, he spent about seventeen in exile. | pause .4
+s6 | His stubbornness became a saying: Athanasius against the world. | pause .45
+s7 | And in three sixty-seven, he sent an Easter letter to his churches listing the books of the New Testament. | pause .4
+s8 | It's the earliest known list of exactly the twenty-seven books we have today. | pause .4
+s9 | Other churches took years longer to agree. But his list is the one that stuck. | pause .4
+s10 | Five exiles, and he outlasted every emperor who sent him away. | pause .2 | speed .95

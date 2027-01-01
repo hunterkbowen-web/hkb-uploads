@@ -1,0 +1,13 @@
+# augustine. Tue Feb 9, 10:00 AM Eastern.
+h1 | As a teenager, he stole pears he didn't even want, just for the thrill of it. | pause .3 | speed .95
+h2 | He became one of the most influential Christians who ever lived. | pause .45
+s1 | His name was Augustine. He was born in North Africa, in what's now Algeria, in three fifty-four. | pause .35
+s2 | In his book, the Confessions, he tells how he and friends stole pears from a neighbor's tree, and threw them to the pigs. | pause .4
+s3 | He says he wasn't hungry. He loved the wrongdoing itself. And that bothered him for the rest of his life. | pause .45
+s4 | He became a brilliant teacher, chasing success, a career, and a relationship that gave him a son. | pause .4
+s5 | His mother, Monica, a Christian, prayed for him for years. | pause .4
+s6 | In a garden in Milan, in three eighty-six, he was in tears, unable to change. Then he heard a child's voice singing: take up and read. | pause .45
+s7 | He picked up Paul's letters and read the first line his eyes fell on, from Romans thirteen. And he says his doubt was gone. | pause .45
+s8 | He was baptized the next year, became a bishop in North Africa, and wrote books still read today. | pause .4
+s9 | His Confessions is often called the first great autobiography in the West. | pause .4
+s10 | All of it started, he says, with a few stolen pears. | pause .2 | speed .95
