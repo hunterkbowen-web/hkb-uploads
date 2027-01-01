@@ -1,0 +1,764 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "shadow",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm"
+}
+],
+"title": "1. THE END"
+},
+{
+"at": "a1:a",
+"recipe": "walk",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": "soldier0",
+"feel": "calm"
+},
+{
+"who": "soldier1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "FLOSSENBURG",
+"at": "a1:camp"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "a2",
+"recipe": "march",
+"mood": "dawn",
+"set": "plain",
+"title": {
+"text": "AMERICAN TROOPS",
+"at": "a2:troops"
+}
+},
+{
+"at": "a3",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "DIETRICH BONHOEFFER",
+"at": "a3:bonhoeffer"
+}
+},
+{
+"at": "a3:here's",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "A PASTOR IN A PLOT?",
+"at": "a3:plot"
+}
+},
+{
+"at": "b1",
+"recipe": "walk",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "kid0",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "happy"
+}
+],
+"title": "2. A GIFTED START",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "b1:he",
+"recipe": "talk",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "kid0",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "kid2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "TWIN SISTER SABINE",
+"at": "b1:sabine"
+}
+},
+{
+"at": "b2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THEOLOGY",
+"at": "b2:theology"
+},
+"blank": false
+},
+{
+"at": "b2:and",
+"recipe": "count",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "proud"
+}
+],
+"count": 21,
+"label": "YEARS OLD"
+},
+{
+"at": "b3",
+"recipe": "walk",
+"mood": "modern",
+"set": "city",
+"cast": [
+{
+"who": "modern3",
+"feel": "happy"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NEW YORK, 1930",
+"at": "b3:york"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "b3:and",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "modern1",
+"feel": "joy",
+"act": "bless"
+}
+],
+"title": {
+"text": "ABYSSINIAN BAPTIST",
+"at": "b3:abyssinian"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "b3:it",
+"recipe": "close",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "FAITH AND INJUSTICE",
+"at": "b3:injustice"
+}
+},
+{
+"at": "c1",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": "3. CHURCH AGAINST HITLER"
+},
+{
+"at": "c1:many",
+"recipe": "crowd",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "cheer"
+}
+],
+"title": {
+"text": "WELCOMED HIM",
+"at": "c1:welcomed"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "c2",
+"recipe": "shadow",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": "man1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "THE GERMAN CHRISTIANS",
+"at": "c2:christians"
+}
+},
+{
+"at": "c2:and",
+"recipe": "rain",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "PASTORS KEPT OUT",
+"at": "c2:roots"
+},
+"thing": "paper"
+},
+{
+"at": "c3",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "proud",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE CONFESSING CHURCH",
+"at": "c3:confessing"
+}
+},
+{
+"at": "c3:and",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm"
+},
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A SECRET SEMINARY",
+"at": "c3:seminary"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "c3:until",
+"recipe": "march",
+"mood": "night",
+"set": "village",
+"title": {
+"text": "THE GESTAPO",
+"at": "c3:gestapo"
+}
+},
+{
+"at": "d1",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm",
+"act": "hold"
+}
+],
+"title": "4. CHEAP GRACE",
+"blank": false
+},
+{
+"at": "d2",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "CHEAP GRACE",
+"at": "d2:grace"
+}
+},
+{
+"at": "d2:forgiveness",
+"recipe": "rain",
+"mood": "storm",
+"set": "room",
+"cast": [
+{
+"who": "man0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO CHANGE",
+"at": "d2:change"
+},
+"thing": "question"
+},
+{
+"at": "d3",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm"
+}
+],
+"title": {
+"text": "COME AND DIE",
+"at": "d3:die"
+},
+"prop": "book"
+},
+{
+"at": "e1",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm"
+},
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": "5. THE CHOICE",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "e1:he",
+"recipe": "question",
+"mood": "modern",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "worried"
+}
+],
+"title": {
+"text": "A FEW WEEKS",
+"at": "e1:weeks"
+}
+},
+{
+"at": "e2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "A LETTER",
+"at": "e2:wrote"
+},
+"blank": false
+},
+{
+"at": "e2:if",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "SHARE ITS TRIALS",
+"at": "e2:trials"
+}
+},
+{
+"at": "e3",
+"recipe": "walk",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HE SAILED HOME",
+"at": "e3:home"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "f1",
+"recipe": "shadow",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": "soldier0",
+"feel": "sly"
+}
+],
+"title": "6. THE RESISTANCE"
+},
+{
+"at": "f1:where",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "soldier1",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A SECRET PLOT",
+"at": "f1:plotting"
+}
+},
+{
+"at": "f2",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm"
+}
+],
+"title": {
+"text": "AN AGENT",
+"at": "f2:agent"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "f2:in",
+"recipe": "rain",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "MESSAGES",
+"at": "f2:messages"
+},
+"thing": "paper"
+},
+{
+"at": "f2:and",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy"
+},
+{
+"who": "man0",
+"feel": "calm"
+},
+{
+"who": "kid1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "TO SWITZERLAND",
+"at": "f2:switzerland"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "f3",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "HOW MUCH DID HE KNOW?",
+"at": "f3:knew"
+}
+},
+{
+"at": "f3:but",
+"recipe": "close",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "HE ACCEPTED THE GUILT",
+"at": "f3:guilt"
+}
+},
+{
+"at": "g1",
+"recipe": "march",
+"mood": "night",
+"set": "city",
+"title": "7. PRISON"
+},
+{
+"at": "g1:prison",
+"recipe": "shadow",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "sad"
+}
+],
+"title": {
+"text": "ENGAGED",
+"at": "g1:married"
+}
+},
+{
+"at": "g1:he:2",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "LETTERS FROM PRISON",
+"at": "g1:letters"
+},
+"blank": false
+},
+{
+"at": "g2",
+"recipe": "rain",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "soldier0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "JULY 1944",
+"at": "g2:july"
+},
+"thing": "paper"
+},
+{
+"at": "g2:papers",
+"recipe": "reveal",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": "soldier1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "PAPERS FOUND",
+"at": "g2:found"
+},
+"prop": "chest"
+},
+{
+"at": "g3",
+"recipe": "shadow",
+"mood": "blood",
+"set": "hall",
+"cast": [
+{
+"who": "man1",
+"feel": "angry"
+}
+],
+"title": {
+"text": "THE ORDER",
+"at": "g3:ordered"
+}
+},
+{
+"at": "h1",
+"recipe": "talk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "man2",
+"feel": "sad",
+"talk": true
+},
+{
+"who": "modern3",
+"feel": "calm"
+}
+],
+"title": "8. THE BEGINNING"
+},
+{
+"at": "h1:this",
+"recipe": "close",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE BEGINNING OF LIFE",
+"at": "h1:beginning"
+}
+},
+{
+"at": "h2",
+"recipe": "count",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm"
+}
+],
+"count": 39,
+"label": "YEARS OLD"
+},
+{
+"at": "h3",
+"recipe": "crowd",
+"mood": "modern",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "WATCH NEXT",
+"at": "h3:watch"
+},
+"crowdDo": "cheer"
+}
+]
+}

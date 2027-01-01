@@ -1,0 +1,2 @@
+# Facts
+Twelve Tables ban burial in city; tuff; ~60 catacombs, ~150+ km; Callixtus put over cemetery by Zephyrinus (Hippolytus, Refutation 9.12); Crypt of the Popes, 9 bishops + 8 bishops inscriptions (say nine bishops from 200s: Pontian, Anteros, Fabian, Lucius, Stephen?, Sixtus II, Dionysius, Felix, Eutychian - commonly 9 popes); Sixtus II seized 6 Aug 258 (Cyprian Letter 80); relics translated 8th-9th c (Paul I, Paschal I); 1578 Via Salaria find; Bosio 1575-1629; de Rossi found Crypt of Popes 1854.

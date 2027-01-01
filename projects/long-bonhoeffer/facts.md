@@ -1,0 +1,2 @@
+# Facts
+Born Feb 4 1906 Breslau; 8 children; doctorate 1927 age 21; Union Seminary 1930-31, Abyssinian Baptist; Confessing Church, Finkenwalde seminary closed 1937; Discipleship 1937 ('When Christ calls a man, he bids him come and die' - Fuller translation); June 1939 NY ~4 weeks, letter to Niebuhr; Abwehr; Operation 7 (Jews to Switzerland 1942); arrested Apr 5 1943; engaged to Maria von Wedemeyer Jan 1943 (before arrest; engagement known in prison); Zossen files Sept 1944; hanged Apr 9 1945; Flossenbürg liberated Apr 23 1945; Payne Best recorded last words.

@@ -1,0 +1,24 @@
+# LONG VIDEO, YouTube only, 16:9. The catacombs of Rome. Sat Feb 20, 4 PM Eastern.
+a1 | Under the fields outside Rome, there are well over a hundred kilometers of tunnels, filled with graves. | pause .35 | speed .95 | chapter Under Rome
+a2 | They're the catacombs. And most of what people think about them is wrong. | pause .6
+b1 | Roman law didn't allow burials inside the city. So cemeteries lined the roads outside the walls. | pause .35 | chapter Why underground
+b2 | Land was expensive. But the soft volcanic rock under Rome, called tuff, was easy to dig. | pause .4
+b3 | So Christians, and Jews too, dug down, and kept digging, layer under layer. | pause .6
+c1 | Around AD two hundred, the bishop of Rome put a deacon named Callixtus in charge of a Christian cemetery on the Appian Way. | pause .4 | chapter The first
+c2 | It became the church's official burial ground. Nine bishops of Rome from the two hundreds were buried in one room, now called the Crypt of the Popes. | pause .45
+c3 | Poor believers were buried there too, side by side, in niches cut into the walls. | pause .6
+d1 | The walls are painted. Jonah swallowed and spat out by the fish. Daniel with the lions. Lazarus raised. | pause .4 | chapter The art
+d2 | And Jesus as the Good Shepherd, with a sheep over his shoulders. | pause .4
+d3 | These are some of the oldest Christian paintings we have. Almost all are about rescue from death. | pause .6
+e1 | Now the myths. Christians didn't live in the catacombs. They weren't secret hideouts. | pause .35 | chapter The myths
+e2 | The Romans knew exactly where they were. They were cemeteries, used for funerals and services honoring the dead. | pause .45
+e3 | But persecution did reach them. In two fifty-eight, Bishop Sixtus the Second was seized while leading a service in a cemetery, and executed. | pause .6
+f1 | After Christianity became legal, burials slowly moved to churches above ground. | pause .35 | chapter Forgotten
+f2 | In the seven and eight hundreds, bones of martyrs were moved into churches in the city, for safety. | pause .4
+f3 | The catacombs were sealed up and forgotten. | pause .6
+g1 | In fifteen seventy-eight, workers digging on the Via Salaria broke into one by accident. | pause .35 | chapter Rediscovered
+g2 | A young scholar, Antonio Bosio, spent decades exploring and mapping them. | pause .4
+g3 | In the eighteen fifties, Giovanni Battista de Rossi found the Crypt of the Popes, with its broken grave markers. | pause .6
+h1 | Today, some catacombs are open to visitors, with guides, because it's easy to get lost down there. | pause .35 | chapter What they show
+h2 | They show a church of ordinary people, rich and poor, who buried their dead expecting them to rise. | pause .4
+h3 | For the fish symbol carved on those tombs, and the myth about it, watch the Short next. | pause .3

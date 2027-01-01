@@ -1,0 +1,782 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "shadow",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": "1. UNDER ROME"
+},
+{
+"at": "a1:there",
+"recipe": "walk",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+},
+{
+"who": "man0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "100+ KM OF TUNNELS",
+"at": "a1:kilometers"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "a2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "monk",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE CATACOMBS",
+"at": "a2:catacombs"
+},
+"prop": "lamp"
+},
+{
+"at": "a2:and",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "MOSTLY WRONG",
+"at": "a2:wrong"
+}
+},
+{
+"at": "b1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "2. WHY UNDERGROUND",
+"blank": false
+},
+{
+"at": "b1:so",
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ROADS OUTSIDE THE WALLS",
+"at": "b1:walls"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "b2",
+"recipe": "rain",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "EXPENSIVE LAND",
+"at": "b2:expensive"
+},
+"thing": "coin"
+},
+{
+"at": "b2:but",
+"recipe": "close",
+"mood": "dawn",
+"set": "cave",
+"cast": [
+{
+"who": "man1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "SOFT ROCK: TUFF",
+"at": "b2:tuff"
+}
+},
+{
+"at": "b3",
+"recipe": "talk",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "man0",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "elder1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "CHRISTIANS AND JEWS",
+"at": "b3:jews"
+}
+},
+{
+"at": "b3:kept",
+"recipe": "walk",
+"mood": "grim",
+"set": "cave",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "LAYER UNDER LAYER",
+"at": "b3:layer:2"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "c1",
+"recipe": "crowd",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": "3. THE FIRST",
+"crowdDo": "murmur"
+},
+{
+"at": "c1:put",
+"recipe": "talk",
+"mood": "lamp",
+"set": "rome",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "CALLIXTUS",
+"at": "c1:callixtus"
+}
+},
+{
+"at": "c1:christian",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "man2",
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE APPIAN WAY",
+"at": "c1:appian"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "c2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy"
+}
+],
+"title": {
+"text": "OFFICIAL BURIAL GROUND",
+"at": "c2:ground"
+},
+"prop": "chest"
+},
+{
+"at": "c2:nine",
+"recipe": "count",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"count": 9,
+"label": "BISHOPS"
+},
+{
+"at": "c2:now",
+"recipe": "close",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "CRYPT OF THE POPES",
+"at": "c2:popes"
+}
+},
+{
+"at": "c3",
+"recipe": "walk",
+"mood": "grim",
+"set": "cave",
+"cast": [
+{
+"who": "woman1",
+"feel": "sad"
+},
+{
+"who": "man0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "SIDE BY SIDE",
+"at": "c3:side:2"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "c3:in",
+"recipe": "shadow",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NICHES IN THE WALLS",
+"at": "c3:niches"
+}
+},
+{
+"at": "d1",
+"recipe": "page",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "monk",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": "4. THE ART",
+"blank": false
+},
+{
+"at": "d1:daniel",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "elder1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "DANIEL, LAZARUS",
+"at": "d1:lions"
+},
+"prop": "scroll"
+},
+{
+"at": "d2",
+"recipe": "close",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "shepherd0",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE GOOD SHEPHERD",
+"at": "d2:shepherd"
+}
+},
+{
+"at": "d3",
+"recipe": "rain",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "OLDEST CHRISTIAN PAINTINGS",
+"at": "d3:paintings"
+},
+"thing": "star"
+},
+{
+"at": "d3:almost",
+"recipe": "talk",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "happy",
+"talk": true
+}
+],
+"title": {
+"text": "RESCUE FROM DEATH",
+"at": "d3:death"
+}
+},
+{
+"at": "e1",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": "5. THE MYTHS"
+},
+{
+"at": "e1:they",
+"recipe": "shadow",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NOT HIDEOUTS",
+"at": "e1:hideouts"
+}
+},
+{
+"at": "e2",
+"recipe": "march",
+"mood": "day",
+"set": "rome",
+"title": {
+"text": "THE ROMANS KNEW",
+"at": "e2:knew"
+}
+},
+{
+"at": "e2:they:2",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "FUNERALS",
+"at": "e2:funerals"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "e3",
+"recipe": "count",
+"mood": "blood",
+"set": "rome",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry"
+}
+],
+"count": 258,
+"label": "AD"
+},
+{
+"at": "e3:bishop",
+"recipe": "talk",
+"mood": "fire",
+"set": "cave",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "bishop",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "SIXTUS II SEIZED",
+"at": "e3:seized"
+}
+},
+{
+"at": "f1",
+"recipe": "walk",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": "6. FORGOTTEN",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "f1:burials",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "CHURCHES ABOVE GROUND",
+"at": "f1:above"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "f2",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "RELICS MOVED",
+"at": "f2:martyrs"
+},
+"prop": "chest"
+},
+{
+"at": "f3",
+"recipe": "shadow",
+"mood": "grim",
+"set": "cave",
+"cast": [
+{
+"who": "monk",
+"feel": "sad"
+}
+],
+"title": {
+"text": "SEALED AND FORGOTTEN",
+"at": "f3:forgotten"
+}
+},
+{
+"at": "g1",
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": "7. REDISCOVERED",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "g1:broke",
+"recipe": "reveal",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "man0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "BY ACCIDENT",
+"at": "g1:accident"
+},
+"prop": "lamp"
+},
+{
+"at": "g2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "ANTONIO BOSIO",
+"at": "g2:bosio"
+},
+"blank": false
+},
+{
+"at": "g2:spent",
+"recipe": "walk",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DECADES OF MAPPING",
+"at": "g2:mapping"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "g3",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DE ROSSI",
+"at": "g3:rossi"
+}
+},
+{
+"at": "g3:found",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "cave",
+"cast": [
+{
+"who": "scholar",
+"feel": "joy"
+}
+],
+"title": {
+"text": "THE CRYPT OF THE POPES",
+"at": "g3:popes"
+},
+"prop": "chest"
+},
+{
+"at": "h1",
+"recipe": "crowd",
+"mood": "modern",
+"set": "cave",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": "8. WHAT THEY SHOW",
+"crowdDo": "murmur"
+},
+{
+"at": "h1:because",
+"recipe": "question",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "modern2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "EASY TO GET LOST",
+"at": "h1:lost"
+}
+},
+{
+"at": "h2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "cave",
+"cast": [
+{
+"who": "woman0",
+"feel": "calm"
+},
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ORDINARY PEOPLE",
+"at": "h2:ordinary"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "h2:who",
+"recipe": "close",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "woman0",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "EXPECTING TO RISE",
+"at": "h2:rise"
+}
+},
+{
+"at": "h3",
+"recipe": "crowd",
+"mood": "modern",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "WATCH NEXT",
+"at": "h3:watch"
+},
+"crowdDo": "cheer"
+}
+]
+}
