@@ -44,9 +44,9 @@ jobs:
           if [ "$MODE" = arts ]; then python3 skill/hkb.py arts; cp skill/arts-*.jpg /tmp/o/; fi
           for n in $NAMES; do
             test -d "projects/$n" || continue
-            mkdir -p "/tmp/o/$n"
+            [ "$MODE" = shots ] && mkdir -p "/tmp/o/$n" || true
             python3 skill/hkb.py voice "$n"
-            if [ "$MODE" = thumbs ]; then python3 skill/hkb.py thumb "$n" && cp "projects/$n/thumbnail.jpg" "/tmp/o/$n/Thumbnail.jpg"; fi
+            if [ "$MODE" = thumbs ]; then python3 skill/hkb.py thumb "$n" && mkdir -p /tmp/o/thumbs && cp "projects/$n/thumbnail.jpg" "/tmp/o/thumbs/$n.jpg"; fi
             if [ "$MODE" = shots ]; then python3 skill/hkb.py preview "$n" --shots "$SHOTS" --at .3,.8 --width 300 && cp "projects/$n/preview.jpg" "/tmp/o/$n/look.jpg"; fi
           done
       - name: Save on the previews branch
