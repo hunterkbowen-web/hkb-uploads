@@ -1,0 +1,24 @@
+# LONG VIDEO, YouTube only, 16:9. Every empire that ruled Israel in the Bible's story.. Tue Apr 6, 4:00 PM Eastern.
+a1 | The Bible is the story of a small people living between giants. | pause .35 | speed .95 | chapter Between giants
+a2 | Six empires ruled over them, one after another. Here's each one, and what it left behind. | pause .6
+b1 | First, Egypt. | pause .3 | chapter Egypt
+b2 | In the thirteenth and fourteenth centuries BC, Egypt controlled Canaan. Local rulers sent letters begging Pharaoh for help, and hundreds of those clay letters survive. | pause .45
+b3 | Around twelve oh eight BC, Pharaoh Merneptah carved a list of defeated peoples. One of them is Israel. It's the earliest mention we have. | pause .6
+c1 | Next, Assyria, the most feared army of its day. | pause .4 | chapter Assyria
+c2 | In the seven twenties BC, Assyria destroyed the northern kingdom of Israel and deported its people. | pause .4
+c3 | In seven oh one, King Sennacherib invaded Judah. His own records brag that he trapped King Hezekiah in Jerusalem like a bird in a cage. They never say he took the city. | pause .6
+d1 | Then came Babylon. | pause .3 | chapter Babylon
+d2 | In five eighty-seven BC, King Nebuchadnezzar burned Jerusalem and Solomon's Temple, and marched many of its people into exile. | pause .45
+d3 | Ration lists dug up in Babylon name the captive king of Judah, Jehoiachin. He was being given oil. | pause .6
+e1 | Babylon fell without much of a fight, in five thirty-nine, to Persia. | pause .4 | chapter Persia
+e2 | The Bible says King Cyrus let the Jews go home and rebuild. A clay cylinder from his reign describes the same kind of policy for other peoples, though it doesn't mention the Jews. | pause .45
+e3 | A second Temple was finished around five fifteen. | pause .6
+f1 | In the three thirties, Alexander the Great swept through, and the Greeks took over. | pause .4 | chapter Greece
+f2 | Greek became the common language. That's why the New Testament is written in it. | pause .4
+f3 | One later Greek king, Antiochus the Fourth, banned Jewish worship and defiled the Temple. The Maccabees revolted and won it back. Hanukkah remembers that. | pause .6
+g1 | Judah was independent for about eighty years. Then, in sixty-three BC, Rome marched in. | pause .4 | chapter Rome
+g2 | Jesus was born under Augustus, and crucified under Tiberius, by a Roman governor. | pause .4
+g3 | In AD seventy, Roman soldiers burned the second Temple. An arch in Rome still shows them carrying off its golden lampstand. | pause .6
+h1 | Six empires. Every one of them is gone. | pause .4 | chapter What's left
+h2 | The small people they ruled are still here, and so is their book. | pause .45
+h3 | Which empire should we cover in full? | pause .3 | speed .95

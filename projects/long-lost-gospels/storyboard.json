@@ -1,0 +1,599 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": "1. THE OTHER GOSPELS",
+"prop": "codex"
+},
+{
+"at": "a2",
+"recipe": "shadow",
+"mood": "blood",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "sly"
+}
+],
+"title": {
+"text": "BANNED?",
+"at": "a2:banned"
+}
+},
+{
+"at": "a2:let's",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "WHAT THEY SAY",
+"at": "a2:say"
+}
+},
+{
+"at": "b1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "man4",
+"feel": "calm"
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": "2. THE JAR IN THE SAND",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "b1:dug",
+"recipe": "slam",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "man4",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A SEALED JAR",
+"at": "b1:jar"
+},
+"prop": "cup",
+"burst": false
+},
+{
+"at": "b2",
+"recipe": "rain",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "man1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "13 BOOKS",
+"at": "b2:thirteen"
+},
+"thing": "paper"
+},
+{
+"at": "b2:one",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE GOSPEL OF THOMAS",
+"at": "b2:thomas"
+},
+"prop": "codex"
+},
+{
+"at": "c1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "3. THOMAS",
+"blank": false
+},
+{
+"at": "c1:it's",
+"recipe": "count",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 114,
+"label": "SAYINGS"
+},
+{
+"at": "c2",
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO CROSS",
+"at": "c2:cross"
+}
+},
+{
+"at": "c2:about",
+"recipe": "talk",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "disciple1",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "disciple2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HALF SOUND FAMILIAR",
+"at": "c2:close"
+}
+},
+{
+"at": "c3",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "100S AD",
+"at": "c3:second"
+}
+},
+{
+"at": "c3:though",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "OLDER SAYINGS?",
+"at": "c3:old"
+}
+},
+{
+"at": "d1",
+"recipe": "slam",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": "4. JUDAS",
+"prop": "papyrus",
+"burst": false
+},
+{
+"at": "d2",
+"recipe": "close",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "judas",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE ONLY ONE WHO GETS IT?",
+"at": "d2:understands"
+}
+},
+{
+"at": "d2:he",
+"recipe": "talk",
+"mood": "grim",
+"set": "garden",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "judas",
+"feel": "worried"
+}
+],
+"title": {
+"text": "JESUS ASKS HIM TO",
+"at": "d2:asks"
+}
+},
+{
+"at": "d3",
+"recipe": "count",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"count": 180,
+"label": "AD"
+},
+{
+"at": "d3:a",
+"recipe": "talk",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "angry",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "man2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "IRENAEUS SAYS NO",
+"at": "d3:arguing"
+}
+},
+{
+"at": "e1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "5. MARY",
+"blank": false
+},
+{
+"at": "e2",
+"recipe": "talk",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "magdalene",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "disciple0",
+"feel": "angry"
+}
+],
+"title": {
+"text": "PETER ISN'T SURE",
+"at": "e2:peter"
+}
+},
+{
+"at": "e2:says",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NO MARRIAGE",
+"at": "e2:married"
+}
+},
+{
+"at": "f1",
+"recipe": "question",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "modern3",
+"feel": "worried"
+}
+],
+"title": "6. WHO DECIDED?"
+},
+{
+"at": "f2:and",
+"recipe": "crowd",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "king",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "NOT NICAEA",
+"at": "f2:nicaea"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "f2:but",
+"recipe": "page",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "stop"
+}
+],
+"title": {
+"text": "NO BOOK LIST",
+"at": "f2:list"
+},
+"blank": false
+},
+{
+"at": "f3",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ALREADY FOUR",
+"at": "f3:four"
+},
+"prop": "codex"
+},
+{
+"at": "f3:long",
+"recipe": "march",
+"mood": "dawn",
+"set": "plain",
+"title": {
+"text": "BEFORE ANY EMPEROR",
+"at": "f3:emperor"
+}
+},
+{
+"at": "f4",
+"recipe": "rain",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"title": {
+"text": "SIMPLE QUESTIONS",
+"at": "f4:simple"
+},
+"thing": "question"
+},
+{
+"at": "f4:does",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "READ EVERYWHERE",
+"at": "f4:everywhere"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "g1",
+"recipe": "page",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "7. THE DATES",
+"blank": false
+},
+{
+"at": "g2:between",
+"recipe": "close",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "elder1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "IN LIVING MEMORY",
+"at": "g2:living"
+}
+},
+{
+"at": "g3",
+"recipe": "shadow",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "MOSTLY LATER",
+"at": "g3:later"
+}
+},
+{
+"at": "g3:they",
+"recipe": "talk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "woman2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ABOUT THE WRITERS",
+"at": "g3:wrote"
+}
+},
+{
+"at": "h1",
+"recipe": "crowd",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": "8. READ THEM YOURSELF",
+"crowdDo": "cheer"
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "SIDE BY SIDE",
+"at": "h2:four"
+},
+"prop": "book"
+},
+{
+"at": "h3",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHICH FIRST?",
+"at": "h3:start"
+}
+}
+]
+}

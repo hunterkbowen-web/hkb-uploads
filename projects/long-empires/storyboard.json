@@ -1,0 +1,630 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "shadow",
+"mood": "blood",
+"set": "desert",
+"cast": [
+{
+"who": "king",
+"feel": "sly"
+}
+],
+"title": "1. BETWEEN GIANTS"
+},
+{
+"at": "a2",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 6,
+"label": "EMPIRES"
+},
+{
+"at": "a2:here's",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "LEFT BEHIND",
+"at": "a2:behind"
+},
+"prop": "chest"
+},
+{
+"at": "b1",
+"recipe": "march",
+"mood": "gold",
+"set": "desert",
+"title": "2. EGYPT"
+},
+{
+"at": "b2:local",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "man1",
+"feel": "scared",
+"talk": true,
+"act": "pray"
+},
+{
+"who": "king",
+"feel": "proud"
+}
+],
+"title": {
+"text": "BEGGING PHARAOH",
+"at": "b2:pharaoh"
+}
+},
+{
+"at": "b2:and:2",
+"recipe": "rain",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "CLAY LETTERS",
+"at": "b2:clay"
+},
+"thing": "paper"
+},
+{
+"at": "b3",
+"recipe": "count",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "king",
+"feel": "proud"
+}
+],
+"count": 1208,
+"label": "BC"
+},
+{
+"at": "b3:pharaoh",
+"recipe": "page",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THE DEFEATED",
+"at": "b3:defeated"
+},
+"blank": false
+},
+{
+"at": "b3:one",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "ISRAEL, IN STONE",
+"at": "b3:israel"
+},
+"prop": "papyrus"
+},
+{
+"at": "c1",
+"recipe": "march",
+"mood": "blood",
+"set": "plain",
+"title": "3. ASSYRIA"
+},
+{
+"at": "c2",
+"recipe": "throw",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "soldier1",
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": {
+"text": "ISRAEL FALLS",
+"at": "c2:israel"
+},
+"thing": "paper"
+},
+{
+"at": "c2:and",
+"recipe": "walk",
+"mood": "grim",
+"set": "desert",
+"cast": [
+{
+"who": "woman1",
+"feel": "sad"
+},
+{
+"who": "kid0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "DEPORTED",
+"at": "c2:deported"
+},
+"style": "solemn",
+"crowd": true
+},
+{
+"at": "c3",
+"recipe": "close",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "king",
+"feel": "furious",
+"look": "camera"
+}
+],
+"title": {
+"text": "SENNACHERIB",
+"at": "c3:sennacherib"
+}
+},
+{
+"at": "c3:his",
+"recipe": "page",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"act": "point"
+}
+],
+"title": {
+"text": "LIKE A BIRD IN A CAGE",
+"at": "c3:bird"
+},
+"blank": false
+},
+{
+"at": "c3:they",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NEVER SAYS HE TOOK IT",
+"at": "c3:took"
+}
+},
+{
+"at": "d1",
+"recipe": "shadow",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "king",
+"feel": "sly"
+}
+],
+"title": "4. BABYLON"
+},
+{
+"at": "d2:burned",
+"recipe": "throw",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "scared",
+"act": "shock"
+}
+],
+"title": {
+"text": "587 BC",
+"at": "d2:temple"
+},
+"thing": "paper"
+},
+{
+"at": "d2:and:2",
+"recipe": "walk",
+"mood": "storm",
+"set": "desert",
+"cast": [
+{
+"who": "man0",
+"feel": "sad"
+},
+{
+"who": "woman0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "INTO EXILE",
+"at": "d2:exile"
+},
+"style": "solemn",
+"crowd": true
+},
+{
+"at": "d3",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "RATION LISTS",
+"at": "d3:ration"
+},
+"prop": "papyrus"
+},
+{
+"at": "d3:jehoiachin",
+"recipe": "close",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE CAPTIVE KING",
+"at": "d3:oil"
+}
+},
+{
+"at": "e1",
+"recipe": "march",
+"mood": "dawn",
+"set": "plain",
+"title": "5. PERSIA"
+},
+{
+"at": "e2",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "happy",
+"talk": true,
+"act": "open"
+},
+{
+"who": "elder1",
+"feel": "joy"
+}
+],
+"title": {
+"text": "GO HOME",
+"at": "e2:home"
+}
+},
+{
+"at": "e2:a",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE CYRUS CYLINDER",
+"at": "e2:cylinder"
+},
+"prop": "papyrus"
+},
+{
+"at": "e2:though",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO MENTION OF JEWS",
+"at": "e2:mention"
+}
+},
+{
+"at": "e3",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "joy",
+"act": "cheer"
+}
+],
+"title": {
+"text": "THE SECOND TEMPLE",
+"at": "e3:temple"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "f1",
+"recipe": "march",
+"mood": "fire",
+"set": "plain",
+"title": "6. GREECE"
+},
+{
+"at": "f2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "man1",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "WRITTEN IN GREEK",
+"at": "f2:testament"
+},
+"blank": false
+},
+{
+"at": "f3",
+"recipe": "shadow",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": "king",
+"feel": "furious"
+}
+],
+"title": {
+"text": "ANTIOCHUS IV",
+"at": "f3:antiochus"
+}
+},
+{
+"at": "f3:the:2",
+"recipe": "throw",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "man2",
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": {
+"text": "THE REVOLT",
+"at": "f3:revolted"
+},
+"thing": "paper"
+},
+{
+"at": "f3:hanukkah",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "joy",
+"act": "cheer"
+}
+],
+"title": {
+"text": "HANUKKAH",
+"at": "f3:hanukkah"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "g1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "man0",
+"feel": "happy"
+},
+{
+"who": "woman1",
+"feel": "happy"
+}
+],
+"title": "7. ROME",
+"style": "walk",
+"crowd": true
+},
+{
+"at": "g1:then",
+"recipe": "march",
+"mood": "blood",
+"set": "city",
+"title": {
+"text": "63 BC",
+"at": "g1:sixty-three"
+}
+},
+{
+"at": "g2",
+"recipe": "close",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "mary",
+"feel": "joy",
+"look": "camera"
+}
+],
+"title": {
+"text": "UNDER AUGUSTUS",
+"at": "g2:augustus"
+}
+},
+{
+"at": "g2:and",
+"recipe": "shadow",
+"mood": "storm",
+"set": "rome",
+"cast": [
+{
+"who": "pilate",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A ROMAN GOVERNOR",
+"at": "g2:governor"
+}
+},
+{
+"at": "g3",
+"recipe": "throw",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": {
+"text": "AD 70",
+"at": "g3:burned"
+},
+"thing": "paper"
+},
+{
+"at": "g3:an",
+"recipe": "crowd",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": "soldier1",
+"feel": "proud",
+"act": "cheer"
+}
+],
+"title": {
+"text": "THE GOLDEN LAMPSTAND",
+"at": "g3:lampstand"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "h1",
+"recipe": "shadow",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "king",
+"feel": "sad"
+}
+],
+"title": "8. ALL GONE"
+},
+{
+"at": "h2",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "elder1",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "STILL HERE",
+"at": "h2:here"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "h3",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHICH ONE NEXT?",
+"at": "h3:full"
+}
+}
+]
+}
