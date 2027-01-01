@@ -51,6 +51,7 @@ jobs:
           tag="$PROJECT-$GITHUB_RUN_NUMBER"
           gh release create "$tag" "/tmp/$PROJECT.mp4" --title "$tag" --notes "Rendered by run $GITHUB_RUN_ID"
       - name: Preview for Claude
+        continue-on-error: true
         run: |
           D="projects/$PROJECT/finished"; V=$(ls "$D"/*.mp4 | head -1)
           mkdir -p /tmp/p && cp "$D"/*.jpg "$D"/*.txt /tmp/p/ 2>/dev/null || true
@@ -59,4 +60,6 @@ jobs:
           git config user.name "render bot"; git config user.email "actions@users.noreply.github.com"
           if git fetch --depth 1 origin previews:refs/remotes/origin/previews; then git switch -c previews origin/previews; else git switch --orphan previews; fi
           rm -rf "$PROJECT" && mkdir -p "$PROJECT" && cp /tmp/p/* "$PROJECT"/
-          git add "$PROJECT" && git commit -m "Preview of $PROJECT (run $GITHUB_RUN_NUMBER)" && git push origin previews
+          git add "$PROJECT" && git commit -m "Preview of $PROJECT (run $GITHUB_RUN_NUMBER)"
+          # several renders can finish at once, so try again on top of whatever landed first
+          for i in 1 2 3 4 5 6; do git push origin previews && exit 0; sleep $((RANDOM % 15 + 3)); git pull --rebase origin previews || git rebase --abort; done; exit 1
