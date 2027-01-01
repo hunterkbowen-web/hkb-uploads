@@ -1,0 +1,293 @@
+{
+"shots": [
+{
+"recipe": "talk",
+"mood": "grim",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#2a1c14",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a3a",
+"trim": "#c8b48a",
+"cloak": "#4a3e28"
+},
+"feel": "angry",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "jesus",
+"feel": "sad"
+}
+],
+"title": "HIS OWN BROTHER"
+},
+{
+"at": "h2",
+"recipe": "shadow",
+"mood": "blood",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#2a1c14",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a3a",
+"trim": "#c8b48a",
+"cloak": "#4a3e28"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "DYING FOR IT",
+"at": "h2:dying"
+}
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "man3",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "JOHN 7:5",
+"at": "s1:john"
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "storm",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#2a1c14",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a3a",
+"trim": "#c8b48a",
+"cloak": "#4a3e28"
+},
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "OUT OF HIS MIND",
+"at": "s2:mind"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s3",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHY INVENT THAT?",
+"at": "s3:invent"
+}
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#2a1c14",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a3a",
+"trim": "#c8b48a",
+"cloak": "#4a3e28"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "LEADING THE CHURCH",
+"at": "s4:james"
+},
+"prop": "scroll"
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#2a1c14",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a3a",
+"trim": "#c8b48a",
+"cloak": "#4a3e28"
+},
+"feel": "happy",
+"talk": true
+},
+{
+"who": "disciple0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE PILLARS",
+"at": "s5:pillars"
+}
+},
+{
+"at": "s6",
+"recipe": "question",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "WHAT HAPPENED?",
+"at": "s6:happened"
+}
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "disciple3",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "1 CORINTHIANS 15",
+"at": "s7:paul"
+},
+"blank": false
+},
+{
+"at": "s7:one",
+"recipe": "close",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#2a1c14",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a3a",
+"trim": "#c8b48a",
+"cloak": "#4a3e28"
+},
+"feel": "shocked",
+"look": "up"
+}
+],
+"title": {
+"text": "HE APPEARED TO JAMES",
+"at": "s7:appeared"
+}
+},
+{
+"at": "s8",
+"recipe": "march",
+"mood": "blood",
+"set": "city",
+"title": {
+"text": "AD 62",
+"at": "s8:sixty-two"
+}
+},
+{
+"at": "s8:we",
+"recipe": "artifact",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "JOSEPHUS WROTE IT DOWN",
+"at": "s8:josephus"
+},
+"prop": "leaf"
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly",
+"talk": true,
+"act": "open"
+},
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "OR GRIEF?",
+"at": "s9:grief"
+}
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "YOUR BROTHER?",
+"at": "s10:brother"
+}
+}
+]
+}

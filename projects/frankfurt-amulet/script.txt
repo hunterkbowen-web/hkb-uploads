@@ -1,0 +1,12 @@
+# frankfurt-amulet. Fri May 7, 10:00 AM Eastern.
+h1 | A man was buried with a tiny silver roll under his chin. It took a CT scanner to read it. | pause .3 | speed .95
+h2 | It changed the map of early Christianity. | pause .45
+s1 | In twenty eighteen, archaeologists in Frankfurt, Germany, opened a Roman grave from the middle of the two hundreds. | pause .45
+s2 | The skeleton had a silver case at its neck, shorter than your finger. | pause .4
+s3 | Inside was a sheet of silver foil, rolled up so tight that it would crumble if anyone opened it. | pause .45
+s4 | So they scanned it, and unrolled it on a computer. | pause .4
+s5 | Eighteen lines of Latin appeared. It starts: in the name of Saint Titus. Holy, holy, holy. | pause .45
+s6 | Then it says: in the name of Jesus Christ, Son of God. | pause .45
+s7 | It quotes Paul's letter to the Philippians: every knee shall bow to Jesus Christ. | pause .4
+s8 | It's the oldest proof of a Christian north of the Alps that we have, older than anything else by about fifty years. | pause .45
+s9 | Back then, Christians could be killed for their faith. His family put it in the grave with him anyway. | pause .2 | speed .95

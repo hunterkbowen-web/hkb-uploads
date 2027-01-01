@@ -1,0 +1,327 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a28",
+"hst": "long",
+"tunic": "#3a3a5a",
+"trim": "#f0ece0",
+"cloak": "#22223a"
+},
+"feel": "happy",
+"act": "open"
+}
+],
+"title": "MOTHER'S DAY",
+"crowdDo": "cheer"
+},
+{
+"at": "h1:the",
+"recipe": "close",
+"mood": "fire",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a28",
+"hst": "long",
+"tunic": "#3a3a5a",
+"trim": "#f0ece0",
+"cloak": "#22223a"
+},
+"feel": "furious",
+"look": "camera"
+}
+],
+"title": {
+"text": "SHE TRIED TO END IT",
+"at": "h1:end"
+}
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHY SO ANGRY?",
+"at": "h2:angry"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "kid1",
+"feel": "happy"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b4",
+"hst": "long",
+"tunic": "#5a3a4a",
+"trim": "#f0ece0",
+"cloak": "#3a2430"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "GRAFTON, WEST VIRGINIA",
+"at": "s1:grafton"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "grim",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b4",
+"hst": "long",
+"tunic": "#5a3a4a",
+"trim": "#f0ece0",
+"cloak": "#3a2430"
+},
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "man0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "BOTH SIDES",
+"at": "s2:both"
+}
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b4",
+"hst": "long",
+"tunic": "#5a3a4a",
+"trim": "#f0ece0",
+"cloak": "#3a2430"
+},
+"feel": "calm",
+"look": "up"
+}
+],
+"title": {
+"text": "A SUNDAY PRAYER",
+"at": "s3:prayed"
+}
+},
+{
+"at": "s4",
+"recipe": "shadow",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a28",
+"hst": "long",
+"tunic": "#3a3a5a",
+"trim": "#f0ece0",
+"cloak": "#22223a"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "IT WOULD BE HER",
+"at": "s4:her"
+}
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "MAY 10, 1908",
+"at": "s5:tenth"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s5:anna",
+"recipe": "count",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy"
+}
+],
+"count": 500,
+"label": "CARNATIONS"
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a8478",
+"hst": "side",
+"tunic": "#1e1e26",
+"trim": "#f0ece0",
+"cloak": "#14141a"
+},
+"feel": "happy",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a28",
+"hst": "long",
+"tunic": "#3a3a5a",
+"trim": "#f0ece0",
+"cloak": "#22223a"
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "PRESIDENT WILSON, 1914",
+"at": "s6:wilson"
+}
+},
+{
+"at": "s7",
+"recipe": "rain",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a28",
+"hst": "long",
+"tunic": "#3a3a5a",
+"trim": "#f0ece0",
+"cloak": "#22223a"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "CARDS, CANDY, FLOWERS",
+"at": "s7:candy"
+},
+"thing": "coin"
+},
+{
+"at": "s7:she",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a28",
+"hst": "long",
+"tunic": "#3a3a5a",
+"trim": "#f0ece0",
+"cloak": "#22223a"
+},
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "WRITE A REAL LETTER",
+"at": "s7:letter"
+},
+"blank": true
+},
+{
+"at": "s8",
+"recipe": "shadow",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a28",
+"hst": "long",
+"tunic": "#3a3a5a",
+"trim": "#f0ece0",
+"cloak": "#22223a"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "SHE NEVER STOPPED",
+"at": "s8:fought"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "CALL HER",
+"at": "s9:call"
+}
+}
+]
+}

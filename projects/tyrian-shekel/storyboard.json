@@ -29,7 +29,7 @@
 "text": "A PAGAN GOD",
 "at": "h1:god"
 },
-"prop": "chest"
+"prop": "coin"
 },
 {
 "at": "h2",
@@ -174,7 +174,7 @@
 },
 {
 "at": "s6",
-"recipe": "close",
+"recipe": "artifact",
 "mood": "lamp",
 "set": "temple",
 "cast": [
@@ -187,7 +187,8 @@
 "title": {
 "text": "MELQART",
 "at": "s6:melqart"
-}
+},
+"prop": "coin"
 },
 {
 "at": "s6:on:2",
@@ -237,7 +238,7 @@
 "text": "PURE SILVER",
 "at": "s7:silver"
 },
-"prop": "chest"
+"prop": "coin"
 },
 {
 "at": "s8",

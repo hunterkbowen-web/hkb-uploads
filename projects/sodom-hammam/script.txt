@@ -1,0 +1,13 @@
+# sodom-hammam. Mon May 3, 10:00 AM Eastern.
+h1 | You may have seen the headline: scientists found Sodom, blown up by a space rock. | pause .3 | speed .95
+h2 | Four years later, the journal took it back. | pause .45
+s1 | The place is called Tall el-Hammam, a huge ruined city in Jordan, near the Dead Sea. | pause .4
+s2 | Around sixteen fifty BC, it burned, and people didn't live there again for hundreds of years. | pause .4
+s3 | In twenty twenty-one, a team said an exploding space rock did it. They pointed to melted pottery and bits of strange minerals. | pause .45
+s4 | The news went wild. Millions of people read that Sodom had been found. | pause .4
+s5 | Then other scientists checked the work. They found mistakes in the methods, and in how the data was read. | pause .45
+s6 | In April, twenty twenty-five, the journal retracted the paper. That means the editors no longer trusted its conclusion. | pause .45
+s7 | The authors still defend it, and a few archaeologists still think this city could be Sodom. | pause .4
+s8 | Most say the dates and the map don't fit the Bible's story very well. | pause .45
+s9 | So no one has proved where Sodom was. Not yet. | pause .4
+s10 | Good evidence can wait for a good check. | pause .2 | speed .95

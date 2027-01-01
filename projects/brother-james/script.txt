@@ -1,0 +1,13 @@
+# brother-james. Tue May 4, 10:00 AM Eastern.
+h1 | Jesus's own brother didn't believe in him. Then something changed his mind. | pause .3 | speed .95
+h2 | He ended up dying for it. | pause .45
+s1 | The Gospel of John says it plainly: not even his brothers believed in him. | pause .4
+s2 | Mark says his family once came to take him away. They said he was out of his mind. | pause .45
+s3 | That's not something you'd invent about your leader's family. | pause .4
+s4 | But a few years after the crucifixion, his brother James is running the church in Jerusalem. | pause .45
+s5 | Paul met him there. He calls James, Peter and John the pillars. | pause .4
+s6 | So what happened in between? | pause .45
+s7 | Paul passes on a list of people who said they saw Jesus alive again. One line says: then he appeared to James. | pause .45
+s8 | Around AD sixty-two, James was stoned to death. We know that from Josephus, a Jewish historian who wasn't a Christian. | pause .45
+s9 | Skeptics say grief, or family loyalty, could explain the change. | pause .4
+s10 | But what would it take to convince you that your brother was the Lord? | pause .2 | speed .95

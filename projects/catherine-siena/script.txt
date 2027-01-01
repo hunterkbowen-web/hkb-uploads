@@ -10,4 +10,4 @@ s6 | Catherine thought that was wrong, and she said so. In one letter she told P
 s7 | In thirteen seventy-six, she went to see him in person. | pause .4
 s8 | Months later, he moved back to Rome. Historians argue about how much of that was her doing. | pause .45
 s9 | She died on April twenty-ninth, thirteen eighty. She was thirty-three. | pause .4
-s10 | Six centuries later, the Catholic Church named her one of its great teachers. | pause .2 | speed .95
+s10 | She told a pope to be brave. And one way or another, he went home. | pause .2 | speed .95

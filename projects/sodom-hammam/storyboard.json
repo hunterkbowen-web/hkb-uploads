@@ -1,0 +1,247 @@
+{
+"shots": [
+{
+"recipe": "slam",
+"mood": "fire",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": "SODOM FOUND?",
+"prop": "star",
+"burst": true
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "THEY TOOK IT BACK",
+"at": "h2:back"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TALL EL-HAMMAM",
+"at": "s1:tall"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": {
+"text": "IT BURNED",
+"at": "s2:burned"
+}
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "A SPACE ROCK?",
+"at": "s3:space"
+},
+"blank": false
+},
+{
+"at": "s3:they",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "MELTED POTTERY",
+"at": "s3:melted"
+},
+"prop": "sherd"
+},
+{
+"at": "s4",
+"recipe": "rain",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "MILLIONS READ IT",
+"at": "s4:millions"
+},
+"thing": "paper"
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "MISTAKES",
+"at": "s5:mistakes"
+}
+},
+{
+"at": "s6",
+"recipe": "slam",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "RETRACTED",
+"at": "s6:retracted"
+},
+"prop": "leaf",
+"burst": false
+},
+{
+"at": "s6:that",
+"recipe": "close",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "NOT TRUSTED",
+"at": "s6:longer"
+}
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "man3",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "SOME STILL BELIEVE IT",
+"at": "s7:still"
+}
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "DOESN'T FIT WELL",
+"at": "s8:fit"
+}
+},
+{
+"at": "s9",
+"recipe": "shadow",
+"mood": "storm",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NOT PROVED YET",
+"at": "s9:proved"
+}
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "CHECK FIRST",
+"at": "s10:check"
+}
+}
+]
+}

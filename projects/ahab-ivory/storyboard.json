@@ -20,7 +20,7 @@
 }
 ],
 "title": "A HOUSE OF IVORY",
-"prop": "chest"
+"prop": "ivory"
 },
 {
 "at": "h1:people",
@@ -190,7 +190,7 @@
 "text": "IVORY!",
 "at": "s5:ivory"
 },
-"prop": "chest",
+"prop": "ivory",
 "burst": true
 },
 {
@@ -209,7 +209,7 @@
 },
 {
 "at": "s6",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "gold",
 "set": "lab",
 "cast": [
@@ -222,7 +222,7 @@
 "text": "COVERED IN GOLD",
 "at": "s6:gold"
 },
-"prop": "crown"
+"prop": "ivory"
 },
 {
 "at": "s7",

@@ -1,0 +1,339 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"tunic": "#3a3a42",
+"trim": "#f0ece0",
+"cloak": "#22222a"
+},
+"feel": "calm"
+}
+],
+"title": "NO NAME",
+"prop": "book"
+},
+{
+"at": "h2",
+"recipe": "shadow",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"tunic": "#3a3a42",
+"trim": "#f0ece0",
+"cloak": "#22222a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "WALLED IN",
+"at": "h2:walled"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "kid1",
+"feel": "worried"
+},
+{
+"who": "woman0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NORWICH, ENGLAND",
+"at": "s1:norwich"
+},
+"style": "walk",
+"crowd": true
+},
+{
+"at": "s1:when",
+"recipe": "march",
+"mood": "blood",
+"set": "village",
+"title": {
+"text": "THE PLAGUE",
+"at": "s1:plague"
+}
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "sad",
+"talk": true,
+"act": "bless"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"tunic": "#3a3a42",
+"trim": "#f0ece0",
+"cloak": "#22222a"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "MAY 1373",
+"at": "s2:seventy-three"
+}
+},
+{
+"at": "s2:priest",
+"recipe": "reveal",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "sad"
+}
+],
+"title": {
+"text": "THE LAST RITES",
+"at": "s2:rites"
+},
+"prop": "lamp"
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"tunic": "#3a3a42",
+"trim": "#f0ece0",
+"cloak": "#22222a"
+},
+"feel": "shocked",
+"look": "up"
+}
+],
+"title": {
+"text": "16 VISIONS",
+"at": "s3:sixteen"
+}
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"tunic": "#3a3a42",
+"trim": "#f0ece0",
+"cloak": "#22222a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "20 YEARS THINKING",
+"at": "s4:twenty"
+},
+"blank": false
+},
+{
+"at": "s5",
+"recipe": "shadow",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"tunic": "#3a3a42",
+"trim": "#f0ece0",
+"cloak": "#22222a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "AN ANCHORESS",
+"at": "s5:anchoress"
+}
+},
+{
+"at": "s5:that's",
+"recipe": "close",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"tunic": "#3a3a42",
+"trim": "#f0ece0",
+"cloak": "#22222a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "ONE SMALL ROOM",
+"at": "s5:small"
+}
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"tunic": "#3a3a42",
+"trim": "#f0ece0",
+"cloak": "#22222a"
+},
+"feel": "happy",
+"talk": true,
+"act": "open"
+},
+{
+"who": "man1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ADVICE AT HER WINDOW",
+"at": "s6:window"
+}
+},
+{
+"at": "s7",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": {
+"text": "PLAGUE, WAR, RIOTS",
+"at": "s7:riots"
+}
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"tunic": "#3a3a42",
+"trim": "#f0ece0",
+"cloak": "#22222a"
+},
+"feel": "joy",
+"look": "camera"
+}
+],
+"title": {
+"text": "ALL SHALL BE WELL",
+"at": "s8:well"
+},
+"silence": true
+},
+{
+"at": "s8:all:3",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"tunic": "#3a3a42",
+"trim": "#f0ece0",
+"cloak": "#22222a"
+},
+"feel": "happy",
+"act": "open"
+}
+],
+"crowdDo": "cheer"
+},
+{
+"at": "s9",
+"recipe": "shadow",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "IT HURT",
+"at": "s9:hurt"
+}
+},
+{
+"at": "s9:she:2",
+"recipe": "close",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "up"
+}
+],
+"title": {
+"text": "HOW IT ENDS",
+"at": "s9:ends"
+}
+}
+]
+}

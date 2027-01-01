@@ -1,0 +1,291 @@
+{
+"shots": [
+{
+"recipe": "slam",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": "FOUND IN THE TRASH",
+"prop": "papyrus",
+"burst": true
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#d8cba8",
+"trim": "#4a7a8a",
+"cloak": "#3a5a6a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "1,700 YEARS OLD",
+"at": "h2:seventeen"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#d8cba8",
+"trim": "#4a7a8a",
+"cloak": "#3a5a6a"
+},
+"feel": "calm"
+},
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "OXYRHYNCHUS, EGYPT",
+"at": "s1:oxyrhynchus"
+},
+"style": "walk",
+"crowd": true
+},
+{
+"at": "s1:its",
+"recipe": "rain",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "man1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "TRASH HEAPS",
+"at": "s1:heaps"
+},
+"thing": "paper"
+},
+{
+"at": "s2",
+"recipe": "shadow",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TOO DRY TO ROT",
+"at": "s2:dry"
+}
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "desert",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "1918",
+"at": "s3:eighteen"
+},
+"prop": "papyrus"
+},
+{
+"at": "s4",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "MUSICAL NOTES",
+"at": "s4:notes"
+},
+"prop": "papyrus"
+},
+{
+"at": "s5",
+"recipe": "rain",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#d8cba8",
+"trim": "#4a7a8a",
+"cloak": "#3a5a6a"
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "HUSH THE STARS",
+"at": "s5:stars"
+},
+"thing": "star"
+},
+{
+"at": "s5:while",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#d8cba8",
+"trim": "#4a7a8a",
+"cloak": "#3a5a6a"
+},
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "FATHER, SON, SPIRIT",
+"at": "s5:spirit"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "woman0",
+"feel": "joy",
+"look": "up"
+}
+],
+"title": {
+"text": "AMEN, AMEN",
+"at": "s6:amen"
+}
+},
+{
+"at": "s7",
+"recipe": "march",
+"mood": "blood",
+"set": "city",
+"title": {
+"text": "A DANGEROUS SONG",
+"at": "s7:killed"
+}
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "THE START IS LOST",
+"at": "s8:missing"
+}
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "modern2",
+"feel": "joy"
+}
+],
+"title": {
+"text": "A NEW SONG, 2025",
+"at": "s9:new"
+}
+},
+{
+"at": "s9:built",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "OLD TUNE AND WORDS",
+"at": "s9:old"
+},
+"blank": false
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "modern1",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "SUNG AGAIN",
+"at": "s10:again"
+},
+"crowdDo": "cheer"
+}
+]
+}

@@ -1,0 +1,13 @@
+# first-hymn. Wed May 5, 10:00 AM Eastern.
+h1 | This is the oldest Christian song we can still play. It was found in a garbage dump. | pause .3 | speed .95
+h2 | Somebody wrote the notes down around seventeen hundred years ago. | pause .45
+s1 | In Egypt, there was a town called Oxyrhynchus. Its people threw their old papers into huge heaps outside the city. | pause .45
+s2 | The desert is so dry that the paper lasted. | pause .4
+s3 | In nineteen eighteen, diggers pulled out a torn scrap with a few lines of Greek. | pause .4
+s4 | Above the words were little letters. Those were musical notes, the way Greeks wrote them. | pause .45
+s5 | It tells the stars to be quiet, and the rivers to hush, while we sing to Father, and Son, and Holy Spirit. | pause .45
+s6 | And then: amen, amen. | pause .45
+s7 | It dates to the late two hundreds, when being a Christian could get you killed. | pause .4
+s8 | Part of it is missing, so experts have to guess at the beginning. | pause .4
+s9 | In twenty twenty-five, musicians turned it into a new worship song, built from the old tune and words. | pause .45
+s10 | People are singing it in church again. | pause .2 | speed .95

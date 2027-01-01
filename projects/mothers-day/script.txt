@@ -1,0 +1,12 @@
+# mothers-day. Sun May 9, 10:00 AM Eastern.
+h1 | Mother's Day started in a church in West Virginia. The woman who started it spent years trying to end it. | pause .3 | speed .95
+h2 | Here's what made her so angry. | pause .45
+s1 | Anna Jarvis grew up in the hills near Grafton, West Virginia. Her mother taught Sunday school. | pause .4
+s2 | In the Civil War, her mother's clubs nursed sick soldiers from both sides. | pause .45
+s3 | The story goes that one Sunday, her mother prayed that somebody, someday, would make a day for mothers. | pause .45
+s4 | After she died, Anna decided that somebody would be her. | pause .4
+s5 | On May tenth, nineteen oh eight, the church in Grafton held the first official Mother's Day service. Anna sent five hundred white carnations. | pause .45
+s6 | Six years later, President Wilson made it a national day. | pause .4
+s7 | Then the card, candy, and flower companies moved in, and Anna was furious. She wanted people to go see their mothers, or write a real letter. | pause .45
+s8 | She fought them for the rest of her life, and died with almost no money. | pause .4
+s9 | So today, call her. Or better, write it by hand. | pause .2 | speed .95

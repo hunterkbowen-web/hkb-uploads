@@ -1,0 +1,12 @@
+# swiss-guard. Thu May 6, 10:00 AM Eastern.
+h1 | Ever wonder why the pope's guards swear their oath on May sixth? | pause .3 | speed .95
+h2 | Because on that day, almost all of them died. | pause .45
+s1 | In fifteen twenty-seven, an army of about twenty thousand soldiers reached Rome. They worked for the emperor, Charles the Fifth, but he hadn't paid them. | pause .45
+s2 | They were hungry and angry, and Rome was rich. | pause .4
+s3 | Their commander was shot early in the attack. After that, nobody was in control. | pause .4
+s4 | The Swiss Guard had a hundred and eighty-nine men. | pause .45
+s5 | Most of them made a stand near Saint Peter's. A hundred and forty-seven were killed. | pause .45
+s6 | The other forty-two rushed Pope Clement along a secret raised passage, to a fortress by the river. | pause .45
+s7 | He got away. The city didn't. Thousands of people were killed, and churches were robbed for months. | pause .45
+s8 | You can still see the passage today. | pause .4
+s9 | And every May sixth, new guards raise three fingers, and promise to give their lives for the pope if they have to. | pause .2 | speed .95

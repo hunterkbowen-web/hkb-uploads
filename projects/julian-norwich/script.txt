@@ -1,0 +1,12 @@
+# julian-norwich. Sat May 8, 10:00 AM Eastern.
+h1 | She wrote the first book in English that we know was written by a woman. And we don't know her name. | pause .3 | speed .95
+h2 | She had herself walled into a room to do it. | pause .45
+s1 | She grew up in Norwich, England. When she was six, the plague arrived, and maybe half the city died. | pause .45
+s2 | In May, thirteen seventy-three, when she was thirty, she got so sick that a priest gave her the last rites. | pause .45
+s3 | As she stared at his cross, she said she saw sixteen visions of Jesus. | pause .4
+s4 | She got better, and spent the next twenty years thinking about what they meant. | pause .4
+s5 | She lived as an anchoress. That's someone who stays in one small room next to a church, praying, for the rest of her life. | pause .45
+s6 | People came to her window for advice. We call her Julian, probably after the church, Saint Julian's. | pause .45
+s7 | She'd lived through plague, war, and riots. And this is the line people remember. | pause .4
+s8 | All shall be well, and all shall be well, and all manner of thing shall be well. | pause .6
+s9 | She wasn't saying it didn't hurt. She was saying how it ends. | pause .2 | speed .95

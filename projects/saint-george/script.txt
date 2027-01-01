@@ -6,7 +6,7 @@ s2 | Tradition says he was a Roman soldier, killed for his faith around AD three
 s3 | His tomb was honored at Lydda, in the Holy Land. Today that's the city of Lod, in Israel. | pause .4
 s4 | The early stories about his death got wild. In some, he dies three times and comes back. | pause .4
 s5 | A text linked to Pope Gelasius put him with saints whose names are honored, but whose deeds are known only to God. | pause .45
-s6 | Then, around ten centuries after Jesus, people in the country of Georgia began telling a new story: George and a dragon. | pause .4
+s6 | Then, around ten centuries after Jesus, a new story shows up: George and a dragon. The oldest written version is from the country of Georgia. | pause .4
 s7 | In the twelve hundreds, a best-selling book of saints spread it across Europe. | pause .4
 s8 | In that version he tells the town: believe in Christ, and I'll kill it. | pause .45
 s9 | Now he's the patron saint of England, Ethiopia, Georgia, and more. | pause .4

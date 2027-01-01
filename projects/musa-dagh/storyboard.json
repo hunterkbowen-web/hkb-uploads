@@ -18,7 +18,7 @@
 }
 ],
 "title": "FOUR WORDS",
-"prop": "scroll"
+"prop": "banner"
 },
 {
 "at": "h2",
@@ -229,7 +229,7 @@
 },
 {
 "at": "s7",
-"recipe": "question",
+"recipe": "artifact",
 "mood": "night",
 "set": "plain",
 "cast": [
@@ -249,7 +249,9 @@
 "title": {
 "text": "THEY WAITED",
 "at": "s7:waited"
-}
+},
+"prop": "banner",
+"size": 1.22
 },
 {
 "at": "s8",

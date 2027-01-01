@@ -11,7 +11,7 @@
 }
 ],
 "title": "NO FEET",
-"prop": "portrait",
+"prop": "supper",
 "burst": true
 },
 {
@@ -168,7 +168,7 @@
 },
 {
 "at": "s4:they",
-"recipe": "shadow",
+"recipe": "artifact",
 "mood": "storm",
 "set": "room",
 "cast": [
@@ -180,7 +180,9 @@
 "title": {
 "text": "RIGHT THROUGH THE FEET",
 "at": "s4:right"
-}
+},
+"prop": "supper",
+"size": 1.28
 },
 {
 "at": "s5",
@@ -232,7 +234,7 @@
 "text": "ONE WALL STOOD",
 "at": "s6:stayed"
 },
-"prop": "portrait"
+"prop": "supper"
 },
 {
 "at": "s7",
@@ -309,7 +311,7 @@
 "text": "15 MINUTES",
 "at": "s10:fifteen"
 },
-"prop": "portrait"
+"prop": "supper"
 }
 ]
 }

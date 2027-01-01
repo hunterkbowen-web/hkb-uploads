@@ -1,0 +1,330 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "short",
+"beard": "short",
+"tunic": "#2a4a8a",
+"trim": "#e8b53a",
+"cloak": "#a83020"
+},
+"feel": "proud",
+"act": "pointup"
+}
+],
+"title": "MAY 6",
+"crowdDo": "cheer"
+},
+{
+"at": "h2",
+"recipe": "shadow",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "short",
+"beard": "short",
+"tunic": "#2a4a8a",
+"trim": "#e8b53a",
+"cloak": "#a83020"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "ALMOST ALL DIED",
+"at": "h2:died"
+}
+},
+{
+"at": "s1",
+"recipe": "march",
+"mood": "grim",
+"set": "rome",
+"title": {
+"text": "ROME, 1527",
+"at": "s1:twenty-seven"
+}
+},
+{
+"at": "s1:they",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "knight",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "king",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NOT PAID",
+"at": "s1:paid"
+}
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "fire",
+"set": "rome",
+"cast": [
+{
+"who": "knight",
+"feel": "angry",
+"look": "camera"
+}
+],
+"title": {
+"text": "HUNGRY AND ANGRY",
+"at": "s2:hungry"
+}
+},
+{
+"at": "s3",
+"recipe": "slam",
+"mood": "storm",
+"set": "rome",
+"cast": [
+{
+"who": "knight",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "NOBODY IN CONTROL",
+"at": "s3:nobody"
+},
+"prop": "sword",
+"burst": false
+},
+{
+"at": "s4",
+"recipe": "count",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "short",
+"beard": "short",
+"tunic": "#2a4a8a",
+"trim": "#e8b53a",
+"cloak": "#a83020"
+},
+"feel": "proud"
+}
+],
+"count": 189,
+"label": "GUARDS"
+},
+{
+"at": "s5",
+"recipe": "walk",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "short",
+"beard": "short",
+"tunic": "#2a4a8a",
+"trim": "#e8b53a",
+"cloak": "#a83020"
+},
+"feel": "angry"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#3a2418",
+"hst": "bowl",
+"tunic": "#2a4a8a",
+"trim": "#e8b53a",
+"cloak": "#a83020"
+},
+"feel": "angry"
+}
+],
+"title": {
+"text": "THE LAST STAND",
+"at": "s5:stand"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "s5:a:2",
+"recipe": "close",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2418",
+"hst": "bowl",
+"tunic": "#2a4a8a",
+"trim": "#e8b53a",
+"cloak": "#a83020"
+},
+"feel": "sad",
+"look": "down"
+}
+],
+"title": {
+"text": "147 KILLED",
+"at": "s5:killed"
+}
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "worried"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "short",
+"beard": "short",
+"tunic": "#2a4a8a",
+"trim": "#e8b53a",
+"cloak": "#a83020"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "A SECRET PASSAGE",
+"at": "s6:secret"
+},
+"style": "sneak",
+"crowd": false
+},
+{
+"at": "s6:fortress",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "bishop",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "TO THE FORTRESS",
+"at": "s6:river"
+},
+"prop": "lamp"
+},
+{
+"at": "s7",
+"recipe": "shadow",
+"mood": "fire",
+"set": "rome",
+"cast": [
+{
+"who": "woman0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE CITY DIDN'T",
+"at": "s7:didn't"
+}
+},
+{
+"at": "s8",
+"recipe": "reveal",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "STILL THERE",
+"at": "s8:passage"
+},
+"prop": "lamp"
+},
+{
+"at": "s9",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2418",
+"hst": "bowl",
+"tunic": "#2a4a8a",
+"trim": "#e8b53a",
+"cloak": "#a83020"
+},
+"feel": "proud",
+"act": "pointup"
+}
+],
+"title": {
+"text": "THREE FINGERS",
+"at": "s9:three"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s9:and:2",
+"recipe": "close",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "short",
+"beard": "short",
+"tunic": "#2a4a8a",
+"trim": "#e8b53a",
+"cloak": "#a83020"
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "THEIR LIVES",
+"at": "s9:lives"
+}
+}
+]
+}

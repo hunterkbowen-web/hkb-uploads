@@ -10,4 +10,4 @@ s6 | But a writer named Josephus had described that very job. | pause .4
 s7 | He said a priest stood on top of the Temple and blew a trumpet, to tell the city when the Sabbath was starting, and again when it ended. | pause .45
 s8 | Shops closed. Work stopped. Everyone could hear it. | pause .4
 s9 | That was the Temple Jesus and his disciples knew. They would have heard that trumpet, too. | pause .45
-s10 | You can see the stone today in the Israel Museum. | pause .2 | speed .95
+s10 | Rome threw it down. You can still read where it stood. | pause .2 | speed .95

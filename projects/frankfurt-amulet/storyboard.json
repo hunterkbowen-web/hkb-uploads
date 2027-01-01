@@ -1,0 +1,274 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "storm",
+"set": "cave",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": "UNDER HIS CHIN",
+"prop": "foil"
+},
+{
+"at": "h1:it",
+"recipe": "close",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "CT SCAN",
+"at": "h1:scanner"
+}
+},
+{
+"at": "h2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A NEW MAP",
+"at": "h2:map"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "FRANKFURT, 2018",
+"at": "s1:frankfurt"
+}
+},
+{
+"at": "s1:opened",
+"recipe": "shadow",
+"mood": "grim",
+"set": "cave",
+"cast": [
+{
+"who": "modern2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "A ROMAN GRAVE",
+"at": "s1:grave"
+}
+},
+{
+"at": "s2",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A SILVER CASE",
+"at": "s2:silver"
+},
+"prop": "foil"
+},
+{
+"at": "s3",
+"recipe": "question",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "TOO FRAGILE TO OPEN",
+"at": "s3:crumble"
+}
+},
+{
+"at": "s4",
+"recipe": "artifact",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "UNROLLED ON SCREEN",
+"at": "s4:computer"
+},
+"prop": "foil"
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"act": "point"
+}
+],
+"title": {
+"text": "HOLY, HOLY, HOLY",
+"at": "s5:holy"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "short",
+"beard": "short",
+"tunic": "#8a6a4a",
+"trim": "#c8b48a",
+"cloak": "#5a3a2a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "JESUS CHRIST, SON OF GOD",
+"at": "s6:jesus"
+}
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "short",
+"beard": "short",
+"tunic": "#8a6a4a",
+"trim": "#c8b48a",
+"cloak": "#5a3a2a"
+},
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "EVERY KNEE SHALL BOW",
+"at": "s7:knee"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s8",
+"recipe": "march",
+"mood": "gold",
+"set": "plain",
+"title": {
+"text": "NORTH OF THE ALPS",
+"at": "s8:alps"
+}
+},
+{
+"at": "s8:older",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"count": 50,
+"label": "YEARS OLDER"
+},
+{
+"at": "s9",
+"recipe": "shadow",
+"mood": "blood",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "short",
+"beard": "short",
+"tunic": "#8a6a4a",
+"trim": "#c8b48a",
+"cloak": "#5a3a2a"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "IT COULD KILL YOU",
+"at": "s9:killed"
+}
+},
+{
+"at": "s9:his",
+"recipe": "close",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "woman0",
+"feel": "sad",
+"look": "down"
+}
+],
+"title": {
+"text": "THEY BURIED IT WITH HIM",
+"at": "s9:grave"
+}
+}
+]
+}

@@ -137,7 +137,7 @@
 },
 {
 "at": "s3",
-"recipe": "reveal",
+"recipe": "close",
 "mood": "lamp",
 "set": "room",
 "cast": [
@@ -151,14 +151,14 @@
 "cloak": "#3a3a44",
 "age": 1
 },
-"feel": "calm"
+"feel": "calm",
+"look": "up"
 }
 ],
 "title": {
 "text": "A FALSE WALL",
 "at": "s3:wall"
-},
-"prop": "chest"
+}
 },
 {
 "at": "s4",
@@ -435,20 +435,25 @@
 },
 {
 "at": "s10",
-"recipe": "reveal",
+"recipe": "walk",
 "mood": "dawn",
-"set": "room",
+"set": "village",
 "cast": [
 {
 "who": "modern0",
 "feel": "happy"
+},
+{
+"who": "modern1",
+"feel": "calm"
 }
 ],
 "title": {
 "text": "STILL IN HAARLEM",
 "at": "s10:haarlem"
 },
-"prop": "chest"
+"style": "walk",
+"crowd": false
 }
 ]
 }
