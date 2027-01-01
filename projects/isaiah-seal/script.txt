@@ -1,0 +1,13 @@
+# isaiah-seal. Wed Apr 14, 10:00 AM Eastern.
+h1 | Ten feet from the seal of a Bible king, diggers found one that may belong to a prophet. | pause .3 | speed .95
+h2 | One missing letter decides it. | pause .45
+s1 | King Hezekiah ruled Jerusalem about twenty-seven hundred years ago. The Bible says the prophet Isaiah was at his side. | pause .45
+s2 | In two thousand nine, Eilat Mazar was digging beside the Temple Mount, in the dump outside a royal bakery. | pause .45
+s3 | Out came thirty-four tiny clay seals. One of them said: belonging to Hezekiah, son of Ahaz, king of Judah. | pause .45
+s4 | About ten feet away was another, half an inch wide, with its edge broken off. | pause .4
+s5 | The top line reads: belonging to Isaiah. | pause .4
+s6 | Under it are three letters, N, V, Y. That's the start of the Hebrew word for prophet. But the last letter is missing. | pause .45
+s7 | If that letter was there, this could be Isaiah's own seal. | pause .4
+s8 | But Isaiah was a common name. Without the last letter, the word could be a family name, or a hometown. | pause .45
+s9 | Mazar said it was possible, with big obstacles. Others say we just can't know. | pause .45
+s10 | One broken edge, one missing letter. What do you think it said? | pause .2 | speed .95

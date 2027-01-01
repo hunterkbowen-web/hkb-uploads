@@ -1,0 +1,270 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": "GOLIATH'S HOMETOWN",
+"prop": "cup"
+},
+{
+"at": "h1:two",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "HIS NAME?",
+"at": "h1:name"
+}
+},
+{
+"at": "h2",
+"recipe": "shadow",
+"mood": "blood",
+"set": "plain",
+"cast": [
+{
+"who": "soldier1",
+"feel": "angry"
+}
+],
+"title": {
+"text": "GOLIATH?",
+"at": "h2:goliath"
+}
+},
+{
+"at": "s1:a",
+"recipe": "march",
+"mood": "fire",
+"set": "plain",
+"title": {
+"text": "THE PHILISTINES",
+"at": "s1:philistines"
+}
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm"
+},
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TELL ES-SAFI",
+"at": "s2:es-safi"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3",
+"recipe": "count",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"count": 2005,
+"label": "AD"
+},
+{
+"at": "s3:found",
+"recipe": "slam",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "SCRATCHED LETTERS",
+"at": "s3:letters"
+},
+"prop": "papyrus",
+"burst": false
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "900S BC",
+"at": "s4:jesus"
+},
+"blank": false
+},
+{
+"at": "s4:not",
+"recipe": "close",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "shepherd1",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "NEAR DAVID'S TIME",
+"at": "s4:david"
+}
+},
+{
+"at": "s5",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "TWO NAMES",
+"at": "s5:names"
+},
+"prop": "papyrus"
+},
+{
+"at": "s6",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOT HEBREW",
+"at": "s6:hebrew"
+}
+},
+{
+"at": "s6:across",
+"recipe": "march",
+"mood": "storm",
+"set": "plain",
+"title": {
+"text": "FROM ACROSS THE SEA",
+"at": "s6:sea"
+}
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE SAME KIND",
+"at": "s7:same"
+}
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "IT ISN'T HIS",
+"at": "s8:his"
+}
+},
+{
+"at": "s9",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "happy",
+"act": "welcome"
+}
+],
+"title": {
+"text": "RIGHT PLACE, RIGHT TIME",
+"at": "s9:time"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s10",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "happy"
+},
+{
+"who": "soldier1",
+"feel": "proud"
+}
+],
+"title": {
+"text": "HIS NEIGHBORS?",
+"at": "s10:neighbors"
+},
+"style": "walk",
+"crowd": false
+}
+]
+}

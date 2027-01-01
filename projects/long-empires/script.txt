@@ -5,7 +5,7 @@ b1 | First, Egypt. | pause .3 | chapter Egypt
 b2 | In the thirteenth and fourteenth centuries BC, Egypt controlled Canaan. Local rulers sent letters begging Pharaoh for help, and hundreds of those clay letters survive. | pause .45
 b3 | Around twelve oh eight BC, Pharaoh Merneptah carved a list of defeated peoples. One of them is Israel. It's the earliest mention we have. | pause .6
 c1 | Next, Assyria, the most feared army of its day. | pause .4 | chapter Assyria
-c2 | In the seven twenties BC, Assyria destroyed the northern kingdom of Israel and deported its people. | pause .4
+c2 | In the seven twenties BC, Assyria destroyed the northern kingdom of Israel and deported many of its people. | pause .4
 c3 | In seven oh one, King Sennacherib invaded Judah. His own records brag that he trapped King Hezekiah in Jerusalem like a bird in a cage. They never say he took the city. | pause .6
 d1 | Then came Babylon. | pause .3 | chapter Babylon
 d2 | In five eighty-seven BC, King Nebuchadnezzar burned Jerusalem and Solomon's Temple, and marched many of its people into exile. | pause .45

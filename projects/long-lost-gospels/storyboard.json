@@ -256,7 +256,7 @@
 }
 },
 {
-"at": "d2:he",
+"at": "d2:and",
 "recipe": "talk",
 "mood": "grim",
 "set": "garden",
@@ -279,6 +279,22 @@
 },
 {
 "at": "d3",
+"recipe": "shadow",
+"mood": "blood",
+"set": "garden",
+"cast": [
+{
+"who": "judas",
+"feel": "sly"
+}
+],
+"title": {
+"text": "OR A DEMON?",
+"at": "d3:demon"
+}
+},
+{
+"at": "d4",
 "recipe": "count",
 "mood": "lamp",
 "set": "hall",
@@ -292,7 +308,7 @@
 "label": "AD"
 },
 {
-"at": "d3:a",
+"at": "d4:a",
 "recipe": "talk",
 "mood": "fire",
 "set": "hall",
@@ -310,7 +326,7 @@
 ],
 "title": {
 "text": "IRENAEUS SAYS NO",
-"at": "d3:arguing"
+"at": "d4:arguing"
 }
 },
 {

@@ -1,0 +1,386 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3424",
+"hst": "side",
+"beard": "short",
+"tunic": "#2a2e3a",
+"trim": "#e0dcd0",
+"cloak": "#1e222c"
+},
+"feel": "sad"
+},
+{
+"who": "kid1",
+"feel": "scared"
+}
+],
+"title": "THE TITANIC",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "h1:in",
+"recipe": "close",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3424",
+"hst": "side",
+"beard": "short",
+"tunic": "#2a2e3a",
+"trim": "#e0dcd0",
+"cloak": "#1e222c"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "HE STAYED",
+"at": "h1:stayed"
+}
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A LEGEND",
+"at": "h2:legend"
+}
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3424",
+"hst": "side",
+"beard": "short",
+"tunic": "#2a2e3a",
+"trim": "#e0dcd0",
+"cloak": "#1e222c"
+},
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "JOHN HARPER",
+"at": "s1:harper"
+},
+"blank": false
+},
+{
+"at": "s1:on",
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3424",
+"hst": "side",
+"beard": "short",
+"tunic": "#2a2e3a",
+"trim": "#e0dcd0",
+"cloak": "#1e222c"
+},
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "TO PREACH IN CHICAGO",
+"at": "s1:chicago"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3424",
+"hst": "side",
+"beard": "short",
+"tunic": "#2a2e3a",
+"trim": "#e0dcd0",
+"cloak": "#1e222c"
+},
+"feel": "happy"
+},
+{
+"who": "kid1",
+"feel": "happy"
+},
+{
+"who": "woman1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "NANA AND JESSIE",
+"at": "s2:jessie"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3424",
+"hst": "side",
+"beard": "short",
+"tunic": "#2a2e3a",
+"trim": "#e0dcd0",
+"cloak": "#1e222c"
+},
+"feel": "calm",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "kid1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "INTO A LIFEBOAT",
+"at": "s3:lifeboat"
+}
+},
+{
+"at": "s4",
+"recipe": "count",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "man0",
+"feel": "sad"
+}
+],
+"count": 1912,
+"label": "APRIL 15"
+},
+{
+"at": "s4:harper's",
+"recipe": "shadow",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": "woman1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "NEVER IDENTIFIED",
+"at": "s4:identified"
+}
+},
+{
+"at": "s5",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern2",
+"feel": "sly"
+}
+],
+"title": {
+"text": "THE STORY",
+"at": "s5:story"
+},
+"prop": "book"
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3424",
+"hst": "side",
+"beard": "short",
+"tunic": "#2a2e3a",
+"trim": "#e0dcd0",
+"cloak": "#1e222c"
+},
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "man4",
+"feel": "scared"
+}
+],
+"title": {
+"text": "ARE YOU SAVED?",
+"at": "s6:saved"
+}
+},
+{
+"at": "s6:harper:2",
+"recipe": "close",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3424",
+"hst": "side",
+"beard": "short",
+"tunic": "#2a2e3a",
+"trim": "#e0dcd0",
+"cloak": "#1e222c"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "BELIEVE",
+"at": "s6:believe"
+}
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "man4",
+"feel": "sad",
+"talk": true,
+"act": "open"
+},
+{
+"who": "man1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "TOLD YEARS LATER",
+"at": "s7:later"
+}
+},
+{
+"at": "s7:but",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "WHO WAS HE?",
+"at": "s8:hard"
+}
+},
+{
+"at": "s9",
+"recipe": "shadow",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3424",
+"hst": "side",
+"beard": "short",
+"tunic": "#2a2e3a",
+"trim": "#e0dcd0",
+"cloak": "#1e222c"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "HE GAVE UP HIS PLACE",
+"at": "s9:place"
+}
+},
+{
+"at": "s9:and",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "bless"
+}
+],
+"title": {
+"text": "HIS NAME LIVES ON",
+"at": "s9:name"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "kid1",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "115 YEARS AGO",
+"at": "s10:today"
+}
+}
+]
+}

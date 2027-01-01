@@ -1,0 +1,261 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": "PILATE'S RING?",
+"prop": "chest"
+},
+{
+"at": "h1:then",
+"recipe": "slam",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A NAME APPEARS",
+"at": "h1:name"
+},
+"prop": "portrait",
+"burst": false
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm"
+},
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HERODIUM",
+"at": "s1:herodium"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:a",
+"recipe": "close",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "HEROD'S FORTRESS",
+"at": "s1:herod"
+}
+},
+{
+"at": "s2",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "CAN'T READ IT",
+"at": "s2:writing"
+}
+},
+{
+"at": "s3",
+"recipe": "count",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"count": 2018,
+"label": "AD"
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "PILATO",
+"at": "s4:pilato"
+},
+"blank": false
+},
+{
+"at": "s5",
+"recipe": "shadow",
+"mood": "blood",
+"set": "rome",
+"cast": [
+{
+"who": "pilate",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE GOVERNOR",
+"at": "s5:governor"
+}
+},
+{
+"at": "s5:who",
+"recipe": "close",
+"mood": "storm",
+"set": "rome",
+"cast": [
+{
+"who": "jesus",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE CROSS",
+"at": "s5:cross"
+}
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": "pilate",
+"feel": "sly",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "man1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "CHEAP COPPER?",
+"at": "s6:copper"
+}
+},
+{
+"at": "s7",
+"recipe": "walk",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": "man1",
+"feel": "proud"
+}
+],
+"title": {
+"text": "HIS STAFF",
+"at": "s7:staff"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "MAYBE NOT HIS NAME",
+"at": "s8:name"
+}
+},
+{
+"at": "s9",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE PILATE STONE",
+"at": "s9:stone"
+},
+"prop": "papyrus"
+},
+{
+"at": "s9:already",
+"recipe": "close",
+"mood": "lamp",
+"set": "rome",
+"cast": [
+{
+"who": "pilate",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "PREFECT OF JUDEA",
+"at": "s9:judea"
+}
+},
+{
+"at": "s10",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "YOU DECIDE",
+"at": "s10:decide"
+}
+}
+]
+}

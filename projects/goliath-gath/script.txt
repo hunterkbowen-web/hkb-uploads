@@ -1,0 +1,13 @@
+# goliath-gath. Mon Apr 12, 10:00 AM Eastern.
+h1 | Diggers in Goliath's hometown found a broken bowl with writing on it. Two of the words sound a little like his name. | pause .3 | speed .95
+h2 | So did they find Goliath? | pause .45
+s1 | First Samuel says Goliath was a champion from Gath, a city of the Philistines. | pause .4
+s2 | Archaeologists think Gath is a big mound in Israel called Tell es-Safi. | pause .4
+s3 | In two thousand five, a team digging there found a small piece of pottery with letters scratched into it. | pause .45
+s4 | It dates to roughly nine or ten centuries before Jesus, not far from the time the Bible puts David. | pause .45
+s5 | It has seven letters, making two names, something like Alwat and Walat. | pause .45
+s6 | They don't look Hebrew. They look like names from across the sea, near Greece and Turkey, where many scholars think the Philistines came from. | pause .45
+s7 | Some experts noticed that Goliath's name may be the same kind of name. | pause .4
+s8 | To be clear, the bowl doesn't say Goliath. It isn't his. | pause .4
+s9 | What it shows is that in Gath, at about the right time, people really had names like that. | pause .45
+s10 | Not the giant. But maybe his neighbors. | pause .2 | speed .95

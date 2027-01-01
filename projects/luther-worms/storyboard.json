@@ -1,0 +1,352 @@
+{
+"shots": [
+{
+"recipe": "talk",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "calm",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "king",
+"feel": "furious"
+}
+],
+"title": "HE SAID NO"
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "HIS FAMOUS LINE",
+"at": "h2:line"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "TO WORMS",
+"at": "s1:worms"
+},
+"style": "walk",
+"crowd": true
+},
+{
+"at": "s2",
+"recipe": "rain",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "HIS OWN BOOKS",
+"at": "s2:table"
+},
+"thing": "paper"
+},
+{
+"at": "s2:did",
+"recipe": "talk",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "TAKE THEM BACK?",
+"at": "s2:back"
+}
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "ONE DAY TO THINK",
+"at": "s3:think"
+}
+},
+{
+"at": "s4",
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "CHARLES V, AGE 21",
+"at": "s4:twenty-one"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "SCRIPTURE OR REASON",
+"at": "s5:reason"
+},
+"blank": false
+},
+{
+"at": "s5:i:2",
+"recipe": "close",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "I CANNOT, I WILL NOT",
+"at": "s5:cannot"
+}
+},
+{
+"at": "s6",
+"recipe": "shadow",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "HERE I STAND",
+"at": "s6:stand"
+}
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried",
+"act": "teach"
+}
+],
+"title": {
+"text": "NOT IN THE NOTES",
+"at": "s7:notes"
+},
+"blank": false
+},
+{
+"at": "s7:they",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "man4",
+"feel": "sly"
+}
+],
+"title": {
+"text": "ADDED IN PRINT?",
+"at": "s7:printed"
+},
+"prop": "book"
+},
+{
+"at": "s8",
+"recipe": "march",
+"mood": "blood",
+"set": "plain",
+"title": {
+"text": "AN OUTLAW",
+"at": "s8:outlaw"
+}
+},
+{
+"at": "s9",
+"recipe": "shadow",
+"mood": "storm",
+"set": "garden",
+"cast": [
+{
+"who": "guard0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "MASKED HORSEMEN",
+"at": "s9:masked"
+}
+},
+{
+"at": "s9:it",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "sly",
+"talk": true,
+"act": "welcome"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "IT WAS STAGED",
+"at": "s9:staged"
+}
+},
+{
+"at": "s10",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "THE BIBLE IN GERMAN",
+"at": "s10:german"
+},
+"blank": false
+}
+]
+}

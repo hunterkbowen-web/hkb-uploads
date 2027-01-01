@@ -1,0 +1,13 @@
+# pilate-ring. Fri Apr 16, 10:00 AM Eastern.
+h1 | A cheap copper ring sat in storage for fifty years. Then a new camera read the name on it. | pause .3 | speed .95
+h2 | It looked like Pilate. | pause .45
+s1 | It was dug up in the late nineteen sixties, at Herodium, a fortress built by King Herod, near Bethlehem. | pause .45
+s2 | Nobody could make out the writing. So it went into a box. | pause .4
+s3 | In twenty eighteen, researchers cleaned it and photographed it with a special camera. | pause .4
+s4 | In the middle was a wine jar. Around it, in Greek letters: Pilato. Of Pilate. | pause .45
+s5 | That's a rare name. The only Pilate we know of from that place and time is the governor who sent Jesus to the cross. | pause .45
+s6 | But would a Roman governor wear a cheap copper ring? | pause .4
+s7 | The team thought it more likely belonged to one of his staff, who used it to stamp official goods. | pause .45
+s8 | Since then, two experts on Roman inscriptions have said the letters may not spell his name at all. | pause .45
+s9 | Luckily, we don't need the ring. A stone found in nineteen sixty-one already names Pontius Pilate, prefect of Judea. | pause .45
+s10 | So, his ring, his clerk's, or a misread jar? You decide. | pause .2 | speed .95

@@ -1,0 +1,297 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": "A PROPHET'S SEAL?",
+"prop": "papyrus"
+},
+{
+"at": "h1:one",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "ONE LETTER",
+"at": "h2:letter"
+}
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "KING HEZEKIAH",
+"at": "s1:hezekiah"
+}
+},
+{
+"at": "s1:the",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "king",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ISAIAH AT HIS SIDE",
+"at": "s1:isaiah"
+}
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "EILAT MAZAR",
+"at": "s2:mazar"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2:in:2",
+"recipe": "rain",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A ROYAL BAKERY'S DUMP",
+"at": "s2:bakery"
+},
+"thing": "paper"
+},
+{
+"at": "s3",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 34,
+"label": "SEALS"
+},
+{
+"at": "s3:one",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "HEZEKIAH, KING OF JUDAH",
+"at": "s3:judah"
+},
+"blank": false
+},
+{
+"at": "s4",
+"recipe": "slam",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "TEN FEET AWAY",
+"at": "s4:away"
+},
+"prop": "papyrus",
+"burst": false
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"act": "point"
+}
+],
+"title": {
+"text": "BELONGING TO ISAIAH",
+"at": "s5:isaiah"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "N V Y _",
+"at": "s6:letters"
+}
+},
+{
+"at": "s6:but",
+"recipe": "close",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE LAST ONE'S MISSING",
+"at": "s6:missing"
+}
+},
+{
+"at": "s7",
+"recipe": "shadow",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HIS OWN SEAL?",
+"at": "s7:seal"
+}
+},
+{
+"at": "s8",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "A COMMON NAME",
+"at": "s8:common"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s8:without",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "worried"
+}
+],
+"title": {
+"text": "A HOMETOWN?",
+"at": "s8:hometown"
+}
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "POSSIBLE, NOT PROVEN",
+"at": "s9:obstacles"
+}
+},
+{
+"at": "s10",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "YOUR GUESS?",
+"at": "s10:think"
+},
+"prop": "papyrus"
+}
+]
+}

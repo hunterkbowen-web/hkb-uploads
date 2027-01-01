@@ -1,0 +1,13 @@
+# luther-worms. Sun Apr 18, 10:00 AM Eastern.
+h1 | Five hundred and six years ago today, a monk stood in front of an emperor and said no. | pause .3 | speed .95
+h2 | His most famous line may have been added later. | pause .45
+s1 | In fifteen twenty-one, Martin Luther was called to the city of Worms, to answer for his books. | pause .4
+s2 | They were stacked on a table. He was asked two questions. Did you write these? And will you take them back? | pause .45
+s3 | He asked for a day to think. | pause .35
+s4 | The next day, April eighteenth, he answered Emperor Charles the Fifth, who was only twenty-one. | pause .4
+s5 | Unless I am convinced by scripture or clear reason, he said, I cannot and will not take anything back. | pause .45
+s6 | You've probably heard what comes next: here I stand, I can do no other. | pause .4
+s7 | But the notes taken in the room don't have those words. They first show up in a printed version. He may have said them, or a printer may have. | pause .45
+s8 | The emperor made him an outlaw. Anyone could kill him without being punished. | pause .45
+s9 | On the way home, masked horsemen grabbed him in the woods. It was staged. His own prince was hiding him in a castle. | pause .45
+s10 | In there, he translated the New Testament into German, in about eleven weeks. | pause .2 | speed .95

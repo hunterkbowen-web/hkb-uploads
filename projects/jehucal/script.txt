@@ -1,5 +1,5 @@
 # jehucal. Tue Apr 6, 10:00 AM Eastern.
-h1 | The book of Jeremiah names the men who threw him in a pit. Archaeologists found two of their seals. | pause .3 | speed .95
+h1 | The book of Jeremiah names the men who threw him in a pit. Archaeologists found clay seal impressions with two of their names. | pause .3 | speed .95
 h2 | In the same dig. | pause .45
 s1 | Jerusalem was under siege by Babylon, and Jeremiah kept telling people to surrender. | pause .4
 s2 | Four officials went to King Zedekiah and said: this man should be put to death. | pause .4

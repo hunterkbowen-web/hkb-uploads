@@ -1,0 +1,307 @@
+{
+"shots": [
+{
+"recipe": "throw",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "man3",
+"feel": "shocked",
+"act": "stop"
+}
+],
+"title": "NO SWORDS",
+"thing": "paper"
+},
+{
+"at": "h1:hoop",
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "NO HOOP SKIRTS",
+"at": "h1:skirts"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "lamp",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"count": 1742,
+"label": "DUBLIN"
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4da",
+"hst": "long",
+"tunic": "#7a2a3a",
+"trim": "#e0c070",
+"cloak": "#3a2a4a"
+},
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "3½ WEEKS",
+"at": "s2:weeks"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4da",
+"hst": "long",
+"tunic": "#7a2a3a",
+"trim": "#e0c070",
+"cloak": "#3a2a4a"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "MESSIAH",
+"at": "s3:messiah"
+},
+"prop": "book"
+},
+{
+"at": "s4",
+"recipe": "crowd",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "man3",
+"feel": "shocked",
+"act": "shock"
+}
+],
+"title": {
+"text": "700 SQUEEZED IN",
+"at": "s4:hundred:2"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s5",
+"recipe": "shadow",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "woman1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "A SCANDAL",
+"at": "s5:shamed"
+}
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "woman1",
+"feel": "joy",
+"look": "camera"
+}
+],
+"title": {
+"text": "SHE SANG",
+"at": "s6:sang"
+}
+},
+{
+"at": "s6:a",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "shocked",
+"talk": true,
+"act": "bless"
+},
+{
+"who": "woman1",
+"feel": "joy"
+}
+],
+"title": {
+"text": "FORGIVEN",
+"at": "s6:forgiven"
+}
+},
+{
+"at": "s7",
+"recipe": "rain",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "FOR THE SICK",
+"at": "s7:hospitals"
+},
+"thing": "coin"
+},
+{
+"at": "s7:people",
+"recipe": "shadow",
+"mood": "grim",
+"set": "cave",
+"cast": [
+{
+"who": "man4",
+"feel": "sad"
+}
+],
+"title": {
+"text": "JAILED FOR DEBT",
+"at": "s7:debts"
+}
+},
+{
+"at": "s8",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "man3",
+"feel": "happy"
+}
+],
+"title": {
+"text": "400 POUNDS",
+"at": "s8:pounds"
+},
+"prop": "bag"
+},
+{
+"at": "s8:by",
+"recipe": "count",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "man4",
+"feel": "calm"
+}
+],
+"count": 142,
+"label": "SET FREE"
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4da",
+"hst": "long",
+"tunic": "#7a2a3a",
+"trim": "#e0c070",
+"cloak": "#3a2a4a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "EVERY YEAR",
+"at": "s9:yearly"
+}
+},
+{
+"at": "s9:for",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "kid1",
+"feel": "happy"
+},
+{
+"who": "kid2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ABANDONED CHILDREN",
+"at": "s9:abandoned"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4da",
+"hst": "long",
+"tunic": "#7a2a3a",
+"trim": "#e0c070",
+"cloak": "#3a2a4a"
+},
+"feel": "joy",
+"act": "cheer"
+}
+],
+"title": {
+"text": "HALLELUJAH",
+"at": "s10:hallelujah"
+},
+"crowdDo": "cheer"
+}
+]
+}

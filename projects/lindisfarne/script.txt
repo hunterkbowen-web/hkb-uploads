@@ -1,0 +1,13 @@
+# lindisfarne. Sat Apr 17, 10:00 AM Eastern.
+h1 | Vikings burst into a monastery, killed monks, and took the treasure. But one of the most beautiful books in the world survived. | pause .3 | speed .95
+h2 | It was a handmade copy of the Gospels. | pause .45
+s1 | On a small island off the north of England, called Lindisfarne, monks had been praying for over a hundred and fifty years. | pause .45
+s2 | Around the year seven hundred, one of them, probably a bishop named Eadfrith, wrote out the four Gospels by hand, and filled the pages with color. | pause .45
+s3 | Then, in June of seven ninety-three, the ships came. | pause .4
+s4 | A scholar named Alcuin wrote that the church was spattered with the blood of the priests of God. | pause .45
+s5 | It shocked all of Europe. Many people count it as the start of the Viking Age. | pause .4
+s6 | How the book got through it, nobody knows. But the monks stayed, and so did their Gospels. | pause .45
+s7 | In eight seventy-five, with more raiders coming, they finally left, carrying the coffin of Saint Cuthbert from place to place for years. | pause .45
+s8 | Later, a priest named Aldred wrote a translation between the lines. It's the oldest surviving version of the Gospels in English. | pause .45
+s9 | Today you can see it at the British Library in London. | pause .35
+s10 | The Vikings are long gone. The book's still here. | pause .2 | speed .95

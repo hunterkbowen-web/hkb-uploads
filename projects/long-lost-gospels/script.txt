@@ -7,8 +7,9 @@ c1 | Thomas isn't a story. It's a list of a hundred and fourteen sayings of Jesu
 c2 | There's no birth, no cross, and no resurrection. About half of the sayings are close to ones in Matthew, Mark, and Luke. | pause .4
 c3 | Most scholars date it to the second century, though some think a few sayings could be as old as the Gospels. | pause .6
 d1 | The Gospel of Judas went public in two thousand six. | pause .4 | chapter Judas
-d2 | In it, Judas is the only disciple who understands Jesus. He hands him over because Jesus asks him to. | pause .4
-d3 | Around AD one eighty, a bishop named Irenaeus was already arguing against a book called the Gospel of Judas. | pause .6
+d2 | In the first translation, Judas is the one disciple who understands Jesus, and hands him over because Jesus asks him to. | pause .4
+d3 | Other scholars read it the opposite way, with Judas as a demon. | pause .4
+d4 | Around AD one eighty, a bishop named Irenaeus was already arguing against a book called the Gospel of Judas. | pause .6
 e1 | The Gospel of Mary survives with pages missing. | pause .4 | chapter Mary
 e2 | In it, Mary shares a vision that Peter doesn't want to believe. It says nothing about Jesus being married. | pause .6
 f1 | So who decided? | pause .35 | chapter Who decided?

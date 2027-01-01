@@ -1,0 +1,306 @@
+{
+"shots": [
+{
+"recipe": "march",
+"mood": "fire",
+"set": "temple",
+"title": "THE VIKINGS"
+},
+{
+"at": "h1:killed",
+"recipe": "throw",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "scared",
+"act": "shock"
+}
+],
+"title": {
+"text": "TREASURE TAKEN",
+"at": "h1:treasure"
+},
+"thing": "coin"
+},
+{
+"at": "h1:but",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "IT SURVIVED",
+"at": "h1:survived"
+},
+"prop": "codex"
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "LINDISFARNE",
+"at": "s1:lindisfarne"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s1:monks",
+"recipe": "shadow",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "150 YEARS OF PRAYER",
+"at": "s1:fifty"
+}
+},
+{
+"at": "s2:one",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "BISHOP EADFRITH",
+"at": "s2:eadfrith"
+},
+"blank": false
+},
+{
+"at": "s2:and",
+"recipe": "rain",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy"
+}
+],
+"title": {
+"text": "FILLED WITH COLOR",
+"at": "s2:color"
+},
+"thing": "star"
+},
+{
+"at": "s3",
+"recipe": "march",
+"mood": "storm",
+"set": "plain",
+"title": {
+"text": "JUNE 793",
+"at": "s3:ships"
+}
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "ALCUIN",
+"at": "s4:alcuin"
+}
+},
+{
+"at": "s4:was",
+"recipe": "shadow",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "sad"
+}
+],
+"title": {
+"text": "SPATTERED WITH BLOOD",
+"at": "s4:blood"
+}
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "scared",
+"act": "shock"
+}
+],
+"title": {
+"text": "THE VIKING AGE",
+"at": "s5:age"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s6",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOBODY KNOWS HOW",
+"at": "s6:knows"
+}
+},
+{
+"at": "s7",
+"recipe": "walk",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "sad"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THEY LEFT",
+"at": "s7:left"
+},
+"style": "solemn",
+"crowd": true
+},
+{
+"at": "s7:carrying",
+"recipe": "shadow",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "sad"
+}
+],
+"title": {
+"text": "PLACE TO PLACE",
+"at": "s7:place"
+}
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ALDRED",
+"at": "s8:aldred"
+}
+},
+{
+"at": "s8:it's",
+"recipe": "page",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "OLDEST IN ENGLISH",
+"at": "s8:english"
+},
+"blank": false
+},
+{
+"at": "s9",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "BRITISH LIBRARY",
+"at": "s9:library"
+},
+"prop": "codex"
+},
+{
+"at": "s10",
+"recipe": "shadow",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "STILL HERE",
+"at": "s10:here"
+}
+}
+]
+}

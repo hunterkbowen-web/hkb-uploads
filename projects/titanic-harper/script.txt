@@ -1,0 +1,13 @@
+# titanic-harper. Thu Apr 15, 10:00 AM Eastern.
+h1 | A pastor on the Titanic put his six-year-old daughter in a lifeboat, and stayed behind. | pause .3 | speed .95
+h2 | What people say he did next became a legend. | pause .45
+s1 | John Harper was thirty-nine, a widower from Scotland, on his way to preach at the Moody Church in Chicago. | pause .45
+s2 | With him were his daughter, Nana, and a relative, Jessie Leitch. | pause .4
+s3 | When the ship struck the iceberg, he made sure they both got into a lifeboat. | pause .45
+s4 | Then the Titanic went down, early on April fifteenth, nineteen twelve. Harper's body was never identified. | pause .45
+s5 | Here's the story you may have heard. | pause .35
+s6 | In the freezing water, Harper called out to a man on some wreckage: are you saved? The man said no. Harper told him, believe on the Lord Jesus Christ, and you will be saved. Then he sank. | pause .45
+s7 | It's said that man was rescued, and told the story years later. But no one has ever confirmed who he was. | pause .45
+s8 | So that part is hard to prove. | pause .35
+s9 | What isn't in doubt is that a father gave up his place, and his church in Glasgow still carries his name. | pause .45
+s10 | A hundred and fifteen years ago today. | pause .2 | speed .95

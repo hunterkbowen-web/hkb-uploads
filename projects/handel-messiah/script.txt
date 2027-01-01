@@ -1,0 +1,13 @@
+# handel-messiah. Tue Apr 13, 10:00 AM Eastern.
+h1 | Before this concert, the newspaper asked women not to wear hoop skirts, and men to leave their swords at home. | pause .3 | speed .95
+h2 | They needed the room. | pause .45
+s1 | It was April thirteenth, seventeen forty-two, in Dublin, Ireland. | pause .4
+s2 | George Frideric Handel had written the music the summer before, in about three and a half weeks. | pause .4
+s3 | Every word of it came from the Bible. He called it Messiah. | pause .45
+s4 | The hall was built for about six hundred people. Seven hundred squeezed in. | pause .4
+s5 | One of the singers, Susannah Cibber, had been shamed in the papers over an affair. | pause .4
+s6 | The story goes that when she sang, He was despised, a minister stood up and called out: woman, for this, be all thy sins forgiven. | pause .45
+s7 | The ticket money went to two hospitals, and to people locked up because they couldn't pay their debts. | pause .45
+s8 | It raised about four hundred pounds. By one count, a hundred and forty-two people were set free from prison. | pause .45
+s9 | Years later, Handel's yearly Messiah concerts raised money for a home for abandoned children in London. | pause .4
+s10 | You've probably heard the Hallelujah chorus. Now you know who it freed. | pause .2 | speed .95
