@@ -78,5 +78,10 @@ export const ART={
   const G='#4a7a3a',D='#2e4a24',R='#b0302a';part(g,'M-14 44Q-20 20 -12 6Q-4 0 0 0Q4 0 12 6Q20 20 14 44L8 44L4 24L-4 24L-8 44Z',G,.02,{t:.02,b:.004});
   part(g,'M-15 6Q-30 0 -34 18L-30 20Q-26 10 -14 14ZM15 6Q30 0 34 18L30 20Q26 10 14 14Z',G,.018,{t:.016,b:.004});for(const q of[-1,1])for(const i of[0,1,2])ln(g,q*(30+i*2),19,q*(33+i*2.5),25,1.3,'#e8e0c8',.024);
   part(g,'M-16 -10Q-18 -34 0 -36Q18 -34 16 -10Q12 2 0 4Q-12 2 -16 -10Z',G,.03,{t:.02,b:.004});for(const q of[-1,1]){part(g,`M${q*10} -32Q${q*20} -48 ${q*12} -54Q${q*16} -44 ${q*5} -34Z`,'#d8c8a0',.034,{t:.012,b:0});part(g,`M${q*3} -20L${q*11} -23L${q*9} -17Z`,R,.036,{t:.008,b:0,ns:1})}
-  part(g,'M-7 -6Q0 -1 7 -6Q4 -3 0 -2Q-4 -3 -7 -6Z',R,.036,{t:.008,b:0,ns:1});for(const x of[-4,4])ln(g,x,-5,x*.8,-1,1,'#f0ece0',.038);part(g,'M-10 -18Q0 -14 10 -18',D,.036,{t:.004,b:0,ns:1})}
+  part(g,'M-7 -6Q0 -1 7 -6Q4 -3 0 -2Q-4 -3 -7 -6Z',R,.036,{t:.008,b:0,ns:1});for(const x of[-4,4])ln(g,x,-5,x*.8,-1,1,'#f0ece0',.038);part(g,'M-10 -18Q0 -14 10 -18',D,.036,{t:.004,b:0,ns:1})},
+ // the fish sign scratched on a stone: two crossing curves, and the Greek letters under it
+ fish:g=>{seed(49);slab(g,48,34,'#cbbd9e',{t:.16,j:1.8});const P=[],Q=[];for(let i=0;i<=16;i++){const u=i/16,x=-34+62*u;P.push([x,-6-14*Math.sin(Math.PI*u)+((u>.8)?(u-.8)*60:0)]);Q.push([x,-6+14*Math.sin(Math.PI*u)-((u>.8)?(u-.8)*60:0)])}poly(g,P,3,'#5a4a36',.168);poly(g,Q,3,'#5a4a36',.168);part(g,el(-12,-9,2,2),'#5a4a36',.168,{t:.004,b:0,ns:1});word(g,'IXQYS',-30,14,.9,2.4,'#5a4a36',.168)},
+ // a round rolling stone in front of a tomb cut into rock
+ stone:g=>{seed(50);part(g,'M-58 50V-20Q-50 -52 0 -56Q50 -52 58 -20V50Z','#a8947a',-.1,{t:.2,b:.02,g:.35,seg:2});part(g,'M-20 50V2Q-20 -14 0 -14Q20 -14 20 2V50Z','#2a2018',-.02,{t:.02,b:0,ns:1});part(g,rc(-58,44,116,8,1),'#8a7a62',.02,{t:.12,b:.01});
+  part(g,el(24,10,34,34),'#c4b294',.06,{t:.22,b:.03,g:.35});part(g,el(24,10,27,27),'#b8a688',.2,{t:.01,b:0,ns:1});part(g,el(24,10,6,6),'#9a8a6e',.21,{t:.01,b:0,ns:1})}
 };
