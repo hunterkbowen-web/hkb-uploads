@@ -26,4 +26,4 @@ g3 | And it doesn't even name Arius. It says Nicholas struck a certain Arian. So
 h1 | Nicaea didn't end the fight. Arius's ideas came back, and for decades emperors took sides. | pause .35 | chapter After Nicaea
 h2 | But the creed lasted. Expanded in three eighty-one, it's still said in churches around the world. | pause .4
 h3 | Catholic, Orthodox and many Protestant churches share it, seventeen centuries later. | pause .45
-h4 | For the Santa Claus story, watch the Short next. | pause .3
+h4 | Next, watch our video on what non-Christian writers said about Jesus. | pause .3

@@ -22,4 +22,4 @@ g1 | Comparing thousands of copies lets scholars see where a mistake crept in, a
 g2 | They still debate some verses. But the core of the text is very well attested. | pause .4
 g3 | Even the skeptical scholar Bart Ehrman has written that the essential Christian beliefs aren't affected by these differences. | pause .6
 h1 | No originals. But thousands of early copies that can be checked against each other. | pause .35 | chapter What it shows
-h2 | For the oldest complete New Testament and how it left a desert monastery, watch the Short on Codex Sinaiticus next. | pause .3
+h2 | Next, watch our video on the Dead Sea Scrolls, and what they show about the Old Testament. | pause .3

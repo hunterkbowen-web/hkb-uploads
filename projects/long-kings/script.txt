@@ -23,4 +23,4 @@ g1 | None of these records was written to help the Bible. | pause .35 | chapter 
 g2 | They're boasts, war reports and food lists, written by the people Israel fought. | pause .4
 g3 | Some details don't match perfectly, and scholars argue about the earliest kings. But again and again, the names line up. | pause .45
 g4 | Omri, Jehu, Hezekiah, Jehoiachin, and the House of David. Real people, in their enemies' own words. | pause .6
-h1 | For the story of the stone that villagers smashed, watch the Short on the Mesha Stele next. | pause .3
+h1 | Next, watch our video that checks the Book of Acts against the stones. | pause .3

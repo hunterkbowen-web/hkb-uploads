@@ -21,4 +21,4 @@ g2 | A young scholar, Antonio Bosio, spent decades exploring and mapping them. |
 g3 | In the eighteen fifties, Giovanni Battista de Rossi found the Crypt of the Popes, with its broken grave markers. | pause .6
 h1 | Today, some catacombs are open to visitors, with guides, because it's easy to get lost down there. | pause .35 | chapter What they show
 h2 | They show a church of ordinary people, rich and poor, who buried their dead expecting them to rise. | pause .4
-h3 | For the fish symbol carved on those tombs, and the myth about it, watch the Short next. | pause .3
+h3 | Next, watch our video on Nero, the fire of Rome, and the first persecution. | pause .3

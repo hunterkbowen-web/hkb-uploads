@@ -22,4 +22,4 @@ g2 | After the failed bomb plot of July nineteen forty-four, papers were found l
 g3 | Near the end of the war, Hitler ordered the conspirators killed. | pause .6
 h1 | A British prisoner remembered his last message: This is the end. For me, the beginning of life. | pause .45 | chapter The beginning
 h2 | He was thirty-nine. His books are still read around the world. | pause .4
-h3 | For another Christian who risked everything in the same war, watch our Short on Corrie ten Boom. | pause .3
+h3 | Next, watch our video on the Christians who stayed when plague hit Rome. | pause .3

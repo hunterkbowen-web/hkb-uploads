@@ -783,24 +783,6 @@
 },
 {
 "at": "h2",
-"recipe": "page",
-"mood": "dawn",
-"set": "desert",
-"cast": [
-{
-"who": "monk",
-"feel": "calm",
-"act": "hold"
-}
-],
-"title": {
-"text": "A DESERT MONASTERY",
-"at": "h2:monastery"
-},
-"blank": false
-},
-{
-"at": "h2:watch",
 "recipe": "crowd",
 "mood": "modern",
 "set": "hall",

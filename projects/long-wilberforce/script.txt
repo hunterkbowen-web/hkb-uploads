@@ -22,4 +22,4 @@ g2 | Then in February eighteen oh seven, the full ban came to a vote, and won by
 g3 | But slavery itself went on in British colonies. Wilberforce kept fighting, even after he retired. | pause .6
 h1 | In July eighteen thirty-three, he heard that the bill to end slavery in the empire would pass. He died three days later. | pause .45 | chapter Three days
 h2 | Many people ended the slave trade, including enslaved people who resisted. But Wilberforce's faith kept him at it for decades. | pause .4
-h3 | For the slave ship captain who wrote Amazing Grace, and pushed Wilberforce to stay, watch the Short next. | pause .3
+h3 | Next, watch our video on Dietrich Bonhoeffer, who also stood against his own country's evil. | pause .3

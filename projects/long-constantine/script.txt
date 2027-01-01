@@ -20,4 +20,4 @@ g1 | The real change came in three eighty. | pause .35 | chapter Theodosius
 g2 | Emperor Theodosius ordered that everyone in the empire should follow the faith of the bishops of Rome and Alexandria, the faith of Nicaea. | pause .45
 g3 | In the three nineties, his laws banned pagan sacrifice. That's when Christianity became, in effect, the state religion. | pause .6
 h1 | So Constantine made Christianity legal, and favored it. Theodosius made it official, about fifty years later. | pause .35 | chapter What it shows
-h2 | For the story of Constantine's cross in the sky, watch the Short next. | pause .3
+h2 | Next, watch our video on what really happened at the Council of Nicaea. | pause .3

@@ -239,7 +239,14 @@
 "set": "temple",
 "cast": [
 {
-"who": "man1",
+"who": {
+"skin": "a",
+"hair": "#c8a878",
+"hst": "side",
+"tunic": "#5a4a32",
+"trim": "#a82a2a",
+"cloak": "#3a3024"
+},
 "feel": "sly"
 }
 ],
@@ -684,14 +691,22 @@
 "set": "hall",
 "cast": [
 {
-"who": "man1",
+"who": {
+"skin": "a",
+"hair": "#c8a878",
+"hst": "side",
+"tunic": "#5a4a32",
+"trim": "#a82a2a",
+"cloak": "#3a3024"
+},
 "feel": "angry"
 }
 ],
 "title": {
 "text": "THE ORDER",
 "at": "g3:ordered"
-}
+},
+"loom": true
 },
 {
 "at": "h1",
