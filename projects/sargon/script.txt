@@ -2,7 +2,7 @@
 h1 | For over two thousand years, this king of Assyria showed up in exactly one verse. | pause .3 | speed .95
 h2 | Then they found his palace. | pause .45
 s1 | Isaiah twenty, verse one, mentions Sargon, king of Assyria. | pause .4
-s2 | No other book of the Bible names him, and the Greek and Roman writers never did either. | pause .4
+s2 | No other book of the Bible names him, and Greek and Roman writers had all but forgotten him. | pause .4
 s3 | So many scholars assumed Sargon was just another name for a better-known king, like Shalmaneser or Sennacherib. | pause .45
 s4 | In eighteen forty-three, a French diplomat named Paul-Émile Botta started digging at Khorsabad, in today's Iraq. | pause .4
 s5 | He uncovered a huge palace, with carved walls and giant winged bulls. | pause .4

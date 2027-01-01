@@ -8,6 +8,6 @@ s4 | Judson was thrown into a death prison, in chains, for almost two years. | p
 s5 | Ann stayed outside. She brought him food, and pleaded with officials again and again for his release. | pause .45
 s6 | According to the Judsons' account, the translation was sewn into a hard pillow, so it wouldn't be found and destroyed. | pause .45
 s7 | He slept on it in prison. | pause .35
-s8 | He was released in eighteen twenty-six. Ann died later that year, worn out by the ordeal. | pause .4
+s8 | He was released in eighteen twenty-six. Ann died of illness later that year. | pause .4
 s9 | Judson finished the whole Burmese Bible in eighteen thirty-four. Versions of it are still used in Myanmar today. | pause .45
 s10 | A Bible that survived inside a pillow. | pause .2 | speed .95

@@ -2,10 +2,10 @@
 h1 | He pulled out of the race he was favored to win, because it was on a Sunday. | pause .3 | speed .95
 h2 | Then he won a different one. | pause .45
 s1 | Eric Liddell was a Scottish sprinter and a devout Christian. | pause .35
-s2 | Before the nineteen twenty-four Paris Olympics, he learned the heats for his best race, the hundred meters, fell on a Sunday. | pause .4
+s2 | Before the nineteen twenty-four Paris Olympics, he learned the heats for the race he'd planned to run, the hundred meters, fell on a Sunday. | pause .4
 s3 | He believed Sunday was for rest and worship, so he pulled out, months ahead of time. | pause .4
 s4 | Some critics said he was letting his country down. | pause .35
-s5 | Instead, he trained for the four hundred meters, a race he wasn't known for. | pause .4
+s5 | Instead, he trained for the four hundred meters, a longer race. | pause .4
 s6 | In the final, he ran it in forty-seven point six seconds, a record, and won the gold. | pause .45
 s7 | A year later he left the fame behind and went to China, where he'd been born, as a missionary teacher. | pause .4
 s8 | In World War Two, Japan held him in an internment camp. There, he taught the children and ran their games. | pause .4
