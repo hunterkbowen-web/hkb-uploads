@@ -1,0 +1,669 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "close",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "bald",
+"tunic": "#ece6d6",
+"trim": "#8a2a2a",
+"cloak": "#ece6d6",
+"age": 1
+},
+"feel": "angry",
+"look": "camera"
+}
+],
+"title": "1. MOST CRUEL"
+},
+{
+"at": "a1:the:2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "bald",
+"tunic": "#ece6d6",
+"trim": "#8a2a2a",
+"cloak": "#ece6d6",
+"age": 1
+},
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "CICERO",
+"at": "a1:punishment"
+},
+"blank": false
+},
+{
+"at": "a2",
+"recipe": "march",
+"mood": "storm",
+"set": "rome",
+"title": {
+"text": "THOUSANDS",
+"at": "a2:thousands"
+}
+},
+{
+"at": "a2:here's",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE EVIDENCE",
+"at": "a2:carefully"
+}
+},
+{
+"at": "b1",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": "2. WHO IT WAS FOR"
+},
+{
+"at": "b1:persians",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "soldier0",
+"feel": "calm"
+},
+{
+"who": "soldier1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NOT FIRST",
+"at": "b1:too"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "b2",
+"recipe": "shadow",
+"mood": "blood",
+"set": "rome",
+"cast": [
+{
+"who": "soldier0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A TOOL OF TERROR",
+"at": "b2:terror"
+}
+},
+{
+"at": "b2:for",
+"recipe": "crowd",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "man3",
+"feel": "sad",
+"act": "open"
+}
+],
+"title": {
+"text": "SLAVES AND REBELS",
+"at": "b2:rebels"
+},
+"crowdDo": "shock"
+},
+{
+"at": "b3",
+"recipe": "count",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "man3",
+"feel": "sad"
+}
+],
+"count": 6000,
+"label": "AFTER SPARTACUS"
+},
+{
+"at": "c1",
+"recipe": "walk",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "man3",
+"feel": "sad"
+},
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"title": "3. THE PROCESS",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "c1:victims",
+"recipe": "rain",
+"mood": "storm",
+"set": "city",
+"cast": [
+{
+"who": "man3",
+"feel": "sad"
+}
+],
+"title": {
+"text": "THE CROSSBEAM",
+"at": "c1:crossbeam"
+},
+"thing": "paper"
+},
+{
+"at": "c2",
+"recipe": "page",
+"mood": "lamp",
+"set": "city",
+"cast": [
+{
+"who": "soldier1",
+"feel": "calm",
+"act": "hold"
+}
+],
+"title": {
+"text": "THE CHARGE",
+"at": "c2:crime"
+},
+"blank": false
+},
+{
+"at": "c3",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": {
+"text": "JERUSALEM, AD 70",
+"at": "c3:seventy"
+}
+},
+{
+"at": "c3:josephus",
+"recipe": "close",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "elder2",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "OUT OF ROOM AND WOOD",
+"at": "c3:wood"
+}
+},
+{
+"at": "d1",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": "4. THE HEEL BONE"
+},
+{
+"at": "d1:because",
+"recipe": "shadow",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": "woman1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "LEFT UNBURIED",
+"at": "d1:unburied"
+}
+},
+{
+"at": "d2",
+"recipe": "count",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"count": 1968,
+"label": "AD"
+},
+{
+"at": "d2:archaeologists",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "cave",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "YEHOHANAN",
+"at": "d2:yehohanan"
+},
+"prop": "chest"
+},
+{
+"at": "d3",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "A NAIL IN THE HEEL",
+"at": "d3:nail"
+}
+},
+{
+"at": "d3:bent",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "WOOD ATTACHED",
+"at": "d3:attached"
+},
+"blank": false
+},
+{
+"at": "d4",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TWO THINGS",
+"at": "d4:things"
+}
+},
+{
+"at": "d4:and",
+"recipe": "walk",
+"mood": "dawn",
+"set": "cave",
+"cast": [
+{
+"who": "woman0",
+"feel": "sad"
+},
+{
+"who": "man0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "A FAMILY TOMB",
+"at": "d4:tomb"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "e1",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": "5. HOW THEY DIED"
+},
+{
+"at": "e2",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DOCTORS DISAGREE",
+"at": "e2:mix"
+}
+},
+{
+"at": "e2:it",
+"recipe": "count",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"count": 3,
+"label": "DAYS, EVEN"
+},
+{
+"at": "e3",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "disciple4",
+"feel": "sad",
+"act": "teach"
+}
+],
+"title": {
+"text": "JOHN'S GOSPEL",
+"at": "e3:gospel"
+},
+"blank": false
+},
+{
+"at": "e3:but",
+"recipe": "shadow",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": "soldier1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ALREADY DEAD",
+"at": "e3:dead"
+}
+},
+{
+"at": "f1",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": "6. THE CROSS"
+},
+{
+"at": "f1:the:3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "SENECA",
+"at": "f1:seneca"
+},
+"blank": false
+},
+{
+"at": "f2",
+"recipe": "rain",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "STAKE, T, OR CROSS",
+"at": "f2:today"
+},
+"thing": "question"
+},
+{
+"at": "g1",
+"recipe": "crowd",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": "man1",
+"feel": "sly",
+"act": "point"
+}
+],
+"title": "7. A SHAMEFUL DEATH",
+"crowdDo": "shock"
+},
+{
+"at": "g1:a:2",
+"recipe": "close",
+"mood": "lamp",
+"set": "rome",
+"cast": [
+{
+"who": "man1",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "NONSENSE",
+"at": "g1:nonsense"
+}
+},
+{
+"at": "g2",
+"recipe": "shadow",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": "man2",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A MOCKING GRAFFITO",
+"at": "g2:graffito"
+}
+},
+{
+"at": "g3",
+"recipe": "page",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "elder1",
+"feel": "proud",
+"act": "teach"
+}
+],
+"title": {
+"text": "FOOLISHNESS",
+"at": "g3:foolishness"
+},
+"blank": false
+},
+{
+"at": "g3:but",
+"recipe": "crowd",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "elder1",
+"feel": "proud",
+"act": "teach"
+}
+],
+"title": {
+"text": "PREACHED ANYWAY",
+"at": "g3:anyway"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "h1",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": "8. WHAT IT SHOWS"
+},
+{
+"at": "h1:only",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "joy"
+}
+],
+"title": {
+"text": "THE MAIN SYMBOL",
+"at": "h1:symbol"
+},
+"prop": "crown"
+},
+{
+"at": "h2",
+"recipe": "rain",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "woman1",
+"feel": "joy",
+"look": "up"
+}
+],
+"title": {
+"text": "A SIGN OF HOPE",
+"at": "h2:hope"
+},
+"thing": "star"
+},
+{
+"at": "h3",
+"recipe": "crowd",
+"mood": "modern",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "WATCH NEXT",
+"at": "h3:watch"
+},
+"crowdDo": "cheer"
+}
+]
+}

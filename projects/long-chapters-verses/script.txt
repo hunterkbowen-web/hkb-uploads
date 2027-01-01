@@ -1,0 +1,23 @@
+# LONG VIDEO, YouTube only, 16:9. Who added chapters and verses to the Bible? Tue Mar 9, 4 PM Eastern.
+a1 | John three sixteen. Psalm twenty-three. Everyone knows the numbers. | pause .35 | speed .95 | chapter The numbers
+a2 | But Paul never wrote chapter one, verse one. The Bible had no numbers for well over a thousand years. | pause .45
+a3 | So who added them? | pause .6
+b1 | The oldest Greek copies of the New Testament often have no spaces between words, and almost no punctuation. | pause .4 | chapter No numbers
+b2 | Readers just knew the text, or found their place by the story. | pause .6
+c1 | Jewish scribes divided the Hebrew scriptures early on, into sections for reading in the synagogue. | pause .4 | chapter First divisions
+c2 | Later, scribes called the Masoretes carefully marked where each verse ended. | pause .4
+c3 | For the Gospels, in the three hundreds, Eusebius of Caesarea numbered short sections, so readers could compare parallel stories. | pause .6
+d1 | The chapters we use come from an Englishman named Stephen Langton, teaching in Paris around twelve hundred. | pause .4 | chapter Chapters
+d2 | He later became Archbishop of Canterbury, and helped push King John into signing the Magna Carta. | pause .45
+d3 | His chapter system spread through Latin Bibles, and stuck. | pause .6
+e1 | Verse numbers in the New Testament came later still, from a French printer, Robert Estienne. | pause .4 | chapter Verses
+e2 | In fifteen fifty-one, he printed a Greek New Testament with numbered verses for the first time. | pause .4
+e3 | His son said he worked on them while traveling between Paris and Lyon, perhaps even on horseback. | pause .45
+e4 | Critics have joked that the horse must have bumped his pen. | pause .6
+f1 | In fifteen sixty, the Geneva Bible became the first English Bible with numbered verses. | pause .4 | chapter In English
+f2 | It was the Bible of Shakespeare and the Pilgrims, and the numbers caught on for good. | pause .6
+g1 | The numbers are handy, but they're not part of the original text, and sometimes the breaks are odd. | pause .4 | chapter Odd breaks
+g2 | The famous chapter about the suffering servant, Isaiah fifty-three, really starts three verses earlier. | pause .45
+g3 | And in English, the shortest verse is just two words: Jesus wept. | pause .6
+h1 | So read the paragraph, not just the verse. The writers never expected to be read in numbered pieces. | pause .4 | chapter What it shows
+h2 | For how the Bible was first printed, watch our Short on the Gutenberg Bible next. | pause .3
