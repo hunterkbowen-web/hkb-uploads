@@ -13,7 +13,7 @@ d2 | Pieces of a broken victory stone, probably from an Aramean king, boast of k
 d3 | It's from the eight hundreds BC, and most scholars accept it as the earliest mention of David's royal line outside the Bible. | pause .6
 e1 | Assyria kept records too. | pause .3 | chapter Assyria
 e2 | On the Black Obelisk, King Shalmaneser the Third shows Jehu, king of Israel, bowing at his feet with tribute. | pause .4
-e3 | It's the only known picture of a king of Israel, and Jehu is a king from Second Kings. | pause .4
+e3 | It's probably the earliest known picture of a king of Israel, and Jehu is a king from Second Kings. | pause .4
 e4 | Later, Sennacherib's prism describes his attack on Judah. He says he shut up Hezekiah in Jerusalem, like a bird in a cage. | pause .4
 e5 | He lists forty-six towns he captured. He never claims he took Jerusalem. | pause .6
 f1 | Then came Babylon. | pause .3 | chapter Babylon
