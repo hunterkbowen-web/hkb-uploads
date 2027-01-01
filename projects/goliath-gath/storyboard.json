@@ -11,7 +11,7 @@
 }
 ],
 "title": "GOLIATH'S HOMETOWN",
-"prop": "cup"
+"prop": "sherd"
 },
 {
 "at": "h1:two",
@@ -93,7 +93,7 @@
 },
 {
 "at": "s3:found",
-"recipe": "slam",
+"recipe": "artifact",
 "mood": "gold",
 "set": "desert",
 "cast": [
@@ -106,8 +106,7 @@
 "text": "SCRATCHED LETTERS",
 "at": "s3:letters"
 },
-"prop": "papyrus",
-"burst": false
+"prop": "sherd"
 },
 {
 "at": "s4",
@@ -146,7 +145,7 @@
 },
 {
 "at": "s5",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "lamp",
 "set": "lab",
 "cast": [
@@ -159,7 +158,7 @@
 "text": "TWO NAMES",
 "at": "s5:names"
 },
-"prop": "papyrus"
+"prop": "sherd"
 },
 {
 "at": "s6",

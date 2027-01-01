@@ -1,0 +1,13 @@
+# kepler-mother. Wed Apr 28, 10:00 AM Eastern.
+h1 | The man who worked out how the planets move had to stop, and save his mother from being burned as a witch. | pause .3 | speed .95
+h2 | She was in her seventies, and in chains. | pause .45
+s1 | Johannes Kepler had wanted to be a minister. He believed that studying the stars was a way to honor the God who made them. | pause .45
+s2 | Then, in sixteen fifteen, a neighbor accused his mother, Katharina, of giving her a poisoned drink. | pause .45
+s3 | Rumors spread. Other people blamed her for sick animals, and even a dead child. | pause .4
+s4 | In sixteen twenty, she was arrested. | pause .4
+s5 | Kepler dropped his work and traveled across Germany to defend her himself. | pause .4
+s6 | He went through the charges one at a time, and looked for ordinary causes for every illness. | pause .45
+s7 | The court still showed her the torture tools, to scare her into confessing. | pause .4
+s8 | She wouldn't. She said they could pull out every vein in her body, and she'd have nothing to confess. | pause .45
+s9 | After about fourteen months locked up, she was set free. | pause .4
+s10 | She died about six months later. Her son's laws still help steer spacecraft today. | pause .2 | speed .95

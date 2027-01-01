@@ -1,0 +1,13 @@
+# disciples-fail. Tue Apr 27, 10:00 AM Eastern.
+h1 | If you were inventing a religion, would you make yourself look this bad? | pause .3 | speed .95
+h2 | Because Jesus's closest followers look terrible in the Gospels. | pause .45
+s1 | They argue about which one of them is the greatest. | pause .4
+s2 | Jesus calls Peter Satan, to his face. | pause .4
+s3 | On the worst night of his life, he asks them to stay awake and pray. They fall asleep. Three times. | pause .45
+s4 | When the soldiers come, they all run. | pause .4
+s5 | Peter swears he never even met him. | pause .45
+s6 | And these men went on to lead the early church. People were telling these stories about them while many of them were alive. | pause .45
+s7 | Historians have a name for this: the criterion of embarrassment. If a detail makes your own side look bad, you probably didn't make it up. | pause .45
+s8 | It isn't proof. Some scholars say Mark made them look weak on purpose, to teach his readers a lesson. | pause .45
+s9 | But legends usually polish their heroes. | pause .4
+s10 | These ones got caught sleeping. | pause .2 | speed .95

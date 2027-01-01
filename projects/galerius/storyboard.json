@@ -1,0 +1,308 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "blood",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1e",
+"hst": "short",
+"beard": "short",
+"tunic": "#5a1a3a",
+"trim": "#e8b53a",
+"cloak": "#4a1030",
+"crown": 1
+},
+"feel": "angry"
+}
+],
+"title": "PRAY FOR ME"
+},
+{
+"at": "h1:then",
+"recipe": "close",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1e",
+"hst": "short",
+"beard": "short",
+"tunic": "#5a1a3a",
+"trim": "#e8b53a",
+"cloak": "#4a1030",
+"crown": 1
+},
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "ON HIS DEATHBED",
+"at": "h1:deathbed"
+}
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1e",
+"hst": "short",
+"beard": "short",
+"tunic": "#5a1a3a",
+"trim": "#e8b53a",
+"cloak": "#4a1030",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "GALERIUS",
+"at": "h2:galerius"
+},
+"prop": "crown"
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "fire",
+"set": "rome",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry"
+}
+],
+"count": 303,
+"label": "AD"
+},
+{
+"at": "s1:galerius",
+"recipe": "talk",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1e",
+"hst": "short",
+"beard": "short",
+"tunic": "#5a1a3a",
+"trim": "#e8b53a",
+"cloak": "#4a1030",
+"crown": 1
+},
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "king",
+"feel": "worried"
+}
+],
+"title": {
+"text": "HE GETS THE BLAME",
+"at": "s1:blamed"
+}
+},
+{
+"at": "s2",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": {
+"text": "BIBLES BURNED",
+"at": "s2:bibles"
+}
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "man3",
+"feel": "sly",
+"act": "point"
+}
+],
+"title": {
+"text": "LACTANTIUS",
+"at": "s3:lactantius"
+},
+"blank": false
+},
+{
+"at": "s3:he",
+"recipe": "close",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1e",
+"hst": "short",
+"beard": "short",
+"tunic": "#5a1a3a",
+"trim": "#e8b53a",
+"cloak": "#4a1030",
+"crown": 1
+},
+"feel": "shocked",
+"look": "down"
+}
+],
+"title": {
+"text": "WORMS?",
+"at": "s3:worms"
+}
+},
+{
+"at": "s4",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "TAKE IT WITH CARE",
+"at": "s4:care"
+}
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "guard0",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "APRIL 30, 311",
+"at": "s5:thirtieth"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s6",
+"recipe": "shadow",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "woman1",
+"feel": "proud"
+}
+],
+"title": {
+"text": "THEY DIDN'T GIVE IN",
+"at": "s6:refused"
+}
+},
+{
+"at": "s7",
+"recipe": "walk",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "CHRISTIANS AGAIN",
+"at": "s7:christians"
+},
+"style": "walk",
+"crowd": true
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "PRAY FOR THE EMPEROR",
+"at": "s8:pray"
+}
+},
+{
+"at": "s9",
+"recipe": "shadow",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1e",
+"hst": "short",
+"beard": "short",
+"tunic": "#5a1a3a",
+"trim": "#e8b53a",
+"cloak": "#4a1030",
+"crown": 1
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "DEAD WITHIN DAYS",
+"at": "s9:days"
+}
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": "king",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "FREE TO WORSHIP",
+"at": "s10:worship"
+},
+"crowdDo": "cheer"
+}
+]
+}

@@ -1,0 +1,13 @@
+# last-supper-door. Sun May 2, 10:00 AM Eastern.
+h1 | Jesus has no feet in the most famous painting of the Last Supper. Someone cut a door through them. | pause .3 | speed .95
+h2 | And that's not the worst thing that happened to it. | pause .45
+s1 | Leonardo da Vinci finished it around fourteen ninety-eight, on the wall of a dining room for monks in Milan. | pause .4
+s2 | Normal wall painting had to be done fast, on wet plaster. Leonardo liked to work slowly. | pause .4
+s3 | So he tried painting on a dry wall instead. Within twenty years, it was flaking off. | pause .45
+s4 | In sixteen fifty-two, the monks wanted a better way to the kitchen. They cut a door right through the bottom, where Jesus's feet were. | pause .45
+s5 | Later, French troops used the room as a stable and a weapons store. Some threw stones at it. | pause .4
+s6 | In nineteen forty-three, a bomb destroyed most of the building. The painting's wall, packed in sandbags, stayed up. | pause .45
+s7 | The last repair took more than twenty years, working inch by inch. | pause .4
+s8 | It shows the moment right after Jesus says: one of you will betray me. | pause .45
+s9 | Leonardo died on May second, fifteen nineteen. His wall was already fading. | pause .4
+s10 | Today you can book fifteen minutes in front of what's left. | pause .2 | speed .95

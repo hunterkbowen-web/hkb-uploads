@@ -1,0 +1,13 @@
+# livingstone. Sat May 1, 10:00 AM Eastern.
+h1 | They buried his heart in Africa. Then they carried the rest of him to the sea. | pause .3 | speed .95
+h2 | It took about nine months, on foot. | pause .45
+s1 | David Livingstone was a Scottish missionary and doctor. He only saw about one person convert. | pause .4
+s2 | But he walked across Africa, and his reports about the slave trade shocked Britain. | pause .4
+s3 | On May first, eighteen seventy-three, in what's now Zambia, he was found dead, kneeling beside his bed, as if he'd been praying. | pause .45
+s4 | Two of the men with him, Chuma and Susi, could have just gone home. | pause .4
+s5 | Instead, they buried his heart under a tree, dried his body in the sun, and wrapped it in bark and sailcloth. | pause .45
+s6 | Then the group carried him about a thousand miles to the coast. Some of them died on the way. | pause .45
+s7 | In London, doctors checked that it was really him. A lion had once crushed his arm, and the old break was still there. | pause .45
+s8 | He was buried in Westminster Abbey. Chuma and Susi only reached England after the funeral. | pause .45
+s9 | The first words on his grave are about them. | pause .4
+s10 | Brought by faithful hands, over land and sea. | pause .2 | speed .95

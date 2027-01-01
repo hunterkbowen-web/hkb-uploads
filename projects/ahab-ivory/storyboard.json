@@ -1,0 +1,319 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "long",
+"tunic": "#3a2a5a",
+"trim": "#e8b53a",
+"cloak": "#2a1c40",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"title": "A HOUSE OF IVORY",
+"prop": "chest"
+},
+{
+"at": "h1:people",
+"recipe": "question",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern2",
+"feel": "sly"
+}
+],
+"title": {
+"text": "JUST FANCY TALK?",
+"at": "h1:fancy"
+}
+},
+{
+"at": "h2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THEY DUG IT UP",
+"at": "h2:palace"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "long",
+"tunic": "#3a2a5a",
+"trim": "#e8b53a",
+"cloak": "#2a1c40",
+"crown": 1
+},
+"feel": "sly",
+"talk": true
+},
+{
+"who": "queen",
+"feel": "sly"
+}
+],
+"title": {
+"text": "AHAB AND JEZEBEL",
+"at": "s1:jezebel"
+}
+},
+{
+"at": "s1:from",
+"recipe": "shadow",
+"mood": "storm",
+"set": "city",
+"cast": [
+{
+"who": "queen",
+"feel": "proud"
+}
+],
+"title": {
+"text": "SAMARIA",
+"at": "s1:samaria"
+}
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "1 KINGS 22:39",
+"at": "s2:kings"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "crowd",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "elder0",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "AMOS IS FURIOUS",
+"at": "s3:furious"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s3:lying",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "queen",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "BEDS OF IVORY",
+"at": "s3:ivory"
+}
+},
+{
+"at": "s4",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A HOUSE OF TUSKS?",
+"at": "s4:tusks"
+}
+},
+{
+"at": "s5",
+"recipe": "slam",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "IVORY!",
+"at": "s5:ivory"
+},
+"prop": "chest",
+"burst": true
+},
+{
+"at": "s5:hundreds:2",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"count": 500,
+"label": "PIECES"
+},
+{
+"at": "s6",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "COVERED IN GOLD",
+"at": "s6:gold"
+},
+"prop": "crown"
+},
+{
+"at": "s7",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "long",
+"tunic": "#3a2a5a",
+"trim": "#e8b53a",
+"cloak": "#2a1c40",
+"crown": 1
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "ON THE FURNITURE",
+"at": "s7:furniture"
+}
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "HIS, OR LATER KINGS'?",
+"at": "s8:kings"
+}
+},
+{
+"at": "s9",
+"recipe": "rain",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "JUST LIKE KINGS SAID",
+"at": "s9:just"
+},
+"thing": "star"
+},
+{
+"at": "s10",
+"recipe": "shadow",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "elder0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "AMOS WARNED THEM",
+"at": "s10:destroyed"
+}
+},
+{
+"at": "s10:in",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": {
+"text": "ASSYRIA CAME",
+"at": "s10:assyria"
+}
+}
+]
+}

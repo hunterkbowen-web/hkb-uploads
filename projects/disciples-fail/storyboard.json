@@ -1,0 +1,262 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "disciple0",
+"feel": "worried"
+}
+],
+"title": "THEY LOOK BAD",
+"crowdDo": "murmur"
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHO WRITES THAT?",
+"at": "h2:terrible"
+}
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "fire",
+"set": "village",
+"cast": [
+{
+"who": "disciple0",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "disciple1",
+"feel": "angry"
+}
+],
+"title": {
+"text": "WHO'S THE GREATEST?",
+"at": "s1:greatest"
+}
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": "jesus",
+"feel": "angry",
+"look": "camera"
+}
+],
+"title": {
+"text": "HE CALLS PETER SATAN",
+"at": "s2:satan"
+}
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "jesus",
+"feel": "sad"
+}
+],
+"title": {
+"text": "STAY AWAKE",
+"at": "s3:awake"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s3:they",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "garden",
+"cast": [
+{
+"who": "disciple2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ASLEEP. THREE TIMES",
+"at": "s3:three"
+},
+"prop": "lamp"
+},
+{
+"at": "s4",
+"recipe": "march",
+"mood": "fire",
+"set": "garden",
+"title": {
+"text": "THEY ALL RUN",
+"at": "s4:run"
+}
+},
+{
+"at": "s5",
+"recipe": "shadow",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "disciple0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "I NEVER MET HIM",
+"at": "s5:never"
+}
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "disciple0",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THEY LED THE CHURCH",
+"at": "s6:lead"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s6:people",
+"recipe": "talk",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "woman1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "TOLD WHILE THEY LIVED",
+"at": "s6:alive"
+}
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "CRITERION OF EMBARRASSMENT",
+"at": "s7:embarrassment"
+},
+"blank": false
+},
+{
+"at": "s7:if",
+"recipe": "question",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHY MAKE IT UP?",
+"at": "s7:make"
+}
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "IT ISN'T PROOF",
+"at": "s8:proof"
+}
+},
+{
+"at": "s9",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "proud"
+}
+],
+"title": {
+"text": "LEGENDS POLISH HEROES",
+"at": "s9:polish"
+},
+"prop": "crown"
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "disciple2",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "CAUGHT SLEEPING",
+"at": "s10:sleeping"
+}
+}
+]
+}

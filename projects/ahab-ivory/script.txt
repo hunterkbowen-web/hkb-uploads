@@ -1,0 +1,13 @@
+# ahab-ivory. Mon Apr 26, 10:00 AM Eastern.
+h1 | The Bible says King Ahab built a house of ivory. People thought it was just a fancy way of talking. | pause .3 | speed .95
+h2 | Then archaeologists dug up his palace. | pause .45
+s1 | Ahab ruled Israel in the eight hundreds BC, with his queen, Jezebel, from a city called Samaria. | pause .4
+s2 | First Kings mentions, almost in passing, the ivory house which he built. | pause .4
+s3 | About a hundred years later, the prophet Amos was furious about rich people there, lying on beds of ivory while the poor suffered. | pause .45
+s4 | No one thinks you can build a whole house out of elephant tusks. | pause .4
+s5 | But in the early nineteen hundreds, diggers on that hill started finding ivory. Hundreds of carved pieces. | pause .45
+s6 | There were lions, lotus flowers, and sphinxes. Some were once covered in gold. | pause .45
+s7 | They were decorations, pressed into furniture, and maybe onto the walls. | pause .4
+s8 | Experts argue about whether the pieces are from Ahab's own time, or from the kings after him. | pause .45
+s9 | But the palace in Samaria really was full of ivory, just like Kings and Amos said. | pause .4
+s10 | Amos said the ivory houses would be destroyed. In the seven hundreds BC, Assyria took the city. | pause .2 | speed .95

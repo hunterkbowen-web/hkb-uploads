@@ -1,0 +1,13 @@
+# galerius. Fri Apr 30, 10:00 AM Eastern.
+h1 | He spent eight years trying to wipe out Christians. Then, on his deathbed, he asked them to pray for him. | pause .3 | speed .95
+h2 | His name was Galerius, and he ruled half of Rome. | pause .45
+s1 | In AD three oh three, Rome began its worst attack on the church. Galerius is usually blamed for pushing it. | pause .45
+s2 | Churches were torn down. Bibles were burned. Christians were jailed, tortured, and killed. | pause .45
+s3 | Then Galerius got sick. A Christian writer, Lactantius, describes it in horrible detail. He says there were worms. | pause .45
+s4 | He clearly enjoyed telling it, so take the details with care. | pause .4
+s5 | But on April thirtieth, three eleven, an order really did go up in the city of Nicomedia. | pause .45
+s6 | It said that many Christians had refused to give in, no matter the danger. | pause .4
+s7 | So now they could be Christians again, and rebuild their meeting places. | pause .4
+s8 | And in return, it asked them to pray to their God for the emperor's health. | pause .45
+s9 | He died a few days later. | pause .4
+s10 | Two years after that, Constantine and Licinius gave everyone in the empire the freedom to worship. | pause .2 | speed .95

@@ -1,0 +1,315 @@
+{
+"shots": [
+{
+"recipe": "slam",
+"mood": "storm",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "shocked"
+}
+],
+"title": "NO FEET",
+"prop": "portrait",
+"burst": true
+},
+{
+"at": "h1:someone",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "A DOOR?",
+"at": "h1:door"
+}
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "IT GETS WORSE",
+"at": "h2:worst"
+}
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c4b8",
+"hst": "long",
+"beard": "long",
+"tunic": "#7a2a2a",
+"trim": "#c8a050",
+"cloak": "#4a1c1c"
+},
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "LEONARDO DA VINCI",
+"at": "s1:leonardo"
+},
+"blank": true
+},
+{
+"at": "s1:on",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A MONKS' DINING ROOM",
+"at": "s1:dining"
+}
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c4b8",
+"hst": "long",
+"beard": "long",
+"tunic": "#7a2a2a",
+"trim": "#c8a050",
+"cloak": "#4a1c1c"
+},
+"feel": "calm",
+"look": "up"
+}
+],
+"title": {
+"text": "HE WORKED SLOWLY",
+"at": "s2:slowly"
+}
+},
+{
+"at": "s3",
+"recipe": "rain",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c4b8",
+"hst": "long",
+"beard": "long",
+"tunic": "#7a2a2a",
+"trim": "#c8a050",
+"cloak": "#4a1c1c"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "FLAKING OFF",
+"at": "s3:flaking"
+},
+"thing": "paper"
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A SHORTCUT TO THE KITCHEN",
+"at": "s4:kitchen"
+}
+},
+{
+"at": "s4:they",
+"recipe": "shadow",
+"mood": "storm",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "sly"
+}
+],
+"title": {
+"text": "RIGHT THROUGH THE FEET",
+"at": "s4:right"
+}
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "fire",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1e",
+"hst": "short",
+"tunic": "#1e2a5a",
+"trim": "#f0ece0",
+"cloak": "#16204a"
+},
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "A STABLE",
+"at": "s5:stable"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s6",
+"recipe": "march",
+"mood": "blood",
+"set": "city",
+"title": {
+"text": "BOMBED, 1943",
+"at": "s6:bomb"
+}
+},
+{
+"at": "s6:the",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "ONE WALL STOOD",
+"at": "s6:stayed"
+},
+"prop": "portrait"
+},
+{
+"at": "s7",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm"
+}
+],
+"count": 21,
+"label": "YEARS TO REPAIR"
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "jesus",
+"feel": "sad",
+"talk": true,
+"act": "open"
+},
+{
+"who": "disciple0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "ONE WILL BETRAY ME",
+"at": "s8:betray"
+}
+},
+{
+"at": "s9",
+"recipe": "shadow",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c4b8",
+"hst": "long",
+"beard": "long",
+"tunic": "#7a2a2a",
+"trim": "#c8a050",
+"cloak": "#4a1c1c"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "MAY 2, 1519",
+"at": "s9:second"
+}
+},
+{
+"at": "s10",
+"recipe": "reveal",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "15 MINUTES",
+"at": "s10:fifteen"
+},
+"prop": "portrait"
+}
+]
+}
