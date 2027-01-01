@@ -1,0 +1,25 @@
+# LONG VIDEO, YouTube only, 16:9. How the New Testament was copied. Tue Feb 9, 4 PM Eastern.
+a1 | For fourteen hundred years, every copy of the New Testament was written out by hand. | pause .35 | speed .95 | chapter By hand
+a2 | None of the originals survive. So how do we know what the authors wrote? | pause .4
+a3 | Here's how scholars work it out, and where the honest questions are. | pause .6
+b1 | The originals were letters and books, written in Greek, on papyrus, in the first century. | pause .35 | chapter The originals
+b2 | Papyrus wears out. So churches copied the texts again and again, and passed them on. | pause .4
+b3 | That means everything we have is a copy. The question is how many, and how early. | pause .6
+c1 | The earliest piece is P fifty-two, a scrap of John about the size of a credit card. | pause .35 | chapter Earliest pieces
+c2 | Scholars date it anywhere from about AD one twenty-five to two hundred. | pause .4
+c3 | By about two hundred, whole papyrus books survive, with most of Paul's letters and large parts of the Gospels. | pause .6
+d1 | In the three hundreds, once Christianity was legal, large and expensive copies appeared. | pause .35 | chapter Great codices
+d2 | Codex Sinaiticus holds the oldest complete New Testament. Codex Vaticanus, in the Vatican Library, is about as old. | pause .4
+d3 | And in three sixty-seven, Bishop Athanasius listed exactly the twenty-seven books we use today. | pause .6
+e1 | Today, scholars have catalogued more than five thousand Greek manuscripts of the New Testament, whole or in part. | pause .35 | chapter How many
+e2 | Thousands more survive in Latin, Syriac, Coptic and other languages, along with quotes in early Christian writers. | pause .4
+e3 | For most ancient books, historians have only a handful of copies, often made centuries later. | pause .6
+f1 | Copying by hand means mistakes. There are hundreds of thousands of differences between the manuscripts. | pause .35 | chapter The differences
+f2 | Most are spelling, word order, or a skipped word, and don't change the meaning. | pause .4
+f3 | A few are bigger. The long ending of Mark, and the story of the woman caught in adultery in John, aren't in the earliest copies. | pause .45
+f4 | Most modern Bibles mark those passages with brackets or footnotes, so readers can see. | pause .6
+g1 | Comparing thousands of copies lets scholars see where a mistake crept in, and what the earlier wording was. | pause .35 | chapter How scholars check
+g2 | They still debate some verses. But the core of the text is very well attested. | pause .4
+g3 | Even the skeptical scholar Bart Ehrman has written that the essential Christian beliefs aren't affected by these differences. | pause .6
+h1 | No originals. But thousands of early copies that can be checked against each other. | pause .35 | chapter What it shows
+h2 | For the oldest complete New Testament and how it left a desert monastery, watch the Short on Codex Sinaiticus next. | pause .3

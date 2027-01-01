@@ -1,0 +1,825 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "1. BY HAND",
+"blank": false
+},
+{
+"at": "a1:copy",
+"recipe": "count",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"count": 1400,
+"label": "YEARS"
+},
+{
+"at": "a2",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO ORIGINALS",
+"at": "a2:originals"
+}
+},
+{
+"at": "a2:so",
+"recipe": "shadow",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "HOW DO WE KNOW?",
+"at": "a2:wrote"
+}
+},
+{
+"at": "a3",
+"recipe": "talk",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE HONEST QUESTIONS",
+"at": "a3:questions"
+}
+},
+{
+"at": "b1",
+"recipe": "walk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "disciple2",
+"feel": "calm"
+},
+{
+"who": "disciple3",
+"feel": "calm"
+}
+],
+"title": "2. THE ORIGINALS",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "b1:on",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "disciple2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "PAPYRUS",
+"at": "b1:papyrus"
+},
+"prop": "papyrus"
+},
+{
+"at": "b2",
+"recipe": "rain",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "worried"
+}
+],
+"title": {
+"text": "IT WEARS OUT",
+"at": "b2:out"
+},
+"thing": "paper"
+},
+{
+"at": "b2:so",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "COPIED AGAIN AND AGAIN",
+"at": "b2:again"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "b3",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "EVERYTHING IS A COPY",
+"at": "b3:copy"
+}
+},
+{
+"at": "b3:how",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "HOW MANY? HOW EARLY?",
+"at": "b3:early"
+}
+},
+{
+"at": "c1",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": "3. EARLIEST PIECES",
+"prop": "papyrus"
+},
+{
+"at": "c1:scrap",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "P52",
+"at": "c1:fifty-two"
+}
+},
+{
+"at": "c2",
+"recipe": "count",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 125,
+"label": "AD"
+},
+{
+"at": "c3",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "disciple2",
+"feel": "calm",
+"act": "hold"
+}
+],
+"title": {
+"text": "WHOLE PAPYRUS BOOKS",
+"at": "c3:books"
+},
+"blank": false
+},
+{
+"at": "c3:most",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm"
+},
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "PAUL AND THE GOSPELS",
+"at": "c3:gospels"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "d1",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": "4. GREAT CODICES",
+"crowdDo": "cheer"
+},
+{
+"at": "d1:large",
+"recipe": "rain",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "BIG, COSTLY COPIES",
+"at": "d1:copies"
+},
+"thing": "coin"
+},
+{
+"at": "d2",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "CODEX SINAITICUS",
+"at": "d2:sinaiticus"
+},
+"prop": "codex"
+},
+{
+"at": "d2:codex:2",
+"recipe": "page",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "CODEX VATICANUS",
+"at": "d2:vaticanus"
+},
+"blank": false
+},
+{
+"at": "d3",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ATHANASIUS, 367",
+"at": "d3:athanasius"
+}
+},
+{
+"at": "d3:listed",
+"recipe": "rain",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "27 BOOKS",
+"at": "d3:books"
+},
+"thing": "paper"
+},
+{
+"at": "e1",
+"recipe": "count",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": "5. HOW MANY",
+"count": 5000,
+"label": "GREEK COPIES"
+},
+{
+"at": "e1:manuscripts",
+"recipe": "talk",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "WHOLE OR IN PART",
+"at": "e1:part"
+}
+},
+{
+"at": "e2",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "LATIN, SYRIAC, COPTIC",
+"at": "e2:coptic"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "e2:along",
+"recipe": "page",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "EARLY CHRISTIAN WRITERS",
+"at": "e2:writers"
+},
+"blank": false
+},
+{
+"at": "e3",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "OTHER ANCIENT BOOKS?",
+"at": "e3:books"
+}
+},
+{
+"at": "e3:often",
+"recipe": "shadow",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A HANDFUL",
+"at": "e3:handful"
+}
+},
+{
+"at": "f1",
+"recipe": "shadow",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "worried"
+}
+],
+"title": "6. THE DIFFERENCES"
+},
+{
+"at": "f1:there",
+"recipe": "rain",
+"mood": "storm",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "HUNDREDS OF THOUSANDS",
+"at": "f1:thousands"
+},
+"thing": "paper"
+},
+{
+"at": "f2",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "SPELLING, WORD ORDER",
+"at": "f2:order"
+},
+"blank": false
+},
+{
+"at": "f2:and",
+"recipe": "close",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "SAME MEANING",
+"at": "f2:meaning"
+}
+},
+{
+"at": "f3",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "A FEW ARE BIGGER",
+"at": "f3:bigger"
+}
+},
+{
+"at": "f3:the:2",
+"recipe": "talk",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "woman0",
+"feel": "sad",
+"look": "down"
+}
+],
+"title": {
+"text": "JOHN 8",
+"at": "f3:adultery"
+}
+},
+{
+"at": "f3:aren't",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "NOT IN THE EARLIEST",
+"at": "f3:earliest"
+},
+"prop": "book"
+},
+{
+"at": "f4",
+"recipe": "page",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm",
+"act": "hold"
+}
+],
+"title": {
+"text": "BRACKETS AND FOOTNOTES",
+"at": "f4:footnotes"
+},
+"blank": false
+},
+{
+"at": "g1",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "happy",
+"talk": true
+}
+],
+"title": "7. HOW SCHOLARS CHECK"
+},
+{
+"at": "g1:lets",
+"recipe": "rain",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "SPOT THE MISTAKE",
+"at": "g1:mistake"
+},
+"thing": "question"
+},
+{
+"at": "g2",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "SOME VERSES DEBATED",
+"at": "g2:verses"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "g2:but",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "WELL ATTESTED",
+"at": "g2:attested"
+}
+},
+{
+"at": "g3",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "BART EHRMAN",
+"at": "g3:ehrman"
+},
+"blank": false
+},
+{
+"at": "g3:that",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm",
+"talk": true
+},
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "BELIEFS NOT AFFECTED",
+"at": "g3:affected"
+}
+},
+{
+"at": "h1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+},
+{
+"who": "disciple2",
+"feel": "calm"
+}
+],
+"title": "8. WHAT IT SHOWS",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "h1:copies",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "joy"
+}
+],
+"title": {
+"text": "THOUSANDS OF COPIES",
+"at": "h1:copies"
+},
+"prop": "codex"
+},
+{
+"at": "h2",
+"recipe": "page",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "hold"
+}
+],
+"title": {
+"text": "A DESERT MONASTERY",
+"at": "h2:monastery"
+},
+"blank": false
+},
+{
+"at": "h2:watch",
+"recipe": "crowd",
+"mood": "modern",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "WATCH NEXT",
+"at": "h2:watch"
+},
+"crowdDo": "cheer"
+}
+]
+}
