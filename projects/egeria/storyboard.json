@@ -1,0 +1,388 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a2a",
+"hst": "long",
+"tunic": "#8a6a4a",
+"trim": "#e0d8c4",
+"cloak": "#3a5a4a"
+},
+"feel": "happy"
+}
+],
+"title": "A TRAVEL DIARY",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "h1:wrote",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a2a",
+"hst": "long",
+"tunic": "#8a6a4a",
+"trim": "#e0d8c4",
+"cloak": "#3a5a4a"
+},
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "LETTERS HOME",
+"at": "h1:home"
+},
+"blank": false
+},
+{
+"at": "h2",
+"recipe": "count",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"count": 1500,
+"label": "YEARS LOST"
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a2a",
+"hst": "long",
+"tunic": "#8a6a4a",
+"trim": "#e0d8c4",
+"cloak": "#3a5a4a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "EGERIA",
+"at": "s1:egeria"
+}
+},
+{
+"at": "s1:she:2",
+"recipe": "talk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "woman0",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "woman2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "HER SISTERS",
+"at": "s1:sisters"
+}
+},
+{
+"at": "s2",
+"recipe": "march",
+"mood": "day",
+"set": "desert",
+"title": {
+"text": "MOUNT SINAI",
+"at": "s2:sinai"
+}
+},
+{
+"at": "s2:and",
+"recipe": "walk",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a2a",
+"hst": "long",
+"tunic": "#8a6a4a",
+"trim": "#e0d8c4",
+"cloak": "#3a5a4a"
+},
+"feel": "happy"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "3 YEARS IN JERUSALEM",
+"at": "s2:years"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3",
+"recipe": "question",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a2a",
+"hst": "long",
+"tunic": "#8a6a4a",
+"trim": "#e0d8c4",
+"cloak": "#3a5a4a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "HOLY WEEK",
+"at": "s3:easter"
+}
+},
+{
+"at": "s4",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "PALM SUNDAY",
+"at": "s4:sunday"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s4:even",
+"recipe": "walk",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "man0",
+"feel": "happy"
+},
+{
+"who": "kid1",
+"feel": "joy"
+}
+],
+"title": {
+"text": "KIDS ON SHOULDERS",
+"at": "s4:shoulders"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "reveal",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"title": {
+"text": "GOOD FRIDAY",
+"at": "s5:friday"
+},
+"prop": "chest"
+},
+{
+"at": "s5:people",
+"recipe": "talk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "WOOD OF THE CROSS",
+"at": "s5:cross"
+}
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "soldier1",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "DEACONS ON GUARD",
+"at": "s6:guard"
+}
+},
+{
+"at": "s6:someone",
+"recipe": "shadow",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "man1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "SOMEONE BIT IT",
+"at": "s6:bitten"
+}
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "joy",
+"act": "welcome"
+}
+],
+"title": {
+"text": "THE EASTER VIGIL",
+"at": "s7:vigil"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s8",
+"recipe": "rain",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "FORGOTTEN",
+"at": "s8:forgotten"
+},
+"thing": "paper"
+},
+{
+"at": "s8:copy",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "AREZZO, 1884",
+"at": "s8:arezzo"
+},
+"prop": "book"
+},
+{
+"at": "s9",
+"recipe": "page",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "PAGES MISSING",
+"at": "s9:missing"
+},
+"blank": false
+},
+{
+"at": "s9:but",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE OLDEST PICTURE",
+"at": "s9:oldest"
+}
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "STILL HER ROUTE",
+"at": "s10:route"
+},
+"crowdDo": "murmur"
+}
+]
+}

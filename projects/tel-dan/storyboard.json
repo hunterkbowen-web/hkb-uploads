@@ -1,0 +1,361 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": "HOUSE OF DAVID",
+"prop": "papyrus"
+},
+{
+"at": "h1:legend",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A LEGEND?",
+"at": "h1:legend"
+}
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "modern0",
+"feel": "joy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE HOUSE OF DAVID",
+"at": "h2:david"
+}
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"count": 1993,
+"label": "AD"
+},
+{
+"at": "s1:in:2",
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+},
+{
+"who": "modern0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "TEL DAN, ISRAEL",
+"at": "s1:israel"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "woman1",
+"feel": "shocked",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "GILA COOK",
+"at": "s2:cook"
+}
+},
+{
+"at": "s2:reused",
+"recipe": "shadow",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "woman1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "IN AN OLD WALL",
+"at": "s2:wall"
+}
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "A VICTORY MONUMENT",
+"at": "s3:monument"
+},
+"blank": false
+},
+{
+"at": "s3:from",
+"recipe": "count",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 850,
+"label": "BC"
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "long",
+"tunic": "#3a3a44",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "HAZAEL OF DAMASCUS",
+"at": "s4:damascus"
+}
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "blood",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "long",
+"tunic": "#3a3a44",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "proud",
+"act": "point"
+}
+],
+"title": {
+"text": "HE BRAGS",
+"at": "s5:killed"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s5:and",
+"recipe": "rain",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "king",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "HOUSE OF DAVID",
+"at": "s5:david"
+},
+"thing": "paper"
+},
+{
+"at": "s6",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "TWO MORE PIECES",
+"at": "s6:pieces"
+},
+"prop": "chest"
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOTHING BEFORE",
+"at": "s7:david"
+}
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true
+},
+{
+"who": "modern2",
+"feel": "calm",
+"talk": true
+}
+],
+"title": {
+"text": "ARGUED AT FIRST",
+"at": "s8:first"
+}
+},
+{
+"at": "s8:most",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "HIS ROYAL LINE",
+"at": "s8:line"
+}
+},
+{
+"at": "s9",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NOT EVERY STORY",
+"at": "s9:story"
+}
+},
+{
+"at": "s9:but",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "king",
+"feel": "proud"
+},
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A REAL DYNASTY",
+"at": "s9:real"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s10",
+"recipe": "shadow",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "long",
+"tunic": "#3a3a44",
+"trim": "#e8b53a",
+"cloak": "#8a2a2a",
+"crown": 1
+},
+"feel": "angry"
+}
+],
+"title": {
+"text": "FROM AN ENEMY",
+"at": "s10:enemy"
+}
+}
+]
+}

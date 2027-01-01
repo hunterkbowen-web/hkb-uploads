@@ -1,0 +1,368 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": "THE JESUS FISH",
+"prop": "papyrus"
+},
+{
+"at": "h1:oldest",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "ONE OF THE OLDEST",
+"at": "h1:oldest"
+}
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A MYTH?",
+"at": "h2:myth"
+}
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "ICHTHYS",
+"at": "s1:ichthys"
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "disciple2",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "disciple3",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A HIDDEN PHRASE",
+"at": "s2:phrase"
+}
+},
+{
+"at": "s2:jesus",
+"recipe": "rain",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "disciple2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "JESUS CHRIST, GOD'S SON, SAVIOR",
+"at": "s2:savior"
+},
+"thing": "star"
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a3a44",
+"cloak": "#6a4a2a"
+},
+"feel": "happy",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TERTULLIAN",
+"at": "s3:tertullian"
+}
+},
+{
+"at": "s3:we",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#ece6d6",
+"trim": "#3a3a44",
+"cloak": "#6a4a2a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "LITTLE FISHES",
+"at": "s3:fishes"
+}
+},
+{
+"at": "s4",
+"recipe": "shadow",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE CATACOMBS",
+"at": "s4:catacombs"
+}
+},
+{
+"at": "s4:next",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ANCHORS AND DOVES",
+"at": "s4:doves"
+},
+"prop": "dove"
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "day",
+"set": "open",
+"cast": [
+{
+"who": "disciple0",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "disciple1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "FISHERMEN",
+"at": "s5:fishermen"
+}
+},
+{
+"at": "s5:loaves",
+"recipe": "crowd",
+"mood": "gold",
+"set": "open",
+"cast": [
+{
+"who": "jesus",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "LOAVES AND FISH",
+"at": "s5:fish"
+},
+"crowdDo": "cheer",
+"prop": "bread"
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "grim",
+"set": "desert",
+"cast": [
+{
+"who": "man1",
+"feel": "worried"
+},
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ONE CURVE IN THE SAND",
+"at": "s6:sand"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s6:if",
+"recipe": "close",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "man2",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "YOU'RE SAFE",
+"at": "s6:safe"
+}
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO ANCIENT SOURCE",
+"at": "s7:source"
+}
+},
+{
+"at": "s7:it",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "shocked",
+"talk": true
+}
+],
+"title": {
+"text": "PROBABLY MODERN",
+"at": "s7:modern"
+}
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "SYMBOL: REAL",
+"at": "s8:real"
+}
+},
+{
+"at": "s9",
+"recipe": "rain",
+"mood": "modern",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE 1970S",
+"at": "s9:seventies"
+},
+"thing": "paper"
+},
+{
+"at": "s10",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "CHECK THE STORY",
+"at": "s10:believe"
+},
+"style": "walk",
+"crowd": false
+}
+]
+}

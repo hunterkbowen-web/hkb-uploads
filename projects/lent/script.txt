@@ -1,0 +1,13 @@
+# lent. Wed Feb 17, 10:00 AM Eastern.
+h1 | Lent began a week ago. But count the days to Easter, and you get forty-six, not forty. | pause .3 | speed .95
+h2 | Here's why. | pause .45
+s1 | The earliest Christians fasted before Easter, but not for the same length. | pause .35
+s2 | Around AD one ninety, Irenaeus wrote that some fasted one day, some two, and some forty hours. | pause .4
+s3 | By the Council of Nicaea, in three twenty-five, a season called the fortieth is mentioned as a normal thing. | pause .4
+s4 | Why forty? Jesus fasted forty days in the wilderness. So did Moses on Sinai, and Elijah on his way to the mountain of God. | pause .45
+s5 | Churches counted those forty days in different ways. In the West, Sundays came to be treated as little Easters, not fast days. | pause .45
+s6 | Take out six Sundays, and forty fasting days stretch across forty-six on the calendar. | pause .4
+s7 | That's why it starts on a Wednesday. | pause .4
+s8 | Ashes were first for people doing public penance. Around ten ninety-one, a church council had them given to everyone. | pause .45
+s9 | Eastern churches count it differently, and start on a Monday. | pause .4
+s10 | Forty days, just not forty in a row. | pause .2 | speed .95

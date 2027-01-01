@@ -1,0 +1,13 @@
+# ichthys. Sat Feb 20, 10:00 AM Eastern.
+h1 | You've seen this fish on the back of cars. It's one of the oldest Christian symbols there is. | pause .3 | speed .95
+h2 | But the famous story about it may be a myth. | pause .45
+s1 | In Greek, the word for fish is ichthys. | pause .35
+s2 | Early Christians noticed its letters could stand for a phrase: Jesus Christ, God's Son, Savior. | pause .4
+s3 | Around AD two hundred, Tertullian wrote: we little fishes are born in water, after our fish, Jesus Christ. | pause .45
+s4 | Fish appear carved on tombs in the catacombs of Rome, next to anchors, doves and the Good Shepherd. | pause .4
+s5 | It also fits the Gospels: fishermen disciples, and loaves and fish feeding thousands. | pause .4
+s6 | Now the story. Under persecution, a Christian would draw one curve in the sand. If the stranger finished the fish, they were safe. | pause .45
+s7 | It's a great story. But there's no ancient source for it. It seems to be modern. | pause .45
+s8 | The symbol was real. The secret handshake, probably not. | pause .4
+s9 | It came back in the nineteen seventies, and now it's everywhere. | pause .35
+s10 | Just don't believe everything you hear about it. | pause .2 | speed .95

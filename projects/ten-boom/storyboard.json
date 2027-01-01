@@ -1,0 +1,454 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern2",
+"feel": "worried"
+}
+],
+"title": "A FAKE WALL"
+},
+{
+"at": "h1:while",
+"recipe": "march",
+"mood": "night",
+"set": "city",
+"title": {
+"text": "NAZI POLICE",
+"at": "h1:police"
+}
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "NEVER FOUND",
+"at": "h2:found"
+}
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#3a3a44",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30",
+"age": 1
+},
+"feel": "happy",
+"talk": true,
+"act": "teach"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#8a7a6a",
+"hst": "bowl",
+"tunic": "#5a6a8a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44",
+"age": 1
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "A WATCH SHOP",
+"at": "s1:shop"
+}
+},
+{
+"at": "s1:they",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#3a3a44",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30",
+"age": 1
+},
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "DEVOUT CHRISTIANS",
+"at": "s1:christians"
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a7a6a",
+"hst": "bowl",
+"tunic": "#5a6a8a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44",
+"age": 1
+},
+"feel": "worried"
+},
+{
+"who": "modern2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "HIDING JEWS",
+"at": "s2:jews"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a7a6a",
+"hst": "bowl",
+"tunic": "#5a6a8a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44",
+"age": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "A FALSE WALL",
+"at": "s3:wall"
+},
+"prop": "chest"
+},
+{
+"at": "s4",
+"recipe": "count",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a7a6a",
+"hst": "bowl",
+"tunic": "#5a6a8a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44",
+"age": 1
+},
+"feel": "worried"
+}
+],
+"count": 1944,
+"label": "FEB 28"
+},
+{
+"at": "s4:someone",
+"recipe": "shadow",
+"mood": "blood",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "BETRAYED",
+"at": "s4:betrayed"
+}
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ALMOST 2 DAYS",
+"at": "s5:days"
+}
+},
+{
+"at": "s5:then",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy"
+},
+{
+"who": "modern3",
+"feel": "calm"
+}
+],
+"title": {
+"text": "GOT OUT",
+"at": "s5:out"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#3a3a44",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30",
+"age": 1
+},
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "CASPER, 84",
+"at": "s6:casper"
+}
+},
+{
+"at": "s6:her",
+"recipe": "shadow",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "bowl",
+"tunic": "#8a5a6a",
+"trim": "#e0d8c4",
+"cloak": "#4a3a3a",
+"age": 1
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "BETSIE",
+"at": "s6:betsie"
+}
+},
+{
+"at": "s7",
+"recipe": "rain",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a7a6a",
+"hst": "bowl",
+"tunic": "#5a6a8a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44",
+"age": 1
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A CLERICAL ERROR",
+"at": "s7:error"
+},
+"thing": "paper"
+},
+{
+"at": "s7:week",
+"recipe": "shadow",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "bowl",
+"tunic": "#8a5a6a",
+"trim": "#e0d8c4",
+"cloak": "#4a3a3a",
+"age": 1
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "A WEEK LATER",
+"at": "s7:killed"
+}
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "man2",
+"feel": "sad",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#8a7a6a",
+"hst": "bowl",
+"tunic": "#5a6a8a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44",
+"age": 1
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "A FORMER GUARD",
+"at": "s8:guard"
+}
+},
+{
+"at": "s8:she",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a7a6a",
+"hst": "bowl",
+"tunic": "#5a6a8a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44",
+"age": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "SHE TOOK HIS HAND",
+"at": "s8:hand"
+}
+},
+{
+"at": "s9",
+"recipe": "rain",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE HIDING PLACE",
+"at": "s9:place"
+},
+"thing": "paper"
+},
+{
+"at": "s9:israel",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a7a6a",
+"hst": "bowl",
+"tunic": "#5a6a8a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44",
+"age": 1
+},
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "RIGHTEOUS AMONG THE NATIONS",
+"at": "s9:nations"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s10",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "STILL IN HAARLEM",
+"at": "s10:haarlem"
+},
+"prop": "chest"
+}
+]
+}

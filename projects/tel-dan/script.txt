@@ -1,0 +1,13 @@
+# tel-dan. Mon Feb 15, 10:00 AM Eastern.
+h1 | For years, some scholars said King David was a legend. Then a broken stone turned up in a wall. | pause .3 | speed .95
+h2 | It named the house of David. | pause .45
+s1 | In nineteen ninety-three, archaeologists were digging at Tel Dan, in the far north of Israel. | pause .35
+s2 | A surveyor on the team, Gila Cook, spotted writing on a stone reused in an ancient wall. | pause .4
+s3 | It was a piece of a victory monument, written in Aramaic, from the eight hundreds BC. | pause .4
+s4 | It was most likely set up by an enemy of Israel, probably Hazael, king of Damascus. | pause .4
+s5 | The king brags that he killed the king of Israel, and the king of the house of David. | pause .45
+s6 | Two more pieces were found the next year. | pause .35
+s7 | Before this, no inscription outside the Bible was known to mention David. | pause .4
+s8 | A few scholars argued about the reading at first. Most now accept it as the house of David, meaning his royal line. | pause .45
+s9 | It doesn't prove every story about David. But it shows kings a century or so later knew his dynasty was real. | pause .4
+s10 | And the proof came from his family's enemy. | pause .2 | speed .95

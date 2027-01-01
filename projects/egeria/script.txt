@@ -1,0 +1,13 @@
+# egeria. Tue Feb 16, 10:00 AM Eastern.
+h1 | Around AD three eighty, a woman traveled to Jerusalem and wrote letters home about everything she saw. | pause .3 | speed .95
+h2 | Her diary was lost for fifteen hundred years. | pause .45
+s1 | Her name was Egeria. She probably came from Gaul or Spain, and she wrote to a group of women she called her sisters. | pause .4
+s2 | She climbed Mount Sinai, visited Egypt and Mesopotamia, and stayed in Jerusalem for about three years. | pause .4
+s3 | She described how Christians there kept the week before Easter. | pause .4
+s4 | On Palm Sunday, the whole city walked down the Mount of Olives with branches, even little children on their parents' shoulders. | pause .45
+s5 | On Good Friday, the bishop held what they believed was wood from the cross, and people came up to kiss it. | pause .4
+s6 | Deacons stood guard, she says, because someone had once bitten off a piece and carried it away. | pause .45
+s7 | Then came the Easter vigil, with the newly baptized brought in. | pause .4
+s8 | Her letters were forgotten, until a copy turned up in a library in Arezzo, Italy, in eighteen eighty-four. | pause .4
+s9 | The start and the end are missing. But the middle is the oldest detailed picture we have of Holy Week. | pause .4
+s10 | And Palm Sunday processions still follow her route. | pause .2 | speed .95

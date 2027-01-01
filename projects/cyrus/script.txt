@@ -1,0 +1,13 @@
+# cyrus. Sun Feb 21, 10:00 AM Eastern.
+h1 | The Bible says a Persian king let the Jews go home. A clay cylinder shows what his policy was. | pause .3 | speed .95
+h2 | It's in the British Museum. | pause .45
+s1 | In five thirty-nine BC, Cyrus the Great of Persia took Babylon. | pause .35
+s2 | The Jews had been exiled there decades earlier, after Jerusalem fell. | pause .4
+s3 | The book of Ezra says Cyrus let them return and rebuild the Temple. | pause .4
+s4 | In eighteen seventy-nine, Hormuzd Rassam dug up a clay barrel at Babylon, covered in writing. | pause .4
+s5 | It's Cyrus's own announcement, in Akkadian. He says he returned the gods of conquered cities to their shrines, and gathered their people and sent them home. | pause .45
+s6 | To be honest, it never mentions the Jews or Jerusalem. It's about cities in Mesopotamia. | pause .45
+s7 | But it shows the same policy Ezra describes: let the people go home and rebuild. | pause .4
+s8 | Isaiah even names Cyrus, calling him the Lord's anointed. | pause .4
+s9 | Some scholars see later editing in Isaiah there. Either way, the Bible and the cylinder tell the same story about Cyrus. | pause .4
+s10 | A pagan king, remembered kindly in the Bible. | pause .2 | speed .95

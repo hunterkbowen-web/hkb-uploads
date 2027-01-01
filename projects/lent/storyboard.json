@@ -1,0 +1,338 @@
+{
+"shots": [
+{
+"recipe": "count",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"count": 46,
+"label": "DAYS"
+},
+{
+"at": "h1:count",
+"recipe": "question",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "woman1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOT 40?",
+"at": "h1:forty"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "disciple1",
+"feel": "calm"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "FASTING BEFORE EASTER",
+"at": "s1:easter"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "IRENAEUS, AD 190",
+"at": "s2:irenaeus"
+},
+"blank": false
+},
+{
+"at": "s2:some:2",
+"recipe": "rain",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "man0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "40 HOURS?",
+"at": "s2:hours"
+},
+"thing": "question"
+},
+{
+"at": "s3",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "NICAEA, 325",
+"at": "s3:nicaea"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s3:a",
+"recipe": "close",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE FORTIETH",
+"at": "s3:fortieth"
+}
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "grim",
+"set": "desert",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "40 DAYS",
+"at": "s4:wilderness"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s4:so",
+"recipe": "reveal",
+"mood": "storm",
+"set": "desert",
+"cast": [
+{
+"who": "elder1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "MOSES AND ELIJAH",
+"at": "s4:elijah"
+},
+"prop": "scroll"
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DIFFERENT COUNTS",
+"at": "s5:ways"
+}
+},
+{
+"at": "s5:in",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "IN THE WEST",
+"at": "s5:west"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s5:little",
+"recipe": "close",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "woman1",
+"feel": "joy",
+"look": "camera"
+}
+],
+"title": {
+"text": "LITTLE EASTERS",
+"at": "s5:easters"
+}
+},
+{
+"at": "s6",
+"recipe": "count",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"count": 6,
+"label": "SUNDAYS"
+},
+{
+"at": "s6:forty",
+"recipe": "rain",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "40 DAYS, 46 DATES",
+"at": "s6:forty-six"
+},
+"thing": "paper"
+},
+{
+"at": "s7",
+"recipe": "close",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "A WEDNESDAY START",
+"at": "s7:wednesday"
+}
+},
+{
+"at": "s8",
+"recipe": "shadow",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "man1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "ASHES",
+"at": "s8:ashes"
+}
+},
+{
+"at": "s8:around",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "bless"
+}
+],
+"title": {
+"text": "FOR EVERYONE",
+"at": "s8:everyone"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s9",
+"recipe": "walk",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+},
+{
+"who": "elder0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "EAST: A MONDAY",
+"at": "s9:monday"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "NOT IN A ROW",
+"at": "s10:row"
+}
+}
+]
+}
