@@ -1,0 +1,303 @@
+{
+"shots": [
+{
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": "ONE VERSE",
+"blank": false
+},
+{
+"at": "h1:this",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1a1a",
+"hst": "curl",
+"tunic": "#8a2a2a",
+"trim": "#c8a46a",
+"cloak": "#5a1a1a",
+"beard": "#1a1a1a",
+"crown": 1
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "A KING OF ASSYRIA",
+"at": "h1:assyria"
+}
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "HIS PALACE",
+"at": "h2:palace"
+},
+"prop": "chest"
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "ISAIAH 20:1",
+"at": "s1:sargon"
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOWHERE ELSE",
+"at": "s2:either"
+}
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A NICKNAME?",
+"at": "s3:name"
+}
+},
+{
+"at": "s3:like",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "SENNACHERIB?",
+"at": "s3:sennacherib"
+}
+},
+{
+"at": "s4",
+"recipe": "count",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"count": 1843,
+"label": "AD"
+},
+{
+"at": "s4:started",
+"recipe": "walk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy"
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "KHORSABAD",
+"at": "s4:khorsabad"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked",
+"act": "open"
+}
+],
+"title": {
+"text": "GIANT WINGED BULLS",
+"at": "s5:bulls"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s6",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "SARGON II",
+"at": "s6:second"
+},
+"blank": false
+},
+{
+"at": "s6:his",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1a1a",
+"hst": "curl",
+"tunic": "#8a2a2a",
+"trim": "#c8a46a",
+"cloak": "#5a1a1a",
+"beard": "#1a1a1a",
+"crown": 1
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "FORTRESS OF SARGON",
+"at": "s6:fortress"
+}
+},
+{
+"at": "s7",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": {
+"text": "SAMARIA FALLS",
+"at": "s7:samaria"
+}
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ONE SCHOLAR KNEW",
+"at": "s8:king"
+}
+},
+{
+"at": "s9",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "kid0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE LOUVRE",
+"at": "s9:louvre"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s10",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ONE VERSE, ONE PALACE",
+"at": "s10:palace"
+},
+"prop": "book"
+}
+]
+}

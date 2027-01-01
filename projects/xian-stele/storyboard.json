@@ -1,0 +1,318 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": "CHRISTIANS IN CHINA",
+"prop": "scroll"
+},
+{
+"at": "h1:reached",
+"recipe": "count",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bald",
+"tunic": "#2a2a3a",
+"trim": "#c8a46a",
+"cloak": "#2a2a3a",
+"beard": "#4a3a2a"
+},
+"feel": "calm"
+}
+],
+"count": 1400,
+"label": "YEARS AGO"
+},
+{
+"at": "h2",
+"recipe": "shadow",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "man1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "BURIED",
+"at": "h2:buried"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bald",
+"tunic": "#2a2a3a",
+"trim": "#c8a46a",
+"cloak": "#2a2a3a",
+"beard": "#4a3a2a"
+},
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ALOPEN, 635",
+"at": "s1:alopen"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:west",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bald",
+"tunic": "#2a2a3a",
+"trim": "#c8a46a",
+"cloak": "#2a2a3a",
+"beard": "#4a3a2a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "SACRED BOOKS",
+"at": "s1:books"
+},
+"prop": "book"
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "happy",
+"act": "welcome"
+}
+],
+"title": {
+"text": "THE EMPEROR WELCOMED IT",
+"at": "s2:taught"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "CARVED IN 781",
+"at": "s3:eighty-one"
+},
+"blank": false
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "CHINESE AND SYRIAC",
+"at": "s4:syriac"
+}
+},
+{
+"at": "s5",
+"recipe": "rain",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bald",
+"tunic": "#2a2a3a",
+"trim": "#c8a46a",
+"cloak": "#2a2a3a",
+"beard": "#4a3a2a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "A CROSS ON A LOTUS",
+"at": "s5:lotus"
+},
+"thing": "star"
+},
+{
+"at": "s6",
+"recipe": "march",
+"mood": "dawn",
+"set": "desert",
+"title": {
+"text": "ALONG THE SILK ROAD",
+"at": "s6:road"
+}
+},
+{
+"at": "s7",
+"recipe": "shadow",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "sad"
+}
+],
+"title": {
+"text": "FORGOTTEN",
+"at": "s7:faded"
+}
+},
+{
+"at": "s8",
+"recipe": "reveal",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "man0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "DUG UP, 1620S",
+"at": "s8:twenties"
+},
+"prop": "scroll"
+},
+{
+"at": "s8:some",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "A FORGERY?",
+"at": "s8:forgery"
+}
+},
+{
+"at": "s8:scholars",
+"recipe": "close",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "GENUINE",
+"at": "s8:genuine"
+}
+},
+{
+"at": "s9",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "kid0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "XI'AN",
+"at": "s9:xi'an"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bald",
+"tunic": "#2a2a3a",
+"trim": "#c8a46a",
+"cloak": "#2a2a3a",
+"beard": "#4a3a2a"
+},
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "BEFORE THE VIKINGS",
+"at": "s10:vikings"
+},
+"crowdDo": "cheer"
+}
+]
+}

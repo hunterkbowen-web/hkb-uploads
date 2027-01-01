@@ -1,0 +1,350 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a1a",
+"hst": "bowl",
+"tunic": "#5a2a6a",
+"trim": "#c8a46a",
+"cloak": "#3a1a4a",
+"beard": "#2a1a1a",
+"crown": 1
+},
+"feel": "proud",
+"act": "open"
+}
+],
+"title": "THE FORGOTTEN KING",
+"crowdDo": "cheer"
+},
+{
+"at": "h1:that",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried",
+"act": "point"
+}
+],
+"title": {
+"text": "NOT IN THE GREEKS",
+"at": "h1:historians"
+},
+"blank": false
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "FOUR CYLINDERS",
+"at": "h2:cylinders"
+},
+"prop": "scroll"
+},
+{
+"at": "s1",
+"recipe": "shadow",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a1a",
+"hst": "bowl",
+"tunic": "#5a2a6a",
+"trim": "#c8a46a",
+"cloak": "#3a1a4a",
+"beard": "#2a1a1a",
+"crown": 1
+},
+"feel": "scared"
+}
+],
+"title": {
+"text": "WRITING ON THE WALL",
+"at": "s1:wall"
+}
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "NABONIDUS",
+"at": "s2:nabonidus"
+}
+},
+{
+"at": "s3",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOWHERE ELSE",
+"at": "s3:bible"
+}
+},
+{
+"at": "s4",
+"recipe": "count",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"count": 1854,
+"label": "AD"
+},
+{
+"at": "s4:were",
+"recipe": "walk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE TOWER AT UR",
+"at": "s4:ur"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "MY ELDEST SON",
+"at": "s5:eldest"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "king",
+"feel": "calm"
+},
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TEN YEARS IN ARABIA",
+"at": "s6:arabia"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s6:while",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a1a",
+"hst": "bowl",
+"tunic": "#5a2a6a",
+"trim": "#c8a46a",
+"cloak": "#3a1a4a",
+"beard": "#2a1a1a",
+"crown": 1
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "BELSHAZZAR RULED",
+"at": "s6:belshazzar"
+}
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "elder2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "A STRANGE LINE",
+"at": "s7:daniel"
+}
+},
+{
+"at": "s7:belshazzar",
+"recipe": "talk",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a1a",
+"hst": "bowl",
+"tunic": "#5a2a6a",
+"trim": "#c8a46a",
+"cloak": "#3a1a4a",
+"beard": "#2a1a1a",
+"crown": 1
+},
+"feel": "worried",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "elder2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THIRD, NOT SECOND",
+"at": "s7:second"
+}
+},
+{
+"at": "s8",
+"recipe": "rain",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a1a",
+"hst": "bowl",
+"tunic": "#5a2a6a",
+"trim": "#c8a46a",
+"cloak": "#3a1a4a",
+"beard": "#2a1a1a",
+"crown": 1
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "HE WAS SECOND",
+"at": "s8:himself"
+},
+"thing": "star"
+},
+{
+"at": "s9",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NEVER CALLED KING",
+"at": "s9:king"
+}
+},
+{
+"at": "s9:and",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DANIEL WRITTEN LATER?",
+"at": "s9:later"
+}
+},
+{
+"at": "s10",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "elder2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE BIBLE REMEMBERED",
+"at": "s10:forgot"
+},
+"prop": "book"
+}
+]
+}

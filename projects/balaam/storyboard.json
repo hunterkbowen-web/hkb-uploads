@@ -1,0 +1,337 @@
+{
+"shots": [
+{
+"recipe": "question",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a7a6a",
+"hst": "long",
+"tunic": "#6a5a3a",
+"trim": "#c8a46a",
+"cloak": "#4a3a2a",
+"beard": "#8a7a6a",
+"age": 1
+},
+"feel": "shocked"
+}
+],
+"title": "THE TALKING DONKEY"
+},
+{
+"at": "h1:shows",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"act": "point"
+}
+],
+"title": {
+"text": "OUTSIDE THE BIBLE",
+"at": "h1:bible"
+},
+"blank": false
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "ON A WALL",
+"at": "h2:wall"
+},
+"prop": "papyrus"
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "king",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#8a7a6a",
+"hst": "long",
+"tunic": "#6a5a3a",
+"trim": "#c8a46a",
+"cloak": "#4a3a2a",
+"beard": "#8a7a6a",
+"age": 1
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "CURSE ISRAEL",
+"at": "s1:israel"
+}
+},
+{
+"at": "s1:his",
+"recipe": "shadow",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a7a6a",
+"hst": "long",
+"tunic": "#6a5a3a",
+"trim": "#c8a46a",
+"cloak": "#4a3a2a",
+"beard": "#8a7a6a",
+"age": 1
+},
+"feel": "scared"
+}
+],
+"title": {
+"text": "AN ANGEL",
+"at": "s1:angel"
+}
+},
+{
+"at": "s2",
+"recipe": "count",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"count": 1967,
+"label": "AD"
+},
+{
+"at": "s2:were",
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern3",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DEIR ALLA, JORDAN",
+"at": "s2:jordan"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3",
+"recipe": "rain",
+"mood": "lamp",
+"set": "plain",
+"cast": [
+{
+"who": "modern3",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "INK ON PLASTER",
+"at": "s3:ink"
+},
+"thing": "paper"
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "ABOUT 800 BC",
+"at": "s4:bc"
+}
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "BALAAM, SON OF BEOR",
+"at": "s5:beor"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "shadow",
+"mood": "night",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a7a6a",
+"hst": "long",
+"tunic": "#6a5a3a",
+"trim": "#c8a46a",
+"cloak": "#4a3a2a",
+"beard": "#8a7a6a",
+"age": 1
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "A NIGHT VISION",
+"at": "s6:night"
+}
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NOT THE SAME STORY",
+"at": "s7:story"
+}
+},
+{
+"at": "s7:there's",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NO DONKEY",
+"at": "s7:donkey"
+}
+},
+{
+"at": "s8",
+"recipe": "rain",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "CENTURIES LATER",
+"at": "s8:centuries"
+},
+"thing": "question"
+},
+{
+"at": "s9",
+"recipe": "crowd",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a7a6a",
+"hst": "long",
+"tunic": "#6a5a3a",
+"trim": "#c8a46a",
+"cloak": "#4a3a2a",
+"beard": "#8a7a6a",
+"age": 1
+},
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "A FAMOUS SEER",
+"at": "s9:seer"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a7a6a",
+"hst": "long",
+"tunic": "#6a5a3a",
+"trim": "#c8a46a",
+"cloak": "#4a3a2a",
+"beard": "#8a7a6a",
+"age": 1
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "SAME NAME",
+"at": "s10:name"
+}
+}
+]
+}

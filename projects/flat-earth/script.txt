@@ -1,0 +1,13 @@
+# flat-earth. Sat Feb 6, 5:00 PM Eastern (TikTok only).
+h1 | Columbus never had to prove the earth was round. | pause .3 | speed .95
+h2 | Almost everyone already knew. | pause .45
+s1 | You may have learned that medieval Christians thought the earth was flat, until Columbus proved them wrong. | pause .4
+s2 | But educated people had known the earth was a sphere since the ancient Greeks. | pause .4
+s3 | Medieval scholars like Bede and Thomas Aquinas wrote about a round earth. Kings held a golden orb as a symbol of the world. | pause .45
+s4 | The real argument with Columbus was about size. | pause .35
+s5 | He thought Japan was about five thousand kilometers west of Spain. It's closer to twenty thousand. | pause .4
+s6 | His critics were right. He only survived because the Americas were in the way. | pause .4
+s7 | So where did the flat-earth story come from? Much of it, from an eighteen twenty-eight biography of Columbus by Washington Irving, who invented a scene of churchmen objecting. | pause .45
+s8 | Later writers used it to tell a story of science at war with religion. | pause .4
+s9 | A few early Christians did think the earth was flat. But historians call them rare exceptions. | pause .4
+s10 | The flat-earth Middle Ages is the real myth. | pause .2 | speed .95

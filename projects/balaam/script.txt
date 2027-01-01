@@ -1,0 +1,13 @@
+# balaam. Wed Feb 3, 5:00 PM Eastern (TikTok only).
+h1 | Balaam, the prophet with the talking donkey, shows up in a text that isn't the Bible. | pause .3 | speed .95
+h2 | It was written on a wall. | pause .45
+s1 | In the book of Numbers, a king hires Balaam, son of Beor, to curse Israel. His donkey sees an angel and speaks. | pause .45
+s2 | In nineteen sixty-seven, Dutch archaeologists were digging at Deir Alla, in Jordan, east of the Jordan River. | pause .4
+s3 | They found pieces of plaster covered in ink, from a wall that had collapsed in an earthquake. | pause .4
+s4 | Pieced together, the text dates to about eight hundred BC. | pause .35
+s5 | Its title names Balaam, son of Beor, a seer of the gods. | pause .4
+s6 | In it, the gods come to him at night, and he weeps at a vision of coming disaster. | pause .4
+s7 | It's not the Bible's story. There are several gods, there's no Israel, and no donkey. | pause .4
+s8 | And it was written centuries after the time Numbers describes. | pause .35
+s9 | But it shows Balaam was remembered as a famous seer in that region, outside the Bible. | pause .4
+s10 | Same name, same father, same job. | pause .2 | speed .95

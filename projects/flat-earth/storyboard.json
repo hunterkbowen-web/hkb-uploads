@@ -1,0 +1,272 @@
+{
+"shots": [
+{
+"recipe": "rain",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "side",
+"tunic": "#2a3a5a",
+"trim": "#c8a46a",
+"cloak": "#8a2a2a"
+},
+"feel": "proud"
+}
+],
+"title": "A FLAT EARTH?",
+"thing": "question"
+},
+{
+"at": "h2",
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "THEY ALREADY KNEW",
+"at": "h2:knew"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "WHAT SCHOOL SAID",
+"at": "s1:wrong"
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE ANCIENT GREEKS",
+"at": "s2:greeks"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "BEDE AND AQUINAS",
+"at": "s3:aquinas"
+},
+"prop": "book"
+},
+{
+"at": "s3:kings",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "A GOLDEN ORB",
+"at": "s3:orb"
+}
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "side",
+"tunic": "#2a3a5a",
+"trim": "#c8a46a",
+"cloak": "#8a2a2a"
+},
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ABOUT SIZE",
+"at": "s4:size"
+}
+},
+{
+"at": "s5",
+"recipe": "count",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 5000,
+"label": "KM, HE SAID"
+},
+{
+"at": "s5:it's",
+"recipe": "count",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"count": 20000,
+"label": "KM, REALLY"
+},
+{
+"at": "s6",
+"recipe": "march",
+"mood": "storm",
+"set": "plain",
+"title": {
+"text": "THE CRITICS WERE RIGHT",
+"at": "s6:right"
+}
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "WHERE DID IT COME FROM?",
+"at": "s7:from"
+}
+},
+{
+"at": "s7:from:2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"act": "point"
+}
+],
+"title": {
+"text": "WASHINGTON IRVING, 1828",
+"at": "s7:irving"
+},
+"blank": false
+},
+{
+"at": "s8",
+"recipe": "shadow",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "SCIENCE VS RELIGION",
+"at": "s8:religion"
+}
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "RARE EXCEPTIONS",
+"at": "s9:exceptions"
+}
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE REAL MYTH",
+"at": "s10:myth"
+}
+}
+]
+}

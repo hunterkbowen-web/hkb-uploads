@@ -1,0 +1,13 @@
+# sargon. Tue Feb 2, 5:00 PM Eastern (TikTok only).
+h1 | For over two thousand years, this king of Assyria showed up in exactly one verse. | pause .3 | speed .95
+h2 | Then they found his palace. | pause .45
+s1 | Isaiah twenty, verse one, mentions Sargon, king of Assyria. | pause .4
+s2 | No other book of the Bible names him, and the Greek and Roman writers never did either. | pause .4
+s3 | So many scholars assumed Sargon was just another name for a better-known king, like Shalmaneser or Sennacherib. | pause .45
+s4 | In eighteen forty-three, a French diplomat named Paul-Émile Botta started digging at Khorsabad, in today's Iraq. | pause .4
+s5 | He uncovered a huge palace, with carved walls and giant winged bulls. | pause .4
+s6 | When scholars learned to read the writing, the palace belonged to Sargon the Second. His city was called Dur-Sharrukin, the fortress of Sargon. | pause .45
+s7 | His records even describe the capture of Samaria, the capital of Israel. | pause .4
+s8 | To be fair, at least one scholar had already argued from Isaiah that Sargon was his own king. | pause .4
+s9 | The finds went on show at the Louvre in Paris. | pause .35
+s10 | One verse, and a whole palace behind it. | pause .2 | speed .95

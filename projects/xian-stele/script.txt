@@ -1,0 +1,13 @@
+# xian-stele. Fri Feb 5, 5:00 PM Eastern (TikTok only).
+h1 | A stone shows Christians reached China almost fourteen hundred years ago. | pause .3 | speed .95
+h2 | Then it was buried and forgotten. | pause .45
+s1 | In AD six thirty-five, a monk named Alopen arrived at the capital of Tang China, from the west, carrying sacred books. | pause .45
+s2 | The emperor Taizong had the books translated, and allowed the faith to be taught. | pause .4
+s3 | That story is carved on a stone tablet set up in seven eighty-one. | pause .4
+s4 | It's covered in about nineteen hundred Chinese characters, with names of clergy in Syriac. | pause .4
+s5 | At the top, a cross rises from a lotus flower. | pause .35
+s6 | The Christians were from the Church of the East, which had spread along the Silk Road from Persia. | pause .4
+s7 | Later, the faith faded in China, and the stone ended up underground. | pause .4
+s8 | Workers dug it up in the sixteen twenties. Some critics called it a Jesuit forgery. Scholars now accept it as genuine. | pause .45
+s9 | It stands today in the Forest of Steles museum in Xi'an. | pause .35
+s10 | Christians in China before the Vikings reached England. | pause .2 | speed .95

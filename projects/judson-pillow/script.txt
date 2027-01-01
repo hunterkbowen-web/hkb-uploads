@@ -1,0 +1,13 @@
+# judson-pillow. Sun Feb 7, 5:00 PM Eastern (TikTok only).
+h1 | He spent years translating the Bible into Burmese. Then he was thrown in prison as a spy. | pause .3 | speed .95
+h2 | His life's work went into a pillow. | pause .45
+s1 | Adoniram Judson and his wife Ann sailed from America and reached Burma in eighteen thirteen. | pause .4
+s2 | He spent years learning Burmese and translating the New Testament. | pause .4
+s3 | In eighteen twenty-four, war broke out between Burma and Britain. Foreigners were suspected as spies. | pause .4
+s4 | Judson was thrown into a death prison, in chains, for almost two years. | pause .4
+s5 | Ann stayed outside. She brought him food, and pleaded with officials again and again for his release. | pause .45
+s6 | According to the Judsons' account, the translation was sewn into a hard pillow, so it wouldn't be found and destroyed. | pause .45
+s7 | He slept on it in prison. | pause .35
+s8 | He was released in eighteen twenty-six. Ann died later that year, worn out by the ordeal. | pause .4
+s9 | Judson finished the whole Burmese Bible in eighteen thirty-four. Versions of it are still used in Myanmar today. | pause .45
+s10 | A Bible that survived inside a pillow. | pause .2 | speed .95

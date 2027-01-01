@@ -1,0 +1,337 @@
+{
+"shots": [
+{
+"recipe": "talk",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "curl",
+"tunic": "#e0d8c4",
+"trim": "#2a5a8a",
+"cloak": "#2a5a8a",
+"beard": "#3a2a1a"
+},
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man1",
+"feel": "happy"
+}
+],
+"title": "THE ROAST"
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "WHAT THEY BELIEVED",
+"at": "h2:believed"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "curl",
+"tunic": "#e0d8c4",
+"trim": "#2a5a8a",
+"cloak": "#2a5a8a",
+"beard": "#3a2a1a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "LUCIAN",
+"at": "s1:lucian"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:he",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "curl",
+"tunic": "#e0d8c4",
+"trim": "#2a5a8a",
+"cloak": "#2a5a8a",
+"beard": "#3a2a1a"
+},
+"feel": "sly",
+"act": "point"
+}
+],
+"title": {
+"text": "HE MOCKED EVERYONE",
+"at": "s1:everyone"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s2",
+"recipe": "shadow",
+"mood": "grim",
+"set": "village",
+"cast": [
+{
+"who": "man2",
+"feel": "sly"
+}
+],
+"title": {
+"text": "AD 165",
+"at": "s2:sixty-five"
+}
+},
+{
+"at": "s2:who",
+"recipe": "rain",
+"mood": "night",
+"set": "village",
+"cast": [
+{
+"who": "man2",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A CON MAN",
+"at": "s2:fooled"
+},
+"thing": "coin"
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "curl",
+"tunic": "#e0d8c4",
+"trim": "#2a5a8a",
+"cloak": "#2a5a8a",
+"beard": "#3a2a1a"
+},
+"feel": "sly",
+"act": "point"
+}
+],
+"title": {
+"text": "CRUCIFIED IN PALESTINE",
+"at": "s3:palestine"
+},
+"blank": false
+},
+{
+"at": "s3:for",
+"recipe": "crowd",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "man3",
+"feel": "sly",
+"act": "point"
+}
+],
+"title": {
+"text": "A NEW CULT",
+"at": "s3:cult"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "curl",
+"tunic": "#e0d8c4",
+"trim": "#2a5a8a",
+"cloak": "#2a5a8a",
+"beard": "#3a2a1a"
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "UNDER HIS LAWS",
+"at": "s4:laws"
+}
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "disciple0",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "NOT AFRAID OF DEATH",
+"at": "s5:death"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "woman0",
+"feel": "happy",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "man0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THEY SHARE EVERYTHING",
+"at": "s6:everything"
+}
+},
+{
+"at": "s7",
+"recipe": "shadow",
+"mood": "lamp",
+"set": "village",
+"cast": [
+{
+"who": "man2",
+"feel": "sly"
+}
+],
+"title": {
+"text": "EASY MARKS",
+"at": "s7:marks"
+}
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOTHING NEW",
+"at": "s8:facts"
+}
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A HOSTILE WITNESS",
+"at": "s9:comedian"
+}
+},
+{
+"at": "s9:a:2",
+"recipe": "crowd",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "disciple1",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "A SHARED LIFE",
+"at": "s9:life"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "curl",
+"tunic": "#e0d8c4",
+"trim": "#2a5a8a",
+"cloak": "#2a5a8a",
+"beard": "#3a2a1a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE WORST REVIEW",
+"at": "s10:review"
+}
+}
+]
+}

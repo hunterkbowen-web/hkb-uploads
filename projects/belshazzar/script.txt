@@ -1,0 +1,13 @@
+# belshazzar. Mon Feb 1, 5:00 PM Eastern (TikTok only).
+h1 | The Bible named a king of Babylon that the Greek historians never mentioned. | pause .3 | speed .95
+h2 | Then four clay cylinders turned up. | pause .45
+s1 | In the book of Daniel, Belshazzar throws a feast, and a hand writes on the wall. | pause .4
+s2 | But the Greek historians said Babylon's last king was someone else: Nabonidus. | pause .4
+s3 | For centuries, Belshazzar appeared nowhere outside the Bible. | pause .35
+s4 | In eighteen fifty-four, four clay cylinders were found in the foundations of the temple tower at Ur. | pause .4
+s5 | On them, King Nabonidus prays for Belshazzar, the eldest son, my offspring. | pause .4
+s6 | Other texts show Nabonidus spent about ten years in Arabia, while Belshazzar ran things at home. | pause .4
+s7 | That may explain a strange line in Daniel. Belshazzar offers Daniel the third highest place in the kingdom. Not second. | pause .45
+s8 | Second was already taken, by Belshazzar himself. | pause .4
+s9 | Belshazzar never took the title of king, though, and many scholars date Daniel centuries later. | pause .4
+s10 | Still, the Bible remembered a ruler the Greeks forgot. | pause .2 | speed .95

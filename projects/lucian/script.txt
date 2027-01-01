@@ -1,0 +1,13 @@
+# lucian. Thu Feb 4, 5:00 PM Eastern (TikTok only).
+h1 | A Greek comedian thought Christians were gullible. | pause .3 | speed .95
+h2 | His jokes tell us what they believed. | pause .45
+s1 | Lucian of Samosata was a satirist in the one hundreds AD. He made fun of almost everyone. | pause .4
+s2 | Around AD one sixty-five, he wrote about a con man named Peregrinus, who fooled a group of Christians. | pause .4
+s3 | Lucian calls Jesus the man who was crucified in Palestine, for bringing this new cult into the world. | pause .45
+s4 | He mocks Christians for worshipping that crucified sophist himself, and living under his laws. | pause .4
+s5 | He says they think they're immortal, so they look down on death, and many even give themselves up. | pause .4
+s6 | He says they share everything, and treat each other as brothers. | pause .35
+s7 | And that makes them easy marks for any swindler who shows up. | pause .4
+s8 | Lucian didn't add any new facts about Jesus. He was repeating what Christians said. | pause .4
+s9 | But even a hostile comedian saw the same things: a crucified leader, fearless believers, and a shared life. | pause .45
+s10 | The worst review of the second century. | pause .2 | speed .95
