@@ -33,4 +33,4 @@ h1 | Nero tried to make the Christians disappear. | pause .35 | chapter What it 
 h2 | About a hundred and thirty years later, the writer Tertullian put it like this: the blood of Christians is seed. | pause .45
 h3 | Within three centuries, the empire that burned them had a Christian emperor. | pause .4
 h4 | And the gardens where they died are now part of Vatican City. | pause .5
-h5 | If you want the short version, watch the Short on Nero's torches next. | pause .3
+h5 | Next, watch what ancient writers outside the Bible said about Jesus. | pause .3

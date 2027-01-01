@@ -32,4 +32,4 @@ g5 | One study estimates that over eighty percent of its New Testament wording s
 h1 | So the man who was burned for an English Bible ended up writing most of the one that lasted. | pause .4 | chapter What it meant
 h2 | Today, the Bible has been translated, in full, into more than seven hundred languages. | pause .4
 h3 | Every one of them follows the same idea Wycliffe and Tyndale were punished for: that ordinary people should read it for themselves. | pause .5
-h4 | If you want the short version of Tyndale's story, watch the Short next. | pause .3
+h4 | Next, watch our video on Nero, and the fire that burned Rome. | pause .3

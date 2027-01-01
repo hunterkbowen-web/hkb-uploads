@@ -37,4 +37,4 @@ g1 | Today, most of the scrolls are in Jerusalem, and the most famous are shown 
 g2 | And you can read many of them online, in high resolution, for free. | pause .5
 g3 | So, has the Bible changed? For Isaiah, the answer from that cave is: much less than people feared. | pause .5
 g4 | A shepherd, a stone, and a cave. And a scroll of Isaiah that still says, two thousand years later, almost exactly what it says today. | pause .5 | speed .95
-g5 | If you want the short version of this story, watch the Dead Sea Scrolls Short next. | pause .3
+g5 | Next, watch how the Bible got into English, and why people died for it. | pause .3

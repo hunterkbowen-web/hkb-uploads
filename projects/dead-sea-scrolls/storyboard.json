@@ -1,25 +1,469 @@
-{"shots":[
- {"recipe":"reveal","mood":"gold","set":"cave","prop":"scroll","hit":0.4,"cast":[{"who":{"skin":"c","hair":"#2a1c18","hst":"curl","tunic":"#8a6a4a","trim":"#5a3a22","cloak":"#6a5a3a"},"feel":"shocked"}],"title":"OLDEST BIBLE"},
- {"at":"h1:found","recipe":"walk","mood":"dawn","set":"desert","style":"walk","cast":[{"who":{"skin":"c","hair":"#2a1c18","hst":"curl","tunic":"#8a6a4a","trim":"#5a3a22","cloak":"#6a5a3a"},"feel":"calm"},"shepherd1"],"title":{"text":"1947","at":"h1:found","size":120}},
- {"at":"h2","recipe":"count","count":1000,"label":"YEARS OLDER","mood":"gold","set":"cave","cast":[{"who":"scholar","feel":"shocked"}]},
- {"at":"s1","recipe":"question","mood":"day","set":"desert","cast":[{"who":{"skin":"c","hair":"#2a1c18","hst":"curl","tunic":"#8a6a4a","trim":"#5a3a22","cloak":"#6a5a3a"},"feel":"worried","look":"right"}],"title":{"text":"A LOST GOAT","at":"s1:goat"}},
- {"at":"s1:threw","recipe":"slam","mood":"grim","set":"cave","prop":"bag","burst":false,"hit":"s1:shatter","cast":[{"who":{"skin":"c","hair":"#2a1c18","hst":"curl","tunic":"#8a6a4a","trim":"#5a3a22","cloak":"#6a5a3a"},"feel":"shocked","turn":"s1:shatter","to":"scared"}],"title":{"text":"CRASH","at":"s1:shatter"}},
- {"at":"s2","recipe":"reveal","mood":"lamp","set":"cave","prop":"chest","cast":[{"who":{"skin":"c","hair":"#2a1c18","hst":"curl","tunic":"#8a6a4a","trim":"#5a3a22","cloak":"#6a5a3a"},"feel":"shocked"},"shepherd1"],"title":{"text":"CLAY JARS","at":"s2:clay"}},
- {"at":"s2:scrolls","recipe":"close","mood":"lamp","set":"cave","cast":[{"who":{"skin":"c","hair":"#2a1c18","hst":"curl","tunic":"#8a6a4a","trim":"#5a3a22","cloak":"#6a5a3a"},"feel":"happy","act":"hold","look":"down"}],"title":{"text":"WRAPPED IN LINEN","at":"s2:linen","size":110}},
- {"at":"s4","recipe":"page","mood":"modern","set":"room","blank":false,"cast":[{"who":"modern0","feel":"shocked","act":"point"}],"title":{"text":"FOR SALE","at":"s4:sale"}},
- {"at":"s4:new","recipe":"talk","mood":"modern","set":"room","prop":"scroll","cast":[{"who":"modern1","feel":"sly","talk":true,"act":"offer"},{"who":"modern2","feel":"shocked"}],"title":{"text":"NEW YORK","at":"s4:york"}},
- {"at":"s5","recipe":"march","mood":"night","title":{"text":"11 CAVES","at":"s5:eleven","size":120}},
- {"at":"s5:about","recipe":"rain","thing":"paper","mood":"lamp","set":"lab","cast":[{"who":"scholar","feel":"joy","act":"open"}],"title":{"text":"900 SCROLLS","at":"s5:nine"}},
- {"at":"s6","recipe":"page","mood":"lamp","set":"lab","blank":false,"cast":[{"who":"scholar","feel":"happy","act":"teach"}],"title":{"text":"EVERY BOOK","at":"s6:every"}},
- {"at":"s6:except","recipe":"question","mood":"grim","set":"lab","cast":[{"who":"queen","feel":"sad"}],"title":{"text":"NOT ESTHER","at":"s6:esther"}},
- {"at":"s7","recipe":"reveal","mood":"gold","set":"lab","prop":"scroll","cast":[{"who":"scholar","feel":"joy"}],"title":{"text":"ISAIAH","at":"s7:isaiah"}},
- {"at":"s7:all","recipe":"count","count":66,"label":"CHAPTERS","mood":"gold","set":"lab","cast":[{"who":"scholar","feel":"proud"}]},
- {"at":"s7:copied","recipe":"close","mood":"lamp","set":"room","cast":[{"who":"monk","feel":"calm","act":"hold","look":"down"}],"title":{"text":"BEFORE JESUS","at":"s7:before"}},
- {"at":"s8","recipe":"page","mood":"lamp","set":"lab","blank":false,"cast":[{"who":"monk","feel":"calm","act":"teach"}],"title":{"text":"AD 1000","at":"s8:one","size":120}},
- {"at":"s9","recipe":"question","mood":"night","set":"lab","silence":true,"cast":[{"who":"scholar","feel":"worried"}],"title":{"text":"HOW MUCH CHANGED?","at":"s9:changed","size":100}},
- {"at":"s10","recipe":"talk","mood":"lamp","set":"lab","prop":"scroll","cast":[{"who":"scholar","feel":"calm","talk":true,"act":"teach"},{"who":"modern2","feel":"worried","turn":"s10:same","to":"shocked"}],"title":{"text":"MOSTLY SPELLING","at":"s10:spelling"}},
- {"at":"s10:but","recipe":"close","mood":"gold","set":"lab","cast":[{"who":"scholar","feel":"joy","look":"camera"}],"title":{"text":"LARGELY THE SAME","at":"s10:same","size":110}},
- {"at":"s11","recipe":"talk","mood":"lamp","set":"lab","cast":[{"who":"scholar","feel":"angry","talk":true,"act":"point"},{"who":"monk","feel":"angry","talk":true,"act":"stop"}],"title":"STILL DEBATED"},
- {"at":"s12","recipe":"walk","mood":"dawn","set":"desert","style":"solemn","cast":[{"who":{"skin":"c","hair":"#2a1c18","hst":"curl","tunic":"#8a6a4a","trim":"#5a3a22","cloak":"#6a5a3a"},"feel":"calm"}],"title":{"text":"2,000 YEARS","at":"s12:two"}},
- {"at":"s12:says","recipe":"reveal","mood":"gold","set":"cave","prop":"scroll","cast":[{"who":{"skin":"c","hair":"#2a1c18","hst":"curl","tunic":"#8a6a4a","trim":"#5a3a22","cloak":"#6a5a3a"},"feel":"joy"}],"title":{"text":"SAME WORDS","at":"s12:same"}}
-]}
+{
+ "shots": [
+  {
+   "recipe": "reveal",
+   "mood": "gold",
+   "set": "cave",
+   "prop": "scroll",
+   "hit": 0.4,
+   "cast": [
+    {
+     "who": {
+      "skin": "c",
+      "hair": "#2a1c18",
+      "hst": "curl",
+      "tunic": "#8a6a4a",
+      "trim": "#5a3a22",
+      "cloak": "#6a5a3a"
+     },
+     "feel": "shocked"
+    }
+   ],
+   "title": "OLDEST ISAIAH"
+  },
+  {
+   "at": "h1:found",
+   "recipe": "walk",
+   "mood": "dawn",
+   "set": "desert",
+   "style": "walk",
+   "cast": [
+    {
+     "who": {
+      "skin": "c",
+      "hair": "#2a1c18",
+      "hst": "curl",
+      "tunic": "#8a6a4a",
+      "trim": "#5a3a22",
+      "cloak": "#6a5a3a"
+     },
+     "feel": "calm"
+    },
+    "shepherd1"
+   ],
+   "title": {
+    "text": "1947",
+    "at": "h1:found",
+    "size": 120
+   }
+  },
+  {
+   "at": "h2",
+   "recipe": "count",
+   "count": 1000,
+   "label": "YEAR GAP",
+   "mood": "gold",
+   "set": "cave",
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "shocked"
+    }
+   ]
+  },
+  {
+   "at": "s1",
+   "recipe": "question",
+   "mood": "day",
+   "set": "desert",
+   "cast": [
+    {
+     "who": {
+      "skin": "c",
+      "hair": "#2a1c18",
+      "hst": "curl",
+      "tunic": "#8a6a4a",
+      "trim": "#5a3a22",
+      "cloak": "#6a5a3a"
+     },
+     "feel": "worried",
+     "look": "right"
+    }
+   ],
+   "title": {
+    "text": "A LOST GOAT",
+    "at": "s1:goat"
+   }
+  },
+  {
+   "at": "s1:threw",
+   "recipe": "slam",
+   "mood": "grim",
+   "set": "cave",
+   "prop": "jar",
+   "burst": false,
+   "hit": "s1:shatter",
+   "cast": [
+    {
+     "who": {
+      "skin": "c",
+      "hair": "#2a1c18",
+      "hst": "curl",
+      "tunic": "#8a6a4a",
+      "trim": "#5a3a22",
+      "cloak": "#6a5a3a"
+     },
+     "feel": "shocked",
+     "turn": "s1:shatter",
+     "to": "scared"
+    }
+   ],
+   "title": {
+    "text": "CRASH",
+    "at": "s1:shatter"
+   }
+  },
+  {
+   "at": "s2",
+   "recipe": "reveal",
+   "mood": "lamp",
+   "set": "cave",
+   "prop": "jar",
+   "cast": [
+    {
+     "who": {
+      "skin": "c",
+      "hair": "#2a1c18",
+      "hst": "curl",
+      "tunic": "#8a6a4a",
+      "trim": "#5a3a22",
+      "cloak": "#6a5a3a"
+     },
+     "feel": "shocked"
+    },
+    "shepherd1"
+   ],
+   "title": {
+    "text": "CLAY JARS",
+    "at": "s2:clay"
+   }
+  },
+  {
+   "at": "s2:scrolls",
+   "recipe": "close",
+   "mood": "lamp",
+   "set": "cave",
+   "cast": [
+    {
+     "who": {
+      "skin": "c",
+      "hair": "#2a1c18",
+      "hst": "curl",
+      "tunic": "#8a6a4a",
+      "trim": "#5a3a22",
+      "cloak": "#6a5a3a"
+     },
+     "feel": "happy",
+     "act": "hold",
+     "look": "down"
+    }
+   ],
+   "title": {
+    "text": "WRAPPED IN LINEN",
+    "at": "s2:linen",
+    "size": 110
+   }
+  },
+  {
+   "at": "s4",
+   "recipe": "page",
+   "mood": "modern",
+   "set": "room",
+   "blank": false,
+   "cast": [
+    {
+     "who": "modern0",
+     "feel": "shocked",
+     "act": "point"
+    }
+   ],
+   "title": {
+    "text": "FOR SALE",
+    "at": "s4:sale"
+   }
+  },
+  {
+   "at": "s4:new",
+   "recipe": "talk",
+   "mood": "modern",
+   "set": "room",
+   "prop": "scroll",
+   "cast": [
+    {
+     "who": "modern1",
+     "feel": "sly",
+     "talk": true,
+     "act": "offer"
+    },
+    {
+     "who": "modern2",
+     "feel": "shocked"
+    }
+   ],
+   "title": {
+    "text": "NEW YORK",
+    "at": "s4:york"
+   }
+  },
+  {
+   "at": "s5",
+   "recipe": "march",
+   "mood": "night",
+   "title": {
+    "text": "11 CAVES",
+    "at": "s5:eleven",
+    "size": 120
+   }
+  },
+  {
+   "at": "s5:about",
+   "recipe": "rain",
+   "thing": "paper",
+   "mood": "lamp",
+   "set": "lab",
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "joy",
+     "act": "open"
+    }
+   ],
+   "title": {
+    "text": "900 SCROLLS",
+    "at": "s5:nine"
+   }
+  },
+  {
+   "at": "s6",
+   "recipe": "page",
+   "mood": "lamp",
+   "set": "lab",
+   "blank": false,
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "happy",
+     "act": "teach"
+    }
+   ],
+   "title": {
+    "text": "EVERY BOOK",
+    "at": "s6:every"
+   }
+  },
+  {
+   "at": "s6:except",
+   "recipe": "question",
+   "mood": "grim",
+   "set": "lab",
+   "cast": [
+    {
+     "who": "queen",
+     "feel": "sad"
+    }
+   ],
+   "title": {
+    "text": "NOT ESTHER",
+    "at": "s6:esther"
+   }
+  },
+  {
+   "at": "s7",
+   "recipe": "reveal",
+   "mood": "gold",
+   "set": "lab",
+   "prop": "scroll",
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "joy"
+    }
+   ],
+   "title": {
+    "text": "ISAIAH",
+    "at": "s7:isaiah"
+   }
+  },
+  {
+   "at": "s7:all",
+   "recipe": "count",
+   "count": 66,
+   "label": "CHAPTERS",
+   "mood": "gold",
+   "set": "lab",
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "proud"
+    }
+   ]
+  },
+  {
+   "at": "s7:copied",
+   "recipe": "close",
+   "mood": "lamp",
+   "set": "room",
+   "cast": [
+    {
+     "who": "monk",
+     "feel": "calm",
+     "act": "hold",
+     "look": "down"
+    }
+   ],
+   "title": {
+    "text": "BEFORE JESUS",
+    "at": "s7:before"
+   }
+  },
+  {
+   "at": "s8",
+   "recipe": "page",
+   "mood": "lamp",
+   "set": "lab",
+   "blank": false,
+   "cast": [
+    {
+     "who": "monk",
+     "feel": "calm",
+     "act": "teach"
+    }
+   ],
+   "title": {
+    "text": "AD 1000",
+    "at": "s8:one",
+    "size": 120
+   }
+  },
+  {
+   "at": "s9",
+   "recipe": "question",
+   "mood": "night",
+   "set": "lab",
+   "silence": true,
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "worried"
+    }
+   ],
+   "title": {
+    "text": "HOW MUCH CHANGED?",
+    "at": "s9:changed",
+    "size": 100
+   }
+  },
+  {
+   "at": "s10",
+   "recipe": "talk",
+   "mood": "lamp",
+   "set": "lab",
+   "prop": "scroll",
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "calm",
+     "talk": true,
+     "act": "teach"
+    },
+    {
+     "who": "modern2",
+     "feel": "worried",
+     "turn": "s10:same",
+     "to": "shocked"
+    }
+   ],
+   "title": {
+    "text": "MOSTLY SPELLING",
+    "at": "s10:spelling"
+   }
+  },
+  {
+   "at": "s10:but",
+   "recipe": "close",
+   "mood": "gold",
+   "set": "lab",
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "joy",
+     "look": "camera"
+    }
+   ],
+   "title": {
+    "text": "LARGELY THE SAME",
+    "at": "s10:same",
+    "size": 110
+   }
+  },
+  {
+   "at": "s11",
+   "recipe": "talk",
+   "mood": "lamp",
+   "set": "lab",
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "angry",
+     "talk": true,
+     "act": "point"
+    },
+    {
+     "who": "monk",
+     "feel": "angry",
+     "talk": true,
+     "act": "stop"
+    }
+   ],
+   "title": "STILL DEBATED"
+  },
+  {
+   "at": "s12",
+   "recipe": "walk",
+   "mood": "dawn",
+   "set": "desert",
+   "style": "solemn",
+   "cast": [
+    {
+     "who": {
+      "skin": "c",
+      "hair": "#2a1c18",
+      "hst": "curl",
+      "tunic": "#8a6a4a",
+      "trim": "#5a3a22",
+      "cloak": "#6a5a3a"
+     },
+     "feel": "calm"
+    }
+   ],
+   "title": {
+    "text": "2,000 YEARS",
+    "at": "s12:two"
+   }
+  },
+  {
+   "at": "s12:says",
+   "recipe": "reveal",
+   "mood": "gold",
+   "set": "cave",
+   "prop": "scroll",
+   "cast": [
+    {
+     "who": {
+      "skin": "c",
+      "hair": "#2a1c18",
+      "hst": "curl",
+      "tunic": "#8a6a4a",
+      "trim": "#5a3a22",
+      "cloak": "#6a5a3a"
+     },
+     "feel": "joy"
+    }
+   ],
+   "title": {
+    "text": "SAME WORDS",
+    "at": "s12:same"
+   }
+  }
+ ]
+}

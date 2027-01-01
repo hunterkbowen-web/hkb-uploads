@@ -27,7 +27,7 @@
 "text": "TWO OF THEIR NAMES",
 "at": "h1:names:2"
 },
-"prop": "papyrus",
+"prop": "seal",
 "burst": false
 },
 {
@@ -223,7 +223,7 @@
 },
 {
 "at": "s6:tiny",
-"recipe": "reveal",
+"recipe": "artifact",
 "mood": "gold",
 "set": "city",
 "cast": [
@@ -236,7 +236,7 @@
 "text": "JEHUCAL",
 "at": "s7:jehucal"
 },
-"prop": "papyrus"
+"prop": "seal"
 },
 {
 "at": "s8",
@@ -253,7 +253,7 @@
 "text": "GEDALIAH",
 "at": "s8:gedaliah"
 },
-"prop": "papyrus",
+"prop": "seal",
 "burst": false
 },
 {
