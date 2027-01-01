@@ -1,0 +1,404 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "calm"
+}
+],
+"title": "WRITTEN IN JAIL"
+},
+{
+"at": "h1:was",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "A BEST-SELLER",
+"at": "h1:jail"
+},
+"prop": "book"
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "STOP PREACHING?",
+"at": "h2:preaching"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "A TINKER",
+"at": "s1:tinker"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:fixing",
+"recipe": "close",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "POTS AND PANS",
+"at": "s1:pans"
+}
+},
+{
+"at": "s2",
+"recipe": "shadow",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "A LONG STRUGGLE",
+"at": "s2:struggle"
+}
+},
+{
+"at": "s2:he",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "proud",
+"act": "teach"
+}
+],
+"title": {
+"text": "PREACHING",
+"at": "s2:preaching"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "BANNED, 1660",
+"at": "s3:banned"
+},
+"blank": false
+},
+{
+"at": "s4",
+"recipe": "march",
+"mood": "night",
+"set": "village",
+"title": {
+"text": "ARRESTED",
+"at": "s4:arrested"
+}
+},
+{
+"at": "s4:he:2",
+"recipe": "talk",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "elder1",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "JUST PROMISE",
+"at": "s4:promised"
+}
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "HE REFUSED",
+"at": "s5:refused"
+}
+},
+{
+"at": "s5:twelve",
+"recipe": "count",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "calm"
+}
+],
+"count": 12,
+"label": "YEARS"
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "woman0",
+"feel": "sad"
+},
+{
+"who": "kid1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "HIS FAMILY",
+"at": "s6:children"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s7",
+"recipe": "rain",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "MAKING LACES",
+"at": "s7:shoelaces"
+},
+"thing": "paper"
+},
+{
+"at": "s8",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4030",
+"hst": "long",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "THE PILGRIM'S PROGRESS",
+"at": "s8:progress"
+},
+"prop": "book"
+},
+{
+"at": "s9",
+"recipe": "walk",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "disciple2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "A HEAVY BURDEN",
+"at": "s9:burden"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s9:traveling",
+"recipe": "close",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "disciple2",
+"feel": "joy",
+"look": "up"
+}
+],
+"title": {
+"text": "THE CELESTIAL CITY",
+"at": "s9:city"
+}
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "modern",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "200+ LANGUAGES",
+"at": "s10:languages"
+},
+"crowdDo": "cheer"
+}
+]
+}

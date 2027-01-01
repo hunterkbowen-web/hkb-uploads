@@ -1,0 +1,13 @@
+# capernaum. Thu Mar 11, 10:00 AM Eastern.
+h1 | Under a modern church by the Sea of Galilee lies an ordinary house. Early Christians scratched prayers on its walls. | pause .3 | speed .95
+h2 | Some think it was Peter's home. | pause .45
+s1 | The Gospels say Jesus made Capernaum his base, a fishing town on the Sea of Galilee. | pause .35
+s2 | Mark says he healed Peter's mother-in-law in Peter's house there. | pause .4
+s3 | In the nineteen sixties, Franciscan archaeologists dug under the ruins of an eight-sided church. | pause .4
+s4 | Beneath it was a simple house from the first century, made of black basalt stone. | pause .4
+s5 | One room was changed in a special way. Its walls were plastered, again and again, unlike ordinary homes. | pause .45
+s6 | Over a hundred marks were scratched into the plaster, in Greek, Aramaic and other languages, including the names Jesus and Lord. | pause .45
+s7 | It looks like a house church, used for centuries before the big church was built over it. | pause .4
+s8 | A pilgrim in the three eighties wrote that the house of Peter in Capernaum had been made into a church. | pause .45
+s9 | No sign says Peter lived here. But early Christians clearly believed he did. | pause .4
+s10 | Today, a modern church hovers above it, with a glass floor. | pause .2 | speed .95

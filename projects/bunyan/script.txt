@@ -1,0 +1,13 @@
+# bunyan. Tue Mar 9, 10:00 AM Eastern.
+h1 | One of the best-selling books in English history was started by a tinker in jail. | pause .3 | speed .95
+h2 | He could have walked free any day. He just had to stop preaching. | pause .45
+s1 | John Bunyan was a poor tinker in England, fixing pots and pans. He had little schooling. | pause .4
+s2 | After a long, anxious struggle over faith, he started preaching to ordinary people. | pause .4
+s3 | But in sixteen sixty, preaching outside the official Church of England was banned. | pause .4
+s4 | Bunyan was arrested. He was told he could go home if he promised not to preach. | pause .4
+s5 | He refused. He spent about twelve years in the Bedford jail. | pause .4
+s6 | His wife and four children struggled without him. His oldest daughter, Mary, was blind. | pause .45
+s7 | In prison, he made shoelaces to support them, and he wrote. | pause .4
+s8 | Later, probably during a second short stay in jail, he began The Pilgrim's Progress. | pause .4
+s9 | It's the story of a man named Christian, carrying a heavy burden, traveling to the Celestial City. | pause .45
+s10 | It's been translated into over two hundred languages. Not bad for a tinker. | pause .2 | speed .95

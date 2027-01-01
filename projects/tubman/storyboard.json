@@ -1,0 +1,458 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "curl",
+"tunic": "#5a4a6a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "calm"
+},
+{
+"who": "man3",
+"feel": "worried"
+}
+],
+"title": "THROUGH THE DARK",
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "h1:and",
+"recipe": "close",
+"mood": "lamp",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "curl",
+"tunic": "#5a4a6a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "NEVER LOST A PASSENGER",
+"at": "h1:passenger"
+}
+},
+{
+"at": "h2",
+"recipe": "rain",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "curl",
+"tunic": "#5a4a6a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"look": "up"
+}
+],
+"title": {
+"text": "GOD TOLD HER",
+"at": "h2:go"
+},
+"thing": "star"
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "curl",
+"tunic": "#5a4a6a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "sad"
+}
+],
+"count": 1822,
+"label": "AROUND"
+},
+{
+"at": "s1:in",
+"recipe": "shadow",
+"mood": "night",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "curl",
+"tunic": "#5a4a6a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "HARRIET TUBMAN",
+"at": "s1:tubman"
+}
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "fire",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "curl",
+"tunic": "#5a4a6a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A HEAVY WEIGHT",
+"at": "s2:weight"
+}
+},
+{
+"at": "s2:for",
+"recipe": "rain",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "curl",
+"tunic": "#5a4a6a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"look": "up"
+}
+],
+"title": {
+"text": "VISIONS",
+"at": "s2:visions"
+},
+"thing": "star"
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "curl",
+"tunic": "#5a4a6a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "MESSAGES FROM GOD",
+"at": "s3:god"
+},
+"blank": false
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "curl",
+"tunic": "#5a4a6a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "ESCAPE, 1849",
+"at": "s4:escaped"
+},
+"style": "hurry",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "walk",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "curl",
+"tunic": "#5a4a6a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "SHE WENT BACK",
+"at": "s5:back"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s6",
+"recipe": "count",
+"mood": "lamp",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "curl",
+"tunic": "#5a4a6a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "proud"
+}
+],
+"count": 70,
+"label": "PEOPLE FREED"
+},
+{
+"at": "s6:and",
+"recipe": "talk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "curl",
+"tunic": "#5a4a6a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "woman1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "DIRECTIONS",
+"at": "s6:directions"
+}
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "curl",
+"tunic": "#5a4a6a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "SPIRITUALS AS SIGNALS",
+"at": "s7:signals"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s7:sang",
+"recipe": "close",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "curl",
+"tunic": "#5a4a6a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "SAFE OR HIDDEN",
+"at": "s7:hidden"
+}
+},
+{
+"at": "s8",
+"recipe": "march",
+"mood": "storm",
+"set": "plain",
+"title": {
+"text": "THE CIVIL WAR",
+"at": "s8:war"
+}
+},
+{
+"at": "s8:that",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "curl",
+"tunic": "#5a4a6a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "joy",
+"act": "cheer"
+}
+],
+"title": {
+"text": "700 FREED",
+"at": "s8:hundred"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s9",
+"recipe": "shadow",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "curl",
+"tunic": "#5a4a6a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "MARCH 10, 1913",
+"at": "s9:thirteen"
+}
+},
+{
+"at": "s9:her",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "curl",
+"tunic": "#5a4a6a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "I GO TO PREPARE A PLACE",
+"at": "s9:prepare"
+}
+},
+{
+"at": "s10",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy"
+},
+{
+"who": "man3",
+"feel": "happy"
+},
+{
+"who": "kid1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "LEADING PEOPLE HOME",
+"at": "s10:home"
+},
+"style": "walk",
+"crowd": false
+}
+]
+}

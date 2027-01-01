@@ -1,0 +1,13 @@
+# centurion. Fri Mar 12, 10:00 AM Eastern.
+h1 | He was in charge of the soldiers who crucified Jesus. Then he said something no one expected. | pause .3 | speed .95
+h2 | Around the Cross, episode seven. | pause .45
+s1 | A centurion commanded about eighty men. This one led the squad at the cross. | pause .35
+s2 | He had likely seen many executions. He stood facing Jesus, and watched him die. | pause .4
+s3 | Mark says when he saw how Jesus breathed his last, he said: truly this man was the Son of God. | pause .45
+s4 | Luke puts it differently: surely this was a righteous man. | pause .4
+s5 | Matthew says the centurion and his men were terrified, after an earthquake shook the ground. | pause .45
+s6 | In Mark's Gospel, it's the first time a human being calls Jesus the Son of God, and it's a Roman soldier. | pause .45
+s7 | The Gospels never give his name. | pause .35
+s8 | Later legend calls him Longinus, and mixes him with the soldier who pierced Jesus's side with a spear. | pause .45
+s9 | Some traditions say he became a believer. There's no way to know. | pause .4
+s10 | Next Friday: the rich man who asked Pilate for the body. | pause .2 | speed .95

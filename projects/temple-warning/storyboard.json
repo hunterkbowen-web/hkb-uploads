@@ -1,0 +1,307 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "guard0",
+"feel": "angry"
+}
+],
+"title": "KEEP OUT OR DIE",
+"prop": "papyrus"
+},
+{
+"at": "h1:it",
+"recipe": "shadow",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": "guard1",
+"feel": "angry"
+}
+],
+"title": {
+"text": "YOU WILL DIE",
+"at": "h1:die"
+}
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a6a4a",
+"trim": "#e0d8c4",
+"cloak": "#5a3a2a"
+},
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "PAUL NEARLY WAS",
+"at": "h2:killed"
+}
+},
+{
+"at": "s1",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "HEROD'S TEMPLE",
+"at": "s1:temple"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s1:open",
+"recipe": "walk",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "man0",
+"feel": "happy"
+},
+{
+"who": "woman1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "OPEN TO EVERYONE",
+"at": "s1:gentiles"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "shadow",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "guard0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A LOW WALL",
+"at": "s2:wall"
+}
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "JOSEPHUS",
+"at": "s3:josephus"
+},
+"blank": false
+},
+{
+"at": "s4",
+"recipe": "count",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 1871,
+"label": "AD"
+},
+{
+"at": "s4:charles",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "CLERMONT-GANNEAU",
+"at": "s4:clermont-ganneau"
+},
+"prop": "chest"
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "guard1",
+"feel": "angry",
+"look": "camera"
+}
+],
+"title": {
+"text": "NO FOREIGNER MAY ENTER",
+"at": "s5:enter"
+}
+},
+{
+"at": "s5:whoever",
+"recipe": "rain",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": "man1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE DEATH THAT FOLLOWS",
+"at": "s5:follows"
+},
+"thing": "paper"
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "ACTS 21",
+"at": "s6:acts"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s7",
+"recipe": "march",
+"mood": "day",
+"set": "temple",
+"title": {
+"text": "ROMAN SOLDIERS",
+"at": "s7:soldiers"
+}
+},
+{
+"at": "s8",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "long",
+"tunic": "#8a6a4a",
+"trim": "#e0d8c4",
+"cloak": "#5a3a2a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THE DIVIDING WALL",
+"at": "s8:wall"
+},
+"blank": false
+},
+{
+"at": "s8:readers",
+"recipe": "talk",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "man0",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THAT WALL",
+"at": "s8:meant"
+}
+},
+{
+"at": "s9",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A SECOND COPY, 1935",
+"at": "s9:thirty-five"
+}
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "modern",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "ISTANBUL",
+"at": "s10:istanbul"
+},
+"crowdDo": "murmur"
+}
+]
+}

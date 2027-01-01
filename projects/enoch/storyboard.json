@@ -1,0 +1,345 @@
+{
+"shots": [
+{
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "hold"
+}
+],
+"title": "QUOTED IN THE BIBLE",
+"blank": false
+},
+{
+"at": "h1:so",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NOT IN YOURS?",
+"at": "h1:bibles"
+}
+},
+{
+"at": "h2",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "ONE CHURCH HAS IT",
+"at": "h2:church"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "long",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a4a",
+"age": 1
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "ENOCH WALKED WITH GOD",
+"at": "s1:god"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s1:and",
+"recipe": "rain",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "long",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a4a",
+"age": 1
+},
+"feel": "joy",
+"look": "up"
+}
+],
+"title": {
+"text": "GOD TOOK HIM",
+"at": "s1:took"
+},
+"thing": "star"
+},
+{
+"at": "s2",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE BOOK OF ENOCH",
+"at": "s2:enoch"
+},
+"prop": "scroll"
+},
+{
+"at": "s2:about",
+"recipe": "shadow",
+"mood": "fire",
+"set": "plain",
+"cast": [
+{
+"who": "man1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "FALLEN ANGELS, GIANTS",
+"at": "s2:giants"
+}
+},
+{
+"at": "s3",
+"recipe": "count",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm"
+}
+],
+"count": 300,
+"label": "BC"
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "cave",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE DEAD SEA SCROLLS",
+"at": "s4:scrolls"
+},
+"prop": "papyrus"
+},
+{
+"at": "s4:so",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "READ IN JESUS'S DAY",
+"at": "s4:day"
+}
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "disciple3",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "JUDE QUOTES IT",
+"at": "s5:quotes"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "SOME SAID SCRIPTURE",
+"at": "s6:scripture"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s6:but",
+"recipe": "close",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "MOST SAID NO",
+"at": "s6:not"
+}
+},
+{
+"at": "s7",
+"recipe": "shadow",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "sad"
+}
+],
+"title": {
+"text": "LOST IN THE WEST",
+"at": "s7:lost"
+}
+},
+{
+"at": "s8",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+},
+{
+"who": "elder0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "EXCEPT ETHIOPIA",
+"at": "s8:ethiopia"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s8:the",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "THE WHOLE BOOK",
+"at": "s8:book"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s8:ge'ez",
+"recipe": "close",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "IN GE'EZ",
+"at": "s8:ge'ez"
+}
+},
+{
+"at": "s9",
+"recipe": "march",
+"mood": "day",
+"set": "desert",
+"title": {
+"text": "JAMES BRUCE, 1773",
+"at": "s9:bruce"
+}
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "ONE CHURCH'S BIBLE",
+"at": "s10:bible:2"
+}
+}
+]
+}

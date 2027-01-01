@@ -1,0 +1,13 @@
+# tubman. Wed Mar 10, 10:00 AM Eastern.
+h1 | She led enslaved people to freedom through the dark, and said she never lost a passenger. | pause .3 | speed .95
+h2 | She said God told her where to go. | pause .45
+s1 | Harriet Tubman was born into slavery in Maryland, around eighteen twenty-two. | pause .35
+s2 | As a teenager, she was hit in the head with a heavy weight. For the rest of her life, she had spells and vivid visions. | pause .45
+s3 | She saw them as messages from God. Her faith was deep, and very practical. | pause .4
+s4 | In eighteen forty-nine, she escaped north, alone, to Philadelphia. | pause .4
+s5 | Then she went back. Again and again, she returned to guide others out. | pause .4
+s6 | She led about seventy people to freedom, including her own family, and gave directions to dozens more. | pause .45
+s7 | She used spirituals as signals, sang to say it was safe or to stay hidden, and traveled mostly by night. | pause .45
+s8 | In the Civil War, she guided a raid on the Combahee River that freed around seven hundred people. | pause .45
+s9 | She died on March tenth, nineteen thirteen. Her last words, friends said, were: I go to prepare a place for you. | pause .45
+s10 | Words from Jesus, at the end of a life spent leading people home. | pause .2 | speed .95

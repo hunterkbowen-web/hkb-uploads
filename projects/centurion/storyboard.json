@@ -1,0 +1,383 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "calm"
+}
+],
+"title": "IN CHARGE"
+},
+{
+"at": "h1:then",
+"recipe": "close",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "NO ONE EXPECTED IT",
+"at": "h1:expected"
+}
+},
+{
+"at": "h2",
+"recipe": "march",
+"mood": "dawn",
+"set": "city",
+"title": {
+"text": "AROUND THE CROSS, EP. 7",
+"at": "h2:seven"
+}
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "lamp",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "proud"
+}
+],
+"count": 80,
+"label": "MEN"
+},
+{
+"at": "s1:this",
+"recipe": "walk",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "calm"
+},
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE SQUAD AT THE CROSS",
+"at": "s1:cross"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "question",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "MANY EXECUTIONS",
+"at": "s2:executions"
+}
+},
+{
+"at": "s2:he:2",
+"recipe": "shadow",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "HE WATCHED",
+"at": "s2:die"
+}
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "disciple2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "MARK SAYS",
+"at": "s3:mark"
+},
+"blank": false
+},
+{
+"at": "s3:truly",
+"recipe": "close",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "TRULY THE SON OF GOD",
+"at": "s3:god"
+}
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "disciple2",
+"feel": "calm",
+"talk": true
+},
+{
+"who": "elder1",
+"feel": "calm",
+"talk": true
+}
+],
+"title": {
+"text": "A RIGHTEOUS MAN",
+"at": "s4:righteous"
+}
+},
+{
+"at": "s5",
+"recipe": "rain",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": "soldier0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "AN EARTHQUAKE",
+"at": "s5:earthquake"
+},
+"thing": "paper"
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "THE FIRST HUMAN TO SAY IT",
+"at": "s6:human"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s6:and",
+"recipe": "close",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#8a2a2a",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "A ROMAN SOLDIER",
+"at": "s6:soldier"
+}
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NO NAME",
+"at": "s7:name"
+}
+},
+{
+"at": "s8",
+"recipe": "page",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "LONGINUS?",
+"at": "s8:longinus"
+},
+"blank": false
+},
+{
+"at": "s8:and",
+"recipe": "reveal",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": "soldier1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE SPEAR",
+"at": "s8:spear"
+},
+"prop": "sword"
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "calm",
+"talk": true
+}
+],
+"title": {
+"text": "A BELIEVER?",
+"at": "s9:believer"
+}
+},
+{
+"at": "s10",
+"recipe": "walk",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NEXT: THE BODY",
+"at": "s10:body"
+},
+"style": "solemn",
+"crowd": false
+}
+]
+}

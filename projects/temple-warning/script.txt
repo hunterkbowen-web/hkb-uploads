@@ -1,0 +1,13 @@
+# temple-warning. Mon Mar 8, 10:00 AM Eastern.
+h1 | This stone once stood in the Temple in Jerusalem. It warned foreigners: go past this point, and you will die. | pause .3 | speed .95
+h2 | Paul was nearly killed over it. | pause .45
+s1 | Herod's Temple had a huge outer courtyard, open to everyone, Jews and Gentiles. | pause .35
+s2 | But a low wall surrounded the inner courts. Only Jews could go further. | pause .4
+s3 | The historian Josephus said signs along that wall warned foreigners, in Greek and Latin. | pause .4
+s4 | In eighteen seventy-one, a French scholar, Charles Clermont-Ganneau, found one of them in Jerusalem. | pause .4
+s5 | In Greek, it says no foreigner may enter. Whoever is caught will have himself to blame for the death that follows. | pause .45
+s6 | In the book of Acts, a crowd in the Temple accused Paul of bringing a Gentile past that line. | pause .45
+s7 | They dragged him out and tried to kill him, until Roman soldiers stepped in. | pause .4
+s8 | And when Paul wrote that Christ broke down the dividing wall between Jews and Gentiles, readers would have known which wall he meant. | pause .45
+s9 | A second, broken copy of the sign was found in nineteen thirty-five. | pause .4
+s10 | The first is now in Istanbul, in the Archaeology Museum. | pause .2 | speed .95

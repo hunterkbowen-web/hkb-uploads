@@ -1,0 +1,13 @@
+# brother-andrew. Sat Mar 13, 10:00 AM Eastern.
+h1 | He drove a car full of Bibles to a Communist border checkpoint, and prayed the guards wouldn't see them. | pause .3 | speed .95
+h2 | They called him God's smuggler. | pause .45
+s1 | Andrew van der Bijl was a Dutch kid who dreamed of being a spy. | pause .35
+s2 | He joined the army, was wounded in Indonesia, and came home angry and lost. | pause .4
+s3 | He became a Christian, went to Bible school, and in nineteen fifty-five, visited a youth event in Communist Poland. | pause .45
+s4 | He found churches that had almost no Bibles, and Bibles were hard to bring in. | pause .4
+s5 | So he started driving a small blue car across the Iron Curtain, loaded with hidden Bibles. | pause .45
+s6 | His famous prayer at the border: Lord, you once made blind eyes see. Now make seeing eyes blind. | pause .45
+s7 | He says the guards often waved him through without opening the bags in plain sight. | pause .45
+s8 | His book, God's Smuggler, came out in nineteen sixty-seven and sold millions. | pause .4
+s9 | His group, Open Doors, still supports Christians under persecution today. | pause .4
+s10 | He died in twenty twenty-two, at ninety-four. The spy dream came true, sort of. | pause .2 | speed .95

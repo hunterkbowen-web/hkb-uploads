@@ -1,0 +1,325 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "lamp",
+"set": "village",
+"cast": [
+{
+"who": "monk",
+"feel": "shocked"
+}
+],
+"title": "AN ORDINARY HOUSE",
+"prop": "chest"
+},
+{
+"at": "h1:early",
+"recipe": "rain",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "PRAYERS ON THE WALLS",
+"at": "h1:walls"
+},
+"thing": "paper"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "fisher0",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "PETER'S HOME?",
+"at": "h2:home"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "open",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+},
+{
+"who": "fisher0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "CAPERNAUM",
+"at": "s1:capernaum"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"talk": true,
+"act": "bless"
+},
+{
+"who": "woman2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "PETER'S MOTHER-IN-LAW",
+"at": "s2:mother-in-law"
+}
+},
+{
+"at": "s3",
+"recipe": "count",
+"mood": "night",
+"set": "village",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"count": 1968,
+"label": "AD"
+},
+{
+"at": "s3:dug",
+"recipe": "walk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+},
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "AN EIGHT-SIDED CHURCH",
+"at": "s3:church"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "BLACK BASALT",
+"at": "s4:basalt"
+},
+"prop": "chest"
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A SPECIAL ROOM",
+"at": "s5:way"
+}
+},
+{
+"at": "s5:its",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "PLASTERED AGAIN AND AGAIN",
+"at": "s5:again:2"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "rain",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "100+ MARKS",
+"at": "s6:marks"
+},
+"thing": "paper"
+},
+{
+"at": "s6:including",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "joy",
+"look": "camera"
+}
+],
+"title": {
+"text": "JESUS, LORD",
+"at": "s6:lord"
+}
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "disciple1",
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "A HOUSE CHURCH",
+"at": "s7:church"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s8",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "woman0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A PILGRIM, 380S",
+"at": "s8:pilgrim"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s8:house",
+"recipe": "talk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "woman0",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "MADE INTO A CHURCH",
+"at": "s8:church"
+}
+},
+{
+"at": "s9",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO SIGN",
+"at": "s9:sign"
+}
+},
+{
+"at": "s9:but",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THEY BELIEVED IT",
+"at": "s9:believed"
+}
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "modern",
+"set": "temple",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "A GLASS FLOOR",
+"at": "s10:floor"
+},
+"crowdDo": "murmur"
+}
+]
+}
