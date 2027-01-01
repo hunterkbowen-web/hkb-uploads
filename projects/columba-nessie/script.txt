@@ -1,0 +1,13 @@
+# columba-nessie. Wed Jan 20, 5:00 PM Eastern (TikTok only).
+h1 | The first written story of the Loch Ness monster is about a saint. | pause .3 | speed .95
+h2 | And he told it to go away. | pause .45
+s1 | In the five hundreds, an Irish monk named Columba sailed to Scotland to preach to the Picts. | pause .4
+s2 | About a hundred years later, the abbot Adomnán wrote the Life of Columba. | pause .4
+s3 | In it, Columba reaches the River Ness and finds people burying a man, killed by a water beast. | pause .4
+s4 | Columba tells one of his monks to swim across and fetch a boat. | pause .35
+s5 | The beast rises and rushes at the swimmer with a great roar, its mouth wide open. | pause .45
+s6 | Columba raises his hand, makes the sign of the cross, and commands it: go no further. Do not touch the man. | pause .45
+s7 | Adomnán says the beast fled in terror, as if dragged back by ropes, and the pagans watching praised the God of the Christians. | pause .45
+s8 | It's the river, not the loch. And Adomnán wrote to show Columba's holiness, not to report a dinosaur. | pause .4
+s9 | The modern Nessie craze only began in nineteen thirty-three. | pause .4
+s10 | But its oldest story ends with a monk telling it no. | pause .2 | speed .95

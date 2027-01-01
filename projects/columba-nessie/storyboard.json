@@ -1,0 +1,358 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": "fisher0",
+"feel": "scared"
+}
+],
+"title": "THE FIRST NESSIE"
+},
+{
+"at": "h2",
+"recipe": "talk",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#a05a2a",
+"hst": "bald",
+"tunic": "#ece6d6",
+"trim": "#8a6a4a",
+"cloak": "#6a5a4a"
+},
+"feel": "angry",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "fisher0",
+"feel": "scared"
+}
+],
+"title": {
+"text": "GO AWAY",
+"at": "h2:away"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#a05a2a",
+"hst": "bald",
+"tunic": "#ece6d6",
+"trim": "#8a6a4a",
+"cloak": "#6a5a4a"
+},
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "COLUMBA",
+"at": "s1:columba"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:to",
+"recipe": "crowd",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "THE PICTS",
+"at": "s1:picts"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "ADOMNÁN",
+"at": "s2:abbot"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": "man0",
+"feel": "sad"
+},
+{
+"who": "woman0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "THE RIVER NESS",
+"at": "s3:ness"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s3:killed",
+"recipe": "shadow",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "man2",
+"feel": "scared"
+}
+],
+"title": {
+"text": "A WATER BEAST",
+"at": "s3:beast"
+}
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#a05a2a",
+"hst": "bald",
+"tunic": "#ece6d6",
+"trim": "#8a6a4a",
+"cloak": "#6a5a4a"
+},
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "monk",
+"feel": "worried"
+}
+],
+"title": {
+"text": "SWIM ACROSS",
+"at": "s4:swim"
+}
+},
+{
+"at": "s5",
+"recipe": "rain",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "scared"
+}
+],
+"title": {
+"text": "A GREAT ROAR",
+"at": "s5:roar"
+},
+"thing": "question"
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#a05a2a",
+"hst": "bald",
+"tunic": "#ece6d6",
+"trim": "#8a6a4a",
+"cloak": "#6a5a4a"
+},
+"feel": "angry",
+"look": "camera",
+"act": "stop"
+}
+],
+"title": {
+"text": "THE SIGN OF THE CROSS",
+"at": "s6:cross"
+}
+},
+{
+"at": "s6:go",
+"recipe": "talk",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#a05a2a",
+"hst": "bald",
+"tunic": "#ece6d6",
+"trim": "#8a6a4a",
+"cloak": "#6a5a4a"
+},
+"feel": "proud",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "monk",
+"feel": "scared"
+}
+],
+"title": {
+"text": "GO NO FURTHER",
+"at": "s6:further"
+}
+},
+{
+"at": "s7",
+"recipe": "leave",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": "fisher1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "IT FLED",
+"at": "s7:fled"
+}
+},
+{
+"at": "s7:and",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "man1",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "THEY PRAISED GOD",
+"at": "s7:christians"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "THE RIVER, NOT THE LOCH",
+"at": "s8:loch"
+}
+},
+{
+"at": "s8:and",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NOT A DINOSAUR",
+"at": "s8:dinosaur"
+}
+},
+{
+"at": "s9",
+"recipe": "count",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy"
+}
+],
+"count": 1933,
+"label": "AD"
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#a05a2a",
+"hst": "bald",
+"tunic": "#ece6d6",
+"trim": "#8a6a4a",
+"cloak": "#6a5a4a"
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "TOLD NO",
+"at": "s10:no"
+}
+}
+]
+}

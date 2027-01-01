@@ -1,0 +1,331 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "man0",
+"feel": "worried"
+}
+],
+"title": "DIGGING IN THE DARK"
+},
+{
+"at": "h1:two",
+"recipe": "close",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "man1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "FROM BOTH ENDS",
+"at": "h1:other"
+}
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "man0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A NOTE",
+"at": "h2:note"
+},
+"prop": "scroll"
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "2 KINGS 20",
+"at": "s1:kings"
+},
+"blank": false
+},
+{
+"at": "s1:and",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "WATER INTO JERUSALEM",
+"at": "s1:jerusalem"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s2",
+"recipe": "march",
+"mood": "fire",
+"set": "desert",
+"title": {
+"text": "ASSYRIA IS COMING",
+"at": "s2:siege"
+}
+},
+{
+"at": "s2:without",
+"recipe": "shadow",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "king",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO WATER, NO CITY",
+"at": "s2:out"
+}
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "500+ METERS",
+"at": "s3:meters"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s4",
+"recipe": "count",
+"mood": "day",
+"set": "cave",
+"cast": [
+{
+"who": "kid1",
+"feel": "shocked"
+}
+],
+"count": 1880,
+"label": "AD"
+},
+{
+"at": "s4:spotted",
+"recipe": "reveal",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "kid1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "WRITING ON THE WALL",
+"at": "s4:wall"
+},
+"prop": "book"
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "man0",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "THREE CUBITS TO GO",
+"at": "s5:go"
+},
+"blank": false
+},
+{
+"at": "s5:a",
+"recipe": "close",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "man1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "A VOICE",
+"at": "s5:voice"
+}
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "man0",
+"feel": "joy",
+"act": "cheer"
+}
+],
+"title": {
+"text": "PICK AGAINST PICK",
+"at": "s6:pick:2"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO NAME",
+"at": "s7:hezekiah"
+}
+},
+{
+"at": "s7:and",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "CENTURIES LATER?",
+"at": "s7:later"
+}
+},
+{
+"at": "s8",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 2003,
+"label": "AD"
+},
+{
+"at": "s8:carbon-dated",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ABOUT 700 BC",
+"at": "s8:seven"
+},
+"prop": "chest"
+},
+{
+"at": "s9",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "kid0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ISTANBUL",
+"at": "s9:istanbul"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s9:you",
+"recipe": "walk",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy"
+},
+{
+"who": "kid1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "STILL OPEN",
+"at": "s9:today"
+},
+"style": "walk",
+"crowd": false
+}
+]
+}

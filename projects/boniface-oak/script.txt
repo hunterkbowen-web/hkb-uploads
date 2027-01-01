@@ -1,0 +1,13 @@
+# boniface-oak. Mon Jan 18, 5:00 PM Eastern (TikTok only).
+h1 | An English missionary walked up to the sacred tree of the god Thor, and started chopping. | pause .3 | speed .95
+h2 | The crowd waited for lightning. | pause .45
+s1 | Around AD seven twenty-three, a monk named Boniface was preaching in Hesse, in what's now central Germany. | pause .4
+s2 | Near the village of Geismar stood a giant oak, sacred to Donar, the German name for Thor. | pause .4
+s3 | His first biographer, Willibald, says a crowd of pagans gathered and cursed him as he swung the axe. | pause .4
+s4 | They expected their god to strike him dead. | pause .4
+s5 | Instead, Willibald writes, the great oak crashed down and split into four pieces. | pause .45
+s6 | He says many who had cursed stopped and believed, and Boniface used the wood to build a chapel to Saint Peter. | pause .45
+s7 | Willibald wrote a few decades later and admired Boniface, so some details may have grown. | pause .4
+s8 | A much later legend says a fir tree grew in the oak's place and became the first Christmas tree. No early source says that. | pause .45
+s9 | Boniface kept preaching for about thirty more years, until he was killed in Frisia in seven fifty-four. | pause .4
+s10 | Today he's called the apostle of the Germans. | pause .2 | speed .95

@@ -1,0 +1,359 @@
+{
+"shots": [
+{
+"recipe": "throw",
+"mood": "storm",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8a46a",
+"hst": "bald",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a3a"
+},
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": "THOR'S OAK",
+"thing": "paper"
+},
+{
+"at": "h2",
+"recipe": "crowd",
+"mood": "grim",
+"set": "garden",
+"cast": [
+{
+"who": "man3",
+"feel": "scared",
+"act": "open"
+}
+],
+"title": {
+"text": "WAITING FOR LIGHTNING",
+"at": "h2:lightning"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8a46a",
+"hst": "bald",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a3a"
+},
+"feel": "calm"
+}
+],
+"count": 723,
+"label": "AD"
+},
+{
+"at": "s1:was",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8a46a",
+"hst": "bald",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a3a"
+},
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BONIFACE",
+"at": "s1:boniface"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "rain",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": "man1",
+"feel": "proud"
+}
+],
+"title": {
+"text": "SACRED TO THOR",
+"at": "s2:thor"
+},
+"thing": "star"
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "WILLIBALD",
+"at": "s3:willibald"
+},
+"blank": false
+},
+{
+"at": "s3:cursed",
+"recipe": "crowd",
+"mood": "blood",
+"set": "garden",
+"cast": [
+{
+"who": "man2",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "CURSED",
+"at": "s3:cursed"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s4",
+"recipe": "shadow",
+"mood": "storm",
+"set": "garden",
+"cast": [
+{
+"who": "man0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "STRIKE HIM DEAD",
+"at": "s4:dead"
+}
+},
+{
+"at": "s5",
+"recipe": "throw",
+"mood": "fire",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8a46a",
+"hst": "bald",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a3a"
+},
+"feel": "proud",
+"act": "stop"
+}
+],
+"title": {
+"text": "IT FELL",
+"at": "s5:crashed"
+},
+"thing": "paper"
+},
+{
+"at": "s5:split",
+"recipe": "close",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": "man1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "FOUR PIECES",
+"at": "s5:four"
+}
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8a46a",
+"hst": "bald",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a3a"
+},
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "THEY BELIEVED",
+"at": "s6:believed"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s6:boniface",
+"recipe": "reveal",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A CHAPEL FROM THE WOOD",
+"at": "s6:peter"
+},
+"prop": "book"
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "A FAN'S ACCOUNT",
+"at": "s7:admired"
+}
+},
+{
+"at": "s8",
+"recipe": "rain",
+"mood": "night",
+"set": "garden",
+"cast": [
+{
+"who": "kid1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE CHRISTMAS TREE?",
+"at": "s8:christmas"
+},
+"thing": "star"
+},
+{
+"at": "s8:no",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "NO EARLY SOURCE",
+"at": "s8:source"
+}
+},
+{
+"at": "s9",
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8a46a",
+"hst": "bald",
+"tunic": "#5a4a3a",
+"trim": "#e0d8c4",
+"cloak": "#3a3a3a"
+},
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "30 MORE YEARS",
+"at": "s9:years"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s9:until",
+"recipe": "shadow",
+"mood": "blood",
+"set": "plain",
+"cast": [
+{
+"who": "soldier0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "FRISIA, 754",
+"at": "s9:fifty-four"
+}
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "APOSTLE OF THE GERMANS",
+"at": "s10:germans"
+},
+"crowdDo": "cheer"
+}
+]
+}

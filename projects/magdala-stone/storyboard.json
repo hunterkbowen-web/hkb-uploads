@@ -1,0 +1,286 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": "A HOTEL DIG",
+"prop": "chest"
+},
+{
+"at": "h1:hit",
+"recipe": "crowd",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked",
+"act": "open"
+}
+],
+"title": {
+"text": "A SYNAGOGUE",
+"at": "h1:synagogue"
+},
+"crowdDo": "shock"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "A CARVED STONE",
+"at": "h2:stone"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "magdalene",
+"feel": "happy"
+}
+],
+"title": {
+"text": "MAGDALA",
+"at": "s1:magdala"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "FIRST CENTURY",
+"at": "s2:first-century"
+},
+"blank": false
+},
+{
+"at": "s2:one",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "ONE OF THE OLDEST",
+"at": "s2:oldest"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s3",
+"recipe": "rain",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A COIN FROM TIBERIAS",
+"at": "s3:tiberias"
+},
+"thing": "coin"
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "modern3",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A MENORAH",
+"at": "s4:menorah"
+},
+"prop": "lamp"
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE TEMPLE MENORAH",
+"at": "s5:menorah"
+}
+},
+{
+"at": "s5:likely",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HE'D SEEN THE REAL ONE",
+"at": "s5:jerusalem"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s6",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHEELS OF FIRE?",
+"at": "s6:fire"
+}
+},
+{
+"at": "s6:some",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE TEMPLE ITSELF",
+"at": "s6:temple"
+}
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "SYNAGOGUES OF GALILEE",
+"at": "s7:galilee"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "WAS HE HERE?",
+"at": "s8:room"
+}
+},
+{
+"at": "s8:but",
+"recipe": "close",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THIS KIND OF PLACE",
+"at": "s8:describe"
+}
+},
+{
+"at": "s9",
+"recipe": "walk",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "kid0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A WINDOW ON GALILEE",
+"at": "s9:galilee"
+},
+"style": "walk",
+"crowd": false
+}
+]
+}

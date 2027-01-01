@@ -1,0 +1,12 @@
+# magdala-stone. Fri Jan 22, 5:00 PM Eastern (TikTok only).
+h1 | In two thousand nine, workers building a hotel by the Sea of Galilee hit a synagogue from the time of Jesus. | pause .3 | speed .95
+h2 | Inside was a carved stone like nothing found before. | pause .45
+s1 | The site is Magdala, the town most people link with Mary Magdalene. | pause .4
+s2 | Archaeologists uncovered a first-century synagogue, one of the oldest ever found in Galilee. | pause .4
+s3 | A coin found there was minted in nearby Tiberias, around AD twenty-nine. | pause .4
+s4 | In the middle of the main room sat a stone block, carved with a seven-branched menorah. | pause .4
+s5 | It's one of the earliest carvings of the Temple menorah ever found, likely made by someone who had seen the real one in Jerusalem. | pause .45
+s6 | Other sides show arches and what may be wheels of fire. Some scholars think the stone pictures the Temple itself. | pause .45
+s7 | The Gospels say Jesus taught in synagogues all over Galilee. | pause .35
+s8 | Nothing proves he stood in this room. But it's the kind of place the Gospels describe. | pause .4
+s9 | A hotel project, turned into a window on Jesus's Galilee. | pause .2 | speed .95

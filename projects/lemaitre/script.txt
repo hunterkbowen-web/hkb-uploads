@@ -1,0 +1,12 @@
+# lemaitre. Thu Jan 21, 5:00 PM Eastern (TikTok only).
+h1 | The man who first proposed what we now call the Big Bang was a Catholic priest. | pause .3 | speed .95
+h2 | And Einstein didn't buy it at first. | pause .45
+s1 | Georges Lemaître was a Belgian priest and physicist who studied at Cambridge and at MIT. | pause .4
+s2 | In nineteen twenty-seven, he published a paper arguing that the universe is expanding. | pause .4
+s3 | Lemaître later said Einstein told him: your calculations are correct, but your physics is abominable. | pause .45
+s4 | In nineteen thirty-one, he went further. If the universe is expanding, it must have started from one tiny point. He called it the primeval atom. | pause .45
+s5 | Some scientists worried the idea sounded too much like the book of Genesis. | pause .4
+s6 | Lemaître kept science and faith apart. He's said to have urged the Pope not to call the Big Bang proof of creation. | pause .45
+s7 | In nineteen sixty-five, scientists found the cosmic background radiation, the afterglow a hot beginning would leave behind. | pause .45
+s8 | Lemaître heard the news shortly before he died, in nineteen sixty-six. | pause .4
+s9 | A priest gave science its picture of the beginning. | pause .2 | speed .95

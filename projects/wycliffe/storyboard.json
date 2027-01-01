@@ -1,0 +1,346 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "fire",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "sly"
+}
+],
+"title": "DUG UP AND BURNED"
+},
+{
+"at": "h1:they",
+"recipe": "count",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"count": 44,
+"label": "YEARS LATER"
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"tunic": "#3a2a2a",
+"trim": "#e0d8c4",
+"cloak": "#2a2a2a",
+"age": 1
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "AN ENGLISH BIBLE",
+"at": "h2:english"
+},
+"prop": "book"
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"tunic": "#3a2a2a",
+"trim": "#e0d8c4",
+"cloak": "#2a2a2a",
+"age": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "JOHN WYCLIFFE",
+"at": "s1:wycliffe"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"tunic": "#3a2a2a",
+"trim": "#e0d8c4",
+"cloak": "#2a2a2a",
+"age": 1
+},
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "bishop",
+"feel": "angry"
+}
+],
+"title": {
+"text": "AGAINST CHURCH WEALTH",
+"at": "s2:wealth"
+}
+},
+{
+"at": "s2:and",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"tunic": "#3a2a2a",
+"trim": "#e0d8c4",
+"cloak": "#2a2a2a",
+"age": 1
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THE BIBLE FIRST",
+"at": "s2:authority"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "crowd",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "man0",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "IN THEIR OWN LANGUAGE",
+"at": "s3:language"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s4",
+"recipe": "rain",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE WYCLIFFE BIBLE",
+"at": "s4:english"
+},
+"thing": "paper"
+},
+{
+"at": "s4:his",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HIS FOLLOWERS",
+"at": "s4:followers"
+}
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"tunic": "#3a2a2a",
+"trim": "#e0d8c4",
+"cloak": "#2a2a2a",
+"age": 1
+},
+"feel": "sad",
+"look": "down"
+}
+],
+"title": {
+"text": "DIED, 1384",
+"at": "s5:eighty-four"
+}
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "HERETIC",
+"at": "s6:heretic"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s7",
+"recipe": "count",
+"mood": "blood",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "sly"
+}
+],
+"count": 1428,
+"label": "AD"
+},
+{
+"at": "s7:and",
+"recipe": "throw",
+"mood": "fire",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": {
+"text": "INTO THE RIVER",
+"at": "s7:swift"
+},
+"thing": "paper"
+},
+{
+"at": "s8",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TO THE SEA",
+"at": "s8:sea"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s8:and",
+"recipe": "rain",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "kid0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "TO THE WORLD",
+"at": "s8:world"
+},
+"thing": "paper"
+},
+{
+"at": "s9",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "TYNDALE",
+"at": "s9:tyndale"
+},
+"prop": "book"
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"tunic": "#3a2a2a",
+"trim": "#e0d8c4",
+"cloak": "#2a2a2a",
+"age": 1
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE IDEA LIVED",
+"at": "s10:idea"
+}
+}
+]
+}

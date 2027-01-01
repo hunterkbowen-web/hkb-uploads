@@ -1,0 +1,433 @@
+{
+"shots": [
+{
+"recipe": "rain",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ffffff",
+"cloak": "#222222"
+},
+"feel": "happy",
+"act": "open"
+}
+],
+"title": "THE BIG BANG",
+"thing": "star"
+},
+{
+"at": "h1:was",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ffffff",
+"cloak": "#222222"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "A CATHOLIC PRIEST",
+"at": "h1:priest"
+}
+},
+{
+"at": "h2",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true,
+"act": "stop"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ffffff",
+"cloak": "#222222"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "EINSTEIN SAID NO",
+"at": "h2:buy"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ffffff",
+"cloak": "#222222"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "GEORGES LEMAÎTRE",
+"at": "s1:belgian"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:who",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ffffff",
+"cloak": "#222222"
+},
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "CAMBRIDGE AND MIT",
+"at": "s1:mit"
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "count",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ffffff",
+"cloak": "#222222"
+},
+"feel": "calm"
+}
+],
+"count": 1927,
+"label": "AD"
+},
+{
+"at": "s2:arguing",
+"recipe": "rain",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ffffff",
+"cloak": "#222222"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "IT'S EXPANDING",
+"at": "s2:expanding"
+},
+"thing": "star"
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ffffff",
+"cloak": "#222222"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "CORRECT MATH",
+"at": "s3:correct"
+}
+},
+{
+"at": "s3:but",
+"recipe": "close",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "angry",
+"look": "camera"
+}
+],
+"title": {
+"text": "ABOMINABLE PHYSICS",
+"at": "s3:abominable"
+}
+},
+{
+"at": "s4",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ffffff",
+"cloak": "#222222"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "FURTHER BACK",
+"at": "s4:further"
+}
+},
+{
+"at": "s4:it",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ffffff",
+"cloak": "#222222"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "ONE TINY POINT",
+"at": "s4:point"
+},
+"prop": "star"
+},
+{
+"at": "s4:he:2",
+"recipe": "close",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ffffff",
+"cloak": "#222222"
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE PRIMEVAL ATOM",
+"at": "s4:atom"
+}
+},
+{
+"at": "s5",
+"recipe": "shadow",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "TOO MUCH LIKE GENESIS?",
+"at": "s5:genesis"
+}
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ffffff",
+"cloak": "#222222"
+},
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"title": {
+"text": "SCIENCE AND FAITH APART",
+"at": "s6:apart"
+}
+},
+{
+"at": "s6:he's",
+"recipe": "page",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "NOT A PROOF",
+"at": "s6:creation"
+},
+"blank": false
+},
+{
+"at": "s7",
+"recipe": "count",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"count": 1965,
+"label": "AD"
+},
+{
+"at": "s7:the:2",
+"recipe": "rain",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE AFTERGLOW",
+"at": "s7:afterglow"
+},
+"thing": "star"
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "dawn",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ffffff",
+"cloak": "#222222"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "HE HEARD IN TIME",
+"at": "s8:news"
+}
+},
+{
+"at": "s9",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a3a3a",
+"hst": "side",
+"tunic": "#222222",
+"trim": "#ffffff",
+"cloak": "#222222"
+},
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "A PRIEST'S BEGINNING",
+"at": "s9:beginning"
+},
+"crowdDo": "cheer"
+}
+]
+}

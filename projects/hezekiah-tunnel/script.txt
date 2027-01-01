@@ -1,0 +1,12 @@
+# hezekiah-tunnel. Sat Jan 23, 5:00 PM Eastern (TikTok only).
+h1 | Twenty-seven hundred years ago, two crews dug through solid rock toward each other, in the dark, and met in the middle. | pause .3 | speed .95
+h2 | They left a note. | pause .45
+s1 | Second Kings says King Hezekiah made a pool and a tunnel, and brought water into Jerusalem. | pause .4
+s2 | He was bracing for an Assyrian siege. Without water inside the walls, the city couldn't hold out. | pause .4
+s3 | The tunnel runs more than five hundred meters, from the Gihon Spring to the Pool of Siloam. | pause .4
+s4 | In eighteen eighty, a boy wading through it spotted writing carved into the wall. | pause .4
+s5 | It describes the last moment: with three cubits still to go, a man's voice was heard calling to his fellow through the rock. | pause .45
+s6 | Then the diggers struck pick against pick, and the water flowed to the pool. | pause .4
+s7 | The inscription doesn't name Hezekiah, and some scholars once dated the tunnel centuries later. | pause .4
+s8 | But in two thousand three, scientists carbon-dated plant matter in the plaster to around seven hundred BC. | pause .45
+s9 | The stone is in a museum in Istanbul now. You can still wade through the tunnel today. | pause .2 | speed .95

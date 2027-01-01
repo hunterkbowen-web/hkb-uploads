@@ -1,0 +1,13 @@
+# lachish-letters. Tue Jan 19, 5:00 PM Eastern (TikTok only).
+h1 | Twenty-six hundred years ago, a soldier wrote: we're watching for the signals of Lachish, because we can't see Azekah. | pause .3 | speed .95
+h2 | The Bible names the same two cities. | pause .45
+s1 | In nineteen thirty-five, archaeologists at Lachish, in Israel, found broken pieces of pottery covered in ink. | pause .4
+s2 | They were letters in ancient Hebrew, written around five eighty-eight BC, as Babylon's army closed in on Judah. | pause .4
+s3 | In one, an officer tells his commander they're watching for the fire signals of Lachish, because they cannot see Azekah. | pause .45
+s4 | Now open Jeremiah thirty-four. Babylon's army is fighting Jerusalem, Lachish, and Azekah, the only fortified cities of Judah still standing. | pause .45
+s5 | Some scholars think the letter means Azekah had already fallen, its signal gone dark. Others read it differently. | pause .45
+s6 | Another letter complains of officials who weaken the hands of the people. Jeremiah was accused of the same thing, in nearly the same words. | pause .45
+s7 | One letter mentions a prophet, but doesn't name him, so no one knows if it's Jeremiah. | pause .4
+s8 | Lachish fell soon after. Archaeologists found a thick layer of ash. | pause .4
+s9 | Most of the letters are in the British Museum today. | pause .35
+s10 | A soldier's note, written as his world was ending. | pause .2 | speed .95
