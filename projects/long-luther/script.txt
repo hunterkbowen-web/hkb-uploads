@@ -1,0 +1,23 @@
+# LONG VIDEO, YouTube only, 16:9. Martin Luther, the monk who split the church, good and bad.. Sat Apr 17, 4:00 PM Eastern.
+a1 | A lightning bolt made him a monk. An argument about money made him an outlaw. | pause .35 | speed .95 | chapter The lightning
+a2 | Martin Luther changed Christianity more than almost anyone since Paul. And he did real harm, too. Here's the whole story. | pause .6
+b1 | In fifteen oh five, a law student was caught in a thunderstorm. Terrified, he cried out: help me, Saint Anne, I'll become a monk. | pause .45 | chapter A frightened monk
+b2 | He kept his word. But in the monastery he couldn't stop worrying that he'd never be good enough for God. | pause .4
+b3 | Then, studying Paul's letter to the Romans, he read that the righteous shall live by faith. He said it felt like the gates of paradise had opened. | pause .6
+c1 | Meanwhile, the church was selling indulgences: papers said to shorten punishment for sin. | pause .4 | chapter The money
+c2 | Part of the money went to rebuild Saint Peter's in Rome. | pause .35
+c3 | On October thirty-first, fifteen seventeen, Luther sent his bishop ninety-five arguments against it. | pause .4
+c4 | Printers spread them across Germany within weeks. | pause .6
+d1 | The pope gave him sixty days to take it back. Luther burned the letter in public. | pause .45 | chapter The outlaw
+d2 | At Worms, in fifteen twenty-one, in front of the emperor, he refused again. He was declared an outlaw. | pause .4
+d3 | His prince hid him in a castle, where he grew a beard, and went by the name Knight George. | pause .6
+e1 | There he translated the New Testament into German that ordinary people actually spoke. | pause .4 | chapter The Bible and the home
+e2 | In fifteen twenty-five he married Katharina von Bora, a nun who had escaped her convent in a wagon used to deliver fish. | pause .45
+e3 | He wrote hymns, too. You may know A Mighty Fortress. | pause .6
+f1 | But there's another side. | pause .35 | chapter The dark side
+f2 | When German peasants revolted, he told the princes to crush them. Tens of thousands were killed. | pause .45
+f3 | And near the end of his life he wrote a vicious book against the Jews, calling for their synagogues to be burned. | pause .45
+f4 | Four centuries later, the Nazis quoted it. Lutheran churches have since publicly rejected what he wrote. | pause .6
+g1 | Luther died in fifteen forty-six. A note was found in his pocket. It ended: we are beggars, this is true. | pause .45 | chapter What he left
+g2 | Today, hundreds of millions of Christians belong to churches that trace back to that argument. | pause .4
+g3 | Hero, villain, or both? | pause .3 | speed .95

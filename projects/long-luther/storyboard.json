@@ -1,0 +1,723 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "slam",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": "1. THE LIGHTNING",
+"prop": "star",
+"burst": true
+},
+{
+"at": "a1:an",
+"recipe": "close",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "OUTLAW",
+"at": "a1:outlaw"
+}
+},
+{
+"at": "a2",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "HE CHANGED EVERYTHING",
+"at": "a2:changed"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "a2:and",
+"recipe": "shadow",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "angry"
+}
+],
+"title": {
+"text": "AND DID HARM",
+"at": "a2:harm"
+}
+},
+{
+"at": "b1",
+"recipe": "walk",
+"mood": "storm",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "shocked"
+}
+],
+"title": "2. A FRIGHTENED MONK",
+"style": "run",
+"crowd": false
+},
+{
+"at": "b1:terrified",
+"recipe": "close",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "shocked",
+"look": "up"
+}
+],
+"title": {
+"text": "I'LL BECOME A MONK",
+"at": "b1:monk"
+}
+},
+{
+"at": "b2",
+"recipe": "question",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "NEVER GOOD ENOUGH",
+"at": "b2:enough"
+}
+},
+{
+"at": "b3",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "shocked",
+"act": "point"
+}
+],
+"title": {
+"text": "LIVE BY FAITH",
+"at": "b3:faith"
+},
+"blank": false
+},
+{
+"at": "b3:he:2",
+"recipe": "rain",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "PARADISE OPENED",
+"at": "b3:paradise"
+},
+"thing": "star"
+},
+{
+"at": "c1",
+"recipe": "talk",
+"mood": "lamp",
+"set": "city",
+"cast": [
+{
+"who": "bishop",
+"feel": "sly",
+"talk": true,
+"act": "open"
+},
+{
+"who": "woman1",
+"feel": "worried"
+}
+],
+"title": "3. THE MONEY"
+},
+{
+"at": "c2",
+"recipe": "rain",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy"
+}
+],
+"title": {
+"text": "FOR ST. PETER'S",
+"at": "c2:peter's"
+},
+"thing": "coin"
+},
+{
+"at": "c3",
+"recipe": "page",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "95 ARGUMENTS",
+"at": "c3:arguments"
+},
+"blank": false
+},
+{
+"at": "c3:against",
+"recipe": "march",
+"mood": "dawn",
+"set": "city",
+"title": {
+"text": "ACROSS GERMANY",
+"at": "c4:germany"
+}
+},
+{
+"at": "d1",
+"recipe": "talk",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "proud",
+"act": "point"
+},
+{
+"who": "man1",
+"feel": "shocked"
+}
+],
+"title": "4. THE OUTLAW"
+},
+{
+"at": "d1:luther",
+"recipe": "crowd",
+"mood": "blood",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "HE BURNED IT",
+"at": "d1:burned"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "d2",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "furious",
+"look": "camera"
+}
+],
+"title": {
+"text": "WORMS, 1521",
+"at": "d2:worms"
+}
+},
+{
+"at": "d2:he",
+"recipe": "shadow",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "DECLARED AN OUTLAW",
+"at": "d2:outlaw"
+}
+},
+{
+"at": "d3",
+"recipe": "walk",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "knight",
+"feel": "calm"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "side",
+"beard": "short",
+"tunic": "#7a2a2a",
+"trim": "#c0a050",
+"cloak": "#3a2a22"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "HIDDEN IN A CASTLE",
+"at": "d3:castle"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "d3:where",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "side",
+"beard": "short",
+"tunic": "#7a2a2a",
+"trim": "#c0a050",
+"cloak": "#3a2a22"
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "KNIGHT GEORGE",
+"at": "d3:george"
+},
+"prop": "sword"
+},
+{
+"at": "e1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "side",
+"beard": "short",
+"tunic": "#7a2a2a",
+"trim": "#c0a050",
+"cloak": "#3a2a22"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "5. THE BIBLE AND THE HOME",
+"blank": false
+},
+{
+"at": "e2",
+"recipe": "talk",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "happy",
+"talk": true
+},
+{
+"who": {
+"skin": "a",
+"hair": "#6a4428",
+"hst": "long",
+"tunic": "#3a4a3a",
+"trim": "#e0dcd0",
+"cloak": "#2a2a2a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "KATHARINA",
+"at": "e2:katharina"
+}
+},
+{
+"at": "e2:who",
+"recipe": "reveal",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4428",
+"hst": "long",
+"tunic": "#3a4a3a",
+"trim": "#e0dcd0",
+"cloak": "#2a2a2a"
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "A FISH WAGON",
+"at": "e2:fish"
+},
+"prop": "chest"
+},
+{
+"at": "e3",
+"recipe": "rain",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "A MIGHTY FORTRESS",
+"at": "e3:fortress"
+},
+"thing": "paper"
+},
+{
+"at": "f1",
+"recipe": "shadow",
+"mood": "blood",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "angry"
+}
+],
+"title": "6. THE DARK SIDE"
+},
+{
+"at": "f2",
+"recipe": "march",
+"mood": "fire",
+"set": "village",
+"title": {
+"text": "THE PEASANTS' WAR",
+"at": "f2:revolted"
+}
+},
+{
+"at": "f2:tens",
+"recipe": "close",
+"mood": "grim",
+"set": "village",
+"cast": [
+{
+"who": "woman0",
+"feel": "sad",
+"look": "down"
+}
+],
+"title": {
+"text": "TENS OF THOUSANDS DEAD",
+"at": "f2:killed"
+}
+},
+{
+"at": "f3",
+"recipe": "page",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "AGAINST THE JEWS",
+"at": "f3:jews"
+},
+"blank": false
+},
+{
+"at": "f3:calling",
+"recipe": "close",
+"mood": "blood",
+"set": "village",
+"cast": [
+{
+"who": "elder2",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "A CALL TO BURN",
+"at": "f3:burned"
+}
+},
+{
+"at": "f4",
+"recipe": "shadow",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "modern2",
+"feel": "sad"
+}
+],
+"title": {
+"text": "THE NAZIS QUOTED IT",
+"at": "f4:quoted"
+}
+},
+{
+"at": "f4:lutheran",
+"recipe": "talk",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "sad",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "modern3",
+"feel": "calm"
+}
+],
+"title": {
+"text": "CHURCHES REJECT IT",
+"at": "f4:rejected"
+}
+},
+{
+"at": "g1",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "man1",
+"feel": "sad"
+}
+],
+"title": "7. WHAT HE LEFT",
+"prop": "papyrus"
+},
+{
+"at": "g1:it",
+"recipe": "close",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "WE ARE BEGGARS",
+"at": "g1:beggars"
+}
+},
+{
+"at": "g2",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "HUNDREDS OF MILLIONS",
+"at": "g2:millions"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "g3",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "HERO OR VILLAIN?",
+"at": "g3:villain"
+}
+}
+]
+}

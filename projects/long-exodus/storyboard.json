@@ -1,0 +1,676 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "question",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": "1. THE PROBLEM"
+},
+{
+"at": "a1:no:2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm"
+},
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NO CAMP FOUND",
+"at": "a1:camp"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "a2",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "BOTH SIDES",
+"at": "a2:side"
+}
+},
+{
+"at": "b1",
+"recipe": "shadow",
+"mood": "grim",
+"set": "desert",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": "2. THE CASE AGAINST"
+},
+{
+"at": "b2",
+"recipe": "count",
+"mood": "lamp",
+"set": "desert",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 2,
+"label": "MILLION?"
+},
+{
+"at": "b2:archaeologists",
+"recipe": "rain",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO TRACES",
+"at": "b2:traces"
+},
+"thing": "question"
+},
+{
+"at": "b3",
+"recipe": "page",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "EGYPT IS SILENT",
+"at": "b3:none"
+},
+"blank": false
+},
+{
+"at": "b4",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "LOOKS CANAANITE",
+"at": "b4:canaanite"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "c1",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": "3. THE CASE FOR",
+"prop": "scroll"
+},
+{
+"at": "c2",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "NO LOSSES RECORDED",
+"at": "c2:defeats"
+}
+},
+{
+"at": "c3",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "calm"
+},
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "CANAANITES IN EGYPT",
+"at": "c3:delta"
+},
+"style": "walk",
+"crowd": true
+},
+{
+"at": "c3:digs",
+"recipe": "reveal",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "AVARIS",
+"at": "c3:avaris"
+},
+"prop": "cup"
+},
+{
+"at": "c4",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "A LIST OF SERVANTS",
+"at": "c4:servants"
+},
+"blank": false
+},
+{
+"at": "c4:dozens",
+"recipe": "talk",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "woman0",
+"feel": "calm"
+},
+{
+"who": "man2",
+"feel": "calm",
+"talk": true,
+"act": "open"
+}
+],
+"title": {
+"text": "NAMES FROM CANAAN",
+"at": "c4:canaan"
+}
+},
+{
+"at": "c5",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": {
+"text": "FOREIGN BRICKMAKERS",
+"at": "c5:bricks"
+}
+},
+{
+"at": "d1",
+"recipe": "page",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": "4. THE DETAILS",
+"blank": false
+},
+{
+"at": "d2",
+"recipe": "reveal",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "THE CITY OF RAMESES",
+"at": "d2:rameses"
+},
+"prop": "crown"
+},
+{
+"at": "d2:built",
+"recipe": "shadow",
+"mood": "storm",
+"set": "city",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "LATER ABANDONED",
+"at": "d2:abandoned"
+}
+},
+{
+"at": "d3",
+"recipe": "close",
+"mood": "lamp",
+"set": "desert",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "AN EGYPTIAN NAME",
+"at": "d3:egyptian"
+}
+},
+{
+"at": "d3:it's",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "elder2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "MOSES, THUTMOSE",
+"at": "d3:thutmose"
+}
+},
+{
+"at": "d4",
+"recipe": "rain",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "elder0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "REAL MEMORIES?",
+"at": "d4:remembers"
+},
+"thing": "star"
+},
+{
+"at": "e1",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": "5. WHEN?"
+},
+{
+"at": "e2",
+"recipe": "count",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm"
+}
+],
+"count": 1446,
+"label": "BC"
+},
+{
+"at": "e2:many",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "OR THE 1200S BC",
+"at": "e2:twelve"
+}
+},
+{
+"at": "e3",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bowl",
+"tunic": "#f0e6c8",
+"trim": "#e8b53a",
+"cloak": "#2a4a8a",
+"crown": 1
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "A PHARAOH'S STONE",
+"at": "e3:stone"
+},
+"prop": "scroll"
+},
+{
+"at": "e3:already",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "elder1",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "ISRAEL IS THERE",
+"at": "e3:israel"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "f1",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true
+},
+{
+"who": "modern3",
+"feel": "calm"
+}
+],
+"title": "6. WHERE SCHOLARS LAND"
+},
+{
+"at": "f2",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NEVER, OR AS WRITTEN?",
+"at": "f2:happened"
+}
+},
+{
+"at": "f3",
+"recipe": "march",
+"mood": "night",
+"set": "desert",
+"title": {
+"text": "A SMALLER GROUP?",
+"at": "f3:smaller"
+}
+},
+{
+"at": "f3:and",
+"recipe": "crowd",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "elder0",
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "EVERYONE'S STORY",
+"at": "f3:nation"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "f4",
+"recipe": "page",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "THOUSAND, OR CLAN?",
+"at": "f4:clan"
+},
+"blank": false
+},
+{
+"at": "f4:which",
+"recipe": "close",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "SMALLER NUMBERS",
+"at": "f4:smaller"
+}
+},
+{
+"at": "g1",
+"recipe": "shadow",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "elder0",
+"feel": "proud"
+}
+],
+"title": "7. WHAT'S LEFT"
+},
+{
+"at": "g2",
+"recipe": "walk",
+"mood": "grim",
+"set": "desert",
+"cast": [
+{
+"who": "man1",
+"feel": "sad"
+},
+{
+"who": "woman1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "WE WERE SLAVES",
+"at": "g2:slaves"
+},
+"style": "walk",
+"crowd": true
+},
+{
+"at": "g2:nations",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "proud"
+}
+],
+"title": {
+"text": "WHY INVENT THAT?",
+"at": "g2:grander"
+},
+"prop": "crown"
+},
+{
+"at": "g3",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NOT PROVED, NOT RULED OUT",
+"at": "g3:ruled"
+}
+},
+{
+"at": "g4",
+"recipe": "question",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "YOUR PICK?",
+"at": "g4:strongest"
+}
+}
+]
+}
