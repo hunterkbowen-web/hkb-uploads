@@ -1,0 +1,13 @@
+# nard. Wed Mar 24, 10:00 AM Eastern.
+h1 | A woman poured a year's wages over Jesus's head, and some of the people watching were furious. | pause .3 | speed .95
+h2 | The perfume came from the Himalayas. | pause .45
+s1 | Mark says it happened in the village of Bethany, two days before Passover. | pause .4
+s2 | A woman broke open a jar of pure nard and poured it on his head. | pause .4
+s3 | Some there said it could have been sold for more than three hundred denarii, and the money given to the poor. | pause .4
+s4 | A denarius was about a day's pay for a laborer. So that jar was worth close to a year of work. | pause .45
+s5 | Nard comes from a plant that grows high in the Himalayas, thousands of miles from Jerusalem. | pause .4
+s6 | The Roman writer Pliny listed it among the most expensive perfumes of his day. | pause .4
+s7 | Jesus said, leave her alone. She has anointed my body beforehand for burial. | pause .45
+s8 | John tells a similar story about Mary of Bethany, six days before Passover. Scholars differ on whether it's the same event. | pause .45
+s9 | Right after it, Mark says, Judas went to the chief priests to hand Jesus over. That's why some churches call today Spy Wednesday. | pause .45
+s10 | Tomorrow: a Passover with a quarter million lambs. | pause .2 | speed .95

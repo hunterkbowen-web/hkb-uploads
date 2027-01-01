@@ -1,0 +1,13 @@
+# thallus. Fri Mar 26, 10:00 AM Eastern.
+h1 | Around AD fifty, a historian may have tried to explain away the darkness at the crucifixion. | pause .3 | speed .95
+h2 | He called it an eclipse. | pause .45
+s1 | Mark says darkness covered the land from about noon until three, while Jesus was on the cross. | pause .4
+s2 | In the early two hundreds, a Christian writer named Julius Africanus quoted an older historian named Thallus. | pause .4
+s3 | Africanus says Thallus called that darkness an eclipse of the sun, in the third book of his history. | pause .4
+s4 | Africanus didn't buy it. Passover falls at a full moon, and an eclipse of the sun can only happen at a new moon. | pause .45
+s5 | If he's right, Thallus didn't deny the darkness. He argued about what caused it. | pause .45
+s6 | One scholar calls Thallus the first writer we know of to oppose Christianity in writing. | pause .4
+s7 | But there's a catch. Thallus's own words are lost. | pause .4
+s8 | We only have Africanus's summary, copied by a Byzantine writer in the eight hundreds. | pause .4
+s9 | And some scholars doubt Thallus was talking about Jesus at all. Even his date is uncertain. | pause .45
+s10 | So it's a clue, not proof. Tomorrow: scientists open the tomb. | pause .2 | speed .95

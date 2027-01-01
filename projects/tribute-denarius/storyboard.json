@@ -1,0 +1,312 @@
+{
+"shots": [
+{
+"recipe": "rain",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": "SON OF A GOD?",
+"thing": "coin"
+},
+{
+"at": "h1:it",
+"recipe": "close",
+"mood": "lamp",
+"set": "rome",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "CAESAR",
+"at": "h1:caesar"
+}
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "THE WORDS",
+"at": "h2:said"
+}
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A TRAP",
+"at": "s1:trap"
+}
+},
+{
+"at": "s1:should",
+"recipe": "crowd",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "elder2",
+"feel": "sly",
+"act": "open"
+}
+],
+"title": {
+"text": "PAY OR NOT?",
+"at": "s1:not"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A DENARIUS",
+"at": "s2:denarius"
+},
+"prop": "chest"
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "elder0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "WHOSE FACE?",
+"at": "s3:face"
+}
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "soldier0",
+"feel": "calm"
+},
+{
+"who": "soldier1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TIBERIUS",
+"at": "s4:tiberius"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "SON OF THE DIVINE",
+"at": "s5:divine"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "A GOD?",
+"at": "s6:god"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s7",
+"recipe": "rain",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "queen",
+"feel": "calm"
+}
+],
+"title": {
+"text": "LIVIA",
+"at": "s7:livia"
+},
+"thing": "coin"
+},
+{
+"at": "s7:shown",
+"recipe": "close",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": "queen",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "GODDESS OF PEACE",
+"at": "s7:peace"
+}
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ANOTHER COIN?",
+"at": "s8:coin"
+}
+},
+{
+"at": "s8:mark",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "FACE AND TITLE",
+"at": "s8:title"
+}
+},
+{
+"at": "s9",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "GIVE TO CAESAR",
+"at": "s9:caesar"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s9:and",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "AND TO GOD",
+"at": "s9:god's"
+}
+},
+{
+"at": "s10",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "village",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TOMORROW",
+"at": "s10:pay"
+},
+"prop": "cup"
+}
+]
+}

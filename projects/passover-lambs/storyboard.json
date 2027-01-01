@@ -1,0 +1,313 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "proud",
+"act": "open"
+}
+],
+"title": "256,500 LAMBS",
+"crowdDo": "murmur"
+},
+{
+"at": "h1:in",
+"recipe": "march",
+"mood": "dawn",
+"set": "city",
+"title": {
+"text": "ONE PASSOVER",
+"at": "h1:passover"
+}
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHEN DID HE EAT IT?",
+"at": "h2:his"
+}
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": "soldier0",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "elder0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "A COUNT",
+"at": "s1:count"
+}
+},
+{
+"at": "s2",
+"recipe": "count",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "shocked"
+}
+],
+"count": 256500,
+"label": "SACRIFICES"
+},
+{
+"at": "s2:all",
+"recipe": "shadow",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ONE AFTERNOON",
+"at": "s2:afternoon"
+}
+},
+{
+"at": "s3",
+"recipe": "rain",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "10 PER LAMB",
+"at": "s3:lamb"
+},
+"thing": "coin"
+},
+{
+"at": "s3:and",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "woman0",
+"feel": "shocked",
+"act": "open"
+}
+],
+"title": {
+"text": "2.7 MILLION?",
+"at": "s3:million"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s4",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "INFLATED",
+"at": "s4:inflated"
+}
+},
+{
+"at": "s4:the",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "MAYBE 125,000",
+"at": "s4:visitors"
+}
+},
+{
+"at": "s5",
+"recipe": "walk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+},
+{
+"who": "disciple2",
+"feel": "calm"
+},
+{
+"who": "disciple3",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A PASSOVER MEAL",
+"at": "s5:meal"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s6",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "MARK 14",
+"at": "s6:sacrificed"
+},
+"blank": false
+},
+{
+"at": "s7",
+"recipe": "shadow",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "JOHN DIFFERS",
+"at": "s7:preparation"
+}
+},
+{
+"at": "s7:the:3",
+"recipe": "close",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "AS THE LAMBS DIED",
+"at": "s7:killed"
+}
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ARGUED FOR CENTURIES",
+"at": "s8:centuries"
+}
+},
+{
+"at": "s8:some",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "TWO CALENDARS?",
+"at": "s8:calendars"
+}
+},
+{
+"at": "s9",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "bless"
+}
+],
+"title": {
+"text": "OUR PASSOVER LAMB",
+"at": "s9:lamb"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s10",
+"recipe": "shadow",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "woman2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "TOMORROW",
+"at": "s10:darkness"
+}
+}
+]
+}

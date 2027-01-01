@@ -1,0 +1,338 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": "A YEAR'S WAGES",
+"prop": "cup"
+},
+{
+"at": "h1:and",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "disciple1",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "disciple2",
+"feel": "angry"
+}
+],
+"title": {
+"text": "FURIOUS",
+"at": "h1:furious"
+}
+},
+{
+"at": "h2",
+"recipe": "march",
+"mood": "dawn",
+"set": "plain",
+"title": {
+"text": "THE HIMALAYAS",
+"at": "h2:himalayas"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+},
+{
+"who": "disciple0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BETHANY",
+"at": "s1:bethany"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "PURE NARD",
+"at": "s2:nard"
+}
+},
+{
+"at": "s3",
+"recipe": "rain",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "disciple2",
+"feel": "angry"
+}
+],
+"title": {
+"text": "300 DENARII",
+"at": "s3:denarii"
+},
+"thing": "coin"
+},
+{
+"at": "s3:and",
+"recipe": "crowd",
+"mood": "grim",
+"set": "village",
+"cast": [
+{
+"who": "man3",
+"feel": "sad",
+"act": "open"
+}
+],
+"title": {
+"text": "THE POOR",
+"at": "s3:poor"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s4",
+"recipe": "count",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"count": 300,
+"label": "DAYS OF WORK"
+},
+{
+"at": "s4:so",
+"recipe": "shadow",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A YEAR OF WORK",
+"at": "s4:work"
+}
+},
+{
+"at": "s5",
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "man1",
+"feel": "calm"
+},
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THOUSANDS OF MILES",
+"at": "s5:miles"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s6",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "PLINY",
+"at": "s6:pliny"
+},
+"blank": false
+},
+{
+"at": "s6:the:2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "MOST EXPENSIVE",
+"at": "s6:expensive"
+},
+"prop": "cup"
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "disciple1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "LEAVE HER ALONE",
+"at": "s7:alone"
+}
+},
+{
+"at": "s7:she",
+"recipe": "close",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "jesus",
+"feel": "sad",
+"look": "down"
+}
+],
+"title": {
+"text": "FOR BURIAL",
+"at": "s7:burial"
+}
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "JOHN'S VERSION",
+"at": "s8:bethany"
+}
+},
+{
+"at": "s8:scholars",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "SAME EVENT?",
+"at": "s8:event"
+}
+},
+{
+"at": "s9",
+"recipe": "shadow",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "judas",
+"feel": "sly"
+}
+],
+"title": {
+"text": "JUDAS",
+"at": "s9:judas"
+}
+},
+{
+"at": "s9:that's",
+"recipe": "close",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "judas",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "SPY WEDNESDAY",
+"at": "s9:spy"
+}
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "TOMORROW",
+"at": "s10:lambs"
+},
+"crowdDo": "murmur"
+}
+]
+}

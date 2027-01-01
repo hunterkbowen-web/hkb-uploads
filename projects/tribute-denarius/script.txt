@@ -1,0 +1,13 @@
+# tribute-denarius. Tue Mar 23, 10:00 AM Eastern.
+h1 | Jesus asked for a coin. It probably called Caesar the son of a god. | pause .3 | speed .95
+h2 | Here's what it likely said. | pause .45
+s1 | In Mark, Jesus's opponents try to trap him: should we pay taxes to Caesar, or not? | pause .4
+s2 | He asks them to bring him a denarius, a silver coin. | pause .35
+s3 | Whose face is this, he asks, and whose title? Caesar's, they say. | pause .4
+s4 | The coin usually linked to the story is a denarius of Tiberius, the emperor at the time. | pause .4
+s5 | Its words read: Tiberius Caesar Augustus, son of the divine Augustus. | pause .45
+s6 | Divine. Rome said the emperor before him had become a god. | pause .4
+s7 | On the back sits a woman, usually taken to be the empress Livia, shown as the goddess of peace. | pause .4
+s8 | Some scholars think denarii weren't common in Judea then, so it may have been another coin. Mark only says it bore Caesar's face and title. | pause .45
+s9 | Then Jesus answers: give to Caesar what is Caesar's, and to God what is God's. | pause .45
+s10 | Tomorrow: the woman who poured out a year's pay. | pause .2 | speed .95

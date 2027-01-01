@@ -1,0 +1,331 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": "THE TOMB OPENED",
+"prop": "lamp"
+},
+{
+"at": "h1:the:2",
+"recipe": "close",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "JESUS'S TOMB?",
+"at": "h1:jesus"
+}
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHAT THEY FOUND",
+"at": "h2:found"
+}
+},
+{
+"at": "s1",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "bless"
+}
+],
+"title": {
+"text": "THE HOLY SEPULCHRE",
+"at": "s1:sepulchre"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2",
+"recipe": "count",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"count": 2016,
+"label": "AD"
+},
+{
+"at": "s2:restorers",
+"recipe": "talk",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern3",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ATHENS",
+"at": "s2:athens"
+}
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "modern3",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "AN OLDER SLAB",
+"at": "s3:slab"
+},
+"prop": "book"
+},
+{
+"at": "s3:and",
+"recipe": "close",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE BURIAL BED",
+"at": "s3:bed"
+}
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "MORTAR",
+"at": "s4:mortar"
+},
+"blank": false
+},
+{
+"at": "s4:to",
+"recipe": "count",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"count": 345,
+"label": "AD"
+},
+{
+"at": "s5",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"title": {
+"text": "EUSEBIUS",
+"at": "s5:eusebius"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s5:constantine's",
+"recipe": "shadow",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "man2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "UNDER A TEMPLE OF VENUS",
+"at": "s5:venus"
+}
+},
+{
+"at": "s6",
+"recipe": "march",
+"mood": "dawn",
+"set": "plain",
+"title": {
+"text": "AN OLD QUARRY",
+"at": "s6:quarry"
+}
+},
+{
+"at": "s6:john",
+"recipe": "walk",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": "magdalene",
+"feel": "sad"
+},
+{
+"who": "woman1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "A GARDEN",
+"at": "s6:garden"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "day",
+"set": "garden",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "THE GARDEN TOMB",
+"at": "s7:tomb"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "700 YEARS TOO OLD",
+"at": "s8:seven"
+}
+},
+{
+"at": "s8:and",
+"recipe": "talk",
+"mood": "day",
+"set": "garden",
+"cast": [
+{
+"who": "modern0",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "modern2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOT CLAIMED",
+"at": "s8:claim"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "NO PROOF, BUT IT FITS",
+"at": "s9:fits"
+}
+},
+{
+"at": "s10",
+"recipe": "walk",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "woman0",
+"feel": "calm"
+},
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TOMORROW",
+"at": "s10:witnesses"
+},
+"style": "walk",
+"crowd": false
+}
+]
+}

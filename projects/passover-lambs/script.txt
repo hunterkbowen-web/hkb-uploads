@@ -1,0 +1,13 @@
+# passover-lambs. Thu Mar 25, 10:00 AM Eastern.
+h1 | One ancient historian says over a quarter million lambs were sacrificed in Jerusalem in a single Passover. | pause .3 | speed .95
+h2 | And the Gospels don't agree on when Jesus ate his. | pause .45
+s1 | Josephus says that in the sixties AD, the Roman governor asked the priests for a count. | pause .4
+s2 | They counted two hundred fifty-six thousand, five hundred sacrifices, all killed in one afternoon, from about three to five. | pause .45
+s3 | Josephus figured at least ten people per lamb, and came up with more than two point seven million people. | pause .4
+s4 | Most historians think his numbers are inflated. The scholar Joachim Jeremias estimated about a hundred twenty-five thousand visitors. | pause .45
+s5 | Now the puzzle. Matthew, Mark, and Luke describe the Last Supper as a Passover meal. | pause .4
+s6 | Mark says it was the day the Passover lamb was sacrificed. | pause .35
+s7 | But John has Jesus die on the day of Preparation, the afternoon the lambs were being killed. | pause .45
+s8 | Scholars have argued about this for centuries. Some suggest two different calendars. It's still not settled. | pause .4
+s9 | For Christians, John's timing carries a message. Paul calls Christ our Passover lamb. | pause .45
+s10 | Tomorrow: the critic who tried to explain the darkness. | pause .2 | speed .95

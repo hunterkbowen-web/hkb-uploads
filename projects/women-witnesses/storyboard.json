@@ -1,0 +1,336 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "magdalene",
+"feel": "worried"
+},
+{
+"who": "woman1",
+"feel": "worried"
+}
+],
+"title": "UNLIKELY WITNESSES",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "h1:in",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHO WOULD YOU PICK?",
+"at": "h1:witnesses"
+}
+},
+{
+"at": "h2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "ALL FOUR GOSPELS",
+"at": "h2:gospels"
+},
+"blank": false
+},
+{
+"at": "s1",
+"recipe": "reveal",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "magdalene",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "WOMEN FOUND IT",
+"at": "s1:women"
+},
+"prop": "lamp"
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "magdalene",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "MARY MAGDALENE",
+"at": "s2:magdalene"
+}
+},
+{
+"at": "s3",
+"recipe": "shadow",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "elder0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "THEIR WORLD",
+"at": "s3:world"
+}
+},
+{
+"at": "s3:the",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": {
+"text": "JOSEPHUS",
+"at": "s3:josephus"
+},
+"blank": false
+},
+{
+"at": "s3:because",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "elder1",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "woman2",
+"feel": "sad"
+}
+],
+"title": {
+"text": "NOT ALLOWED",
+"at": "s3:testify"
+}
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THE MISHNAH",
+"at": "s4:mishnah"
+},
+"blank": false
+},
+{
+"at": "s4:says",
+"recipe": "close",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": "woman0",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "MEN, NOT WOMEN",
+"at": "s4:women"
+}
+},
+{
+"at": "s5",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 175,
+"label": "AD"
+},
+{
+"at": "s5:the",
+"recipe": "shadow",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": "elder2",
+"feel": "sly"
+}
+],
+"title": {
+"text": "CELSUS MOCKED IT",
+"at": "s5:celsus"
+}
+},
+{
+"at": "s6",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "WHY WOMEN?",
+"at": "s6:center"
+}
+},
+{
+"at": "s6:unless",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "magdalene",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "HOW IT WAS REMEMBERED",
+"at": "s6:remembered"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NOT INVENTED?",
+"at": "s7:invented"
+}
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "SOME CASES",
+"at": "s8:cases"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "NOT PROOF",
+"at": "s9:resurrection"
+}
+},
+{
+"at": "s9:but",
+"recipe": "rain",
+"mood": "gold",
+"set": "garden",
+"cast": [
+{
+"who": "woman1",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "A TELLING DETAIL",
+"at": "s9:changed"
+},
+"thing": "star"
+},
+{
+"at": "s9:changed",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "HAPPY EASTER",
+"at": "s10:easter"
+},
+"crowdDo": "cheer"
+}
+]
+}

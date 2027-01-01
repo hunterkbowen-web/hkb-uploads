@@ -1,0 +1,13 @@
+# women-witnesses. Sun Mar 28, 10:00 AM Eastern.
+h1 | If you were making up a resurrection story in the first century, you wouldn't pick these witnesses. | pause .3 | speed .95
+h2 | All four Gospels did. | pause .45
+s1 | Matthew, Mark, Luke, and John all say women found the tomb empty first. | pause .4
+s2 | Mary Magdalene is named in every one. | pause .4
+s3 | Now look at their world. The Jewish historian Josephus wrote that women shouldn't be allowed to testify, because of the levity and boldness of their sex. | pause .45
+s4 | The Mishnah, an early Jewish law code, says the oath of testimony applies to men, but not to women. | pause .4
+s5 | And around AD one seventy-five, the critic Celsus mocked the resurrection for resting on a half-frantic woman. | pause .45
+s6 | So why would the Gospel writers put women at the center, unless that's how it was remembered? | pause .45
+s7 | Many scholars see this as a sign the story wasn't invented. | pause .35
+s8 | Others note that Jewish law did accept a woman's word in some cases. | pause .4
+s9 | It doesn't prove the resurrection. But it's the kind of detail an inventor would have changed. | pause .45
+s10 | Happy Easter. | pause .2 | speed .95

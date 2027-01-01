@@ -1,0 +1,314 @@
+{
+"shots": [
+{
+"recipe": "throw",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "jesus",
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": "TABLES FLIPPED",
+"thing": "coin"
+},
+{
+"at": "h1:the:2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "man1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A PAGAN GOD",
+"at": "h1:god"
+},
+"prop": "chest"
+},
+{
+"at": "h2",
+"recipe": "shadow",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "REQUIRED",
+"at": "h2:coins"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HOLY MONDAY",
+"at": "s1:monday"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "rain",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "man0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HALF A SHEKEL",
+"at": "s2:tax"
+},
+"thing": "coin"
+},
+{
+"at": "s2:matthew",
+"recipe": "talk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "disciple0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "PETER WAS ASKED",
+"at": "s2:peter"
+}
+},
+{
+"at": "s3",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "woman0",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "PILGRIMS",
+"at": "s3:pilgrims"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "TEMPLE PAYMENTS",
+"at": "s4:payments"
+},
+"blank": false
+},
+{
+"at": "s4:silver",
+"recipe": "march",
+"mood": "dawn",
+"set": "plain",
+"title": {
+"text": "SILVER FROM TYRE",
+"at": "s4:tyre"
+}
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "man2",
+"feel": "sly",
+"talk": true,
+"act": "offer"
+},
+{
+"who": "woman1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "MONEY CHANGERS",
+"at": "s5:changers"
+}
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "MELQART",
+"at": "s6:melqart"
+}
+},
+{
+"at": "s6:on:2",
+"recipe": "rain",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "man1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "AN EAGLE",
+"at": "s6:eagle"
+},
+"thing": "coin"
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "WHY?",
+"at": "s7:them"
+}
+},
+{
+"at": "s7:probably",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "PURE SILVER",
+"at": "s7:silver"
+},
+"prop": "chest"
+},
+{
+"at": "s8",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "NOT THE REASON",
+"at": "s8:angry"
+},
+"blank": false
+},
+{
+"at": "s8:his",
+"recipe": "close",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": "jesus",
+"feel": "angry",
+"look": "camera"
+}
+],
+"title": {
+"text": "A DEN OF ROBBERS",
+"at": "s8:robbers"
+}
+},
+{
+"at": "s9",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "A FOREIGN GOD'S FACE",
+"at": "s9:face"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s10",
+"recipe": "rain",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "TOMORROW",
+"at": "s10:coin"
+},
+"thing": "coin"
+}
+]
+}

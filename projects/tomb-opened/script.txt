@@ -1,0 +1,13 @@
+# tomb-opened. Sat Mar 27, 10:00 AM Eastern.
+h1 | In twenty sixteen, scientists slid back the marble covering the traditional tomb of Jesus. | pause .3 | speed .95
+h2 | Here's what they found. | pause .45
+s1 | The tomb sits inside the Church of the Holy Sepulchre, in Jerusalem's Old City. | pause .4
+s2 | In October twenty sixteen, restorers from a university in Athens lifted the marble for the first time in centuries. | pause .4
+s3 | Under it was an older marble slab, and under that, the original limestone burial bed. | pause .4
+s4 | Tests later dated mortar between the rock and the marble to about AD three forty-five, in Constantine's time. | pause .45
+s5 | That fits an old account. The bishop Eusebius wrote that Constantine's workers dug out a cave that had been buried under a temple of Venus. | pause .45
+s6 | Digs around the church also found an old quarry outside the ancient walls, and signs of gardens. John says there was a garden, and in it a new tomb. | pause .45
+s7 | There's another candidate: the Garden Tomb, loved by many visitors. | pause .35
+s8 | But archaeologists date it about seven hundred years before Jesus, and the group that runs it doesn't claim it's his tomb. | pause .45
+s9 | No test can prove whose tomb this was. But the old site fits the clues we have. | pause .4
+s10 | Tomorrow: the witnesses nobody would have picked. | pause .2 | speed .95

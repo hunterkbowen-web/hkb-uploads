@@ -1,0 +1,13 @@
+# tyrian-shekel. Mon Mar 22, 10:00 AM Eastern.
+h1 | Jesus flipped the money changers' tables. The coins they were trading had a pagan god on them. | pause .3 | speed .95
+h2 | And the Temple asked for those coins. | pause .45
+s1 | Mark puts it the day after Jesus rode into Jerusalem: the Monday of Holy Week. | pause .4
+s2 | Every year, Jewish men paid a half-shekel tax to the Temple. Matthew even has Peter asked about it. | pause .4
+s3 | But pilgrims came from all over, carrying all kinds of money. | pause .35
+s4 | Old Jewish writings say Temple payments were to be made in silver from Tyre, a city up the coast. | pause .4
+s5 | So money changers swapped pilgrims' coins for shekels of Tyre. | pause .4
+s6 | On the front of that coin is Melqart, the chief god of Tyre, shown like Hercules. On the back, an eagle. | pause .45
+s7 | Why use coins with a pagan god on them? Probably because they were almost pure silver, and everyone trusted them. | pause .45
+s8 | The Gospels don't say the coins were why Jesus was angry. His words are about a den of robbers. | pause .4
+s9 | But picture it: the holiest tax in Israel, paid in coins with a foreign god's face. | pause .45
+s10 | Tomorrow: the coin Jesus asked to see. | pause .2 | speed .95
