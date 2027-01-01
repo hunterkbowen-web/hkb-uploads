@@ -6,7 +6,7 @@ b2 | On it is a faint, straw-colored image of a man, front and back, with marks 
 c1 | Its clear history begins in the thirteen fifties, in the French village of Lirey. | pause .35 | chapter First records
 c2 | Around thirteen eighty-nine, the local bishop wrote that an artist had confessed to painting it. | pause .4
 c3 | Supporters answer that no copy of that confession survives, and that the bishop had his own reasons to object. | pause .6
-d1 | In fifteen thirty-two, the cloth was nearly destroyed in a chapel fire. Nuns sewed patches over the burn holes. | pause .6 | chapter Fire
+d1 | In fifteen thirty-two, the cloth was nearly destroyed in a chapel fire. Nuns sewed patches over the burn holes. | pause .6
 e1 | Then in eighteen ninety-eight, a lawyer named Secondo Pia photographed it. | pause .35 | chapter The negative
 e2 | On his glass negative, the image looked clearer, like a photograph. That surprised everyone. | pause .6
 f1 | In nineteen eighty-eight, the Church allowed a small strip to be cut from one corner. | pause .35 | chapter The test
