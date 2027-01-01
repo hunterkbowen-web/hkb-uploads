@@ -1,0 +1,24 @@
+# LONG VIDEO, YouTube only, 16:9. The Great Schism of 1054. Tue Mar 2, 4 PM Eastern.
+a1 | On July sixteenth, ten fifty-four, a cardinal from Rome walked into Hagia Sophia during the service, and laid a document on the altar. | pause .4 | speed .95 | chapter The altar
+a2 | It excommunicated the patriarch of Constantinople. | pause .4
+a3 | That day is usually called the start of the split between the Catholic and Orthodox churches. The real story is longer. | pause .6
+b1 | For centuries, the church had one faith, but two halves. The West spoke Latin, and looked to the bishop of Rome. | pause .4 | chapter Two halves
+b2 | The East spoke Greek, with great centers like Constantinople, Alexandria, and Antioch. | pause .4
+b3 | Over time, they drifted apart in language, customs, and politics. | pause .6
+c1 | The first big question was authority. Rome said the pope, as Peter's successor, led the whole church. | pause .4 | chapter The questions
+c2 | The East honored Rome as first among equals, but not as ruler over the other great churches. | pause .45
+c3 | The second was a single word. The West had added to the Nicene Creed: the Spirit comes from the Father, and the Son. | pause .45
+c4 | The East said no one had the right to change the creed on their own. | pause .6
+d1 | There were smaller fights too, like whether the bread at communion should be leavened or unleavened. | pause .4 | chapter Ten fifty-four
+d2 | In ten fifty-four, Pope Leo the Ninth sent Cardinal Humbert to Constantinople to settle things. | pause .4
+d3 | Instead, Humbert and Patriarch Michael Cerularius clashed, and the cardinal left the excommunication on the altar. The patriarch answered with his own. | pause .6
+e1 | Here's the odd part. Pope Leo had already died, months before. | pause .35 | chapter Not so final
+e2 | And at the time, many people didn't see it as a permanent break. Churches kept in contact, and tried to reunite. | pause .6
+f1 | What made the wound deep came later. | pause .35 | chapter The wound
+f2 | In twelve oh four, crusaders from the West, on their way to the Holy Land, attacked and looted Constantinople instead. | pause .45
+f3 | They stripped Hagia Sophia and put a Latin patriarch in charge. Eastern Christians never forgot it. | pause .6
+g1 | Attempts to reunite, like the Council of Florence in fourteen thirty-nine, didn't hold. | pause .4 | chapter Reaching out
+g2 | Then, in nineteen sixty-five, Pope Paul the Sixth and Patriarch Athenagoras lifted the excommunications of ten fifty-four. | pause .45
+g3 | The churches are still separate. But they now call each other sister churches. | pause .6
+h1 | So the split wasn't one slammed door. It was a long drift, a bad day in ten fifty-four, and a worse one in twelve oh four. | pause .4 | chapter What it shows
+h2 | For how Hagia Sophia was built, watch our Short next. | pause .3

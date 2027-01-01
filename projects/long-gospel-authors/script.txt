@@ -1,0 +1,22 @@
+# LONG VIDEO, YouTube only, 16:9. Who wrote the Gospels? Sat Mar 6, 4 PM Eastern.
+a1 | Matthew, Mark, Luke, and John. But open any of the four Gospels, and none of them signs its name. | pause .35 | speed .95 | chapter No signature
+a2 | So who actually wrote them? Here's the evidence, and where scholars disagree. | pause .6
+b1 | In the text itself, the Gospels are anonymous. The names come from titles, like the Gospel according to Mark. | pause .4 | chapter The titles
+b2 | Our oldest manuscripts with titles, from around two hundred, already use those names. | pause .4
+b3 | And no manuscript ever names a different author. Some scholars see that as strong evidence. Others say the titles were added later. | pause .6
+c1 | The earliest outside witness is Papias, a bishop writing around the early one hundreds. His words survive in quotes by Eusebius. | pause .45 | chapter Papias
+c2 | He says Mark was Peter's interpreter, and wrote down what Peter remembered, though not in order. | pause .45
+c3 | He also says Matthew collected Jesus's sayings in the Hebrew language. | pause .6
+d1 | Around one eighty, Irenaeus names all four, and says only four Gospels were accepted by the churches. | pause .4 | chapter Irenaeus
+d2 | He says Luke was Paul's companion, and John the beloved disciple wrote last, in Ephesus. | pause .6
+e1 | There are clues inside the books. Luke opens by saying he carefully researched eyewitness reports. | pause .4 | chapter Inside clues
+e2 | In Acts, Luke's second book, the story suddenly switches to we, as if the author joined Paul's travels. | pause .45
+e3 | And John's Gospel claims its witness is the disciple Jesus loved. | pause .6
+f1 | Many critical scholars think the Gospels were written between about AD seventy and one hundred, by people who weren't eyewitnesses. | pause .45 | chapter The skeptical view
+f2 | They point out that Matthew seems to copy large parts of Mark, which would be odd for an apostle who was there. | pause .45
+f3 | And they see the Gospel of John as shaped by decades of reflection. | pause .6
+g1 | Other scholars push back. Richard Bauckham argues the Gospels rest closely on named eyewitnesses. | pause .4 | chapter The case for tradition
+g2 | They note that Mark and Luke weren't apostles. If you were inventing authors, you'd pick more famous names. | pause .45
+g3 | And the Gospels match first-century Judea in names, places and customs. | pause .6
+h1 | The bottom line: the traditional names go back to the second century, and the debate is over how close the writers were to the events. | pause .45 | chapter What it shows
+h2 | For the oldest piece of John we have, watch our Short on P fifty-two next. | pause .3

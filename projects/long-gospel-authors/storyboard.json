@@ -1,0 +1,651 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "hold"
+}
+],
+"title": "1. NO SIGNATURE",
+"blank": false
+},
+{
+"at": "a1:but",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NO NAMES",
+"at": "a1:name"
+}
+},
+{
+"at": "a2",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE EVIDENCE",
+"at": "a2:evidence"
+}
+},
+{
+"at": "b1",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "shocked"
+}
+],
+"title": "2. THE TITLES",
+"prop": "papyrus"
+},
+{
+"at": "b1:the:3",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "ACCORDING TO MARK",
+"at": "b1:mark"
+}
+},
+{
+"at": "b2",
+"recipe": "count",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 200,
+"label": "AD"
+},
+{
+"at": "b3",
+"recipe": "rain",
+"mood": "dawn",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "NO OTHER NAMES",
+"at": "b3:author"
+},
+"thing": "paper"
+},
+{
+"at": "b3:others",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ADDED LATER?",
+"at": "b3:later"
+}
+},
+{
+"at": "c1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#5a3a2a",
+"age": 1
+},
+"feel": "calm"
+}
+],
+"title": "3. PAPIAS",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "c1:his",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "QUOTED BY EUSEBIUS",
+"at": "c1:eusebius"
+},
+"blank": false
+},
+{
+"at": "c2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "disciple1",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "disciple3",
+"feel": "happy"
+}
+],
+"title": {
+"text": "PETER'S INTERPRETER",
+"at": "c2:interpreter"
+}
+},
+{
+"at": "c2:and",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "disciple3",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "NOT IN ORDER",
+"at": "c2:order"
+}
+},
+{
+"at": "c3",
+"recipe": "rain",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "disciple0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "MATTHEW'S SAYINGS",
+"at": "c3:sayings"
+},
+"thing": "paper"
+},
+{
+"at": "d1",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "proud",
+"act": "teach"
+}
+],
+"title": "4. IRENAEUS",
+"crowdDo": "murmur"
+},
+{
+"at": "d1:and",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#3a5a8a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "ONLY FOUR",
+"at": "d1:accepted"
+},
+"prop": "codex"
+},
+{
+"at": "d2",
+"recipe": "talk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "disciple2",
+"feel": "happy",
+"talk": true
+},
+{
+"who": "elder1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "LUKE, PAUL'S COMPANION",
+"at": "d2:companion"
+}
+},
+{
+"at": "d2:and",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "disciple4",
+"feel": "calm"
+}
+],
+"title": {
+"text": "JOHN IN EPHESUS",
+"at": "d2:ephesus"
+},
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "e1",
+"recipe": "question",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "sly"
+}
+],
+"title": "5. INSIDE CLUES"
+},
+{
+"at": "e1:luke",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "disciple2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "CAREFULLY RESEARCHED",
+"at": "e1:reports"
+},
+"blank": false
+},
+{
+"at": "e2",
+"recipe": "march",
+"mood": "day",
+"set": "plain",
+"title": {
+"text": "ACTS: SUDDENLY 'WE'",
+"at": "e2:we"
+}
+},
+{
+"at": "e2:as",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "disciple2",
+"feel": "happy"
+},
+{
+"who": "elder1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ON PAUL'S TRAVELS",
+"at": "e2:travels"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "e3",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "disciple4",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE BELOVED DISCIPLE",
+"at": "e3:loved"
+}
+},
+{
+"at": "f1",
+"recipe": "shadow",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": "6. THE SKEPTICAL VIEW"
+},
+{
+"at": "f1:between",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 70,
+"label": "TO AD 100"
+},
+{
+"at": "f1:by",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NOT EYEWITNESSES?",
+"at": "f1:eyewitnesses"
+}
+},
+{
+"at": "f2",
+"recipe": "page",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried",
+"act": "point"
+}
+],
+"title": {
+"text": "COPYING MARK",
+"at": "f2:mark"
+},
+"blank": false
+},
+{
+"at": "f2:which",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ODD FOR AN APOSTLE",
+"at": "f2:apostle"
+}
+},
+{
+"at": "f3",
+"recipe": "shadow",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "disciple4",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DECADES OF REFLECTION",
+"at": "f3:reflection"
+}
+},
+{
+"at": "g1",
+"recipe": "talk",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"title": "7. THE CASE FOR TRADITION"
+},
+{
+"at": "g1:richard",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "RICHARD BAUCKHAM",
+"at": "g1:bauckham"
+},
+"prop": "book"
+},
+{
+"at": "g2",
+"recipe": "close",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "disciple3",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "NOT APOSTLES",
+"at": "g2:apostles"
+}
+},
+{
+"at": "g2:if",
+"recipe": "rain",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "disciple3",
+"feel": "happy"
+}
+],
+"title": {
+"text": "PICK FAMOUS NAMES",
+"at": "g2:names"
+},
+"thing": "star"
+},
+{
+"at": "g3",
+"recipe": "walk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "man0",
+"feel": "happy"
+},
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "FIRST-CENTURY JUDEA",
+"at": "g3:judea"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "h1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "8. WHAT IT SHOWS",
+"blank": false
+},
+{
+"at": "h1:debate",
+"recipe": "talk",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true
+},
+{
+"who": "modern1",
+"feel": "calm",
+"talk": true
+}
+],
+"title": {
+"text": "HOW CLOSE?",
+"at": "h1:close"
+}
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "WATCH NEXT",
+"at": "h2:watch"
+},
+"prop": "papyrus"
+}
+]
+}

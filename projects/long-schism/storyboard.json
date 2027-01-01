@@ -1,0 +1,808 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "walk",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#a82a2a",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "angry"
+}
+],
+"title": "1. THE ALTAR",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "a1:hagia",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "HAGIA SOPHIA",
+"at": "a1:sophia"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "a1:laid",
+"recipe": "reveal",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#a82a2a",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "angry"
+}
+],
+"title": {
+"text": "A DOCUMENT",
+"at": "a1:altar"
+},
+"prop": "scroll"
+},
+{
+"at": "a2",
+"recipe": "close",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#2a2a30",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "EXCOMMUNICATED",
+"at": "a2:excommunicated"
+}
+},
+{
+"at": "a3",
+"recipe": "crowd",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "worried",
+"act": "point"
+}
+],
+"title": {
+"text": "CATHOLIC AND ORTHODOX",
+"at": "a3:orthodox"
+},
+"crowdDo": "shock"
+},
+{
+"at": "a3:the:4",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "THE REAL STORY",
+"at": "a3:longer"
+}
+},
+{
+"at": "b1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": "2. TWO HALVES",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "b1:west",
+"recipe": "page",
+"mood": "lamp",
+"set": "rome",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "LATIN WEST",
+"at": "b1:latin"
+},
+"blank": false
+},
+{
+"at": "b2",
+"recipe": "walk",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#2a2a30",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "calm"
+},
+{
+"who": "elder2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "GREEK EAST",
+"at": "b2:greek"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "b2:alexandria",
+"recipe": "rain",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "elder2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ALEXANDRIA, ANTIOCH",
+"at": "b2:antioch"
+},
+"thing": "paper"
+},
+{
+"at": "b3",
+"recipe": "shadow",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "sad"
+}
+],
+"title": {
+"text": "DRIFTING APART",
+"at": "b3:apart"
+}
+},
+{
+"at": "c1",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": "3. THE QUESTIONS"
+},
+{
+"at": "c1:rome",
+"recipe": "crowd",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#e8e0cc",
+"age": 1
+},
+"feel": "proud",
+"act": "point"
+}
+],
+"title": {
+"text": "PETER'S SUCCESSOR",
+"at": "c1:successor"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "c2",
+"recipe": "talk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#2a2a30",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "calm",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "elder2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "FIRST AMONG EQUALS",
+"at": "c2:equals"
+}
+},
+{
+"at": "c3",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "A SINGLE WORD",
+"at": "c3:word"
+}
+},
+{
+"at": "c3:the:3",
+"recipe": "page",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "hold"
+}
+],
+"title": {
+"text": "AND THE SON",
+"at": "c3:son"
+},
+"blank": false
+},
+{
+"at": "c4",
+"recipe": "shadow",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#2a2a30",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "angry"
+}
+],
+"title": {
+"text": "DON'T CHANGE THE CREED",
+"at": "c4:creed"
+}
+},
+{
+"at": "d1",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"title": "4. TEN FIFTY-FOUR",
+"prop": "bread"
+},
+{
+"at": "d2",
+"recipe": "talk",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#e8e0cc",
+"age": 1
+},
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#a82a2a",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "CARDINAL HUMBERT",
+"at": "d2:humbert"
+}
+},
+{
+"at": "d2:cardinal",
+"recipe": "march",
+"mood": "day",
+"set": "city",
+"title": {
+"text": "TO CONSTANTINOPLE",
+"at": "d2:constantinople"
+}
+},
+{
+"at": "d3",
+"recipe": "talk",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#a82a2a",
+"trim": "#e8b53a",
+"cloak": "#a82a2a"
+},
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#2a2a30",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "angry"
+}
+],
+"title": {
+"text": "THEY CLASHED",
+"at": "d3:clashed"
+}
+},
+{
+"at": "d3:the:2",
+"recipe": "rain",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#2a2a30",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "furious"
+}
+],
+"title": {
+"text": "EXCOMMUNICATION",
+"at": "d3:excommunication"
+},
+"thing": "paper"
+},
+{
+"at": "d3:the:4",
+"recipe": "close",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#2a2a30",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "angry",
+"look": "camera"
+}
+],
+"title": {
+"text": "HIS OWN",
+"at": "d3:own"
+}
+},
+{
+"at": "e1",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": "5. NOT SO FINAL"
+},
+{
+"at": "e1:already",
+"recipe": "shadow",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "bald",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#e8b53a",
+"cloak": "#e8e0cc",
+"age": 1
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "THE POPE WAS DEAD",
+"at": "e1:died"
+}
+},
+{
+"at": "e2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "city",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"talk": true
+},
+{
+"who": "bishop",
+"feel": "calm",
+"talk": true
+}
+],
+"title": {
+"text": "NOT PERMANENT",
+"at": "e2:break"
+}
+},
+{
+"at": "e2:churches",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+},
+{
+"who": "elder2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "STILL IN CONTACT",
+"at": "e2:contact"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "f1",
+"recipe": "close",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "elder2",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": "6. THE WOUND"
+},
+{
+"at": "f2",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": {
+"text": "1204",
+"at": "f2:four"
+}
+},
+{
+"at": "f2:attacked",
+"recipe": "rain",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "woman1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "CONSTANTINOPLE LOOTED",
+"at": "f2:looted"
+},
+"thing": "coin"
+},
+{
+"at": "f3",
+"recipe": "shadow",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": "knight",
+"feel": "sly"
+}
+],
+"title": {
+"text": "HAGIA SOPHIA STRIPPED",
+"at": "f3:stripped"
+}
+},
+{
+"at": "f3:eastern",
+"recipe": "close",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "elder2",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "NEVER FORGOTTEN",
+"at": "f3:forgot"
+}
+},
+{
+"at": "g1",
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": "7. REACHING OUT",
+"crowdDo": "murmur"
+},
+{
+"at": "g2",
+"recipe": "count",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy"
+}
+],
+"count": 1965,
+"label": "AD"
+},
+{
+"at": "g2:pope",
+"recipe": "talk",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#2a2a30",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "EXCOMMUNICATIONS LIFTED",
+"at": "g2:lifted"
+}
+},
+{
+"at": "g3",
+"recipe": "close",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "SISTER CHURCHES",
+"at": "g3:sister"
+}
+},
+{
+"at": "h1",
+"recipe": "walk",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#1a1410",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#2a2a30",
+"trim": "#e8b53a",
+"cloak": "#3a3a44"
+},
+"feel": "calm"
+}
+],
+"title": "8. WHAT IT SHOWS",
+"style": "solemn",
+"crowd": false
+},
+{
+"at": "h1:it",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true
+},
+{
+"who": "modern0",
+"feel": "calm",
+"talk": true
+}
+],
+"title": {
+"text": "A LONG DRIFT",
+"at": "h1:drift"
+}
+},
+{
+"at": "h2",
+"recipe": "crowd",
+"mood": "modern",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "WATCH NEXT",
+"at": "h2:watch"
+},
+"crowdDo": "cheer"
+}
+]
+}
