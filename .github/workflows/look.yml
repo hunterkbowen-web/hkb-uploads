@@ -1,0 +1,57 @@
+# Quick looks without rendering a film: redo thumbnails, preview some shots, or draw the object sheet.
+# Results go on the "previews" branch.
+name: Quick look
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: "thumbs, shots or arts", required: true }
+      projects: { description: "Folder names under projects/, separated by spaces", required: false, default: "" }
+      shots: { description: "For shots: numbers like 1,5,9", required: false, default: "" }
+permissions:
+  contents: write
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      MODE: ${{ inputs.mode }}
+      NAMES: ${{ inputs.projects }}
+      SHOTS: ${{ inputs.shots }}
+      HKB_PROJECTS: ${{ github.workspace }}/projects
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Check the names
+        run: |
+          case "$NAMES" in *[!a-z0-9\ -]*) echo "bad names"; exit 1;; esac
+          case "$SHOTS" in *[!0-9,]*) echo "bad shots"; exit 1;; esac
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - name: Cache the voice
+        uses: actions/cache@v4
+        with: { path: skill/voice, key: kokoro-v1.0 }
+      - name: Engine and Chrome
+        run: |
+          cd skill/engine && npm ci --no-audit --no-fund
+          npx playwright install chromium
+          sudo npx playwright install-deps chromium
+      - run: python3 skill/hkb.py setup
+      - name: Look
+        run: |
+          mkdir -p /tmp/o
+          if [ "$MODE" = arts ]; then python3 skill/hkb.py arts; cp skill/arts-*.jpg /tmp/o/; fi
+          for n in $NAMES; do
+            test -d "projects/$n" || continue
+            mkdir -p "/tmp/o/$n"
+            python3 skill/hkb.py voice "$n"
+            if [ "$MODE" = thumbs ]; then python3 skill/hkb.py thumb "$n" && cp "projects/$n/thumbnail.jpg" "/tmp/o/$n/Thumbnail.jpg"; fi
+            if [ "$MODE" = shots ]; then python3 skill/hkb.py preview "$n" --shots "$SHOTS" --at .3,.8 --width 300 && cp "projects/$n/preview.jpg" "/tmp/o/$n/look.jpg"; fi
+          done
+      - name: Save on the previews branch
+        run: |
+          git config user.name "render bot"; git config user.email "actions@users.noreply.github.com"
+          git fetch --depth 1 origin previews:refs/remotes/origin/previews && git checkout -f -B previews origin/previews
+          cp -r /tmp/o/. . && git add -- $(cd /tmp/o && ls) && (git commit -m "Quick look $MODE (run $GITHUB_RUN_NUMBER)" || true)
+          for i in 1 2 3 4 5; do git push origin previews && break; git pull --rebase origin previews; done

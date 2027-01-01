@@ -1,0 +1,44 @@
+// artifacts.js: simple paper versions of the real objects, so a film about a thing can show that thing.
+// Each one is about 1 unit tall and centred, like the other props. Use them as "prop" in reveal, slam and talk, or big in the "artifact" recipe.
+import {T,PI,grp,part,el,rc,seed,box,rr} from './eng.js';
+const INK='#4a3426';
+// one scratched or painted line between two points (hundredths of a unit)
+const ln=(g,x1,y1,x2,y2,w=1.6,c=INK,z=.06)=>{const a=Math.atan2(y2-y1,x2-x1),nx=-Math.sin(a)*w/2,ny=Math.cos(a)*w/2,f=v=>v.toFixed(2);return part(g,`M${f(x1+nx)} ${f(y1+ny)}L${f(x2+nx)} ${f(y2+ny)}L${f(x2-nx)} ${f(y2-ny)}L${f(x1-nx)} ${f(y1-ny)}Z`,c,z,{t:.006,b:0,ns:1,edge:0,g:0})};
+const poly=(g,P,w,c,z)=>{for(let i=1;i<P.length;i++)ln(g,P[i-1][0],P[i-1][1],P[i][0],P[i][1],w,c,z)};
+// stroke letters on a 10 x 14 grid, enough for short Greek and old Hebrew style lines
+const GL={A:[[[0,14],[5,0],[10,14]],[[2,9],[8,9]]],L:[[[0,14],[5,0],[10,14]]],E:[[[9,0],[0,0],[0,14],[9,14]],[[0,7],[7,7]]],X:[[[0,0],[10,0]],[[2,7],[8,7]],[[0,14],[10,14]]],M:[[[0,14],[1,0],[5,8],[9,0],[10,14]]],N:[[[0,14],[0,0],[10,14],[10,0]]],O:[[[5,0],[10,5],[10,9],[5,14],[0,9],[0,5],[5,0]]],S:[[[9,1],[3,0],[0,5],[0,9],[3,14],[9,13]]],B:[[[0,14],[0,0],[7,2],[7,5],[0,7],[9,9],[8,13],[0,14]]],T:[[[0,0],[10,0]],[[5,0],[5,14]]],Q:[[[5,0],[10,5],[10,9],[5,14],[0,9],[0,5],[5,0]],[[2,7],[8,7]]],D:[[[0,14],[5,0],[10,14],[0,14]]],K:[[[0,0],[0,14]],[[9,0],[0,7],[9,14]]],I:[[[5,0],[5,14]]],V:[[[0,0],[5,14],[10,0]]],Y:[[[0,0],[5,6],[10,0]],[[5,6],[5,14]]]};
+const word=(g,tx,x,y,k=.6,w=1.5,c=INK,z=.06)=>{[...tx].forEach((ch,i)=>{(GL[ch]||[]).forEach(p=>poly(g,p.map(([a,b])=>[x+(a+i*13)*k,y+b*k]),w,c,z))})};
+// rows of little marks that read as writing from a distance
+const marks=(g,x0,x1,y0,y1,step,c,z,w=1.5,h=5)=>{for(let y=y0;y<=y1;y+=step)for(let x=x0+rr(0,3);x<x1-3;x+=rr(4.5,7.5)){const k=rr(0,1);if(k<.35)ln(g,x,y,x+rr(-1,1),y+h,w,c,z);else if(k<.7)ln(g,x,y+h*.2,x+4,y+h*rr(.1,.9),w,c,z);else{ln(g,x,y,x+3,y+h,w,c,z);ln(g,x+3,y,x+.5,y+h*.6,w,c,z)}}};
+const slab=(g,W,H,c,o={})=>{let d=`M${-W} ${-H}`;const E=(x0,y0,x1,y1,n)=>{for(let i=1;i<=n;i++){const u=i/n;d+=`L${(x0+(x1-x0)*u+rr(-1,1)*(o.j??2.5)).toFixed(1)} ${(y0+(y1-y0)*u+rr(-1,1)*(o.j??2.5)).toFixed(1)}`}};E(-W,-H,W,-H,7);E(W,-H,W,H,8);E(W,H,-W,H,7);E(-W,H,-W,-H,8);return part(g,d+'Z',c,-.04,{t:o.t??.09,b:.012,g:.25,seg:2})};
+const rosette=(g,x,y,r,c,z)=>{part(g,el(x,y,r,r)+el(x,y,r-1.8,r-1.8),c,z,{t:.01,b:0,ns:1});for(let i=0;i<6;i++){const a=i*PI/3,q=r-3;ln(g,x,y,x+Math.cos(a)*q,y+Math.sin(a)*q,3,c,z)}part(g,el(x,y,2.6,2.6),c,z,{t:.014,b:0,ns:1})};
+export const ART={
+ // the Alexamenos graffito: a scratched cross, a man with a donkey's head, a worshipper with a raised hand
+ graffito:g=>{seed(12);slab(g,50,58,'#d8c6a4',{t:.1,j:3.5});
+  for(let i=0;i<9;i++)ln(g,rr(-44,44),rr(-52,52),rr(-44,44),rr(-52,52),.5,'#bda888',.055);
+  ln(g,14,-44,14,12,2);ln(g,-8,-27,36,-27,2);                                   // the cross
+  poly(g,[[2,8],[26,8]],1.8);                                                  // foot rest
+  poly(g,[[7,-24],[7,-8],[9,8]],1.9);poly(g,[[21,-24],[21,-8],[19,8]],1.9);ln(g,7,-9,21,-9,1.6);ln(g,7,-24,21,-24,1.7); // body
+  ln(g,7,-23,-6,-28,1.9);ln(g,21,-23,34,-28,1.9);                              // arms along the bar
+  poly(g,[[11,-25],[10,-33],[1,-31],[-1,-35],[8,-42],[16,-41],[18,-33],[17,-25]],1.9);ln(g,11,-42,8,-52,1.9);ln(g,15,-42,17,-53,1.9);part(g,el(8,-38,1.3,1.3),INK,.06,{t:.006,b:0,ns:1}); // donkey head, ears
+  part(g,el(-30,-20,5.5,6)+el(-30,-20,3.7,4.2),INK,.06,{t:.006,b:0,ns:1});      // the worshipper
+  poly(g,[[-35,-13],[-37,4],[-23,4],[-25,-13],[-35,-13]],1.9);ln(g,-34,4,-35,18,1.9);ln(g,-26,4,-25,18,1.9);ln(g,-25,-12,-15,-24,1.9);ln(g,-35,-12,-42,-4,1.9);
+  word(g,'ALE',-42,22,.55);word(g,'XAMENOS',-16,20,.55);word(g,'SEBETE',-34,33,.6);word(g,'QEON',-10,45,.62)},
+ // a stone bone box with a lid and two carved rosettes
+ ossuary:g=>{const c='#d9cbb0',k='#8f7f66';box(g,1.3,.56,.5,c,0,-.12,0);box(g,1.38,.09,.58,'#c9b999',0,.2,0);part(g,'M-69 -22L-60 -34H60L69 -22Z','#d2c3a4',-.29,{t:.58,b:.01});
+  part(g,rc(-60,-12,120,46,2)+rc(-57,-9,114,40,2),k,.255,{t:.008,b:0,ns:1});rosette(g,-32,11,15,k,.258);rosette(g,32,11,15,k,.258);for(const y of[-4,4,12,20,27])ln(g,-3,y,3,y-4,1.6,k,.262)},
+ // a tall clay scroll jar with its bowl-shaped lid
+ jar:g=>{const c='#c08a5a';part(g,'M-20 52Q-30 46 -31 20V-26Q-31 -38 -20 -42H20Q31 -38 31 -26V20Q30 46 20 52Z',c,-.1,{t:.24,b:.03,g:.3});part(g,'M-24 -42Q-26 -52 -10 -56H10Q26 -52 24 -42Z','#a8744a',-.11,{t:.27,b:.02});part(g,rc(-5,-62,10,8,3),'#a8744a',0,{t:.08});for(const y of[-24,-10,4,18,32])part(g,rc(-30,y,60,1.6),'#a06c42',.16,{t:.004,b:0,ns:1})},
+ // a black stone monument, broken at the top, full of writing
+ stele:g=>{seed(31);part(g,'M-38 60V-34L-26 -52L-10 -48L2 -60L18 -50L34 -54L39 -30V60Z','#4a4a52',-.08,{t:.18,b:.015,g:.3,seg:2});marks(g,-32,33,-26,46,10,'#c8c4b8',.105,1.5,5.5)},
+ // a pale stone plaque with four carved lines
+ plaque:g=>{seed(33);slab(g,50,46,'#ddd0b6',{t:.12,j:1.6});part(g,rc(-45,-41,90,82,1)+rc(-43,-39,86,78,1),'#a8987c',.085,{t:.004,b:0,ns:1});marks(g,-37,38,-30,24,17,'#6a5844',.085,2.1,9)},
+ // a broken piece of pot with a few scratched letters
+ sherd:g=>{seed(35);part(g,'M-46 -14L-30 -34L-4 -30L18 -38L44 -20L38 6L46 20L14 34L-8 26L-34 32Z','#b87850',-.05,{t:.1,b:.015,g:.3,seg:2});part(g,'M-46 -14L-30 -34L-4 -30L18 -38L44 -20L43 -15L18 -32L-4 -24L-30 -28L-45 -9Z','#a0623e',.06,{t:.006,b:0,ns:1});word(g,'KLVT',-34,-8,.85,2.2,'#4a2a1a',.07);word(g,'VLT',12,2,.72,2.1,'#4a2a1a',.07)},
+ // a little lump of clay stamped with a seal
+ seal:g=>{seed(36);part(g,'M-42 4Q-46 -28 -14 -38Q22 -46 40 -18Q50 14 24 34Q-10 48 -34 30Q-41 22 -42 4Z','#8a5a40',-.06,{t:.16,b:.03,g:.35});part(g,el(0,-2,30,26)+el(0,-2,27.5,23.5),'#5a3424',.125,{t:.006,b:0,ns:1});ln(g,-25,-7,25,-7,1.5,'#5a3424',.125);ln(g,-26,4,26,4,1.5,'#5a3424',.125);word(g,'YSOV',-17,-5,.58,1.7,'#5a3424',.125);word(g,'NBV',-13,7,.62,1.7,'#5a3424',.125);poly(g,[[-10,-12],[0,-20],[10,-12]],1.7,'#5a3424',.125)},
+ // a thin old ring with an oval face
+ ring:g=>{part(g,el(0,14,34,34)+el(0,14,26,26),'#a87a3a',-.05,{t:.12,b:.02,g:.3});part(g,el(0,-24,23,15),'#c0924a',.02,{t:.1,b:.02});part(g,'M-5 -18L-4 -28Q0 -33 4 -28L5 -18Z','#5a3a1a',.135,{t:.006,b:0,ns:1});marks(g,-19,-7,-27,-27,9,'#5a3a1a',.135,1.4,5);marks(g,8,20,-27,-27,9,'#5a3a1a',.135,1.4,5)},
+ // a big old book page with two columns of writing and a note at the bottom
+ leaf:g=>{seed(38);slab(g,44,56,'#ead9b4',{t:.04,j:1.2});marks(g,-37,-4,-46,30,7.5,'#6a4a30',.012,1.1,4);marks(g,5,38,-46,30,7.5,'#6a4a30',.012,1.1,4);ln(g,-37,40,10,40,.8,'#a83a2a',.012);marks(g,-37,20,44,44,6,'#a83a2a',.012,.9,3)}
+};

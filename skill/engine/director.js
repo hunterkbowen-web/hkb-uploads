@@ -1,7 +1,7 @@
 // director.js: turns storyboard.json into shots. Each entry picks a RECIPE, a MOOD, a SET and a CAST. No scene code needed.
 import {T,WIDE,PI,grp,part,el,rc,seed,box,ground,ridge,person,lp,cl} from './eng.js';
 import {Q,scene,look,shake,lab,shot,SHOTS,END,start} from './core.js';
-import * as J from './jcast.js';import * as C from './xcast.js';import * as X from './fx.js';import * as Y from './y1.js';import * as Z from './x3.js';import * as W from './w1.js';import * as D from './pcast.js';import {add,P,pt} from './u1.js';
+import * as J from './jcast.js';import * as C from './xcast.js';import * as X from './fx.js';import * as Y from './y1.js';import * as Z from './x3.js';import * as W from './w1.js';import * as D from './pcast.js';import {add,P,pt} from './u1.js';import {ART} from './artifacts.js';
 const SX=WIDE?1.4:1,AX=WIDE?2.6:1; // widescreen: people stand further apart, air and crowds reach the sides
 const {tw,rnd}=X,BAD=m=>{throw Error('storyboard: '+m)};
 // ---------------------------------------------------------------- PEOPLE
@@ -59,6 +59,7 @@ const wrap=(p,f,k=1,y=0)=>{const g=grp(p),h=grp(g,0,y,0);h.scale.setScalar(k);f(
 export const PROP={bag:p=>wrap(p,h=>W.bag(h,1.2)),codex:p=>wrap(p,h=>W.codex(h),.62),papyrus:p=>wrap(p,h=>W.papyrus(h,1.5,1.9)),scroll:p=>wrap(p,h=>put(h,J.scrollP({w:150,h:110}))),chest:p=>wrap(p,h=>Y.chest(h,0,0,0),.8,-.35),sword:p=>wrap(p,h=>Y.sword(h),1.9,-.55),bread:p=>wrap(p,h=>J.breadP(h),2),cup:p=>wrap(p,h=>J.cupP(h),2.2),lamp:p=>wrap(p,h=>J.oilLamp(h),1.6),book:p=>wrap(p,h=>put(h,D.openBook()),.5),dove:p=>wrap(p,h=>put(h,J.dove()),1.2),portrait:p=>wrap(p,h=>put(h,J.portrait()),.55),
  crown:p=>wrap(p,h=>{part(h,'M-46 22L-54 -26L-30 -4L-22 -40L-6 -8L0 -50L6 -8L22 -40L30 -4L54 -26L46 22Q0 34 -46 22Z','#f0bd3e',0,{t:.12,g:.3,edge:.6,b:.02});part(h,'M-47 10Q0 22 47 10L46 23Q0 35 -46 23Z','#d8952a',.13,{t:.02});for(const [x,c]of[[0,'#d8403a'],[-26,'#3f7ac8'],[26,'#3f7ac8']])part(h,el(x,x?14:18,6,7),c,.16,{t:.03})},1.1),
  star:p=>wrap(p,h=>part(h,'M0 -40L10 -12L40 -10L16 8L25 38L0 20L-25 38L-16 8L-40 -10L-10 -12Z','#ffc53d',0,{t:.12,b:.02,glow:.4}),1.1)};
+for(const k in ART)PROP[k]=p=>wrap(p,h=>ART[k](h));
 const prop=(s,n,x,y,z,k=1)=>{const f=PROP[n]||BAD('unknown prop "'+n+'". Use one of: '+Object.keys(PROP).join(', '));const g=f(s);g.position.set(x,y,z);g.scale.setScalar(k);return g};
 const COIN=n=>f=>W.coins(n,f);
 // ---------------------------------------------------------------- helpers shared by the recipes
@@ -71,6 +72,8 @@ const dist=(A,min=7.6)=>{if(WIDE)return Math.max(min*.98,(Math.max(...A.map(q=>q
 const table=(s,o,w=4)=>W.table(s,w,1.15,.95,'#7a5236');
 // ---------------------------------------------------------------- RECIPES: {b:build(o,c)->scene, d:draw(s,t,o,c), hit?:time of the main hit}
 export const RECIPE={
+// the real object, big and close, turning slowly in the light. prop: graffito, ossuary, jar, stele, plaque, sherd, seal, ring, leaf, or any prop
+artifact:{hit:(o,c)=>o.hit!==undefined?c.T(o.hit):c.a+.3,b:(o,c)=>{const s=stage(o,'lamp','room');s.A=WIDE&&o.cast&&o.cast.length?people(s,{...o,cast:[{x:-2.1,...o.cast[0]}]},-.6):[];s.k=o.size||(WIDE?2.5:2.15);s.x=s.A.length?1.15:0;s.gl=X.glow(s,s.x,2.3,-.5,4.2,'#ffd890',.32);s.y0=2.3+(o.dy||0);s.x0=s.x+(o.dx||0);s.p=prop(s,o.prop||'graffito',s.x0,s.y0,.5,s.k);s.l=pt(s,s.x-1.3,3.6,3.2,0xffe8c0,5,9);s.du=X.dots(s,26,{c:'#ffe0b0'});return s},d:(s,t,o,c)=>{const u=tw(t,c.hit-.25,.45,'over');s.bg(t);perform(s.A,t,c);s.p.scale.setScalar(Math.max(.001,s.k*(.72+.28*u)));s.p.position.y=s.y0+.05*Math.sin(t*1.7);s.p.rotation.y=(o.size>3?.1:.24)*Math.sin((t-c.a)*.9-.5);s.p.rotation.z=.02*Math.sin(t*1.1);s.gl.up(X.flick(t));s.du.up(i=>{const q=(t*.22+rnd(i,1))%1;return[s.x+(rnd(i,2)-.5)*3.6,.7+3.4*q,.9+.7*rnd(i,3),.05,.55*Math.sin(q*PI)]});camera(o,t,c,WIDE?7.6:8.2,0,2.3)}},
 // people talking, reacting, handing things over
 talk:{b:(o,c)=>{const s=stage(o);s.A=people(s,o);if(o.prop){table(s,o);s.p=prop(s,o.prop,0,1.5,1.1,.8)}return s},d:(s,t,o,c)=>{s.bg(t);perform(s.A,t,c);if(s.p){s.p.position.y=1.5+.04*Math.sin(t*2);s.p.rotation.y=.25*Math.sin(t*1.4)}camera(o,t,c,dist(s.A))}},
 // THE HOOK: something crashes onto a table and bursts, faces react. Lands .24 s in, or at "hit"

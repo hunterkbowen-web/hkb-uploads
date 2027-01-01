@@ -201,10 +201,14 @@ def render(P,*a):
 def cast():
     who=['jesus','judas']+[f'disciple{i}' for i in range(8)]+[f'elder{i}' for i in range(3)]+[f'guard{i}' for i in range(3)]+['soldier0','soldier1']+[f'man{i}' for i in range(5)]+['woman0','woman1','woman2','kid0','kid1','kid2','modern0','modern1','modern2','modern3','king','queen','mary','joseph','shepherd0','shepherd1','shepherd2','magdalene','pilate','fisher0','fisher1','monk','scholar','knight','bishop']
     P=os.path.join(R,'.cast');os.makedirs(P+'/.build',exist_ok=True);n=len(who);json.dump([dict(id='a1',text='x',start=0,end=n-1.1,words=[[' ',0,.01,0]])],open(P+'/.build/words.json','w'));json.dump(dict(shots=[dict(at=i,recipe='talk',mood='day',set='plain',cam='still',cast=[w],title=dict(text=w,size=110)) for i,w in enumerate(who)]),open(P+'/storyboard.json','w'));node(P,'stills','all','.5',11,200,os.path.join(R,'docs','cast.jpg'));shutil.rmtree(P)
+def arts():
+    who=['graffito','ossuary','jar','stele','plaque','sherd','seal','ring','leaf']
+    for fmt in('short','long'):
+        P=os.path.join(R,'.arts');shutil.rmtree(P,ignore_errors=True);os.makedirs(P+'/.build');n=len(who);json.dump([dict(id='a1',text='x',start=0,end=n*2-1.1,words=[[' ',0,.01,0]])],open(P+'/.build/words.json','w'));json.dump(dict(**({'format':'long'} if fmt=='long' else {}),shots=[dict(at=i*2,recipe='artifact',prop=w,mood=['lamp','gold','day'][i%3],set='room',cast=[dict(who='scholar',feel='calm')],title=dict(text=w,size=110)) for i,w in enumerate(who)]),open(P+'/storyboard.json','w'));node(P,'stills','all','.6',5,300,os.path.join(R,'arts-'+fmt+'.jpg'))
 def main():
     if len(sys.argv)<2 or sys.argv[1] in('-h','--help','help'):print(__doc__);return
     c=sys.argv[1]
-    if c in('setup','cast'):return globals()[c]()
+    if c in('setup','cast','arts'):return globals()[c]()
     if len(sys.argv)<3:die(f'which project? Like  python3 hkb.py {c} demo')
     if c=='new':return new(sys.argv[2])
     P=proj(sys.argv[2]);t=time.time()
