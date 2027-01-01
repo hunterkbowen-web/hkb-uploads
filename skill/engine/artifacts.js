@@ -14,25 +14,25 @@ const slab=(g,W,H,c,o={})=>{let d=`M${-W} ${-H}`;const E=(x0,y0,x1,y1,n)=>{for(l
 const rosette=(g,x,y,r,c,z)=>{part(g,el(x,y,r,r)+el(x,y,r-1.8,r-1.8),c,z,{t:.01,b:0,ns:1});for(let i=0;i<6;i++){const a=i*PI/3,q=r-3;ln(g,x,y,x+Math.cos(a)*q,y+Math.sin(a)*q,3,c,z)}part(g,el(x,y,2.6,2.6),c,z,{t:.014,b:0,ns:1})};
 export const ART={
  // the Alexamenos graffito: a scratched cross, a man with a donkey's head, a worshipper with a raised hand
- graffito:g=>{seed(12);slab(g,50,58,'#d8c6a4',{t:.1,j:3.5});
-  for(let i=0;i<9;i++)ln(g,rr(-44,44),rr(-52,52),rr(-44,44),rr(-52,52),.5,'#bda888',.055);
-  ln(g,14,-44,14,12,2);ln(g,-8,-27,36,-27,2);                                   // the cross
-  poly(g,[[2,8],[26,8]],1.8);                                                  // foot rest
-  poly(g,[[7,-24],[7,-8],[9,8]],1.9);poly(g,[[21,-24],[21,-8],[19,8]],1.9);ln(g,7,-9,21,-9,1.6);ln(g,7,-24,21,-24,1.7); // body
-  ln(g,7,-23,-6,-28,1.9);ln(g,21,-23,34,-28,1.9);                              // arms along the bar
-  poly(g,[[11,-25],[10,-33],[1,-31],[-1,-35],[8,-42],[16,-41],[18,-33],[17,-25]],1.9);ln(g,11,-42,8,-52,1.9);ln(g,15,-42,17,-53,1.9);part(g,el(8,-38,1.3,1.3),INK,.06,{t:.006,b:0,ns:1}); // donkey head, ears
-  part(g,el(-30,-20,5.5,6)+el(-30,-20,3.7,4.2),INK,.06,{t:.006,b:0,ns:1});      // the worshipper
-  poly(g,[[-35,-13],[-37,4],[-23,4],[-25,-13],[-35,-13]],1.9);ln(g,-34,4,-35,18,1.9);ln(g,-26,4,-25,18,1.9);ln(g,-25,-12,-15,-24,1.9);ln(g,-35,-12,-42,-4,1.9);
-  word(g,'ALE',-42,22,.55);word(g,'XAMENOS',-16,20,.55);word(g,'SEBETE',-34,33,.6);word(g,'QEON',-10,45,.62)},
+ graffito:g=>{const L=(a,b,c,d,w=1.6,k=INK,z=.088)=>ln(g,a,b,c,d,w,k,z),PL=(P,w)=>poly(g,P,w,INK,.088),WD=(x,a,b,k)=>word(g,x,a,b,k,1.5,INK,.088);seed(12);slab(g,50,58,'#d8c6a4',{t:.1,j:3.5});
+  for(let i=0;i<9;i++)L(rr(-44,44),rr(-52,52),rr(-44,44),rr(-52,52),.5,'#bda888',.082);
+  L(14,-44,14,12,2);L(-8,-27,36,-27,2);                                   // the cross
+  PL([[2,8],[26,8]],1.8);                                                  // foot rest
+  PL([[7,-24],[7,-8],[9,8]],1.9);PL([[21,-24],[21,-8],[19,8]],1.9);L(7,-9,21,-9,1.6);L(7,-24,21,-24,1.7); // body
+  L(7,-23,-6,-28,1.9);L(21,-23,34,-28,1.9);                              // arms along the bar
+  PL([[11,-25],[10,-33],[1,-31],[-1,-35],[8,-42],[16,-41],[18,-33],[17,-25]],1.9);L(11,-42,8,-52,1.9);L(15,-42,17,-53,1.9);part(g,el(8,-38,1.3,1.3),INK,.088,{t:.006,b:0,ns:1}); // donkey head, ears
+  part(g,el(-30,-20,5.5,6)+el(-30,-20,3.7,4.2),INK,.088,{t:.006,b:0,ns:1});      // the worshipper
+  PL([[-35,-13],[-37,4],[-23,4],[-25,-13],[-35,-13]],1.9);L(-34,4,-35,18,1.9);L(-26,4,-25,18,1.9);L(-25,-12,-15,-24,1.9);L(-35,-12,-42,-4,1.9);
+  WD('ALE',-42,22,.55);WD('XAMENOS',-16,20,.55);WD('SEBETE',-34,33,.6);WD('QEON',-10,45,.62)},
  // a stone bone box with a lid and two carved rosettes
- ossuary:g=>{const c='#d9cbb0',k='#8f7f66';box(g,1.3,.56,.5,c,0,-.12,0);box(g,1.38,.09,.58,'#c9b999',0,.2,0);part(g,'M-69 -22L-60 -34H60L69 -22Z','#d2c3a4',-.29,{t:.58,b:.01});
-  part(g,rc(-60,-12,120,46,2)+rc(-57,-9,114,40,2),k,.255,{t:.008,b:0,ns:1});rosette(g,-32,11,15,k,.258);rosette(g,32,11,15,k,.258);for(const y of[-4,4,12,20,27])ln(g,-3,y,3,y-4,1.6,k,.262)},
+ ossuary:g=>{const c='#d9cbb0',k='#8f7f66';box(g,1.08,.56,.5,c,0,-.12,0);box(g,1.16,.09,.58,'#c9b999',0,.2,0);part(g,'M-58 -22L-50 -34H50L58 -22Z','#d2c3a4',-.29,{t:.58,b:.01});
+  part(g,rc(-50,-12,100,46,2)+rc(-47,-9,94,40,2),k,.255,{t:.008,b:0,ns:1});rosette(g,-26,11,14,k,.258);rosette(g,26,11,14,k,.258);for(const y of[-4,4,12,20,27])ln(g,-3,y,3,y-4,1.6,k,.262)},
  // a tall clay scroll jar with its bowl-shaped lid
- jar:g=>{const c='#c08a5a';part(g,'M-20 52Q-30 46 -31 20V-26Q-31 -38 -20 -42H20Q31 -38 31 -26V20Q30 46 20 52Z',c,-.1,{t:.24,b:.03,g:.3});part(g,'M-24 -42Q-26 -52 -10 -56H10Q26 -52 24 -42Z','#a8744a',-.11,{t:.27,b:.02});part(g,rc(-5,-62,10,8,3),'#a8744a',0,{t:.08});for(const y of[-24,-10,4,18,32])part(g,rc(-30,y,60,1.6),'#a06c42',.16,{t:.004,b:0,ns:1})},
+ jar:g=>{const c='#c08a5a';part(g,'M-20 52Q-30 46 -31 20V-26Q-31 -38 -20 -42H20Q31 -38 31 -26V20Q30 46 20 52Z',c,-.1,{t:.24,b:.03,g:.3});part(g,'M-24 -42Q-26 -52 -10 -56H10Q26 -52 24 -42Z','#a8744a',-.11,{t:.27,b:.02});part(g,rc(-5,-62,10,8,3),'#a8744a',0,{t:.08});for(const y of[-24,-10,4,18,32])part(g,rc(-30,y,60,1.6),'#a06c42',.18,{t:.004,b:0,ns:1})},
  // a black stone monument, broken at the top, full of writing
- stele:g=>{seed(31);part(g,'M-38 60V-34L-26 -52L-10 -48L2 -60L18 -50L34 -54L39 -30V60Z','#4a4a52',-.08,{t:.18,b:.015,g:.3,seg:2});marks(g,-32,33,-26,46,10,'#c8c4b8',.105,1.5,5.5)},
+ stele:g=>{seed(31);part(g,'M-38 60V-34L-26 -52L-10 -48L2 -60L18 -50L34 -54L39 -30V60Z','#4a4a52',-.08,{t:.18,b:.015,g:.3,seg:2});marks(g,-32,33,-26,46,10,'#d8d4c8',.13,1.5,5.5)},
  // a pale stone plaque with four carved lines
- plaque:g=>{seed(33);slab(g,50,46,'#ddd0b6',{t:.12,j:1.6});part(g,rc(-45,-41,90,82,1)+rc(-43,-39,86,78,1),'#a8987c',.085,{t:.004,b:0,ns:1});marks(g,-37,38,-30,24,17,'#6a5844',.085,2.1,9)},
+ plaque:g=>{seed(33);slab(g,50,46,'#ddd0b6',{t:.12,j:1.6});part(g,rc(-45,-41,90,82,1)+rc(-43,-39,86,78,1),'#a8987c',.108,{t:.004,b:0,ns:1});marks(g,-37,38,-30,24,17,'#6a5844',.11,2.1,9)},
  // a broken piece of pot with a few scratched letters
  sherd:g=>{seed(35);part(g,'M-46 -14L-30 -34L-4 -30L18 -38L44 -20L38 6L46 20L14 34L-8 26L-34 32Z','#b87850',-.05,{t:.1,b:.015,g:.3,seg:2});part(g,'M-46 -14L-30 -34L-4 -30L18 -38L44 -20L43 -15L18 -32L-4 -24L-30 -28L-45 -9Z','#a0623e',.06,{t:.006,b:0,ns:1});word(g,'KLVT',-34,-8,.85,2.2,'#4a2a1a',.07);word(g,'VLT',12,2,.72,2.1,'#4a2a1a',.07)},
  // a little lump of clay stamped with a seal

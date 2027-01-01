@@ -1,30 +1,432 @@
-{"shots":[
-{"recipe": "reveal", "mood": "grim", "set": "hall", "prop": "portrait", "hit": 0.4, "cast": [{"who": "man3", "feel": "shocked"}, {"who": "guard0", "feel": "happy", "act": "point"}], "title": "MOCKED"},
-{"at": "h1:cross", "recipe": "close", "mood": "lamp", "set": "hall", "cast": [{"who": "man3", "feel": "worried", "turn": "h1:mock", "to": "sad"}], "title": {"text": "DRAWN TO MOCK", "at": "h1:drawn"}},
-{"at": "h2", "recipe": "walk", "mood": "gold", "set": "rome", "cam": "crane", "style": "walk", "cast": [{"who": "soldier0", "feel": "calm"}, {"who": "man4", "feel": "proud"}], "title": "ROME"},
-{"at": "h2:right", "recipe": "talk", "mood": "gold", "set": "hall", "cast": [{"who": "soldier0", "feel": "calm"}, {"who": "king", "feel": "proud", "act": "rest"}, {"who": "soldier1", "feel": "calm"}], "title": {"text": "PALATINE HILL", "at": "h2:emperors'", "size": 110}},
-{"at": "s1", "recipe": "page", "mood": "lamp", "set": "room", "blank": true, "cast": [{"who": "man3", "feel": "worried", "look": "up"}], "title": "LOOK CLOSELY"},
-{"at": "s1:but", "recipe": "question", "mood": "grim", "set": "room", "cast": [{"who": "man1", "feel": "shocked", "act": "shock"}], "title": {"text": "A DONKEY'S HEAD", "at": "s1:donkey", "size": 110}},
-{"at": "s2", "recipe": "close", "mood": "lamp", "set": "room", "cast": [{"who": "man3", "feel": "calm", "act": "pointup", "look": "up"}]},
-{"at": "s2:raises", "recipe": "talk", "mood": "lamp", "set": "room", "cast": [{"who": "man3", "feel": "calm", "act": "bless"}], "title": "WORSHIP"},
-{"at": "s3", "recipe": "page", "mood": "lamp", "set": "room", "blank": false, "cast": [{"who": "scholar", "feel": "sly", "act": "teach"}], "title": {"text": "CLUMSY GREEK", "at": "s3:clumsy"}},
-{"at": "s3:alexamenos", "recipe": "close", "mood": "lamp", "set": "room", "cast": [{"who": "man3", "feel": "sad", "look": "down"}], "title": {"text": "WORSHIPS HIS GOD", "at": "s3:worships", "size": 110}},
-{"at": "s4", "recipe": "count", "count": 200, "label": "AD", "mood": "gold", "set": "plain", "cast": [{"who": "scholar", "feel": "calm", "act": "teach", "size": 0.8}]},
-{"at": "s5", "recipe": "crowd", "mood": "day", "set": "rome", "crowdDo": "cheer", "cast": [{"who": "soldier1", "feel": "happy", "act": "point"}], "title": "THE PUNCHLINE"},
-{"at": "s5:crucifixion", "recipe": "march", "mood": "blood", "title": {"text": "SLAVES & REBELS", "at": "s5:slaves", "size": 110}},
-{"at": "s6", "recipe": "talk", "mood": "day", "set": "rome", "cast": [{"who": "guard0", "feel": "happy", "talk": true, "act": "point"}, {"who": "woman1", "feel": "shocked", "act": "shock"}], "title": {"text": "INSANE", "at": "s6:insane"}},
-{"at": "s7", "recipe": "shadow", "mood": "grim", "set": "rome", "turn": "s7:donkey", "cast": [{"who": "man3", "feel": "worried"}], "title": {"text": "A RUMOR", "at": "s7:rumor"}},
-{"at": "s7:tertullian", "recipe": "page", "mood": "lamp", "set": "lab", "blank": false, "cast": [{"who": "scholar", "feel": "angry", "talk": true, "act": "teach"}], "title": {"text": "TERTULLIAN", "sub": "apology 16", "white": true}},
-{"at": "s8", "recipe": "talk", "mood": "lamp", "set": "room", "cast": [{"who": "disciple3", "feel": "calm", "talk": true, "act": "open"}]},
-{"at": "s8:to", "recipe": "crowd", "mood": "day", "set": "rome", "crowdDo": "murmur", "cast": [{"who": "disciple3", "feel": "calm", "act": "open", "talk": true, "turn": "s8:foolishness", "to": "sad"}], "title": {"text": "FOOLISHNESS", "sub": "1 corinthians 1:23", "white": true, "at": "s8:foolishness"}},
-{"at": "s9", "recipe": "reveal", "mood": "day", "set": "cave", "prop": "chest", "cast": [{"who": "modern3", "feel": "shocked"}, {"who": {"long": 0, "skin": "b", "hair": "#4a3020", "hst": "side", "beard": "short", "tunic": "#6a7078", "sleeve": "#e8dcc4", "trim": "#4a4a50", "belt": "#4a3024"}, "feel": "happy"}], "title": "1857"},
-{"at": "s10", "recipe": "walk", "mood": "lamp", "set": "room", "style": "sneak", "crowd": false, "cast": [{"who": "man1", "feel": "calm"}], "title": {"text": "THE NEXT ROOM", "at": "s10:next", "size": 110}},
-{"at": "s10:scratched", "recipe": "close", "mood": "lamp", "set": "room", "cast": [{"who": "man1", "feel": "calm", "act": "hold", "turn": "s10:latin", "to": "happy"}], "title": {"text": "ONE WORD", "at": "s10:one"}},
-{"at": "s11", "recipe": "page", "mood": "gold", "set": "room", "blank": false, "silence": true, "cast": [{"who": "man3", "feel": "calm", "act": "heart"}], "title": {"text": "FIDELIS", "at": "s11:fidelis"}},
-{"at": "s11:alexamenos:2", "recipe": "close", "mood": "gold", "set": "room", "cast": [{"who": "man3", "feel": "happy", "look": "camera"}], "title": "FAITHFUL"},
-{"at": "s12", "recipe": "question", "mood": "dawn", "set": "room", "cast": [{"who": "man1", "feel": "worried"}], "title": "WHO WROTE IT?"},
-{"at": "s12:a", "recipe": "talk", "mood": "dawn", "set": "village", "cast": [{"who": "man1", "feel": "happy", "act": "welcome"}, {"who": "man3", "feel": "happy", "turn": "s12:himself", "to": "joy"}]},
-{"at": "s13", "recipe": "crowd", "mood": "grim", "set": "rome", "crowdDo": "cheer", "cast": [{"who": "man3", "feel": "sad", "look": "down", "turn": "s13:him", "to": "calm"}], "title": {"text": "TO SHAME HIM", "at": "s13:shame"}},
-{"at": "s13:eighteen", "recipe": "talk", "mood": "gold", "set": "rome", "cam": "crane", "cast": [{"who": "man3", "feel": "calm", "turn": "s13:later", "to": "happy", "look": "camera"}, {"who": "man1", "feel": "happy", "act": "heart"}], "title": {"text": "1800 YEARS LATER", "size": 110}},
-{"at": "s13:it's", "recipe": "close", "mood": "gold", "set": "room", "zoom": 1.15, "cast": [{"who": "man3", "feel": "joy", "look": "up", "act": "pray"}], "title": "HIS FAITH"}
-]}
+{
+ "shots": [
+  {
+   "recipe": "reveal",
+   "mood": "grim",
+   "set": "hall",
+   "prop": "graffito",
+   "hit": 0.4,
+   "cast": [
+    {
+     "who": "man2",
+     "feel": "shocked"
+    }
+   ],
+   "title": "MOCKED"
+  },
+  {
+   "at": "h1:cross",
+   "recipe": "close",
+   "mood": "lamp",
+   "set": "hall",
+   "cast": [
+    {
+     "who": "man2",
+     "feel": "worried",
+     "turn": "h1:mock",
+     "to": "sad"
+    }
+   ],
+   "title": {
+    "text": "DRAWN TO MOCK",
+    "at": "h1:drawn"
+   }
+  },
+  {
+   "at": "h2",
+   "recipe": "walk",
+   "mood": "gold",
+   "set": "city",
+   "cam": "crane",
+   "style": "walk",
+   "cast": [
+    {
+     "who": "soldier0",
+     "feel": "calm"
+    },
+    {
+     "who": "man3",
+     "feel": "proud"
+    }
+   ],
+   "title": "ROME"
+  },
+  {
+   "at": "h2:right",
+   "recipe": "crowd",
+   "mood": "gold",
+   "set": "hall",
+   "crowdDo": "murmur",
+   "cast": [
+    {
+     "who": "king",
+     "feel": "proud",
+     "act": "rest"
+    }
+   ],
+   "title": {
+    "text": "PALATINE HILL",
+    "at": "h2:emperors",
+    "size": 110
+   }
+  },
+  {
+   "at": "s1",
+   "recipe": "artifact",
+   "mood": "lamp",
+   "set": "room",
+   "prop": "graffito",
+   "title": "LOOK CLOSELY"
+  },
+  {
+   "at": "s1:but",
+   "recipe": "artifact",
+   "mood": "grim",
+   "set": "room",
+   "prop": "graffito",
+   "size": 3.9,
+   "dx": -0.35,
+   "dy": -1.2,
+   "hit": "s1:donkey",
+   "title": {
+    "text": "A DONKEY'S HEAD",
+    "at": "s1:donkey",
+    "size": 110
+   }
+  },
+  {
+   "at": "s2",
+   "recipe": "artifact",
+   "mood": "gold",
+   "set": "room",
+   "prop": "graffito",
+   "size": 3.9,
+   "dx": 1.15,
+   "dy": -0.15
+  },
+  {
+   "at": "s2:raises",
+   "recipe": "talk",
+   "mood": "lamp",
+   "set": "room",
+   "cast": [
+    {
+     "who": "man2",
+     "feel": "calm",
+     "act": "pray"
+    }
+   ],
+   "title": "WORSHIP"
+  },
+  {
+   "at": "s3",
+   "recipe": "artifact",
+   "mood": "lamp",
+   "set": "room",
+   "prop": "graffito",
+   "size": 3.3,
+   "dx": 0.35,
+   "dy": 1.25,
+   "title": {
+    "text": "CLUMSY GREEK",
+    "at": "s3:clumsy"
+   }
+  },
+  {
+   "at": "s3:alexamenos",
+   "recipe": "close",
+   "mood": "lamp",
+   "set": "room",
+   "cast": [
+    {
+     "who": "man2",
+     "feel": "sad",
+     "look": "down"
+    }
+   ],
+   "title": {
+    "text": "WORSHIPS HIS GOD",
+    "at": "s3:worships",
+    "size": 110
+   }
+  },
+  {
+   "at": "s4",
+   "recipe": "count",
+   "count": 200,
+   "label": "AD",
+   "mood": "gold",
+   "set": "plain",
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "calm",
+     "act": "teach"
+    }
+   ]
+  },
+  {
+   "at": "s5",
+   "recipe": "crowd",
+   "mood": "day",
+   "set": "city",
+   "crowdDo": "cheer",
+   "cast": [
+    {
+     "who": "soldier1",
+     "feel": "happy",
+     "act": "point"
+    }
+   ],
+   "title": "THE PUNCHLINE"
+  },
+  {
+   "at": "s5:crucifixion",
+   "recipe": "march",
+   "mood": "blood",
+   "title": {
+    "text": "SLAVES & REBELS",
+    "at": "s5:slaves",
+    "size": 110
+   }
+  },
+  {
+   "at": "s6",
+   "recipe": "talk",
+   "mood": "day",
+   "set": "city",
+   "cast": [
+    {
+     "who": "man3",
+     "feel": "happy",
+     "talk": true,
+     "act": "point"
+    },
+    {
+     "who": "woman1",
+     "feel": "shocked",
+     "act": "shock"
+    }
+   ],
+   "title": {
+    "text": "INSANE",
+    "at": "s6:insane"
+   }
+  },
+  {
+   "at": "s7",
+   "recipe": "shadow",
+   "mood": "grim",
+   "set": "city",
+   "turn": "s7:donkey",
+   "cast": [
+    {
+     "who": "man2",
+     "feel": "worried"
+    }
+   ],
+   "title": {
+    "text": "A RUMOR",
+    "at": "s7:rumor"
+   }
+  },
+  {
+   "at": "s7:tertullian",
+   "recipe": "page",
+   "mood": "lamp",
+   "set": "lab",
+   "blank": false,
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "angry",
+     "talk": true,
+     "act": "teach"
+    }
+   ],
+   "title": {
+    "text": "TERTULLIAN",
+    "sub": "apology 16",
+    "white": true
+   }
+  },
+  {
+   "at": "s8",
+   "recipe": "talk",
+   "mood": "lamp",
+   "set": "room",
+   "prop": "scroll",
+   "cast": [
+    {
+     "who": "disciple3",
+     "feel": "calm",
+     "talk": true,
+     "act": "open"
+    }
+   ],
+   "title": {
+    "text": "FOOLISHNESS",
+    "sub": "1 corinthians 1:23",
+    "white": true,
+    "at": "s8:foolishness"
+   }
+  },
+  {
+   "at": "s9",
+   "recipe": "reveal",
+   "mood": "day",
+   "set": "cave",
+   "prop": "graffito",
+   "cast": [
+    {
+     "who": "man0",
+     "feel": "shocked"
+    },
+    {
+     "who": "man4",
+     "feel": "happy"
+    }
+   ],
+   "title": "1857"
+  },
+  {
+   "at": "s10",
+   "recipe": "walk",
+   "mood": "lamp",
+   "set": "room",
+   "style": "sneak",
+   "crowd": false,
+   "cast": [
+    {
+     "who": "man1",
+     "feel": "calm"
+    }
+   ],
+   "title": {
+    "text": "THE NEXT ROOM",
+    "at": "s10:next",
+    "size": 110
+   }
+  },
+  {
+   "at": "s10:scratched",
+   "recipe": "close",
+   "mood": "lamp",
+   "set": "room",
+   "cast": [
+    {
+     "who": "man1",
+     "feel": "calm",
+     "act": "hold",
+     "turn": "s10:latin",
+     "to": "happy"
+    }
+   ],
+   "title": {
+    "text": "ONE WORD",
+    "at": "s10:one"
+   }
+  },
+  {
+   "at": "s11",
+   "recipe": "page",
+   "mood": "gold",
+   "set": "room",
+   "blank": false,
+   "silence": true,
+   "cast": [
+    {
+     "who": "man2",
+     "feel": "calm",
+     "act": "heart"
+    }
+   ],
+   "title": {
+    "text": "FIDELIS",
+    "at": "s11:fidelis"
+   }
+  },
+  {
+   "at": "s11:alexamenos:2",
+   "recipe": "close",
+   "mood": "gold",
+   "set": "room",
+   "cast": [
+    {
+     "who": "man2",
+     "feel": "happy",
+     "look": "camera"
+    }
+   ],
+   "title": "FAITHFUL"
+  },
+  {
+   "at": "s12",
+   "recipe": "question",
+   "mood": "dawn",
+   "set": "room",
+   "cast": [
+    {
+     "who": "man1",
+     "feel": "worried"
+    }
+   ],
+   "title": "WHO WROTE IT?"
+  },
+  {
+   "at": "s12:a",
+   "recipe": "talk",
+   "mood": "dawn",
+   "set": "village",
+   "cast": [
+    {
+     "who": "man1",
+     "feel": "happy",
+     "act": "welcome"
+    },
+    {
+     "who": "man2",
+     "feel": "happy",
+     "turn": "s12:himself",
+     "to": "joy"
+    }
+   ]
+  },
+  {
+   "at": "s13",
+   "recipe": "crowd",
+   "mood": "grim",
+   "set": "city",
+   "crowdDo": "cheer",
+   "cast": [
+    {
+     "who": "man2",
+     "feel": "sad",
+     "look": "down",
+     "turn": "s13:years",
+     "to": "calm"
+    }
+   ],
+   "title": {
+    "text": "TO SHAME HIM",
+    "at": "s13:shame"
+   }
+  },
+  {
+   "at": "s13:eighteen",
+   "recipe": "close",
+   "mood": "gold",
+   "set": "room",
+   "zoom": 1.15,
+   "cast": [
+    {
+     "who": "man2",
+     "feel": "joy",
+     "look": "up",
+     "act": "pray"
+    }
+   ],
+   "title": "HIS FAITH"
+  }
+ ]
+}
