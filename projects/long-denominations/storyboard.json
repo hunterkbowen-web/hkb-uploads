@@ -1,0 +1,721 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "rain",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": "1. FORTY-FIVE THOUSAND?",
+"thing": "paper"
+},
+{
+"at": "a2",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "THE FAMILY TREE",
+"at": "a2:family"
+}
+},
+{
+"at": "b1",
+"recipe": "talk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "monk",
+"feel": "worried"
+}
+],
+"title": "2. THE FIRST SPLITS"
+},
+{
+"at": "b2",
+"recipe": "crowd",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "stop"
+}
+],
+"title": {
+"text": "431 AND 451",
+"at": "b2:councils"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "b2:armenia",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bald",
+"beard": "long",
+"tunic": "#1e1e24",
+"trim": "#c8a050",
+"cloak": "#121216"
+},
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THEIR OWN WAY",
+"at": "b2:own"
+},
+"style": "solemn",
+"crowd": true
+},
+{
+"at": "b3",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bald",
+"beard": "long",
+"tunic": "#1e1e24",
+"trim": "#c8a050",
+"cloak": "#121216"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE COPTIC CHURCH",
+"at": "b3:coptic"
+}
+},
+{
+"at": "c1",
+"recipe": "shadow",
+"mood": "storm",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "worried"
+}
+],
+"title": "3. EAST AND WEST"
+},
+{
+"at": "c2",
+"recipe": "talk",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "bald",
+"beard": "long",
+"tunic": "#1e1e24",
+"trim": "#c8a050",
+"cloak": "#121216"
+},
+"feel": "angry"
+}
+],
+"title": {
+"text": "THE POPE, AND ONE WORD",
+"at": "c2:word"
+}
+},
+{
+"at": "c2:ten",
+"recipe": "count",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"count": 1054,
+"label": "AD"
+},
+{
+"at": "c3",
+"recipe": "march",
+"mood": "dawn",
+"set": "city",
+"title": {
+"text": "ORTHODOX AND CATHOLIC",
+"at": "c3:orthodox"
+}
+},
+{
+"at": "d1",
+"recipe": "page",
+"mood": "fire",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "proud",
+"act": "point"
+}
+],
+"title": "4. THE REFORMATION",
+"blank": false
+},
+{
+"at": "d2:martin",
+"recipe": "close",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "FAITH ALONE",
+"at": "d2:faith"
+}
+},
+{
+"at": "d3",
+"recipe": "talk",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "man3",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ZWINGLI AND CALVIN",
+"at": "d3:zwingli"
+}
+},
+{
+"at": "d3:in:2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "man3",
+"feel": "calm"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "SCOTLAND: PRESBYTERIANS",
+"at": "d3:presbyterians"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "d4",
+"recipe": "reveal",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "OLD ENOUGH TO BELIEVE",
+"at": "d4:believe"
+},
+"prop": "dove"
+},
+{
+"at": "d4:others",
+"recipe": "shadow",
+"mood": "blood",
+"set": "plain",
+"cast": [
+{
+"who": "man0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "DROWNED FOR IT",
+"at": "d4:drowned"
+}
+},
+{
+"at": "d5",
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#a0582a",
+"hst": "short",
+"beard": "short",
+"tunic": "#8a1f2f",
+"trim": "#e8b53a",
+"cloak": "#4a2a1a",
+"crown": 1
+},
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "HENRY VIII",
+"at": "d5:henry"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "d5:the:2",
+"recipe": "talk",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#a0582a",
+"hst": "short",
+"beard": "short",
+"tunic": "#8a1f2f",
+"trim": "#e8b53a",
+"cloak": "#4a2a1a",
+"crown": 1
+},
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "bishop",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "CHURCH OF ENGLAND",
+"at": "d5:head"
+}
+},
+{
+"at": "e1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "happy"
+},
+{
+"who": "woman1",
+"feel": "happy"
+}
+],
+"title": "5. MORE BRANCHES",
+"style": "walk",
+"crowd": true
+},
+{
+"at": "e2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "man2",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "BAPTISTS",
+"at": "e2:baptists"
+},
+"blank": false
+},
+{
+"at": "e2:methodists",
+"recipe": "crowd",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e4dc",
+"hst": "long",
+"tunic": "#1e1e24",
+"trim": "#f0ece0",
+"cloak": "#16161a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "JOHN WESLEY",
+"at": "e2:wesley"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "e3",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#14100e",
+"hst": "short",
+"beard": "short",
+"tunic": "#2a2a32",
+"trim": "#f0ece0",
+"cloak": "#1a1a20"
+},
+"feel": "happy",
+"look": "up"
+}
+],
+"title": {
+"text": "LOS ANGELES, 1906",
+"at": "e3:six"
+}
+},
+{
+"at": "e3:led",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#14100e",
+"hst": "short",
+"beard": "short",
+"tunic": "#2a2a32",
+"trim": "#f0ece0",
+"cloak": "#1a1a20"
+},
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "WILLIAM SEYMOUR",
+"at": "e3:seymour"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "e4",
+"recipe": "march",
+"mood": "dawn",
+"set": "city",
+"title": {
+"text": "FASTEST GROWING",
+"at": "e4:fastest"
+}
+},
+{
+"at": "f1",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": "6. THE REAL NUMBER"
+},
+{
+"at": "f2",
+"recipe": "count",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 45000,
+"label": "COUNTED"
+},
+{
+"at": "f2:along",
+"recipe": "talk",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A BIT MISLEADING",
+"at": "f2:misleading"
+}
+},
+{
+"at": "f3",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "bless"
+}
+],
+"title": {
+"text": "ABOUT HALF ARE CATHOLIC",
+"at": "f3:half"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "f3:most",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "A FEW BIG FAMILIES",
+"at": "f3:families"
+},
+"prop": "star"
+},
+{
+"at": "g1",
+"recipe": "close",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "modern3",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": "7. WHAT THEY SHARE"
+},
+{
+"at": "g2",
+"recipe": "artifact",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE SAME NEW TESTAMENT",
+"at": "g2:testament"
+},
+"prop": "leaf"
+},
+{
+"at": "g2:died",
+"recipe": "shadow",
+"mood": "dawn",
+"set": "garden",
+"cast": [
+{
+"who": "magdalene",
+"feel": "joy"
+}
+],
+"title": {
+"text": "HE ROSE AGAIN",
+"at": "g2:rose"
+}
+},
+{
+"at": "g3",
+"recipe": "page",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "ONE OLD CREED",
+"at": "g3:creed"
+},
+"blank": false
+},
+{
+"at": "g4",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#4a3020",
+"hst": "tons",
+"tunic": "#2e2620",
+"trim": "#4a3e34",
+"cloak": "#1e1a18"
+},
+"feel": "happy"
+},
+{
+"who": {
+"skin": "d",
+"hair": "#14100e",
+"hst": "short",
+"beard": "short",
+"tunic": "#2a2a32",
+"trim": "#f0ece0",
+"cloak": "#1a1a20"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "ONE FAMILY TREE",
+"at": "g4:family"
+},
+"style": "walk",
+"crowd": true
+},
+{
+"at": "g5",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "WHICH BRANCH?",
+"at": "g5:branch"
+}
+},
+{
+"at": "g6",
+"recipe": "talk",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "calm",
+"talk": true
+}
+],
+"title": "WATCH NEXT"
+}
+]
+}

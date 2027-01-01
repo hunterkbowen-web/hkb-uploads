@@ -1,0 +1,13 @@
+# catherine-siena. Thu Apr 29, 10:00 AM Eastern.
+h1 | She was a cloth dyer's daughter with more than twenty brothers and sisters. She told the pope to go home. | pause .3 | speed .95
+h2 | And he did. | pause .45
+s1 | Catherine was born in Siena, Italy, in thirteen forty-seven, one of about twenty-five children. | pause .4
+s2 | As a teenager she cut off her hair, so she wouldn't be married off. | pause .4
+s3 | She spent years caring for the sick in the city's hospitals. | pause .4
+s4 | For most of her life she couldn't write, so she spoke her letters out loud to helpers. Nearly four hundred of them survive. | pause .45
+s5 | At that time, the popes didn't live in Rome. For almost seventy years, they'd lived in Avignon, in what's now France. | pause .45
+s6 | Catherine thought that was wrong, and she said so. In one letter she told Pope Gregory to stop acting like a frightened child, and be a man. | pause .45
+s7 | In thirteen seventy-six, she went to see him in person. | pause .4
+s8 | Months later, he moved back to Rome. Historians argue about how much of that was her doing. | pause .45
+s9 | She died on April twenty-ninth, thirteen eighty. She was thirty-three. | pause .4
+s10 | Six centuries later, the Catholic Church named her one of its great teachers. | pause .2 | speed .95

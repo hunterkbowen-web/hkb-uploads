@@ -1,0 +1,335 @@
+{
+"shots": [
+{
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2418",
+"hst": "bowl",
+"tunic": "#f0ece0",
+"trim": "#d8d4c8",
+"cloak": "#26262a"
+},
+"feel": "proud",
+"talk": true,
+"act": "point"
+},
+{
+"who": "bishop",
+"feel": "shocked"
+}
+],
+"title": "GO HOME"
+},
+{
+"at": "h1:she:2",
+"recipe": "close",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2418",
+"hst": "bowl",
+"tunic": "#f0ece0",
+"trim": "#d8d4c8",
+"cloak": "#26262a"
+},
+"feel": "angry",
+"look": "camera"
+}
+],
+"title": {
+"text": "SHE TOLD THE POPE",
+"at": "h1:pope"
+}
+},
+{
+"at": "s1",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "kid1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ONE OF ABOUT 25",
+"at": "s1:twenty-five"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s2",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2418",
+"hst": "bowl",
+"tunic": "#f0ece0",
+"trim": "#d8d4c8",
+"cloak": "#26262a"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "SHE CUT HER HAIR",
+"at": "s2:hair"
+},
+"prop": "bag"
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2418",
+"hst": "bowl",
+"tunic": "#f0ece0",
+"trim": "#d8d4c8",
+"cloak": "#26262a"
+},
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "elder0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "CARING FOR THE SICK",
+"at": "s3:sick"
+}
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2418",
+"hst": "bowl",
+"tunic": "#f0ece0",
+"trim": "#d8d4c8",
+"cloak": "#26262a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "SHE SPOKE THEM ALOUD",
+"at": "s4:letters"
+},
+"blank": false
+},
+{
+"at": "s4:nearly",
+"recipe": "count",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"count": 380,
+"label": "LETTERS"
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "WHERE'S THE POPE?",
+"at": "s5:popes"
+}
+},
+{
+"at": "s5:for",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "calm"
+}
+],
+"title": {
+"text": "AVIGNON",
+"at": "s5:avignon"
+},
+"prop": "crown"
+},
+{
+"at": "s6",
+"recipe": "rain",
+"mood": "fire",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2418",
+"hst": "bowl",
+"tunic": "#f0ece0",
+"trim": "#d8d4c8",
+"cloak": "#26262a"
+},
+"feel": "angry"
+}
+],
+"title": {
+"text": "SHE WROTE TO HIM",
+"at": "s6:said"
+},
+"thing": "paper"
+},
+{
+"at": "s6:in",
+"recipe": "close",
+"mood": "storm",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "BE A MAN",
+"at": "s6:man"
+}
+},
+{
+"at": "s7",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2418",
+"hst": "bowl",
+"tunic": "#f0ece0",
+"trim": "#d8d4c8",
+"cloak": "#26262a"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "SHE WENT IN PERSON",
+"at": "s7:person"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s8",
+"recipe": "march",
+"mood": "gold",
+"set": "city",
+"title": {
+"text": "BACK TO ROME",
+"at": "s8:rome"
+}
+},
+{
+"at": "s8:historians",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WAS IT HER?",
+"at": "s8:her"
+}
+},
+{
+"at": "s9",
+"recipe": "shadow",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2418",
+"hst": "bowl",
+"tunic": "#f0ece0",
+"trim": "#d8d4c8",
+"cloak": "#26262a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "APRIL 29, 1380",
+"at": "s9:april"
+}
+},
+{
+"at": "s10",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2418",
+"hst": "bowl",
+"tunic": "#f0ece0",
+"trim": "#d8d4c8",
+"cloak": "#26262a"
+},
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "A GREAT TEACHER",
+"at": "s10:teachers"
+},
+"crowdDo": "cheer"
+}
+]
+}

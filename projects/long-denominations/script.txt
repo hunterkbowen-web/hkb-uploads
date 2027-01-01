@@ -1,0 +1,27 @@
+# LONG VIDEO, YouTube only, 16:9. Why are there so many Christian denominations? The family tree.. Sat May 1, 4:00 PM Eastern.
+a1 | One group of researchers counts about forty-five thousand Christian denominations. | pause .35 | speed .95 | chapter Forty-five thousand?
+a2 | How did one church turn into that? Here's the family tree, in a few minutes. | pause .6
+b1 | The first big splits were about a question: how can Jesus be both God and man? | pause .4 | chapter The first splits
+b2 | After councils in four thirty-one and four fifty-one, churches in Persia, Egypt, Armenia, and Ethiopia went their own way. | pause .45
+b3 | They're still here. Egypt's Coptic Church has millions of members. | pause .6
+c1 | The next break was between East and West. | pause .35 | chapter East and West
+c2 | The Greek-speaking East and the Latin-speaking West argued about the pope, and one word in the creed. Ten fifty-four is the date people remember. | pause .45
+c3 | The East became the Orthodox churches. The West became the Roman Catholic Church. | pause .6
+d1 | Then came the fifteen hundreds. | pause .35 | chapter The Reformation
+d2 | In Germany, Martin Luther said people are saved by faith alone. That began the Lutherans. | pause .4
+d3 | In Switzerland, Zwingli and Calvin shaped the Reformed churches. In Scotland, they became the Presbyterians. | pause .45
+d4 | Another group said only people old enough to believe should be baptized. Others drowned them for it. Mennonites and the Amish come from them. | pause .45
+d5 | And in England, King Henry the Eighth wanted his marriage ended. The pope said no, so Henry made himself head of the Church of England. | pause .6
+e1 | From England, it kept branching. | pause .35 | chapter More branches
+e2 | Baptists began in the early sixteen hundreds. Methodists grew out of the preaching of John Wesley, in the seventeen hundreds. | pause .45
+e3 | In nineteen oh six, a revival in a run-down building in Los Angeles, led by William Seymour, the son of former slaves, helped launch the Pentecostal movement. | pause .45
+e4 | Today it's one of the fastest growing kinds of Christianity in the world. | pause .6
+f1 | So what about that forty-five thousand? | pause .35 | chapter The real number
+f2 | It counts each church again in every country it's in, along with thousands of small independent groups. So it's a bit misleading. | pause .45
+f3 | About half of all Christians belong to just one church: the Catholic Church. Most of the rest fit into a few big families. | pause .6
+g1 | And here's the part that gets missed. | pause .35 | chapter What they share
+g2 | Nearly all of them read the same New Testament, and believe that Jesus is God's Son, who died and rose again. | pause .45
+g3 | Most would say yes to a creed written in the three hundreds. | pause .4
+g4 | They split over big things, and sometimes small ones. But it's one family tree. | pause .4
+g5 | Which branch are you from? | pause .4
+g6 | Next, watch the story of the day the church split in two. | pause .3 | speed .95

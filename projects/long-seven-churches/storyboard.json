@@ -1,0 +1,603 @@
+{
+"format": "long",
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "elder0",
+"feel": "shocked"
+}
+],
+"title": "1. SEVEN REAL CITIES",
+"prop": "scroll"
+},
+{
+"at": "a1:they",
+"recipe": "walk",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "YOU CAN VISIT THEM",
+"at": "a1:visit"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "a2",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "WESTERN TURKEY",
+"at": "a2:turkey"
+}
+},
+{
+"at": "b1",
+"recipe": "crowd",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": "man1",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": "2. EPHESUS",
+"crowdDo": "murmur"
+},
+{
+"at": "b3",
+"recipe": "crowd",
+"mood": "fire",
+"set": "rome",
+"cast": [
+{
+"who": "man2",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "THE RIOT THEATER",
+"at": "b3:theater"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "b3:there's",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE SEA MOVED AWAY",
+"at": "b3:sea"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "c1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder1",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "3. SMYRNA",
+"blank": false
+},
+{
+"at": "c2:it",
+"recipe": "shadow",
+"mood": "grim",
+"set": "cave",
+"cast": [
+{
+"who": "woman1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "FAITHFUL UNTIL DEATH",
+"at": "c2:faithful"
+}
+},
+{
+"at": "c3",
+"recipe": "close",
+"mood": "fire",
+"set": "rome",
+"cast": [
+{
+"who": "elder2",
+"feel": "calm",
+"look": "up"
+}
+],
+"title": {
+"text": "POLYCARP",
+"at": "c3:polycarp"
+}
+},
+{
+"at": "c3:it's",
+"recipe": "reveal",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "NOW IZMIR",
+"at": "c3:izmir"
+},
+"prop": "lamp"
+},
+{
+"at": "d1",
+"recipe": "shadow",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": "man3",
+"feel": "worried"
+}
+],
+"title": "4. PERGAMUM"
+},
+{
+"at": "d2:some",
+"recipe": "talk",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "ZEUS'S ALTAR?",
+"at": "d2:altar"
+}
+},
+{
+"at": "d2:others",
+"recipe": "crowd",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "OR EMPEROR WORSHIP?",
+"at": "d2:emperor"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "d3",
+"recipe": "walk",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+},
+{
+"who": "modern3",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NOW IN BERLIN",
+"at": "d3:berlin"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "e1",
+"recipe": "talk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "woman1",
+"feel": "calm",
+"talk": true
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": "5. THYATIRA"
+},
+{
+"at": "e2:lydia",
+"recipe": "close",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "queen",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "LYDIA SOLD PURPLE",
+"at": "e2:purple"
+}
+},
+{
+"at": "e3",
+"recipe": "reveal",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "modern2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "ONE SMALL BLOCK",
+"at": "e3:small"
+},
+"prop": "plaque"
+},
+{
+"at": "f1",
+"recipe": "question",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "guard0",
+"feel": "worried"
+}
+],
+"title": "6. SARDIS"
+},
+{
+"at": "f2",
+"recipe": "close",
+"mood": "storm",
+"set": "city",
+"cast": [
+{
+"who": "guard1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "WAKE UP",
+"at": "f2:wake"
+}
+},
+{
+"at": "f3",
+"recipe": "shadow",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "guard0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "CAPTURED TWICE",
+"at": "f3:twice"
+}
+},
+{
+"at": "f3:by",
+"recipe": "walk",
+"mood": "grim",
+"set": "cave",
+"cast": [
+{
+"who": "soldier0",
+"feel": "sly"
+},
+{
+"who": "soldier1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NO ONE WATCHING",
+"at": "f3:watching"
+},
+"style": "sneak",
+"crowd": false
+},
+{
+"at": "g1",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": "7. PHILADELPHIA",
+"crowdDo": "murmur"
+},
+{
+"at": "g2:it",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "woman0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "MADE A PILLAR",
+"at": "g2:pillar"
+},
+"prop": "star"
+},
+{
+"at": "g3",
+"recipe": "rain",
+"mood": "storm",
+"set": "city",
+"cast": [
+{
+"who": "man0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "EARTHQUAKES",
+"at": "g3:earthquakes"
+},
+"thing": "paper"
+},
+{
+"at": "g3:today",
+"recipe": "walk",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "PILLARS STILL STAND",
+"at": "g3:pillars"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "h1",
+"recipe": "reveal",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": "man4",
+"feel": "proud"
+}
+],
+"title": "8. LAODICEA",
+"prop": "cup"
+},
+{
+"at": "h2:you",
+"recipe": "close",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": "man4",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "LUKEWARM",
+"at": "h2:lukewarm"
+}
+},
+{
+"at": "h3",
+"recipe": "talk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "man1",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HOT SPRINGS, COLD STREAMS",
+"at": "h3:streams"
+}
+},
+{
+"at": "h3:many",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WARM BY THE TIME IT ARRIVED?",
+"at": "h3:warm"
+}
+},
+{
+"at": "h4",
+"recipe": "rain",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": "man4",
+"feel": "proud"
+}
+],
+"title": {
+"text": "RICH CITY",
+"at": "h4:rich"
+},
+"thing": "coin"
+},
+{
+"at": "h4:and",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder0",
+"feel": "sad",
+"act": "point"
+}
+],
+"title": {
+"text": "I NEED NOTHING",
+"at": "h4:nothing"
+},
+"blank": false
+},
+{
+"at": "i1",
+"recipe": "march",
+"mood": "grim",
+"set": "rome",
+"title": "9. WHAT LASTED"
+},
+{
+"at": "i2",
+"recipe": "artifact",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "STILL READING THEIR MAIL",
+"at": "i2:mail"
+},
+"prop": "leaf"
+},
+{
+"at": "i3",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "WHICH ONE FIRST?",
+"at": "i3:first"
+}
+},
+{
+"at": "i4",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "disciple0",
+"feel": "happy"
+},
+{
+"who": "disciple1",
+"feel": "happy"
+}
+],
+"title": "WATCH NEXT",
+"style": "walk",
+"crowd": false
+}
+]
+}
