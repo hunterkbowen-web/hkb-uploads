@@ -15,6 +15,22 @@
 "burst": true
 },
 {
+"at": "h1:it",
+"recipe": "shadow",
+"mood": "storm",
+"set": "desert",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "IN A GARBAGE DUMP",
+"at": "h1:garbage"
+}
+},
+{
 "at": "h2",
 "recipe": "close",
 "mood": "lamp",

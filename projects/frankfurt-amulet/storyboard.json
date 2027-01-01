@@ -216,20 +216,6 @@
 }
 },
 {
-"at": "s8:older",
-"recipe": "count",
-"mood": "lamp",
-"set": "lab",
-"cast": [
-{
-"who": "scholar",
-"feel": "happy"
-}
-],
-"count": 50,
-"label": "YEARS OLDER"
-},
-{
 "at": "s9",
 "recipe": "shadow",
 "mood": "blood",

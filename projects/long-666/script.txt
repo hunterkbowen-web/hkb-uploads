@@ -14,7 +14,7 @@ d2 | One of the oldest pieces of this page, a scrap found in Egypt, doesn't say 
 d3 | In Latin, people said Nero, without the N at the end that the Greek has. Spell it that way in Hebrew, and it adds up to six sixteen. | pause .45
 d4 | So both numbers can point to the same man. Many scholars find that hard to ignore. | pause .6
 e1 | But not everyone agrees. | pause .35 | chapter Other answers
-e2 | Irenaeus, a bishop writing around AD one eighty, knew about both numbers. He never mentions Nero. He warned people not to guess names at all. | pause .45
+e2 | Irenaeus, a bishop writing around AD one eighty, knew about both numbers. He never mentions Nero. He tried out a few names himself, but warned against claiming any of them for sure. | pause .45
 e3 | Others see it as a symbol. Seven is the number of completeness in Revelation. Six falls short, three times over. | pause .45
 e4 | And many Christians believe the beast is still to come. | pause .6
 f1 | People have tried to pin it on nearly everyone. | pause .35 | chapter Bad guesses

@@ -1,5 +1,5 @@
 # first-hymn. Wed May 5, 10:00 AM Eastern.
-h1 | This is the oldest Christian song we can still play. It was found in a garbage dump. | pause .3 | speed .95
+h1 | This is the oldest Christian song with its music written down. It was found in a garbage dump. | pause .3 | speed .95
 h2 | Somebody wrote the notes down around seventeen hundred years ago. | pause .45
 s1 | In Egypt, there was a town called Oxyrhynchus. Its people threw their old papers into huge heaps outside the city. | pause .45
 s2 | The desert is so dry that the paper lasted. | pause .4
