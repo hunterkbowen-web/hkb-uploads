@@ -1,0 +1,29 @@
+# farthing-ep1. What Jesus Said, episode 1. Sample, not scheduled. Voices: F = Farthing (own/), J = Jesus (own/), N = narrator.
+# F
+h1 | Worry number forty-seven. Tomorrow. | pause .3
+# F
+h2 | Forty-eight. What if everybody forgets about me? | pause .3
+# F
+s1 | Forty-nine. The pigeons are bigger. And louder. And they get all the crumbs. | pause .25
+# F
+s2 | Just one more. | pause .45
+# N
+s3 | Imagine a small paper sparrow, carrying his list to Jesus. | pause .3
+# F
+s4 | I'm only a sparrow. Nobody counts sparrows. | pause .5
+# J
+s5 | Are not two sparrows sold for a penny? Yet not one of them will fall to the ground apart from the will of your Father. | pause .45
+# J
+s6 | And even the very hairs of your head are all numbered. | pause .5
+# F
+s7 | Numbered? | pause .45
+# J
+s8 | So do not be afraid; you are worth more than many sparrows. | pause .55
+# N
+s9 | Jesus said this to His twelve disciples, as He sent them out into danger. | pause .3
+# N
+s10 | In the market, two sparrows cost one small copper coin. In Luke, it's five for two, and not one of them is forgotten by God. | pause .45
+# F
+s11 | Worry number fifty can wait. | pause .4
+# N
+s12 | Matthew ten, twenty-nine to thirty-one. Send this to someone who keeps a list. | pause .3
