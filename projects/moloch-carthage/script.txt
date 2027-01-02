@@ -6,7 +6,7 @@ s2 | Carthage was a Phoenician colony in North Africa, founded around eight hund
 s3 | Greek and Roman writers said its people sacrificed their children. | pause .4
 s4 | Archaeologists found a huge burial ground there, packed with urns and carved stones. They call it the Tophet. | pause .45
 s5 | Some argued it was only a cemetery for babies who died young. | pause .4
-s6 | But more recently, a team including Oxford's Josephine Quinn argued the evidence points to sacrifice. | pause .45
+s6 | But more recently, a team including historian Josephine Quinn argued the evidence points to sacrifice. | pause .45
 s7 | The stones record gifts to the gods, made to fulfill a vow. | pause .4
 s8 | Others still disagree, and whether Moloch was a god or a kind of offering is still argued. | pause .45
 s9 | It helps explain why the prophets spoke so fiercely against it. | pause .2 | speed .95

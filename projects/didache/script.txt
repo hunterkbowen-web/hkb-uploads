@@ -1,5 +1,5 @@
 # didache. Wed Jun 30, 10:00 AM Eastern.
-h1 | In eighteen seventy-three, a Greek bishop opened an old book in Constantinople. | pause .3 | speed .95
+h1 | In eighteen seventy-three, a Greek scholar opened an old book in Constantinople. | pause .3 | speed .95
 h2 | Inside was a church manual lost for centuries. | pause .45
 s1 | Philotheos Bryennios found it bound into a manuscript copied in ten fifty-six. | pause .4
 s2 | It's called the Didache, the Teaching of the Twelve Apostles. | pause .4
