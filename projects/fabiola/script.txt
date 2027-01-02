@@ -1,0 +1,12 @@
+# fabiola. Thu Jun 10, 10:00 AM Eastern.
+h1 | A Roman noblewoman carried sick people in off the street with her own hands. | pause .3 | speed .95
+h2 | Then she built a hospital for them. | pause .45
+s1 | Fabiola came from one of Rome's richest families, in the three hundreds AD. | pause .4
+s2 | Her first marriage ended, and she remarried, against the Church's rules. | pause .4
+s3 | After her second husband died, she did something shocking. She stood in public, in the church, and confessed it. | pause .45
+s4 | Then she gave away her fortune. | pause .4
+s5 | Jerome, who knew her, says she founded a hospital in Rome, the first he knew of. | pause .4
+s6 | She went out and brought in the sick and the starving, people others wouldn't touch. | pause .4
+s7 | Jerome says she washed wounds that others couldn't even look at. | pause .4
+s8 | When she died in three ninety-nine, the crowds at her funeral filled the streets. | pause .4
+s9 | Christian care for the sick goes back to people like her. | pause .2 | speed .95

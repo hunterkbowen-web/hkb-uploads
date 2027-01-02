@@ -1,0 +1,12 @@
+# pilate-stone. Mon Jun 7, 10:00 AM Eastern.
+h1 | Some people said Pontius Pilate might be a legend. | pause .3 | speed .95
+h2 | Then his name turned up on a stone. | pause .45
+s1 | Pilate is the Roman governor who sentenced Jesus to death. All four Gospels name him. | pause .4
+s2 | Outside the Bible, Josephus, Philo and Tacitus mention him too. But for a long time, there was no inscription. | pause .45
+s3 | In nineteen sixty-one, Italian archaeologists were digging the Roman theater at Caesarea, on Israel's coast. | pause .45
+s4 | In a set of steps, they found a block of limestone that had been reused by later builders. | pause .4
+s5 | It was carved in Latin. Pontius Pilatus, prefect of Judea. | pause .4
+s6 | It seems to record a building he dedicated to the emperor Tiberius. | pause .4
+s7 | It's the only known inscription from his own lifetime that names him. | pause .4
+s8 | And it gives his real title, prefect. Tacitus called him a procurator, a title used later. | pause .45
+s9 | The original is in the Israel Museum. | pause .2 | speed .95

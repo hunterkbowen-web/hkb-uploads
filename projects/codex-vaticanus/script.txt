@@ -1,0 +1,12 @@
+# codex-vaticanus. Wed Jun 9, 10:00 AM Eastern.
+h1 | One of the oldest complete Bibles sits in the Vatican. | pause .3 | speed .95
+h2 | And Napoleon once stole it. | pause .45
+s1 | Codex Vaticanus is a Greek Bible copied in the three hundreds AD, about the time of the Council of Nicaea. | pause .45
+s2 | It holds most of the Old Testament and most of the New. | pause .4
+s3 | It shows up in the Vatican Library's first catalog, in fourteen seventy-five. | pause .4
+s4 | In eighteen oh nine, Napoleon's armies carried it to Paris. It came back in eighteen fifteen. | pause .45
+s5 | For a long time, scholars were barely allowed to look at it. | pause .4
+s6 | Some pages are lost. The start of Genesis, and the end of the New Testament after Hebrews. | pause .45
+s7 | And Mark's Gospel ends at chapter sixteen, verse eight, with a blank column after it. | pause .45
+s8 | Scholars still argue about what that blank space means. | pause .4
+s9 | Today, you can read every page online. | pause .2 | speed .95

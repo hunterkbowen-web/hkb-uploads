@@ -1,0 +1,284 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#8a6a9a",
+"trim": "#e8c860",
+"cloak": "#4a2a5a"
+},
+"feel": "calm",
+"act": "open"
+}
+],
+"title": "OFF THE STREET",
+"crowdDo": "murmur"
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#8a6a9a",
+"trim": "#e8c860",
+"cloak": "#4a2a5a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "A HOSPITAL",
+"at": "h2:hospital"
+},
+"prop": "lamp"
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#8a6a9a",
+"trim": "#e8c860",
+"cloak": "#4a2a5a"
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "FABIOLA",
+"at": "s1:fabiola"
+}
+},
+{
+"at": "s2",
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#8a6a9a",
+"trim": "#e8c860",
+"cloak": "#4a2a5a"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "AGAINST THE RULES",
+"at": "s2:rules"
+}
+},
+{
+"at": "s3",
+"recipe": "shadow",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#8a6a9a",
+"trim": "#e8c860",
+"cloak": "#4a2a5a"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "SOMETHING SHOCKING",
+"at": "s3:shocking"
+}
+},
+{
+"at": "s3:stood",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#8a6a9a",
+"trim": "#e8c860",
+"cloak": "#4a2a5a"
+},
+"feel": "sad",
+"act": "pray"
+}
+],
+"title": {
+"text": "CONFESSED IN PUBLIC",
+"at": "s3:confessed"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s4",
+"recipe": "rain",
+"mood": "gold",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#8a6a9a",
+"trim": "#e8c860",
+"cloak": "#4a2a5a"
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "GAVE IT ALL AWAY",
+"at": "s4:fortune"
+},
+"thing": "coin"
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "long",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a3a2a",
+"age": 1
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "JEROME SAYS",
+"at": "s5:jerome"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#8a6a9a",
+"trim": "#e8c860",
+"cloak": "#4a2a5a"
+},
+"feel": "calm"
+},
+{
+"who": "man2",
+"feel": "sad"
+}
+],
+"title": {
+"text": "THE SICK AND STARVING",
+"at": "s6:starving"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s7",
+"recipe": "close",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#8a6a9a",
+"trim": "#e8c860",
+"cloak": "#4a2a5a"
+},
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "SHE WASHED THEIR WOUNDS",
+"at": "s7:wounds"
+}
+},
+{
+"at": "s8",
+"recipe": "march",
+"mood": "dawn",
+"set": "rome",
+"title": {
+"text": "399",
+"at": "s8:ninety-nine"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "WHERE IT STARTED",
+"at": "s9:people"
+}
+}
+]
+}

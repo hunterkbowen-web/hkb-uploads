@@ -1,0 +1,232 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": "ONE OF THE OLDEST",
+"prop": "codex"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "none",
+"tunic": "#2a3a6a",
+"trim": "#e8c860",
+"cloak": "#1a2a4a"
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "NAPOLEON STOLE IT",
+"at": "h2:stole"
+}
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "CODEX VATICANUS",
+"at": "s1:vaticanus"
+},
+"blank": false
+},
+{
+"at": "s1:about",
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "AROUND NICAEA",
+"at": "s1:nicaea"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "open"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BOTH TESTAMENTS",
+"at": "s2:old"
+}
+},
+{
+"at": "s3",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 1475,
+"label": "FIRST CATALOG"
+},
+{
+"at": "s4",
+"recipe": "march",
+"mood": "day",
+"set": "plain",
+"title": {
+"text": "TO PARIS, 1809",
+"at": "s4:paris"
+}
+},
+{
+"at": "s4:it",
+"recipe": "close",
+"mood": "dawn",
+"set": "hall",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "BACK IN 1815",
+"at": "s4:fifteen"
+}
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": "modern3",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO PEEKING",
+"at": "s5:barely"
+}
+},
+{
+"at": "s6",
+"recipe": "reveal",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sad"
+}
+],
+"title": {
+"text": "LOST PAGES",
+"at": "s6:lost"
+},
+"prop": "codex"
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "MARK 16:8",
+"at": "s7:eight",
+"white": true
+},
+"blank": false
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "WHAT DOES IT MEAN?",
+"at": "s8:means"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "READ IT ONLINE",
+"at": "s9:online"
+}
+}
+]
+}

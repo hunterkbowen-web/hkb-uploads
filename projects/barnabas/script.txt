@@ -1,0 +1,11 @@
+# barnabas. Fri Jun 11, 10:00 AM Eastern.
+h1 | Without this man, Paul might never have been trusted by the church. | pause .3 | speed .95
+h2 | His nickname meant son of encouragement. | pause .45
+s1 | His real name was Joseph. He was a Levite from Cyprus. | pause .4
+s2 | In Acts four, he sells a field and gives the money to the apostles. They call him Barnabas. | pause .45
+s3 | When Paul, the former persecutor, came to Jerusalem, the disciples were afraid of him. | pause .4
+s4 | Barnabas took Paul by the hand, brought him to the apostles, and vouched for him. | pause .45
+s5 | Later, he went and found Paul, and brought him to Antioch. That's where followers were first called Christians. | pause .45
+s6 | Then they split. Barnabas wanted to give his cousin John Mark a second chance. Paul didn't. | pause .45
+s7 | Years later, Paul wrote from prison. Bring Mark with you. He's useful to me. | pause .4
+s8 | Barnabas's second chance paid off. | pause .2 | speed .95

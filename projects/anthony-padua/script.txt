@@ -1,0 +1,12 @@
+# anthony-padua. Sun Jun 13, 10:00 AM Eastern.
+h1 | Catholics pray to him when they lose their keys. | pause .3 | speed .95
+h2 | Here's the story behind it. | pause .45
+s1 | He was born Fernando, in Lisbon, around eleven ninety-five. | pause .4
+s2 | As a young priest, he saw the bodies of five Franciscan friars brought home from Morocco, where they'd been killed for preaching. | pause .45
+s3 | He joined the Franciscans and took the name Anthony, hoping to go there too. | pause .4
+s4 | He got sick, and a storm blew his ship to Italy instead. | pause .4
+s5 | Nobody knew he could preach, until he filled in at the last minute. People were stunned. | pause .45
+s6 | As the story goes, a young friar once ran off with his prayer book. Anthony prayed, and the friar brought it back. | pause .45
+s7 | That's why people ask him to help find lost things. | pause .4
+s8 | He died on June thirteenth, twelve thirty-one, near Padua, at about thirty-six. | pause .4
+s9 | He was named a saint less than a year later. | pause .2 | speed .95

@@ -1,0 +1,249 @@
+{
+"shots": [
+{
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"cloak": "#3a2a5a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "SIX TIMES",
+"blank": false
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE BIGGEST BOOK?",
+"at": "h2:biggest"
+},
+"prop": "codex"
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"cloak": "#3a2a5a"
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "ORIGEN",
+"at": "s1:origen"
+}
+},
+{
+"at": "s2",
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"cloak": "#3a2a5a"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "THEY DON'T MATCH",
+"at": "s2:match"
+}
+},
+{
+"at": "s3",
+"recipe": "rain",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"cloak": "#3a2a5a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "SIX COLUMNS",
+"at": "s3:columns"
+},
+"thing": "paper"
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HEBREW + 5 MORE",
+"at": "s4:hebrew"
+}
+},
+{
+"at": "s5",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"cloak": "#3a2a5a"
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "HEXAPLA",
+"at": "s5:hexapla"
+},
+"prop": "book"
+},
+{
+"at": "s6",
+"recipe": "count",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"count": 40,
+"label": "VOLUMES?"
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "long",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a3a2a",
+"age": 1
+},
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "CAESAREA'S LIBRARY",
+"at": "s7:caesarea"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s8",
+"recipe": "march",
+"mood": "blood",
+"set": "city",
+"title": {
+"text": "LOST",
+"at": "s8:lost"
+}
+},
+{
+"at": "s8:only",
+"recipe": "artifact",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sad"
+}
+],
+"title": {
+"text": "ONLY FRAGMENTS",
+"at": "s8:fragments"
+},
+"prop": "leaf"
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "COMPARE EVERY COPY",
+"at": "s9:comparing"
+}
+}
+]
+}

@@ -1,0 +1,12 @@
+# mary-jones. Tue Jun 8, 10:00 AM Eastern.
+h1 | A fifteen-year-old girl walked about twenty-five miles to buy a Bible. | pause .3 | speed .95
+h2 | Her walk helped start a society that's printed millions more. | pause .45
+s1 | Mary Jones grew up poor in a village in Wales, in the seventeen eighties. | pause .4
+s2 | Welsh Bibles were rare and expensive. Her family didn't own one. | pause .4
+s3 | She walked miles to a neighbor's farm just to read theirs. | pause .4
+s4 | For six years, she saved every coin she could. | pause .4
+s5 | In eighteen hundred, at fifteen, she walked to the town of Bala, to buy one from a minister named Thomas Charles. | pause .45
+s6 | As the story is told, she went barefoot to save her shoes, and he had only a few copies left. | pause .45
+s7 | Thomas Charles couldn't stop thinking about how many people had no Bible in their own language. | pause .45
+s8 | In eighteen oh four, the British and Foreign Bible Society was founded in London, to print Bibles for the world. | pause .45
+s9 | Mary's own Bible is kept today at Cambridge University. | pause .2 | speed .95

@@ -1,0 +1,12 @@
+# hexapla. Sat Jun 12, 10:00 AM Eastern.
+h1 | In the two hundreds AD, one scholar copied the Old Testament six times side by side. | pause .3 | speed .95
+h2 | It may have been the biggest book of the ancient world. | pause .45
+s1 | Origen of Alexandria was one of the most brilliant Christian scholars of his age. | pause .4
+s2 | He noticed that the Greek Old Testaments people used didn't always match. | pause .4
+s3 | So he built a giant comparison, in six columns. | pause .4
+s4 | The Hebrew text. The Hebrew sounded out in Greek letters. Then four different Greek translations. | pause .45
+s5 | It's called the Hexapla, meaning six-fold. | pause .4
+s6 | It ran to thousands of pages. Probably no one ever copied the whole thing. | pause .4
+s7 | It sat in the Christian library at Caesarea, where Jerome later studied it. | pause .4
+s8 | It was lost, probably when Caesarea fell in the six hundreds. Only fragments survive. | pause .45
+s9 | But the idea of comparing every copy started here. | pause .2 | speed .95

@@ -1,0 +1,303 @@
+{
+"shots": [
+{
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": "LOST YOUR KEYS?"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "none",
+"tunic": "#6a4a2a",
+"trim": "#4a3a2a",
+"cloak": "#5a3a1a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE STORY",
+"at": "h2:story"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "none",
+"tunic": "#6a4a2a",
+"trim": "#4a3a2a",
+"cloak": "#5a3a1a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "LISBON, 1195",
+"at": "s1:lisbon"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "none",
+"tunic": "#6a4a2a",
+"trim": "#4a3a2a",
+"cloak": "#5a3a1a"
+},
+"feel": "sad",
+"act": "pray"
+}
+],
+"title": {
+"text": "FIVE FRIARS",
+"at": "s2:five"
+},
+"crowdDo": "pray"
+},
+{
+"at": "s2:where",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "KILLED FOR PREACHING",
+"at": "s2:killed"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "none",
+"tunic": "#6a4a2a",
+"trim": "#4a3a2a",
+"cloak": "#5a3a1a"
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "ANTHONY",
+"at": "s3:anthony"
+},
+"prop": "book"
+},
+{
+"at": "s4",
+"recipe": "rain",
+"mood": "storm",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "none",
+"tunic": "#6a4a2a",
+"trim": "#4a3a2a",
+"cloak": "#5a3a1a"
+},
+"feel": "scared"
+}
+],
+"title": {
+"text": "BLOWN TO ITALY",
+"at": "s4:italy"
+},
+"thing": "paper"
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "none",
+"tunic": "#6a4a2a",
+"trim": "#4a3a2a",
+"cloak": "#5a3a1a"
+},
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "HE COULD PREACH",
+"at": "s5:preach"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "night",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a6a3a",
+"hst": "bald",
+"beard": "none",
+"tunic": "#6a4a2a",
+"trim": "#4a3a2a",
+"kid": 1
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "HIS PRAYER BOOK",
+"at": "s6:book"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s6:anthony",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "none",
+"tunic": "#6a4a2a",
+"trim": "#4a3a2a",
+"cloak": "#5a3a1a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "BROUGHT IT BACK",
+"at": "s6:back"
+}
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "FINDER OF LOST THINGS",
+"at": "s7:lost"
+}
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "none",
+"tunic": "#6a4a2a",
+"trim": "#4a3a2a",
+"cloak": "#5a3a1a"
+},
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "JUNE 13, 1231",
+"at": "s8:thirteenth"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "A SAINT IN A YEAR",
+"at": "s9:saint"
+}
+}
+]
+}
