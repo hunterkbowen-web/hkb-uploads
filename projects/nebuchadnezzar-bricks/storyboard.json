@@ -1,0 +1,269 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1008",
+"hst": "curl",
+"beard": "long",
+"tunic": "#2a3a7a",
+"trim": "#e8c860",
+"cloak": "#6a1a2a"
+},
+"feel": "proud",
+"crown": 1
+}
+],
+"title": "GREAT BABYLON",
+"prop": "crown"
+},
+{
+"at": "h2",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "HIS BRICKS",
+"at": "h2:bricks"
+},
+"prop": "sherd"
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1008",
+"hst": "curl",
+"beard": "long",
+"tunic": "#2a3a7a",
+"trim": "#e8c860",
+"cloak": "#6a1a2a"
+},
+"feel": "proud",
+"look": "up",
+"crown": 1
+}
+],
+"title": {
+"text": "I BUILT IT",
+"at": "s1:built"
+}
+},
+{
+"at": "s1:great",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "DANIEL 4:30",
+"at": "s1:built",
+"white": true
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "rain",
+"mood": "storm",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1008",
+"hst": "curl",
+"beard": "long",
+"tunic": "#2a3a7a",
+"trim": "#e8c860",
+"cloak": "#6a1a2a"
+},
+"feel": "sad",
+"crown": 0
+}
+],
+"title": {
+"text": "HUMBLED",
+"at": "s2:humbled"
+},
+"thing": "leaf"
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DIGGING BABYLON",
+"at": "s3:dug"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s4",
+"recipe": "count",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"count": 1000000,
+"label": "BRICKS"
+},
+{
+"at": "s5",
+"recipe": "artifact",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "KING OF BABYLON",
+"at": "s5:king"
+},
+"prop": "sherd"
+},
+{
+"at": "s5:nebuchadnezzar",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "HIS NAME",
+"at": "s5:nebuchadnezzar"
+}
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "joy",
+"look": "camera"
+}
+],
+"title": {
+"text": "ZABIBNA",
+"at": "s6:zabibna"
+}
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "ALL HIS OWN WORK",
+"at": "s7:himself"
+},
+"blank": false
+},
+{
+"at": "s7:temples",
+"recipe": "march",
+"mood": "gold",
+"set": "city",
+"title": {
+"text": "TEMPLES AND WALLS",
+"at": "s7:walls"
+}
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NOT PROOF OF DANIEL",
+"at": "s8:prove"
+}
+},
+{
+"at": "s9",
+"recipe": "reveal",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "STAMPED IN CLAY",
+"at": "s9:stamped"
+},
+"prop": "sherd"
+}
+]
+}

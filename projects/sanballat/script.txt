@@ -1,0 +1,13 @@
+# sanballat. Tue May 11, 10:00 AM Eastern.
+h1 | Nehemiah had an enemy named Sanballat. | pause .3 | speed .95
+h2 | A letter from Egypt names him too. | pause .45
+s1 | Nehemiah came back to Jerusalem to rebuild its broken walls. | pause .4
+s2 | Sanballat the Horonite mocked the work. What are these feeble Jews doing? he asks. | pause .45
+s3 | For a long time, he was just a name in the Bible. | pause .4
+s4 | Then, around nineteen hundred, papyrus letters turned up on Elephantine, an island in the Nile. | pause .45
+s5 | A garrison of Jewish soldiers lived there, guarding Egypt's border for the Persian king. | pause .4
+s6 | In four oh seven BC, their temple had been destroyed, and they wrote for help. | pause .4
+s7 | They say they also wrote to Delaiah and Shelemiah, the sons of Sanballat, governor of Samaria. | pause .45
+s8 | The same letter names Johanan, the high priest in Jerusalem. Nehemiah lists a high priest Johanan too. | pause .45
+s9 | By then Sanballat was old, and his sons were running things. That fits a man who was busy in Nehemiah's day. | pause .4
+s10 | An enemy from the Bible, in a letter from the Nile. | pause .2 | speed .95

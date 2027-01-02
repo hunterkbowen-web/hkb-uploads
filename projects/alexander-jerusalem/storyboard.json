@@ -1,0 +1,286 @@
+{
+"shots": [
+{
+"recipe": "slam",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#d8a848",
+"hst": "curl",
+"beard": "none",
+"tunic": "#a82a2a",
+"trim": "#e8c860",
+"cloak": "#6a1a1a"
+},
+"feel": "proud"
+}
+],
+"title": "HE BOWED?",
+"prop": "sword",
+"burst": true
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "JOSEPHUS SAYS",
+"at": "h2:why"
+}
+},
+{
+"at": "s1",
+"recipe": "march",
+"mood": "blood",
+"set": "plain",
+"title": {
+"text": "332 BC",
+"at": "s1:thirty-two"
+}
+},
+{
+"at": "s1:tyre",
+"recipe": "rain",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "scared"
+}
+],
+"title": {
+"text": "TYRE, THEN GAZA",
+"at": "s1:gaza"
+},
+"thing": "leaf"
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "elder1",
+"feel": "scared"
+}
+],
+"title": {
+"text": "LOYAL TO PERSIA",
+"at": "s2:persia"
+},
+"crowdDo": "shock"
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "JOSEPHUS",
+"at": "s3:josephus"
+},
+"blank": false
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#d8d0c0",
+"hst": "long",
+"beard": "long",
+"tunic": "#f0f0e8",
+"trim": "#e8c860",
+"cloak": "#e8e8e0"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE HIGH PRIEST",
+"at": "s4:priest"
+},
+"prop": "star"
+},
+{
+"at": "s4:with",
+"recipe": "close",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#d8d0c0",
+"hst": "long",
+"beard": "long",
+"tunic": "#f0f0e8",
+"trim": "#e8c860",
+"cloak": "#e8e8e0"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "GOD'S NAME",
+"at": "s4:name"
+}
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#d8a848",
+"hst": "curl",
+"beard": "none",
+"tunic": "#a82a2a",
+"trim": "#e8c860",
+"cloak": "#6a1a1a"
+},
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "soldier0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "WHY BOW?",
+"at": "s5:why"
+}
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#d8a848",
+"hst": "curl",
+"beard": "none",
+"tunic": "#a82a2a",
+"trim": "#e8c860",
+"cloak": "#6a1a1a"
+},
+"feel": "worried",
+"look": "up"
+}
+],
+"title": {
+"text": "A DREAM",
+"at": "s6:dream"
+}
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#d8d0c0",
+"hst": "long",
+"beard": "long",
+"tunic": "#f0f0e8",
+"trim": "#e8c860",
+"cloak": "#e8e8e0"
+},
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "THE BOOK OF DANIEL",
+"at": "s7:daniel"
+},
+"blank": false
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "DOUBTFUL",
+"at": "s8:doubt"
+}
+},
+{
+"at": "s9",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy"
+}
+],
+"title": {
+"text": "JERUSALEM SPARED",
+"at": "s9:destroyed"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "A LEGEND",
+"at": "s10:legend"
+}
+}
+]
+}

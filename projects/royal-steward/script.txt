@@ -1,0 +1,13 @@
+# royal-steward. Wed May 12, 10:00 AM Eastern.
+h1 | Isaiah mocked a royal official for carving himself a fancy tomb. | pause .3 | speed .95
+h2 | This tomb might be it. | pause .45
+s1 | In Isaiah twenty-two, God sends the prophet to a man named Shebna, who was over the king's house. | pause .4
+s2 | What right do you have here, Isaiah asks, that you cut out a grave for yourself, high up in the rock? | pause .45
+s3 | In eighteen seventy, a French scholar named Clermont-Ganneau found an inscribed stone in Silwan, the village across from the City of David. | pause .45
+s4 | It came from a tomb cut into the cliff. He couldn't read it. | pause .4
+s5 | In nineteen fifty-three, Nahman Avigad did. It says this is the tomb of someone, yahu, who is over the house. | pause .45
+s6 | There is no silver or gold here, it says. Cursed be whoever opens this. | pause .45
+s7 | It dates to about the time of King Hezekiah, the time of Isaiah. | pause .4
+s8 | But the name is broken off. Avigad guessed Shebanyahu, and called his own guess highly uncertain. | pause .45
+s9 | So it might be Shebna's tomb. Or it might be another steward's. | pause .4
+s10 | A maybe, in stone, in the British Museum. | pause .2 | speed .95

@@ -1,0 +1,12 @@
+# soleb. Fri May 14, 10:00 AM Eastern.
+h1 | The oldest mention of God's name might not be in Israel. | pause .3 | speed .95
+h2 | It may be on a pharaoh's temple in Sudan. | pause .45
+s1 | About fourteen hundred BC, Pharaoh Amenhotep the Third built a temple at Soleb, far up the Nile in Nubia. | pause .45
+s2 | On its columns, he listed the peoples he claimed to rule. Each one is a prisoner, tied up, with a name. | pause .45
+s3 | One name reads, the land of the Shasu of Yhw. | pause .4
+s4 | The Shasu were nomads, living east of Egypt, in the lands around Edom. | pause .4
+s5 | And Y H W is close to the four letters of God's name in the Hebrew Bible. | pause .45
+s6 | Some scholars think this is the earliest written trace of Yahweh, long before the Bible was written down. | pause .45
+s7 | Others say it's just a place name, or a tribe, and the evidence is too thin. | pause .4
+s8 | So it's a real question, not a proof. | pause .4
+s9 | But it's carved in stone in Sudan, and it's still there. | pause .2 | speed .95

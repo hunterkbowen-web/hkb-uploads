@@ -1,0 +1,287 @@
+{
+"shots": [
+{
+"recipe": "slam",
+"mood": "fire",
+"set": "cave",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "short",
+"tunic": "#5a2a6a",
+"trim": "#e8c860",
+"cloak": "#3a1a3a"
+},
+"feel": "proud"
+}
+],
+"title": "A FANCY TOMB",
+"prop": "chest",
+"burst": true
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "THIS ONE?",
+"at": "h2:might"
+}
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8478",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a3a2a"
+},
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "short",
+"tunic": "#5a2a6a",
+"trim": "#e8c860",
+"cloak": "#3a1a3a"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "SHEBNA",
+"at": "s1:shebna"
+}
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a8478",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a3a2a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "ISAIAH 22:16",
+"at": "s2:right",
+"white": true
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "SILWAN, 1870",
+"at": "s3:silwan"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3:found",
+"recipe": "artifact",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "AN INSCRIBED STONE",
+"at": "s3:inscribed"
+},
+"prop": "sherd"
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "UNREADABLE",
+"at": "s4:read"
+}
+},
+{
+"at": "s5",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "OVER THE HOUSE",
+"at": "s5:house"
+},
+"prop": "sherd"
+},
+{
+"at": "s5:it",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "...YAHU",
+"at": "s5:yahu"
+}
+},
+{
+"at": "s6",
+"recipe": "shadow",
+"mood": "storm",
+"set": "cave",
+"cast": [
+{
+"who": "modern2",
+"feel": "scared"
+}
+],
+"title": {
+"text": "CURSED",
+"at": "s6:cursed"
+},
+"loom": true
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "king",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HEZEKIAH'S TIME",
+"at": "s7:hezekiah"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NAME BROKEN OFF",
+"at": "s8:broken"
+}
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "MAYBE",
+"at": "s9:might"
+}
+},
+{
+"at": "s10",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "modern3",
+"feel": "happy"
+}
+],
+"title": {
+"text": "BRITISH MUSEUM",
+"at": "s10:museum"
+},
+"prop": "sherd"
+}
+]
+}

@@ -1,0 +1,13 @@
+# pentecost. Sun May 16, 10:00 AM Eastern.
+h1 | Pentecost wasn't a Christian holiday first. | pause .3 | speed .95
+h2 | Jerusalem was already packed for it. | pause .45
+s1 | Pentecost means fiftieth. It's the Greek name for Shavuot, the feast fifty days after Passover. | pause .45
+s2 | Jews came to Jerusalem from all over the world to bring the first of the wheat harvest. | pause .4
+s3 | That's why the city was full, in Acts chapter two. | pause .4
+s4 | Luke says the disciples were together, and something like tongues of fire rested on each of them. | pause .45
+s5 | Then they spoke, and the crowd heard them in their own languages. | pause .4
+s6 | Luke lists them. Parthians, Medes, Elamites, people from Egypt, Libya, Rome, Crete and Arabia. | pause .45
+s7 | Peter stood up and quoted the prophet Joel. I will pour out my Spirit on all people. | pause .45
+s8 | Luke says about three thousand were baptized that day. | pause .4
+s9 | Christians have kept Pentecost ever since, fifty days after Easter. | pause .4
+s10 | A harvest feast became the church's birthday. | pause .2 | speed .95

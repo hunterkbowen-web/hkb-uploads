@@ -1,0 +1,13 @@
+# pul. Mon May 10, 10:00 AM Eastern.
+h1 | The Bible gives one king of Assyria two different names. | pause .3 | speed .95
+h2 | For a long time, that looked like a mistake. | pause .45
+s1 | Second Kings says King Menahem of Israel paid a thousand talents of silver to Pul, king of Assyria. | pause .4
+s2 | A few verses later, the Assyrian king is called Tiglath-pileser. | pause .4
+s3 | And First Chronicles uses both names, side by side. | pause .45
+s4 | So which was it? Readers argued about it for centuries. | pause .4
+s5 | Then scholars learned to read Babylon's own records. | pause .4
+s6 | The Babylonian king list calls Tiglath-pileser the Third by another name: Pulu. | pause .45
+s7 | An old Greek list of kings calls him Poros. | pause .4
+s8 | And a stone from his own reign, the Iran Stele, lists the kings who paid him tribute. One is Menahem of Samaria. | pause .45
+s9 | His own Assyrian inscriptions never use the name Pul. It was what Babylon called him. | pause .4
+s10 | Two names, one king. The Bible had both. | pause .2 | speed .95

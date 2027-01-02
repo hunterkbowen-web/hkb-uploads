@@ -1,0 +1,280 @@
+{
+"shots": [
+{
+"recipe": "slam",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "curl",
+"beard": "long",
+"tunic": "#3a2a6a",
+"trim": "#e8c860",
+"cloak": "#6a2a2a"
+},
+"feel": "proud",
+"crown": 1
+}
+],
+"title": "TWO NAMES?",
+"prop": "crown",
+"burst": true
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "A MISTAKE?",
+"at": "h2:mistake"
+}
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "king",
+"feel": "worried"
+}
+],
+"count": 1000,
+"label": "TALENTS OF SILVER"
+},
+{
+"at": "s1:pul",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "curl",
+"beard": "long",
+"tunic": "#3a2a6a",
+"trim": "#e8c860",
+"cloak": "#6a2a2a"
+},
+"feel": "sly",
+"look": "camera",
+"crown": 1
+}
+],
+"title": {
+"text": "PUL",
+"at": "s1:pul"
+}
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "2 KINGS 15",
+"at": "s2:tiglath-pileser",
+"white": true
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "BOTH NAMES",
+"at": "s3:both"
+}
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "elder2",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHICH ONE?",
+"at": "s4:which"
+}
+},
+{
+"at": "s5",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "BABYLON'S RECORDS",
+"at": "s5:records"
+},
+"prop": "sherd"
+},
+{
+"at": "s6",
+"recipe": "reveal",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "curl",
+"beard": "long",
+"tunic": "#3a2a6a",
+"trim": "#e8c860",
+"cloak": "#6a2a2a"
+},
+"feel": "proud",
+"crown": 1
+}
+],
+"title": {
+"text": "PULU",
+"at": "s6:pulu"
+},
+"prop": "crown"
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "dawn",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "POROS",
+"at": "s7:poros"
+},
+"blank": false
+},
+{
+"at": "s8",
+"recipe": "artifact",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE IRAN STELE",
+"at": "s8:stele"
+},
+"prop": "sherd"
+},
+{
+"at": "s8:one",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "king",
+"feel": "sad",
+"act": "grief"
+}
+],
+"title": {
+"text": "MENAHEM OF SAMARIA",
+"at": "s8:menahem"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s9",
+"recipe": "shadow",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "curl",
+"beard": "long",
+"tunic": "#3a2a6a",
+"trim": "#e8c860",
+"cloak": "#6a2a2a"
+},
+"feel": "sly",
+"crown": 1
+}
+],
+"title": {
+"text": "BABYLON'S NAME",
+"at": "s9:babylon"
+}
+},
+{
+"at": "s10",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "ONE KING",
+"at": "s10:king"
+}
+}
+]
+}
