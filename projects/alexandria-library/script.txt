@@ -1,0 +1,11 @@
+# alexandria-library. Thu May 27, 10:00 AM Eastern.
+h1 | The internet says Christians burned the greatest library in history. | pause .3 | speed .95
+h2 | Historians say it's not that simple. | pause .45
+s1 | The Library of Alexandria was the great library of the ancient world, built by Egypt's Greek kings. | pause .4
+s2 | In forty-eight BC, Julius Caesar set fire to ships in the harbor, and the fire spread into the city. | pause .45
+s3 | Ancient writers disagree on what burned. One says forty thousand scrolls. | pause .4
+s4 | After that, the library mostly fades from the record. Scholars think it died slowly, from lost funding and neglect. | pause .45
+s5 | In three ninety-one, after riots, Christians in Alexandria tore down the Serapeum, a pagan temple. | pause .45
+s6 | That was a real act of destruction, and it's fair to say so. | pause .4
+s7 | But no ancient source says a great library was still inside it by then. | pause .4
+s8 | So it wasn't one fire, and it wasn't one group. It was a slow death over centuries. | pause .2 | speed .95

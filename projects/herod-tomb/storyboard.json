@@ -1,0 +1,284 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "short",
+"tunic": "#8a7a5a",
+"trim": "#d8c890",
+"cloak": "#5a5a4a",
+"age": 1
+},
+"feel": "calm"
+}
+],
+"title": "35 YEARS",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "grim",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "short",
+"tunic": "#8a7a5a",
+"trim": "#d8c890",
+"cloak": "#5a5a4a",
+"age": 1
+},
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE LAST FIND",
+"at": "h2:last"
+}
+},
+{
+"at": "s1",
+"recipe": "shadow",
+"mood": "blood",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "curl",
+"beard": "short",
+"tunic": "#5a1a3a",
+"trim": "#e8c860",
+"cloak": "#2a1a2a"
+},
+"feel": "angry",
+"crown": 1
+}
+],
+"title": {
+"text": "KING HEROD",
+"at": "s1:herod"
+},
+"loom": true
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "HERODIUM",
+"at": "s2:herodium"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "short",
+"tunic": "#8a7a5a",
+"trim": "#d8c890",
+"cloak": "#5a5a4a",
+"age": 1
+},
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "EHUD NETZER, 1972",
+"at": "s3:netzer"
+}
+},
+{
+"at": "s4",
+"recipe": "question",
+"mood": "night",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "short",
+"tunic": "#8a7a5a",
+"trim": "#d8c890",
+"cloak": "#5a5a4a",
+"age": 1
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "NOT AT THE TOP",
+"at": "s4:top"
+}
+},
+{
+"at": "s5",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "short",
+"tunic": "#8a7a5a",
+"trim": "#d8c890",
+"cloak": "#5a5a4a",
+"age": 1
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "2007",
+"at": "s5:thousand"
+},
+"prop": "ossuary"
+},
+{
+"at": "s5:with",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 100,
+"label": "PIECES"
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true,
+"act": "stop"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "short",
+"tunic": "#8a7a5a",
+"trim": "#d8c890",
+"cloak": "#5a5a4a",
+"age": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "SOME QUESTION IT",
+"at": "s6:question"
+}
+},
+{
+"at": "s7",
+"recipe": "close",
+"mood": "storm",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "short",
+"tunic": "#8a7a5a",
+"trim": "#d8c890",
+"cloak": "#5a5a4a",
+"age": 1
+},
+"feel": "scared",
+"look": "camera"
+}
+],
+"title": {
+"text": "OCTOBER 2010",
+"at": "s7:october"
+}
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "AGED 76",
+"at": "s8:seventy-six"
+}
+},
+{
+"at": "s9",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "STILL OPEN",
+"at": "s9:open"
+},
+"prop": "stone"
+}
+]
+}

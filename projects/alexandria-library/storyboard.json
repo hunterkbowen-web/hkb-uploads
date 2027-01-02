@@ -1,0 +1,240 @@
+{
+"shots": [
+{
+"recipe": "rain",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": "WHO BURNED IT?",
+"thing": "paper"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "NOT THAT SIMPLE",
+"at": "h2:simple"
+}
+},
+{
+"at": "s1",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE LIBRARY",
+"at": "s1:library"
+},
+"prop": "scroll"
+},
+{
+"at": "s1:built",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "EGYPT'S GREEK KINGS",
+"at": "s1:kings"
+}
+},
+{
+"at": "s2",
+"recipe": "shadow",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "none",
+"tunic": "#6a1a1a",
+"trim": "#e8c860",
+"cloak": "#8a2a2a"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "48 BC",
+"at": "s2:forty-eight"
+}
+},
+{
+"at": "s2:and",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": {
+"text": "THE FIRE SPREAD",
+"at": "s2:spread"
+}
+},
+{
+"at": "s3",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 40000,
+"label": "SCROLLS?"
+},
+{
+"at": "s4",
+"recipe": "question",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": "modern3",
+"feel": "sad"
+}
+],
+"title": {
+"text": "IT FADES",
+"at": "s4:fades"
+}
+},
+{
+"at": "s4:scholars",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "NEGLECT",
+"at": "s4:neglect"
+}
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": "man2",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "391, AFTER RIOTS",
+"at": "s5:riots"
+},
+"crowdDo": "riot"
+},
+{
+"at": "s5:tore",
+"recipe": "close",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE SERAPEUM",
+"at": "s5:serapeum"
+}
+},
+{
+"at": "s6",
+"recipe": "question",
+"mood": "night",
+"set": "temple",
+"cast": [
+{
+"who": "modern1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "REAL DESTRUCTION",
+"at": "s6:destruction"
+}
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "NO SOURCE SAYS",
+"at": "s7:source"
+},
+"blank": false
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "A SLOW DEATH",
+"at": "s8:slow"
+}
+}
+]
+}

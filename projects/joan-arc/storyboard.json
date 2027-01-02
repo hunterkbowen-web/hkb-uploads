@@ -1,0 +1,309 @@
+{
+"shots": [
+{
+"recipe": "rain",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "bowl",
+"beard": "none",
+"tunic": "#8a8a9a",
+"trim": "#e0d8c4",
+"cloak": "#2a3a6a",
+"girl": 1
+},
+"feel": "calm"
+}
+],
+"title": "BURNED AT 19",
+"thing": "paper"
+},
+{
+"at": "h2",
+"recipe": "slam",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "elder0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "OVERTURNED",
+"at": "h2:overturned"
+},
+"prop": "scroll",
+"burst": true
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "bowl",
+"beard": "none",
+"tunic": "#8a8a9a",
+"trim": "#e0d8c4",
+"cloak": "#2a3a6a",
+"girl": 1
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "JOAN OF ARC",
+"at": "s1:joan"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "march",
+"mood": "day",
+"set": "plain",
+"title": {
+"text": "ORLÉANS",
+"at": "s2:siege"
+}
+},
+{
+"at": "s2:and",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "proud"
+}
+],
+"title": {
+"text": "HER KING CROWNED",
+"at": "s2:crowned"
+},
+"prop": "crown"
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "bowl",
+"beard": "none",
+"tunic": "#8a8a9a",
+"trim": "#e0d8c4",
+"cloak": "#2a3a6a",
+"girl": 1
+},
+"feel": "scared",
+"look": "camera"
+}
+],
+"title": {
+"text": "CAPTURED",
+"at": "s3:captured"
+}
+},
+{
+"at": "s4",
+"recipe": "shadow",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "none",
+"tunic": "#6a1a2a",
+"trim": "#e8c860",
+"cloak": "#3a1a2a",
+"age": 1
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "PIERRE CAUCHON",
+"at": "s4:cauchon"
+},
+"loom": true
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "none",
+"tunic": "#6a1a2a",
+"trim": "#e8c860",
+"cloak": "#3a1a2a",
+"age": 1
+},
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "bowl",
+"beard": "none",
+"tunic": "#8a8a9a",
+"trim": "#e0d8c4",
+"cloak": "#2a3a6a",
+"girl": 1
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "IN GOD'S GRACE?",
+"at": "s5:grace"
+}
+},
+{
+"at": "s6",
+"recipe": "question",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A TRAP",
+"at": "s6:guilty"
+}
+},
+{
+"at": "s6:not",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "bowl",
+"beard": "none",
+"tunic": "#8a8a9a",
+"trim": "#e0d8c4",
+"cloak": "#2a3a6a",
+"girl": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "MAY GOD KEEP ME THERE",
+"at": "s6:keep"
+}
+},
+{
+"at": "s7",
+"recipe": "shadow",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "bowl",
+"beard": "none",
+"tunic": "#8a8a9a",
+"trim": "#e0d8c4",
+"cloak": "#2a3a6a",
+"girl": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "MAY 30, 1431",
+"at": "s7:thirtieth"
+}
+},
+{
+"at": "s7:asking",
+"recipe": "close",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "elder1",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "A CROSS",
+"at": "s7:cross"
+}
+},
+{
+"at": "s8",
+"recipe": "page",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "elder0",
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "VERDICT NULL",
+"at": "s8:null"
+},
+"blank": false
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "SAINT JOAN",
+"at": "s9:saint"
+}
+}
+]
+}

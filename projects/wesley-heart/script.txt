@@ -1,0 +1,12 @@
+# wesley-heart. Mon May 24, 10:00 AM Eastern.
+h1 | A priest who'd already been a missionary wrote that he didn't know if he was saved. | pause .3 | speed .95
+h2 | Then, on May twenty-fourth, something changed. | pause .45
+s1 | John Wesley was an Anglican priest. He prayed, fasted, and went to Georgia as a missionary. | pause .4
+s2 | On the ship over, a storm hit. Wesley was terrified. A group of German Moravians just kept singing. | pause .45
+s3 | His mission in Georgia went badly, and he came home in seventeen thirty-eight feeling like a failure. | pause .45
+s4 | On May twenty-fourth, he went, unwillingly he said, to a meeting on Aldersgate Street in London. | pause .45
+s5 | Someone was reading Martin Luther's preface to Romans. | pause .4
+s6 | About a quarter to nine, Wesley wrote, I felt my heart strangely warmed. | pause .45
+s7 | I felt I did trust in Christ, Christ alone, for salvation. | pause .45
+s8 | He spent the next fifty years riding across Britain, preaching, often outdoors. | pause .4
+s9 | The movement that came from it is called Methodism. | pause .2 | speed .95

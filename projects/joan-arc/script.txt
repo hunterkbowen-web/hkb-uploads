@@ -1,0 +1,12 @@
+# joan-arc. Sun May 30, 10:00 AM Eastern.
+h1 | A nineteen-year-old was burned for heresy by a church court. | pause .3 | speed .95
+h2 | Twenty-five years later, the Church overturned the verdict. | pause .45
+s1 | Joan of Arc was a peasant girl in France who said God had called her to help drive out the English. | pause .45
+s2 | At seventeen, she helped lift the siege of Orléans, and saw her king crowned. | pause .4
+s3 | Then she was captured, and sold to the English. | pause .4
+s4 | They put her on trial before a church court led by a bishop who sided with them, Pierre Cauchon. | pause .45
+s5 | They tried to trap her. Are you in God's grace? | pause .4
+s6 | If she said yes, she was proud. If no, guilty. She said, if I am not, may God put me there. If I am, may God keep me there. | pause .45
+s7 | On May thirtieth, fourteen thirty-one, she was burned in Rouen, asking for a cross to be held up where she could see it. | pause .45
+s8 | In fourteen fifty-six, a new trial declared the verdict null. | pause .4
+s9 | In nineteen twenty, she was named a saint. | pause .2 | speed .95

@@ -1,0 +1,12 @@
+# bede. Tue May 25, 10:00 AM Eastern.
+h1 | Every time you write AD, you're using a system a monk in England made popular. | pause .3 | speed .95
+h2 | His name was Bede. | pause .45
+s1 | Bede was given to a monastery in northern England when he was seven years old. | pause .4
+s2 | He spent almost his whole life at Jarrow, praying, teaching and writing. | pause .4
+s3 | In seven thirty-one, he finished the Ecclesiastical History of the English People. | pause .4
+s4 | It's one of our main sources for early English history. | pause .4
+s5 | And in it, he counted the years from the birth of Christ. Anno Domini. In the year of the Lord. | pause .45
+s6 | He didn't invent it. A monk named Dionysius did, two hundred years before. But Bede's books spread it across Europe. | pause .45
+s7 | When Bede was dying in seven thirty-five, he was still translating the Gospel of John into English. | pause .45
+s8 | A boy helping him said, there's one sentence left. Bede told him to write it. | pause .4
+s9 | Then the boy said, it's finished. And Bede said, you've spoken the truth. It is finished. | pause .2 | speed .95

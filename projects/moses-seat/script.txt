@@ -1,0 +1,11 @@
+# moses-seat. Fri May 28, 10:00 AM Eastern.
+h1 | Jesus said the Pharisees sit on Moses' seat. | pause .3 | speed .95
+h2 | Archaeologists found one. | pause .45
+s1 | In Matthew twenty-three, Jesus says, the scribes and the Pharisees sit on Moses' seat. So do what they tell you, but not what they do. | pause .45
+s2 | For a long time, nobody was sure if Moses' seat was a real chair, or just a way of speaking. | pause .45
+s3 | In nineteen twenty-six, in the ruins of the synagogue at Chorazin, diggers found a stone chair. | pause .45
+s4 | It has a short inscription in Aramaic, remembering a man named Yudan son of Ishmael. | pause .45
+s5 | Scholars call it a seat of Moses, a place of honor for a teacher of the Law. | pause .4
+s6 | Chorazin is one of the towns Jesus warned. Woe to you, Chorazin. | pause .4
+s7 | The chair is from centuries after Jesus. So it's not the one he meant. | pause .4
+s8 | But it shows that such seats were real. | pause .2 | speed .95

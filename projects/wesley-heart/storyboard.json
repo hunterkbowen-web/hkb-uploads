@@ -1,0 +1,364 @@
+{
+"shots": [
+{
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": "AM I SAVED?"
+},
+{
+"at": "h2",
+"recipe": "slam",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "MAY 24",
+"at": "h2:twenty-fourth"
+},
+"prop": "book",
+"burst": true
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "JOHN WESLEY",
+"at": "s1:wesley"
+},
+"blank": false
+},
+{
+"at": "s1:and",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "GEORGIA",
+"at": "s1:georgia"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "rain",
+"mood": "storm",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "scared"
+}
+],
+"title": {
+"text": "A STORM",
+"at": "s2:storm"
+},
+"thing": "paper"
+},
+{
+"at": "s2:moravians",
+"recipe": "crowd",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "short",
+"beard": "short",
+"tunic": "#4a3a2a",
+"trim": "#d8c890",
+"cloak": "#2a3a2a"
+},
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "THEY KEPT SINGING",
+"at": "s2:singing"
+},
+"crowdDo": "sing"
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "grim",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "GEORGIA WENT BADLY",
+"at": "s3:badly"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3:home",
+"recipe": "close",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "A FAILURE",
+"at": "s3:failure"
+}
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "ALDERSGATE STREET",
+"at": "s4:aldersgate"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "man1",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "LUTHER ON ROMANS",
+"at": "s5:romans"
+}
+},
+{
+"at": "s6",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "STRANGELY WARMED",
+"at": "s6:warmed"
+},
+"prop": "lamp"
+},
+{
+"at": "s7",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "CHRIST ALONE",
+"at": "s7:alone"
+}
+},
+{
+"at": "s8",
+"recipe": "march",
+"mood": "day",
+"set": "plain",
+"title": {
+"text": "50 YEARS",
+"at": "s8:fifty"
+}
+},
+{
+"at": "s8:preaching",
+"recipe": "crowd",
+"mood": "day",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "none",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "OUTDOORS",
+"at": "s8:outdoors"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "METHODISM",
+"at": "s9:methodism"
+}
+}
+]
+}

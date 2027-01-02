@@ -1,0 +1,12 @@
+# colosseum-gold. Wed May 26, 10:00 AM Eastern.
+h1 | For thirty years, historians said Rome built the Colosseum with Jerusalem's gold. | pause .3 | speed .95
+h2 | A laser just challenged that. | pause .45
+s1 | In AD seventy, Roman armies destroyed Jerusalem and the Temple, and carried off its treasures. | pause .45
+s2 | The Arch of Titus in Rome still shows soldiers carrying the Temple's menorah. | pause .4
+s3 | The Colosseum opened ten years later. But its original inscription was lost. Only the holes for the bronze letters are left. | pause .45
+s4 | In nineteen ninety-five, a scholar named Géza Alföldy read those holes. | pause .4
+s5 | He said it named a new amphitheater paid for from war spoils. Most people took that to mean the Jewish War. | pause .45
+s6 | Then, in twenty twenty-five, a team from Warwick scanned the stones with lasers. | pause .4
+s7 | They argue the inscription credited the emperor Domitian with finishing the arena. | pause .4
+s8 | They call it tentative, and they don't rule out Jerusalem's spoils. | pause .4
+s9 | So the menorah on the Arch is certain. The gold in the Colosseum is a maybe. | pause .2 | speed .95

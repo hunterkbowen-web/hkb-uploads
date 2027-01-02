@@ -1,0 +1,315 @@
+{
+"shots": [
+{
+"recipe": "slam",
+"mood": "fire",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": "WHY \"AD\"?",
+"prop": "book",
+"burst": true
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b0a0",
+"hst": "bald",
+"beard": "none",
+"tunic": "#2a2a2a",
+"trim": "#8a7a5a",
+"cloak": "#1a1a1a",
+"age": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "BEDE",
+"at": "h2:bede"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a6a3a",
+"hst": "bowl",
+"beard": "none",
+"tunic": "#3a3a3a",
+"trim": "#8a7a5a",
+"kid": 1
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "AGE 7",
+"at": "s1:seven"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b0a0",
+"hst": "bald",
+"beard": "none",
+"tunic": "#2a2a2a",
+"trim": "#8a7a5a",
+"cloak": "#1a1a1a",
+"age": 1
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "JARROW",
+"at": "s2:jarrow"
+},
+"crowdDo": "pray"
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b0a0",
+"hst": "bald",
+"beard": "none",
+"tunic": "#2a2a2a",
+"trim": "#8a7a5a",
+"cloak": "#1a1a1a",
+"age": 1
+},
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "731",
+"at": "s3:thirty-one"
+},
+"blank": false
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A MAIN SOURCE",
+"at": "s4:sources"
+}
+},
+{
+"at": "s5",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b0a0",
+"hst": "bald",
+"beard": "none",
+"tunic": "#2a2a2a",
+"trim": "#8a7a5a",
+"cloak": "#1a1a1a",
+"age": 1
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "ANNO DOMINI",
+"at": "s5:anno"
+},
+"prop": "book"
+},
+{
+"at": "s6",
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "DIONYSIUS",
+"at": "s6:dionysius"
+}
+},
+{
+"at": "s6:but",
+"recipe": "march",
+"mood": "dawn",
+"set": "plain",
+"title": {
+"text": "ACROSS EUROPE",
+"at": "s6:europe"
+}
+},
+{
+"at": "s7",
+"recipe": "close",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b0a0",
+"hst": "bald",
+"beard": "none",
+"tunic": "#2a2a2a",
+"trim": "#8a7a5a",
+"cloak": "#1a1a1a",
+"age": 1
+},
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "735",
+"at": "s7:thirty-five"
+}
+},
+{
+"at": "s7:translating",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b0a0",
+"hst": "bald",
+"beard": "none",
+"tunic": "#2a2a2a",
+"trim": "#8a7a5a",
+"cloak": "#1a1a1a",
+"age": 1
+},
+"feel": "sad",
+"act": "teach"
+}
+],
+"title": {
+"text": "JOHN'S GOSPEL",
+"at": "s7:john"
+},
+"blank": false
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a6a3a",
+"hst": "bowl",
+"beard": "none",
+"tunic": "#3a3a3a",
+"trim": "#8a7a5a",
+"kid": 1
+},
+"feel": "worried",
+"talk": true
+},
+{
+"who": {
+"skin": "a",
+"hair": "#b8b0a0",
+"hst": "bald",
+"beard": "none",
+"tunic": "#2a2a2a",
+"trim": "#8a7a5a",
+"cloak": "#1a1a1a",
+"age": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "ONE SENTENCE LEFT",
+"at": "s8:sentence"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#b8b0a0",
+"hst": "bald",
+"beard": "none",
+"tunic": "#2a2a2a",
+"trim": "#8a7a5a",
+"cloak": "#1a1a1a",
+"age": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "IT IS FINISHED",
+"at": "s9:finished"
+}
+}
+]
+}
