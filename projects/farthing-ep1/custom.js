@@ -19,7 +19,7 @@ export function farthing(o={}){
   part(b,el(0,16,27,22),CR,.045,{t:.02,b:.005});                                                 // cream belly
   F.w=[-1,1].map(d=>{const w=grp(b,d*.37,-.02,.0);part(w,`M0 -14Q${d*16} -4 ${d*12} 26Q${d*2} 30 ${d*-4} 14Z`,BR2,0,{t:.04});return w}); // wings
   const h=F.h=grp(b,0,.07,.075);
-  F.e=[-1,1].map(d=>{const e=grp(h,d*.15,.02,0);part(e,el(0,0,o.plain?6:9,o.plain?7:11),DK,0,{t:.02});if(!o.plain)part(e,el(3,-4,3,3),'#fffaf0',.012,{t:.006,b:0});return e});
+  F.e=[-1,1].map(d=>{const e=grp(h,d*.15,.02,0);part(e,el(0,0,o.plain?6:9,o.plain?7:11),DK,0,{t:.02});if(!o.plain)part(e,el(3,-4,3.4,3.4),'#fffaf0',.024,{t:.006,b:0});return e});
   F.br=[-1,1].map(d=>{const q=grp(h,d*.15,.17,.02);part(q,'M-9 -2H9V2H-9Z',BR2,0,{t:.012});q.visible=!o.plain;return q}); // brows, for worry
   if(!o.plain)[-1,1].forEach(d=>part(h,el(d*.25*100,12,7,4.5),BL,.01,{t:.006,b:0,op:.85})); // cheek blush
   F.bk=grp(h,0,-.04,.03);part(F.bk,'M-8 0L8 0L0 -11Z',BK,0,{t:.03});                   // upper beak, points down
@@ -34,7 +34,7 @@ export function fpose(F,t,p={}){
   F.b.rotation.z=.05*Math.sin(t*.9)*(1-k*.5)+(p.tilt||0);
   const lk=p.look||[0,0];F.h.position.x=.04*lk[0];F.h.position.y=.07+.03*lk[1];
   const bl=((t*1.0+(F.seed||0))%3.1)<.12?.12:1;F.e.forEach(e=>{e.scale.y=bl*(p.wide?1.25:1);e.position.x=Math.sign(e.position.x)*.15+.03*lk[0]});
-  F.br.forEach((q,i)=>{const d=i?1:-1;q.rotation.z=d*(.45*w-.15*(p.happy||0));q.position.y=.17+.02*w});
+  F.br.forEach((q,i)=>{const d=i?1:-1;q.rotation.z=-d*(.4*w-.2*(p.happy||0));q.position.y=.17+.02*w});
   F.lb.position.y=-.05-(p.talk&&Math.sin(t*13)>-.2?.05:0)-(p.open||0);
   const fl=p.flap||0;F.w.forEach((q,i)=>{const d=i?1:-1;q.rotation.z=d*(.2*fl*(.5+.5*Math.sin(t*30))+.08*Math.sin(t*2.2))});
   // feather: stands up and jitters while worried, folds flat along the head when calm
@@ -60,7 +60,7 @@ export const recipes={
       const hp=o.hop!==undefined?c.T(o.hop):null,hv=hp!==null?Math.max(0,.09*Math.sin(cl((t-hp)/.35)*PI)):0;
       const wr=o.feel=='calm'?0:1;fpose(s.F,t,{talk:o.talk&&t<(o.until!==undefined?c.T(o.until):1e9),worry:wr,calm:o.feel=='calm'?1:0,hop:hv,look:o.look||[.6,-.5],flap:o.flap?1:0,happy:o.feel=='calm'?1:0});
       s.gl.up(X.flick(t));const z=o.zoom||1;
-      if(o.cam=='wide')X.push(t,c.a,c.e+.4,[.5,1.7,1.1+5.1/z],[.3,1.5,1.1+4.3/z],[-.1,.35,1.1],[0,.35,1.1]);
+      if(o.cam=='wide')X.push(t,c.a,c.e+.4,[-.1,1.7,1.0+5.0/z],[-.25,1.5,1.0+4.2/z],[-.4,.4,1.0],[-.35,.4,1.0]);
       else X.push(t,c.a,c.e+.4,[-.55,1.05,.6+3.6/z],[-.7,.95,.6+3.1/z],[-.85,.5,.6],[-.85,.52,.6]);X.hand(t,.5)}},
   // big pigeons taking the crumbs, little Farthing in front
   fpigeons:{b:(o,c)=>{const s=stage(o,'day','village');s.F=farthing();s.F.g.position.set(.35,0,1.3);s.add(s.F.g);
@@ -81,7 +81,7 @@ export const recipes={
       s.du.up(i=>{const q=(t*.18+rnd(i,1))%1;return[(rnd(i,2)-.5)*3,.6+3*q,.6+.8*rnd(i,3),.04,.5*Math.sin(q*PI)]});
       const f=o.frame||'two';
       if(f=='jesus')X.push(t,c.a,c.e+.4,[-.15,2.55,3.9],[-.25,2.5,3.3],[-.3,2.4,0],[-.3,2.42,0]);
-      else if(f=='bird')X.push(t,c.a,c.e+.4,[.65,1.95,.42+3.3],[.6,1.9,.42+2.8],[.5,1.78,.42],[.5,1.8,.42]);
+      else if(f=='bird')X.push(t,c.a,c.e+.4,[.65,1.95,.42+4.1],[.6,1.9,.42+3.6],[.5,1.78,.42],[.5,1.8,.42]);
       else X.push(t,c.a,c.e+.4,[.15,2.3,4.9],[.05,2.25,4.3],[.07,2.1,0],[.07,2.12,0]);X.hand(t,.5)}},
   // market table: five plain sparrows and a coin; the fifth is lit at o.glow
   fmarket:{b:(o,c)=>{const s=stage(o,'gold','village');box(s,3.2,.9,1.2,'#7a5236',0,.45,.2);s.B=[-1.1,-.55,0,.55,1.1].map((x,i)=>{const F=farthing({plain:1,c:['#8e6a4a','#7e5a3c','#9a7050','#86603e','#8e5c38'][i]});F.seed=i*.7;F.g.scale.setScalar(.5);F.g.position.set(x,.9,.55);s.add(F.g);return F});
