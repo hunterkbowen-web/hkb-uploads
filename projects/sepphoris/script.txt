@@ -1,0 +1,12 @@
+# sepphoris. Fri Jul 16, 10:00 AM Eastern.
+h1 | A few miles from Nazareth stood a Roman city the Gospels never name. | pause .3 | speed .95
+h2 | Jesus grew up in its shadow. | pause .45
+s1 | The city was Sepphoris. Josephus called it the ornament of all Galilee. | pause .4
+s2 | It sits about four miles from Nazareth. | pause .4
+s3 | After a revolt around four BC, the Romans burned it. | pause .4
+s4 | Then Herod Antipas rebuilt it as his capital, while Jesus was a boy. | pause .4
+s5 | Archaeologists have found its streets, a theater and houses with rich mosaics. | pause .4
+s6 | One mosaic face is nicknamed the Mona Lisa of the Galilee, from about two hundred years later. | pause .45
+s7 | Some scholars think Joseph and Jesus may have worked there as builders. | pause .4
+s8 | But that's a guess. The Gospels never mention Sepphoris at all. | pause .4
+s9 | It shows the bigger world just over the hill from Nazareth. | pause .2 | speed .95

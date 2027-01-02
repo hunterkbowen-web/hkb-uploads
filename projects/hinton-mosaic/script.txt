@@ -1,0 +1,12 @@
+# hinton-mosaic. Sun Jul 18, 10:00 AM Eastern.
+h1 | In nineteen sixty-three, a blacksmith in England was digging foundations. | pause .3 | speed .95
+h2 | He hit a Roman floor with a face and a Christian sign. | pause .45
+s1 | The village was Hinton St Mary, in Dorset. | pause .4
+s2 | Under the soil was a mosaic floor from a Roman house, laid in the three hundreds. | pause .4
+s3 | In the middle is a man's head and shoulders. | pause .4
+s4 | Behind his head is the Chi-Rho, the first two letters of Christ in Greek. | pause .4
+s5 | Pomegranates sit on either side, a symbol of eternal life. | pause .4
+s6 | Many scholars think it's one of the earliest pictures of Christ in Britain. | pause .4
+s7 | Others think it might show an emperor, like Constantine. | pause .4
+s8 | The mosaic was lifted and taken to the British Museum. | pause .4
+s9 | It shows Christians in Roman Britain, almost seventeen hundred years ago. | pause .2 | speed .95

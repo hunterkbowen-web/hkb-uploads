@@ -1,0 +1,209 @@
+{
+"shots": [
+{
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": "THE OLDEST LUKE",
+"prop": "papyrus"
+},
+{
+"at": "h2",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "VATICAN LIBRARY",
+"at": "h2:vatican"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "PAPYRUS 75",
+"at": "s1:seventy-five"
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "count",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"count": 200,
+"label": "AD, ROUGHLY"
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a8a8a",
+"hst": "side",
+"tunic": "#2a2a44",
+"trim": "#c8b890",
+"cloak": "#1a1a2a",
+"age": 1
+},
+"feel": "happy",
+"talk": true,
+"act": "open"
+},
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "MARTIN BODMER",
+"at": "s3:bodmer"
+}
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A GIFT, 2007",
+"at": "s4:gave"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "disciple0",
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "THE LORD'S PRAYER",
+"at": "s5:prayer"
+},
+"crowdDo": "pray"
+},
+{
+"at": "s6",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "COMPARED",
+"at": "s6:compared"
+}
+},
+{
+"at": "s7",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "REMARKABLY CLOSE",
+"at": "s7:close"
+},
+"prop": "codex"
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "kid0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "CAREFUL COPYING",
+"at": "s8:careful"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "A PAPER TRAIL",
+"at": "s9:trail"
+}
+}
+]
+}

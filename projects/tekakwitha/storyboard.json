@@ -1,0 +1,346 @@
+{
+"shots": [
+{
+"recipe": "close",
+"mood": "grim",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#6a4a2a",
+"trim": "#c8a850",
+"long": 1,
+"kid": 1
+},
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": "SCARRED AT FOUR"
+},
+{
+"at": "h2",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#6a4a2a",
+"trim": "#c8a850",
+"cloak": "#2a3a5a",
+"long": 1
+},
+"feel": "happy",
+"act": "pray"
+}
+],
+"title": {
+"text": "THE FIRST NATIVE AMERICAN SAINT",
+"at": "h2:saint"
+},
+"crowdDo": "pray"
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#8a6a3a",
+"trim": "#c8a850"
+},
+"feel": "calm"
+},
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#6a4a2a",
+"trim": "#c8a850",
+"long": 1,
+"kid": 1
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "MOHAWK COUNTRY, 1656",
+"at": "s1:mohawk"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:in",
+"recipe": "close",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#6a4a2a",
+"trim": "#c8a850",
+"long": 1,
+"kid": 1
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "KATERI TEKAKWITHA",
+"at": "s1:tekakwitha"
+}
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#8a6a3a",
+"trim": "#c8a850"
+},
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#6a4a2a",
+"trim": "#c8a850",
+"long": 1,
+"kid": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "AN ALGONQUIN MOTHER",
+"at": "s2:algonquin"
+}
+},
+{
+"at": "s3",
+"recipe": "rain",
+"mood": "storm",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#6a4a2a",
+"trim": "#c8a850",
+"long": 1,
+"kid": 1
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "SMALLPOX",
+"at": "s3:epidemic"
+},
+"thing": "paper"
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "BAPTIZED AT 20",
+"at": "s4:baptized"
+},
+"prop": "cup"
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "night",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#6a4a2a",
+"trim": "#c8a850",
+"cloak": "#2a3a5a",
+"long": 1
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "TURNED AGAINST HER",
+"at": "s5:turned"
+}
+},
+{
+"at": "s5:so",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#6a4a2a",
+"trim": "#c8a850",
+"cloak": "#2a3a5a",
+"long": 1
+},
+"feel": "calm"
+},
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#8a6a3a",
+"trim": "#c8a850"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "200 MILES",
+"at": "s5:miles"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "lamp",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#6a4a2a",
+"trim": "#c8a850",
+"cloak": "#2a3a5a",
+"long": 1
+},
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "elder0",
+"feel": "sad"
+}
+],
+"title": {
+"text": "CARING FOR THE SICK",
+"at": "s6:sick"
+}
+},
+{
+"at": "s7",
+"recipe": "close",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "d",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#6a4a2a",
+"trim": "#c8a850",
+"cloak": "#2a3a5a",
+"long": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "1680, AGE 24",
+"at": "s7:eighty"
+}
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": "woman0",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE SCARS FADED",
+"at": "s8:faded"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "SAINT, 2012",
+"at": "s9:twelve"
+}
+}
+]
+}

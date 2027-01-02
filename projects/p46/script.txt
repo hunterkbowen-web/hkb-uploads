@@ -1,0 +1,12 @@
+# p46. Mon Jul 12, 10:00 AM Eastern.
+h1 | This is one of the oldest books of Paul's letters in the world. | pause .3 | speed .95
+h2 | It was copied around two hundred AD. | pause .45
+s1 | It's called Papyrus forty-six, a book of papyrus pages folded into one bundle. | pause .4
+s2 | In the nineteen thirties, collector Chester Beatty and the University of Michigan bought its pages. | pause .45
+s3 | Eighty-six leaves survive, out of about a hundred and four. | pause .4
+s4 | It holds most of Paul's letters, from Romans to First Thessalonians. | pause .4
+s5 | And it puts Hebrews right after Romans, among Paul's letters. | pause .4
+s6 | Most scholars date it to about two hundred AD. A few argue it's older. | pause .4
+s7 | That's less than a hundred fifty years after Paul wrote. | pause .4
+s8 | Its words match the letters in your Bible closely, with small copying differences. | pause .4
+s9 | Its pages are split today between Dublin and Michigan. | pause .2 | speed .95

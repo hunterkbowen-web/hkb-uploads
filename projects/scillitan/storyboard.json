@@ -1,0 +1,286 @@
+{
+"shots": [
+{
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a1a1a",
+"cloak": "#8a1a1a"
+},
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a7a5a",
+"cloak": "#5a3a1a"
+},
+"feel": "calm"
+}
+],
+"title": "WHAT'S IN THE BOX?"
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a7a5a",
+"cloak": "#5a3a1a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "LETTERS OF PAUL",
+"at": "h2:letters"
+},
+"prop": "chest"
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a7a5a",
+"cloak": "#5a3a1a"
+},
+"feel": "calm"
+},
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#6a4a8a",
+"trim": "#e8c860",
+"long": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "CARTHAGE, 180",
+"at": "s1:carthage"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a1a1a",
+"cloak": "#8a1a1a"
+},
+"feel": "proud",
+"act": "point"
+}
+],
+"title": {
+"text": "ON TRIAL",
+"at": "s2:trial"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "storm",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a1a1a",
+"cloak": "#8a1a1a"
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "SWEAR BY THE EMPEROR",
+"at": "s3:swear"
+}
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a7a5a",
+"cloak": "#5a3a1a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "WE WORSHIP GOD",
+"at": "s4:worshipped"
+}
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a1a1a",
+"cloak": "#8a1a1a"
+},
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHAT'S IN THE CASE?",
+"at": "s5:case"
+}
+},
+{
+"at": "s6",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a7a5a",
+"cloak": "#5a3a1a"
+},
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "A RIGHTEOUS MAN",
+"at": "s6:righteous"
+},
+"blank": false
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HOLY BOOKS BY 180",
+"at": "s7:holy"
+}
+},
+{
+"at": "s8",
+"recipe": "crowd",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1410",
+"hst": "long",
+"tunic": "#6a4a8a",
+"trim": "#e8c860",
+"long": 1
+},
+"feel": "calm",
+"act": "pray"
+}
+],
+"title": {
+"text": "THANKS BE TO GOD",
+"at": "s8:thanks"
+},
+"crowdDo": "pray"
+},
+{
+"at": "s9",
+"recipe": "artifact",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE TRIAL RECORD",
+"at": "s9:record"
+},
+"prop": "scroll"
+}
+]
+}

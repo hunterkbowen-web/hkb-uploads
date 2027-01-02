@@ -1,0 +1,12 @@
+# p75. Tue Jul 13, 10:00 AM Eastern.
+h1 | This papyrus holds the oldest known copy of the Gospel of Luke. | pause .3 | speed .95
+h2 | Today it sits in the Vatican Library. | pause .45
+s1 | It's called Papyrus seventy-five, and it holds much of Luke and John. | pause .4
+s2 | It was copied around two hundred AD, give or take a few decades. | pause .4
+s3 | In the nineteen fifties, it was bought by the Swiss collector Martin Bodmer. | pause .4
+s4 | In two thousand seven, an American buyer gave it to the Vatican Library. | pause .4
+s5 | It has one of the earliest copies of the Lord's Prayer in Luke. | pause .4
+s6 | Scholars found something striking when they compared it to Codex Vaticanus. | pause .4
+s7 | That Bible was copied more than a century later, but their text is remarkably close. | pause .45
+s8 | It suggests careful copying, over generations. | pause .4
+s9 | The words you read in Luke have a long, checkable paper trail. | pause .2 | speed .95

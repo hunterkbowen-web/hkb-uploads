@@ -1,0 +1,235 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": "4 MILES FROM NAZARETH",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "curl",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"kid": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "IN ITS SHADOW",
+"at": "h2:shadow"
+}
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "SEPPHORIS",
+"at": "s1:sepphoris"
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "count",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"count": 4,
+"label": "MILES"
+},
+{
+"at": "s3",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": {
+"text": "BURNED, 4 BC",
+"at": "s3:burned"
+}
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a1a4a",
+"trim": "#e8c860",
+"cloak": "#2a1a3a"
+},
+"feel": "proud",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "HEROD ANTIPAS",
+"at": "s4:antipas"
+}
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "STREETS AND A THEATER",
+"at": "s5:theater"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s6",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE MONA LISA OF GALILEE",
+"at": "s6:mona"
+},
+"prop": "plaque"
+},
+{
+"at": "s6:from",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "200 YEARS LATER",
+"at": "s6:later"
+}
+},
+{
+"at": "s7",
+"recipe": "walk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "curl",
+"beard": "long",
+"tunic": "#8a6a3a",
+"trim": "#d8c890"
+},
+"feel": "calm"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "curl",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"kid": 1
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "BUILDERS?",
+"at": "s7:builders"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NEVER MENTIONED",
+"at": "s8:never"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "OVER THE HILL",
+"at": "s9:hill"
+}
+}
+]
+}

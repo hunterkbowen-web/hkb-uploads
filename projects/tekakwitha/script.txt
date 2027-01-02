@@ -1,0 +1,12 @@
+# tekakwitha. Wed Jul 14, 10:00 AM Eastern.
+h1 | Smallpox scarred her face and weakened her eyes at four years old. | pause .3 | speed .95
+h2 | She became the first Native American saint. | pause .45
+s1 | Kateri Tekakwitha was born in sixteen fifty-six, in a Mohawk village in what's now New York. | pause .45
+s2 | Her father was Mohawk. Her mother was an Algonquin Christian. | pause .4
+s3 | An epidemic killed her parents and her little brother, and left her scarred. | pause .4
+s4 | At twenty, she was baptized by a Jesuit missionary. | pause .4
+s5 | Some in her village turned against her, so she walked about two hundred miles to a Christian village near Montreal. | pause .45
+s6 | There she prayed, cared for the sick and lived very simply. | pause .4
+s7 | She died in sixteen eighty, at twenty-four. | pause .4
+s8 | People who were there said the scars on her face faded after she died. | pause .4
+s9 | In twenty twelve, she was named a saint. Her feast in the United States is July fourteenth. | pause .2 | speed .95

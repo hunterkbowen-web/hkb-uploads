@@ -1,0 +1,12 @@
+# scillitan. Sat Jul 17, 10:00 AM Eastern.
+h1 | In one eighty AD, a Roman governor asked some Christians what was in their box. | pause .3 | speed .95
+h2 | Books, and letters of Paul, a righteous man. | pause .45
+s1 | It happened on July seventeenth, one eighty, at Carthage, in North Africa. | pause .4
+s2 | The governor Saturninus put a small group from the town of Scillium on trial. | pause .4
+s3 | He offered them mercy if they would swear by the emperor's genius. | pause .4
+s4 | Their leader, Speratus, said they honored the emperor, but worshipped God. | pause .4
+s5 | Then the governor asked what was in their case. | pause .4
+s6 | Speratus answered, books, and letters of Paul, a righteous man. | pause .4
+s7 | By one eighty, ordinary Christians carried Paul's letters as holy books. | pause .4
+s8 | Twelve were sentenced to death. Their answer was, thanks be to God. | pause .4
+s9 | The record of their trial still survives, in Latin. | pause .2 | speed .95

@@ -1,0 +1,218 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "short",
+"tunic": "#3a3a44",
+"trim": "#8a7a5a"
+},
+"feel": "happy"
+},
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"title": "DORSET, 1963",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "h2",
+"recipe": "artifact",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "short",
+"tunic": "#3a3a44",
+"trim": "#8a7a5a"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A ROMAN FLOOR",
+"at": "h2:floor"
+},
+"prop": "plaque"
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "short",
+"tunic": "#3a3a44",
+"trim": "#8a7a5a"
+},
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "HINTON ST MARY",
+"at": "s1:hinton"
+}
+},
+{
+"at": "s2",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"count": 350,
+"label": "AD, ROUGHLY"
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A FACE",
+"at": "s3:head"
+},
+"prop": "plaque"
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "CHI-RHO",
+"at": "s4:chi-rho"
+},
+"blank": false
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "POMEGRANATES",
+"at": "s5:pomegranates"
+}
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "CHRIST?",
+"at": "s6:christ"
+}
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "storm",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "OR AN EMPEROR?",
+"at": "s7:emperor"
+}
+},
+{
+"at": "s8",
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "BRITISH MUSEUM",
+"at": "s8:british"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s9",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "woman0",
+"feel": "happy"
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ROMAN BRITAIN",
+"at": "s9:roman"
+},
+"style": "walk",
+"crowd": false
+}
+]
+}

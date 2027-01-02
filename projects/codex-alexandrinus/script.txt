@@ -1,0 +1,12 @@
+# codex-alexandrinus. Thu Jul 15, 10:00 AM Eastern.
+h1 | In seventeen thirty-one, a fire broke out in the house that held England's royal library. | pause .3 | speed .95
+h2 | One of the oldest Bibles in the world was inside. | pause .45
+s1 | It's called Codex Alexandrinus, a Greek Bible copied in the four hundreds. | pause .4
+s2 | It holds nearly the whole Old and New Testament. | pause .4
+s3 | In sixteen twenty-seven, the Patriarch of Constantinople sent it as a gift to King Charles the First. | pause .45
+s4 | It also contains two early Christian letters, First and Second Clement. | pause .4
+s5 | The royal books were later kept at Ashburnham House in London. | pause .4
+s6 | When that fire started, many manuscripts were burned or damaged. | pause .4
+s7 | As the story goes, the scholar Richard Bentley ran out carrying the codex. | pause .4
+s8 | It survived, and it's now in the British Library. | pause .4
+s9 | You can still turn its pages online. | pause .2 | speed .95
