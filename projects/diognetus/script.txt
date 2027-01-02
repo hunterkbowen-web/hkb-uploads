@@ -1,0 +1,12 @@
+# diognetus. Wed Jul 7, 10:00 AM Eastern.
+h1 | Nearly two thousand years ago, a Christian explained his faith to a curious pagan. | pause .3 | speed .95
+h2 | They live in their own countries, he wrote, but only as foreigners. | pause .45
+s1 | It's called the Letter to Diognetus. Nobody knows who wrote it. | pause .4
+s2 | It says Christians don't stand out by their language, their clothes or where they live. | pause .4
+s3 | They marry and have children, but they don't abandon their babies. | pause .4
+s4 | They obey the laws, and go beyond the laws in how they live. | pause .4
+s5 | They love everyone, and everyone persecutes them. | pause .4
+s6 | What the soul is to the body, it says, Christians are to the world. | pause .4
+s7 | The letter survived in only one medieval copy. | pause .4
+s8 | In eighteen seventy, during a war, that copy burned in a library fire in Strasbourg. | pause .4
+s9 | Copies made before the fire are all we have. | pause .2 | speed .95

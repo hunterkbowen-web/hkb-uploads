@@ -1,0 +1,12 @@
+# hus. Tue Jul 6, 10:00 AM Eastern.
+h1 | He was promised safe passage to a church council. | pause .3 | speed .95
+h2 | They burned him anyway. | pause .45
+s1 | Jan Hus was a priest in Prague, preaching in Czech at the Bethlehem Chapel. | pause .4
+s2 | He read John Wycliffe, and he attacked the sale of indulgences. | pause .4
+s3 | In fourteen fourteen, he was called to the Council of Constance, with a safe conduct from King Sigismund. | pause .45
+s4 | Within weeks of arriving, he was arrested. | pause .4
+s5 | The council ordered him to take back his teaching. He asked to be shown his errors from Scripture. | pause .45
+s6 | On July sixth, fourteen fifteen, he was burned at the stake. | pause .4
+s7 | His name means goose in Czech. A later story has him saying a swan would come after him. | pause .45
+s8 | A century later, Martin Luther read his work and wrote, we are all Hussites without knowing it. | pause .45
+s9 | July sixth is still a national holiday in the Czech Republic. | pause .2 | speed .95

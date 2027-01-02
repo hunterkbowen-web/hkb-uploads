@@ -1,0 +1,12 @@
+# heliodorus-stele. Mon Jul 5, 10:00 AM Eastern.
+h1 | Second Maccabees tells of an official sent to rob the Temple in Jerusalem. | pause .3 | speed .95
+h2 | A stone from his own king names him. | pause .45
+s1 | His name was Heliodorus, chief minister to the Seleucid king Seleucus the Fourth. | pause .4
+s2 | In the story, he comes to take the Temple's treasure, and a rider in golden armor drives him back. | pause .45
+s3 | Many scholars treated the whole account as a legend with a moral. | pause .4
+s4 | Then, in the two thousands, pieces of a carved stone turned up, some in a dig at Maresha, in Israel. | pause .45
+s5 | It's a royal letter from Seleucus the Fourth, dated to one seventy-eight BC. | pause .4
+s6 | It's addressed to Heliodorus, and it puts a new official in charge of the region's temples. | pause .45
+s7 | The miracle can't be tested. But the king, his minister and his interest in temples were real. | pause .45
+s8 | The stone is shown at the Israel Museum. | pause .4
+s9 | A name from the story now has a place in history. | pause .2 | speed .95

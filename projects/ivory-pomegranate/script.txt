@@ -1,0 +1,12 @@
+# ivory-pomegranate. Thu Jul 8, 10:00 AM Eastern.
+h1 | A museum paid five hundred fifty thousand dollars for an ivory the size of a thumb. | pause .3 | speed .95
+h2 | Its inscription may be fake. | pause .45
+s1 | It's a tiny ivory pomegranate, with a line of old Hebrew letters around its top. | pause .4
+s2 | It seems to say, belonging to the temple of the Lord, holy to the priests. | pause .4
+s3 | If real, it would be the only known object from Solomon's Temple. | pause .4
+s4 | The Israel Museum bought it in nineteen eighty-eight. | pause .4
+s5 | In two thousand four, a panel of experts declared the inscription a modern forgery. | pause .4
+s6 | They said the ivory itself is ancient, but older than Solomon, and the letters were added much later. | pause .45
+s7 | Some scholars, like André Lemaire, still defend it. | pause .4
+s8 | Real finds can stand up to testing. That's why testing matters. | pause .4
+s9 | So when you hear about a Bible artifact, it's fair to ask how it was checked. | pause .2 | speed .95

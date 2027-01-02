@@ -1,0 +1,335 @@
+{
+"shots": [
+{
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a6a3a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a1a2a",
+"trim": "#e8c860",
+"cloak": "#2a1a3a"
+},
+"feel": "sly",
+"crown": 1,
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm"
+}
+],
+"title": "SAFE PASSAGE"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "BURNED ANYWAY",
+"at": "h2:burned"
+}
+},
+{
+"at": "s1",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "PRAGUE",
+"at": "s1:prague"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "WYCLIFFE",
+"at": "s2:wycliffe"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm"
+},
+{
+"who": "monk",
+"feel": "worried"
+}
+],
+"title": {
+"text": "TO CONSTANCE",
+"at": "s3:constance"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3:with",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a6a3a",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a1a2a",
+"trim": "#e8c860",
+"cloak": "#2a1a3a"
+},
+"feel": "proud",
+"crown": 1
+}
+],
+"title": {
+"text": "A SAFE CONDUCT",
+"at": "s3:safe"
+},
+"prop": "scroll"
+},
+{
+"at": "s4",
+"recipe": "question",
+"mood": "storm",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "ARRESTED",
+"at": "s4:arrested"
+}
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "blood",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "RECANT",
+"at": "s5:back"
+}
+},
+{
+"at": "s5:he",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "SHOW ME FROM SCRIPTURE",
+"at": "s5:scripture"
+},
+"prop": "book"
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "bowl",
+"beard": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "JULY 6, 1415",
+"at": "s6:fifteen"
+}
+},
+{
+"at": "s7",
+"recipe": "rain",
+"mood": "dawn",
+"set": "open",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE GOOSE AND THE SWAN",
+"at": "s7:swan"
+},
+"thing": "star"
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "WE ARE ALL HUSSITES",
+"at": "s8:hussites"
+}
+},
+{
+"at": "s9",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "A NATIONAL HOLIDAY",
+"at": "s9:holiday"
+},
+"crowdDo": "cheer"
+}
+]
+}

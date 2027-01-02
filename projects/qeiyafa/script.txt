@@ -1,0 +1,12 @@
+# qeiyafa. Sat Jul 10, 10:00 AM Eastern.
+h1 | In two thousand eight, archaeologists found a broken piece of pottery with five lines of ink. | pause .3 | speed .95
+h2 | It may be some of the oldest Hebrew writing ever found. | pause .45
+s1 | The site was Khirbet Qeiyafa, a fortress above the Valley of Elah. | pause .4
+s2 | That's the valley where the Bible sets David and Goliath. | pause .4
+s3 | Archaeologist Yosef Garfinkel dated the town to around a thousand BC, close to the time of King David. | pause .45
+s4 | The shard, called an ostracon, carries faded letters in an early alphabet. | pause .4
+s5 | Some scholars read words like judge, slave and widow. | pause .4
+s6 | Gershon Galil read it as a call to care for the poor, the orphan and the widow. | pause .4
+s7 | Others aren't sure it's Hebrew at all, and much of it can't be read. | pause .4
+s8 | Either way, it shows people writing here, around the time the Bible places David. | pause .4
+s9 | Scholars are still arguing over almost every letter. | pause .2 | speed .95

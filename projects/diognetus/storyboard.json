@@ -1,0 +1,233 @@
+{
+"shots": [
+{
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a7a5a",
+"cloak": "#3a4a6a"
+},
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a3a",
+"hst": "short",
+"tunic": "#6a1a1a",
+"trim": "#e8c860",
+"cloak": "#8a2a2a"
+},
+"feel": "sly"
+}
+],
+"title": "TO A CURIOUS PAGAN"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a7a5a",
+"cloak": "#3a4a6a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "AS FOREIGNERS",
+"at": "h2:foreigners"
+}
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "TO DIOGNETUS",
+"at": "s1:diognetus"
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "woman0",
+"feel": "calm"
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THEY BLEND IN",
+"at": "s2:clothes"
+},
+"style": "walk"
+},
+{
+"at": "s3",
+"recipe": "crowd",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "woman1",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "THEY KEEP THEIR BABIES",
+"at": "s3:babies"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BEYOND THE LAWS",
+"at": "s4:beyond"
+}
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "storm",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "sad"
+}
+],
+"title": {
+"text": "PERSECUTED BY ALL",
+"at": "s5:persecutes"
+}
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a7a5a",
+"cloak": "#3a4a6a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE SOUL OF THE WORLD",
+"at": "s6:soul"
+}
+},
+{
+"at": "s7",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ONE COPY",
+"at": "s7:copy"
+},
+"prop": "codex"
+},
+{
+"at": "s8",
+"recipe": "rain",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "STRASBOURG, 1870",
+"at": "s8:strasbourg"
+},
+"thing": "paper"
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "ALL WE HAVE",
+"at": "s9:all"
+}
+}
+]
+}

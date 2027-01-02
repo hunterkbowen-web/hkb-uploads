@@ -1,0 +1,223 @@
+{
+"shots": [
+{
+"recipe": "count",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": "$550,000",
+"count": 550,
+"label": "THOUSAND DOLLARS"
+},
+{
+"at": "h2",
+"recipe": "question",
+"mood": "storm",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "FAKE?",
+"at": "h2:fake"
+}
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "AN IVORY POMEGRANATE",
+"at": "s1:pomegranate"
+}
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "HOLY TO THE PRIESTS",
+"at": "s2:priests"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "SOLOMON'S TEMPLE",
+"at": "s3:solomon's"
+},
+"crowdDo": "pray"
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy",
+"talk": true,
+"act": "open"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BOUGHT, 1988",
+"at": "s4:eighty-eight"
+}
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "storm",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "A FORGERY",
+"at": "s5:forgery"
+}
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "OLD IVORY",
+"at": "s6:ancient"
+}
+},
+{
+"at": "s6:but",
+"recipe": "close",
+"mood": "storm",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "NEW LETTERS",
+"at": "s6:letters"
+}
+},
+{
+"at": "s7",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "side",
+"tunic": "#3a3a44",
+"trim": "#c8b890",
+"cloak": "#2a2a30",
+"age": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "ANDRÉ LEMAIRE",
+"at": "s7:lemaire"
+}
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TEST EVERYTHING",
+"at": "s8:testing"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "HOW WAS IT CHECKED?",
+"at": "s9:checked"
+}
+}
+]
+}

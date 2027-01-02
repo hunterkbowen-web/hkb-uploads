@@ -1,0 +1,12 @@
+# benedict. Sun Jul 11, 10:00 AM Eastern.
+h1 | Europe's most influential rulebook begins with one word: listen. | pause .3 | speed .95
+h2 | A monk wrote it about fifteen hundred years ago. | pause .45
+s1 | Benedict was born around four eighty, in Nursia, in Italy. | pause .4
+s2 | As a young man, he left his studies in Rome and lived alone in a cave at Subiaco. | pause .45
+s3 | Others came to join him, and he founded small communities of monks. | pause .4
+s4 | Around five twenty-nine, he founded the monastery of Monte Cassino. | pause .4
+s5 | There he wrote his Rule, seventy-three short chapters on prayer, work and living together. | pause .45
+s6 | He promised nothing harsh or burdensome, and told the abbot to care for the weak. | pause .4
+s7 | Pray and work became the short summary of his way, though that phrase came later. | pause .4
+s8 | His Rule spread to monasteries across Europe, where monks prayed, farmed and copied books. | pause .45
+s9 | In nineteen sixty-four, Pope Paul the Sixth named Benedict a patron of Europe. | pause .2 | speed .95

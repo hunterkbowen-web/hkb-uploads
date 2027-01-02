@@ -1,0 +1,251 @@
+{
+"shots": [
+{
+"recipe": "artifact",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": "FIVE LINES OF INK",
+"prop": "jar"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "OLDEST HEBREW?",
+"at": "h2:oldest"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a8a8a",
+"hst": "side",
+"tunic": "#8a7a5a",
+"trim": "#c8b890",
+"age": 1
+},
+"feel": "happy"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "KHIRBET QEIYAFA",
+"at": "s1:qeiyafa"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a4a1a",
+"hst": "curl",
+"tunic": "#8a6a3a",
+"trim": "#d8c890"
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "DAVID AND GOLIATH",
+"at": "s2:goliath"
+}
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a8a8a",
+"hst": "side",
+"tunic": "#8a7a5a",
+"trim": "#c8b890",
+"age": 1
+},
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "YOSEF GARFINKEL",
+"at": "s3:garfinkel"
+}
+},
+{
+"at": "s3:close",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a8a8a",
+"hst": "side",
+"tunic": "#8a7a5a",
+"trim": "#c8b890",
+"age": 1
+},
+"feel": "happy"
+}
+],
+"count": 1000,
+"label": "BC, ROUGHLY"
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "AN OSTRACON",
+"at": "s4:ostracon"
+},
+"prop": "jar"
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "JUDGE, SLAVE, WIDOW",
+"at": "s5:widow"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "short",
+"beard": "short",
+"tunic": "#2a3a5a",
+"trim": "#c8b890"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "GERSHON GALIL",
+"at": "s6:galil"
+}
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "storm",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "HEBREW AT ALL?",
+"at": "s7:hebrew"
+}
+},
+{
+"at": "s8",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "WRITING IN DAVID'S TIME",
+"at": "s8:writing"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s9",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "EVERY LETTER",
+"at": "s9:letter"
+}
+}
+]
+}

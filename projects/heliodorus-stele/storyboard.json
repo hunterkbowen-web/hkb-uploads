@@ -1,0 +1,266 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "short",
+"beard": "short",
+"tunic": "#2a3a6a",
+"trim": "#e8c860",
+"cloak": "#6a1a2a"
+},
+"feel": "sly"
+}
+],
+"title": "ROB THE TEMPLE",
+"loom": true
+},
+{
+"at": "h2",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "HIS NAME IN STONE",
+"at": "h2:stone"
+},
+"prop": "stele"
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a1a4a",
+"trim": "#e8c860",
+"cloak": "#2a1a3a"
+},
+"feel": "proud",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "SELEUCUS IV",
+"at": "s1:fourth"
+}
+},
+{
+"at": "s2",
+"recipe": "reveal",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#c8c0b0",
+"hst": "long",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#6a4aa0",
+"cloak": "#3a4a8a",
+"age": 1
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "THE TREASURY",
+"at": "s2:treasure"
+},
+"prop": "chest"
+},
+{
+"at": "s2:and",
+"recipe": "rain",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "short",
+"beard": "short",
+"tunic": "#2a3a6a",
+"trim": "#e8c860",
+"cloak": "#6a1a2a"
+},
+"feel": "scared"
+}
+],
+"title": {
+"text": "DRIVEN BACK",
+"at": "s2:drives"
+},
+"thing": "coin"
+},
+{
+"at": "s3",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "A LEGEND?",
+"at": "s3:legend"
+}
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "PIECES TURN UP",
+"at": "s4:pieces"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s4:dig",
+"recipe": "reveal",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "MARESHA",
+"at": "s4:maresha"
+},
+"prop": "stele"
+},
+{
+"at": "s5",
+"recipe": "artifact",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "178 BC",
+"at": "s5:seventy-eight"
+},
+"prop": "stele"
+},
+{
+"at": "s6",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "TO HELIODORUS",
+"at": "s6:addressed"
+},
+"blank": false
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE NAMES WERE REAL",
+"at": "s7:real"
+}
+},
+{
+"at": "s8",
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "ISRAEL MUSEUM",
+"at": "s8:museum"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "INTO HISTORY",
+"at": "s9:history"
+}
+}
+]
+}

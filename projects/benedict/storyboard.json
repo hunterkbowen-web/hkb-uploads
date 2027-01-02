@@ -1,0 +1,251 @@
+{
+"shots": [
+{
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bald",
+"beard": "long",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "LISTEN",
+"blank": false
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bald",
+"beard": "long",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "1,500 YEARS AGO",
+"at": "h2:fifteen"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bald",
+"beard": "long",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "happy"
+},
+{
+"who": "kid0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "NURSIA, ITALY",
+"at": "s1:nursia"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "question",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bald",
+"beard": "long",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "A CAVE AT SUBIACO",
+"at": "s2:subiaco"
+}
+},
+{
+"at": "s3",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "monk",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "MONKS GATHER",
+"at": "s3:communities"
+},
+"crowdDo": "pray"
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bald",
+"beard": "long",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "MONTE CASSINO",
+"at": "s4:cassino"
+},
+"prop": "lamp"
+},
+{
+"at": "s5",
+"recipe": "artifact",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "73 CHAPTERS",
+"at": "s5:seventy-three"
+},
+"prop": "book"
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bald",
+"beard": "long",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "monk",
+"feel": "worried"
+}
+],
+"title": {
+"text": "CARE FOR THE WEAK",
+"at": "s6:weak"
+}
+},
+{
+"at": "s7",
+"recipe": "walk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "PRAY AND WORK",
+"at": "s7:work"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s8",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "monk",
+"feel": "happy"
+}
+],
+"title": {
+"text": "COPYING BOOKS",
+"at": "s8:copied"
+},
+"prop": "codex"
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "PATRON OF EUROPE",
+"at": "s9:patron"
+}
+}
+]
+}
