@@ -2,7 +2,7 @@ POST
 Sat Mar 27, 4:00 PM Eastern
 
 TITLE
-What Historians Can and Can't Say About the Resurrection
+Resurrection of Jesus: What Historians Can and Can't Say
 
 DESCRIPTION
 Nearly all historians agree Jesus was crucified. What happened next can't be tested like a lab result, but historians can weigh the earliest sources. We look at the creed Paul quotes in 1 Corinthians 15:3-8 (letter written around AD 55, creed often dated within a few years of the crucifixion), the burial by Joseph of Arimathea and the debate over it, the empty tomb accounts and the early stolen-body claim (Matthew 28:11-15), the appearances, the conversions of Paul and of James (whose death in AD 62 Josephus records, Antiquities 20.200), and the main skeptical explanations and Christian replies.
@@ -30,7 +30,7 @@ PINNED COMMENT
 What do you think happened that first Easter Sunday?
 
 RELATED VIDEO
-If You Invented the Resurrection, You Wouldn't Pick These Witnesses (Short)
+Jesus Outside the Bible: What Non-Christian Writers Said
 
 SETTINGS
 Made for kids: No
