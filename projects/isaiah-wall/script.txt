@@ -2,7 +2,7 @@
 h1 | Carved on a stone of Jerusalem's Western Wall is a verse from Isaiah. | pause .3 | speed .95
 h2 | Someone may have written it when hope came back. | pause .45
 s1 | In nineteen sixty-nine, archaeologist Benjamin Mazar was digging near Robinson's Arch. | pause .4
-s2 | On one of the huge stones from Herod's Temple wall, he found a line in Hebrew. | pause .4
+s2 | On one of the huge stones Herod set in the Temple Mount's wall, he found a line in Hebrew. | pause .4
 s3 | And you will see, and your heart will rejoice, and their bones like grass. | pause .45
 s4 | It's Isaiah sixty-six, verse fourteen, with one word changed. Your bones became their bones. | pause .45
 s5 | The stone is from Herod's day. The writing came much later. | pause .4
