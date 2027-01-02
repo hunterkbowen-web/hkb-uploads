@@ -1,1 +1,1 @@
-format|duration=77.066667|size=125677072
+format|duration=77.066016|size=117498955
