@@ -22,7 +22,7 @@ function M(c,o={}){
   if(o.eye){if(STYLE=='storybook')return new T.MeshToonMaterial({color:c,gradientMap:gradMap()});return new T.MeshPhysicalMaterial({color:c,roughness:.12,clearcoat:1,clearcoatRoughness:.05})}
   if(STYLE=='clay')return new T.MeshStandardMaterial({color:c,roughness:.93,metalness:0,bumpMap:bump(),bumpScale:o.flat?0:1.2,side,...op});
   if(STYLE=='toy')return new T.MeshPhysicalMaterial({color:c,roughness:o.cloth?.55:.3,clearcoat:o.cloth?.2:1,clearcoatRoughness:.08,side,...op});
-  if(STYLE=='plush')return new T.MeshPhysicalMaterial({color:c,roughness:.78,sheen:1,sheenRoughness:.42,sheenColor:lighter(c,.55),side,...op});
+  if(STYLE=='plush')return new T.MeshPhysicalMaterial({color:c,roughness:.78,sheen:1,sheenRoughness:.3,sheenColor:lighter(c,.75),side,...op});
   return new T.MeshToonMaterial({color:c,gradientMap:gradMap(),side,...op})}
 const LINE=new T.MeshBasicMaterial({color:'#2a1a14',side:T.BackSide});
 // clay gets small thumb-pressed lumps; the noise comes from position, so sphere seams stay closed
@@ -92,7 +92,7 @@ export function jesus(){
   return J}
 function jpose(J,t,p){J.g.position.y=.004*Math.sin(t*1.9);const talk=p.talk&&Math.sin(t*9.5)>-.2;J.m.scale.set(1.3,talk?.6+.9*Math.abs(Math.sin(t*9.5)):.35,.5);
   const bl=(t%4.1)<.12?.1:1;J.e.forEach(e=>e.scale.y=bl);J.h.rotation.y=(p.look??.35)+.03*Math.sin(t*.7);J.h.rotation.x=.12+.02*Math.sin(t*1.1);J.h.rotation.z=-.05;
-  const u=p.reach??0;J.ra.rotation.x=lp(0,-1.15,u);J.ra.rotation.z=lp(.08,-.35,u)+.03*Math.sin(t*1.4)}
+  const u=p.reach??0;J.ra.rotation.x=lp(0,-1.15,u);J.ra.rotation.z=lp(.08,.5,u)+.03*Math.sin(t*1.4)}
 
 // ---------------------------------------------------------------- the place: a soft hillside at golden hour
 function world(){const s=scene({top:SKY[0],bot:SKY[1],hc:0xfff0dc,hg:0xb8906a,sc:0xffd9a8,si:2.6,hi:1.3,sun:[-5,8,7],sh:5,sr:7,fog:[SKY[2],9,30]});
@@ -108,7 +108,7 @@ function world(){const s=scene({top:SKY[0],bot:SKY[1],hc:0xfff0dc,hg:0xb8906a,sc
   const tr=G(s,1.9,0,-1.6);cap(tr,.09,1.1,'#7a5a3e',[0,.6,0],[0,0,.12]);cap(tr,.06,.6,'#7a5a3e',[.2,1.2,0],[0,0,-.6]);
   [[0,1.75,0,.55],[.5,1.6,.1,.45],[-.4,1.55,.15,.42],[.15,2.1,-.1,.4],[-.15,1.5,-.3,.4]].forEach(([x,y,z,r])=>ball(tr,r,'#8ea06a',[x,y,z],[1.15,.8,1]));
   // stones and little tufts
-  [[-1.6,-.9,.35],[-2.3,.2,.25],[2.6,.7,.22],[-.9,-2.2,.3]].forEach(([x,z,r])=>mesh(s,lumpy(new T.DodecahedronGeometry(r,2),r*.06),'#b9a68a',{p:[x,r*.35,z],s:[1.3,.7,1]}));
+  [[-1.6,-.9,.35],[-2.3,.2,.25],[2.6,.7,.22],[-.9,-2.2,.3]].forEach(([x,z,r])=>ball(s,r,'#b9a68a',[x,r*.35,z],[1.3,.7,1],{lump:r*.06}));
   for(let i=0;i<14;i++){const a=i*2.4,r=1.2+(i%5)*.5;cone(s,.04,.18,'#8aa45c',[Math.cos(a)*r,.08,Math.sin(a)*r-.4],[0,0,(i%3-1)*.2],[1,1,1],{noline:1})}
   s.dust=[];const dm=new T.MeshBasicMaterial({color:'#fff0c8',transparent:true,opacity:.6});for(let i=0;i<18;i++){const d=new T.Mesh(new T.SphereGeometry(.012,8,6),dm);d.userData.k=i;s.add(d);s.dust.push(d)}
   s.bg=t=>s.dust.forEach(d=>{const i=d.userData.k,q=(t*.08+X.rnd(i,1))%1;d.position.set((X.rnd(i,2)-.5)*3,.3+2.6*q,(X.rnd(i,3)-.2)*1.5)});return s}
@@ -117,13 +117,13 @@ export const recipes={
   // Farthing alone by his list, worried, talking
   s3solo:{b:(o,c)=>{const s=world();s.F=farthing();s.F.g.position.set(0,0,.4);s.F.g.rotation.y=.25;s.add(s.F.g);s.L=G(s,-.5,0,.9);s.L.rotation.y=.5;list(s.L);return s},
     d:(s,t,o,c)=>{s.bg(t);const hp=o.hop!==undefined?c.T(o.hop):null,hv=hp!==null?Math.max(0,.08*Math.sin(cl((t-hp)/.35)*PI)):0;
-      fpose(s.F,t,{talk:true,worry:1,look:[.35,-.15],hop:hv});X.push(t,c.a,c.e+.4,[.3,.95,3.1],[.2,.85,2.55],[-.05,.55,.5],[-.05,.58,.5]);X.hand(t,.4)}},
+      fpose(s.F,t,{talk:true,worry:1,look:[.35,-.15],hop:hv});X.push(t,c.a,c.e+.4,[.4,1.05,4.3],[.3,.95,3.8],[-.15,.5,.5],[-.15,.52,.5]);X.hand(t,.4)}},
   // Jesus and Farthing on a rock, Jesus speaks and offers his hand
-  s3two:{b:(o,c)=>{const s=world();s.J=jesus();s.J.g.position.set(-.45,0,0);s.J.g.rotation.y=.35;s.add(s.J.g);
-      s.R=mesh(s,lumpy(new T.DodecahedronGeometry(.5,3),.03),'#a8957a',{p:[.5,.42,.35],s:[.95,.85,.8]});
+  s3two:{b:(o,c)=>{const s=world();s.J=jesus();s.J.g.position.set(-.35,0,0);s.J.g.rotation.y=.22;s.add(s.J.g);
+      s.R=ball(s,.5,'#a8957a',[.5,.42,.35],[.95,.85,.8],{lump:.03});
       s.F=farthing();s.F.g.position.set(.52,.82,.42);s.F.g.rotation.y=-.55;s.F.g.scale.setScalar(.62);s.add(s.F.g);s.L=G(s,.15,.0,.9);s.L.rotation.y=.2;list(s.L);return s},
     d:(s,t,o,c)=>{s.bg(t);const ca=o.calm!==undefined?tw(t,c.T(o.calm),.7,'io'):0;
-      jpose(s.J,t,{talk:o.speak=='j',reach:tw(t,c.a+.3,1.2,'io'),look:.45});
+      jpose(s.J,t,{talk:o.speak=='j',reach:tw(t,c.a+.2,1.0,'io'),look:.18});
       fpose(s.F,t,{talk:o.speak=='f',worry:1-ca,calm:ca,happy:ca,look:[-.7,.35]});
-      if(o.frame=='bird')X.push(t,c.a,c.e+.4,[.75,1.35,2.1],[.7,1.3,1.75],[.5,1.15,.42],[.5,1.16,.42]);
-      else X.push(t,c.a,c.e+.4,[.2,1.55,4.6],[.1,1.5,4.0],[.0,1.2,0],[.0,1.22,0]);X.hand(t,.4)}}};
+      if(o.frame=='bird')X.push(t,c.a,c.e+.4,[.75,1.35,3.1],[.7,1.3,2.75],[.45,1.08,.42],[.45,1.1,.42]);
+      else X.push(t,c.a,c.e+.4,[.25,1.35,5.8],[.15,1.3,5.2],[.08,1.05,.1],[.08,1.08,.1]);X.hand(t,.4)}}};
