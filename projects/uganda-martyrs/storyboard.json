@@ -8,7 +8,7 @@
 },
 {
 "at": "h2",
-"recipe": "rain",
+"recipe": "close",
 "mood": "fire",
 "set": "open",
 "cast": [
@@ -21,14 +21,14 @@
 "trim": "#c8a850",
 "cloak": "#6a4a2a"
 },
-"feel": "calm"
+"feel": "calm",
+"look": "camera"
 }
 ],
 "title": {
 "text": "BURNED FOR THEIR FAITH",
 "at": "h2:burned"
-},
-"thing": "star"
+}
 },
 {
 "at": "s1",

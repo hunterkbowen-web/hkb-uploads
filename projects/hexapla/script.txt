@@ -9,4 +9,4 @@ s5 | It's called the Hexapla, meaning six-fold. | pause .4
 s6 | It ran to thousands of pages. Probably no one ever copied the whole thing. | pause .4
 s7 | It sat in the Christian library at Caesarea, where Jerome later studied it. | pause .4
 s8 | It was lost, probably when Caesarea fell in the six hundreds. Only fragments survive. | pause .45
-s9 | But the idea of comparing every copy started here. | pause .2 | speed .95
+s9 | But it was the first great side-by-side comparison of the Bible's texts. | pause .2 | speed .95

@@ -2,7 +2,7 @@
 h1 | On June twenty-fifth, fifteen thirty, a statement of faith was read out loud to the emperor. | pause .3 | speed .95
 h2 | It took about two hours. | pause .45
 s1 | The emperor Charles the Fifth called a meeting at Augsburg, in Germany, to settle the religious split. | pause .45
-s2 | Martin Luther couldn't come. He was an outlaw, so he waited in a castle nearby. | pause .4
+s2 | Martin Luther couldn't come. He was an outlaw, so he waited in a castle at Coburg, sending letters. | pause .4
 s3 | His friend Philip Melanchthon wrote a careful summary of what they believed. | pause .4
 s4 | It had twenty-eight articles, on faith, grace, the sacraments and the church. | pause .4
 s5 | In the bishop's palace, the chancellor Christian Beyer read it in German, loud enough for the crowd outside to hear. | pause .45

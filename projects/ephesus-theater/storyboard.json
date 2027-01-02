@@ -76,7 +76,7 @@
 },
 {
 "at": "s2",
-"recipe": "reveal",
+"recipe": "walk",
 "mood": "gold",
 "set": "temple",
 "cast": [
@@ -89,7 +89,8 @@
 "text": "ARTEMIS",
 "at": "s2:artemis"
 },
-"prop": "portrait"
+"style": "walk",
+"crowd": false
 },
 {
 "at": "s3",

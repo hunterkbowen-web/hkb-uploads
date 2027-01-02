@@ -170,6 +170,24 @@
 "prop": "codex"
 },
 {
+"at": "s6:and",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "FROM HEBREWS ON",
+"at": "s6:hebrews"
+},
+"blank": false
+},
+{
 "at": "s7",
 "recipe": "page",
 "mood": "gold",

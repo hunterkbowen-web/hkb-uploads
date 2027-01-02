@@ -1,6 +1,6 @@
 # fisher-head. Tue Jun 22, 10:00 AM Eastern.
 h1 | The Pope made him a cardinal and sent him a red hat. | pause .3 | speed .95
-h2 | King Henry said he'd send the head to Rome instead. | pause .45
+h2 | King Henry said Fisher would have no head to put it on. | pause .45
 s1 | John Fisher was the bishop of Rochester, one of the most respected scholars in England. | pause .4
 s2 | When Henry the Eighth broke with Rome to end his marriage, he demanded every leader swear an oath to his new order. | pause .45
 s3 | Fisher refused. He was locked in the Tower of London. | pause .4

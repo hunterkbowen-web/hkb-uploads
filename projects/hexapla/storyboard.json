@@ -162,17 +162,21 @@
 },
 {
 "at": "s6",
-"recipe": "count",
+"recipe": "page",
 "mood": "lamp",
 "set": "hall",
 "cast": [
 {
 "who": "scholar",
-"feel": "shocked"
+"feel": "shocked",
+"act": "teach"
 }
 ],
-"count": 40,
-"label": "VOLUMES?"
+"title": {
+"text": "THOUSANDS OF PAGES",
+"at": "s6:thousands"
+},
+"blank": false
 },
 {
 "at": "s7",
@@ -241,8 +245,8 @@
 }
 ],
 "title": {
-"text": "COMPARE EVERY COPY",
-"at": "s9:comparing"
+"text": "SIDE BY SIDE",
+"at": "s9:comparison"
 }
 }
 ]
