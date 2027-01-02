@@ -38,7 +38,7 @@
 "text": "HIS BRICKS",
 "at": "h2:bricks"
 },
-"prop": "sherd"
+"prop": "tablet"
 },
 {
 "at": "s1",
@@ -162,7 +162,7 @@
 "text": "KING OF BABYLON",
 "at": "s5:king"
 },
-"prop": "sherd"
+"prop": "tablet"
 },
 {
 "at": "s5:nebuchadnezzar",
@@ -263,7 +263,7 @@
 "text": "STAMPED IN CLAY",
 "at": "s9:stamped"
 },
-"prop": "sherd"
+"prop": "tablet"
 }
 ]
 }

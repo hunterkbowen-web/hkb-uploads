@@ -141,7 +141,7 @@
 "text": "AN INSCRIBED STONE",
 "at": "s3:inscribed"
 },
-"prop": "sherd"
+"prop": "plaque"
 },
 {
 "at": "s4",
@@ -175,7 +175,7 @@
 "text": "OVER THE HOUSE",
 "at": "s5:house"
 },
-"prop": "sherd"
+"prop": "plaque"
 },
 {
 "at": "s5:it",
@@ -281,7 +281,7 @@
 "text": "BRITISH MUSEUM",
 "at": "s10:museum"
 },
-"prop": "sherd"
+"prop": "plaque"
 }
 ]
 }
