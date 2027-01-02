@@ -1,0 +1,5 @@
+# farthing-style-clay. Style test for the Farthing series (clay look). Not for posting. Voices: F = Farthing (own/), J = Jesus (own/).
+# F
+s4 | I'm only a sparrow. Nobody counts sparrows. | pause .5
+# J
+s8 | So do not be afraid; you are worth more than many sparrows. | pause .6

@@ -1,0 +1,40 @@
+{
+ "shots": [
+  {
+   "at": "s4",
+   "recipe": "s3solo",
+   "mood": "gold",
+   "set": "open",
+   "title": {
+    "text": "LOOK C",
+    "sub": "storybook"
+   },
+   "hop": "s4:nobody"
+  },
+  {
+   "at": "s8",
+   "recipe": "s3two",
+   "mood": "gold",
+   "set": "open",
+   "title": {
+    "text": "MATTHEW 10:31",
+    "white": true
+   },
+   "frame": "two",
+   "speak": "j"
+  },
+  {
+   "at": "s8:worth",
+   "recipe": "s3two",
+   "mood": "gold",
+   "set": "open",
+   "title": {
+    "text": "LOOK C",
+    "sub": "storybook"
+   },
+   "frame": "bird",
+   "speak": "j",
+   "calm": "s8:worth"
+  }
+ ]
+}
