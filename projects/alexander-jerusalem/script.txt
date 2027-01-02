@@ -4,7 +4,7 @@ h2 | He also says why. | pause .45
 s1 | In three thirty-two BC, Alexander was tearing through the Persian Empire. Tyre fell, then Gaza. | pause .4
 s2 | Jerusalem had stayed loyal to Persia. Everyone expected him to destroy it. | pause .4
 s3 | Josephus, writing four hundred years later, tells what happened next. | pause .4
-s4 | The high priest, Jaddua, came out to meet him, dressed in white, with God's name on a gold plate on his head. | pause .45
+s4 | The high priest, Jaddua, came out to meet him in purple and scarlet, with God's name on a gold plate on his head. | pause .45
 s5 | Alexander got down and bowed. His general asked why. | pause .4
 s6 | Alexander said he had seen this very priest in a dream, promising him victory. | pause .4
 s7 | Then, Josephus says, they showed him the book of Daniel, which said a Greek would defeat Persia. | pause .45

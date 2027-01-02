@@ -6,7 +6,7 @@ s2 | Then he's humbled, and lives like an animal, until he admits God rules. | p
 s3 | When archaeologists dug at Babylon, they found the city he built. | pause .4
 s4 | His building work used millions of baked bricks. | pause .4
 s5 | And thousands of them are stamped with his name. Nebuchadnezzar, king of Babylon, eldest son of Nabopolassar. | pause .45
-s6 | On one brick in the British Museum, a worker scratched his own name too, Zabibna. | pause .45
+s6 | On one brick in the British Museum, a worker wrote his own name in the wet clay too, Zabina. | pause .45
 s7 | The king also left a long inscription about his own building. Temples, walls and palaces, all credited to himself. | pause .45
 s8 | The bricks don't prove the story in Daniel. But they show a king who really did take credit for Babylon. | pause .4
 s9 | His name is stamped on Babylon's bricks. | pause .2 | speed .95
