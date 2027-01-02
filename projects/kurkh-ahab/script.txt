@@ -1,0 +1,12 @@
+# kurkh-ahab. Tue May 18, 10:00 AM Eastern.
+h1 | The first time anyone outside the Bible names King Ahab, it's his enemy bragging. | pause .3 | speed .95
+h2 | And he counted Ahab's chariots. | pause .45
+s1 | In eighteen sixty-one, a British archaeologist dug up a stone monument at Kurkh, in southern Turkey. | pause .4
+s2 | It belonged to Shalmaneser the Third, king of Assyria. | pause .4
+s3 | On it, he boasts about a battle at Qarqar, in eight fifty-three BC, against a group of kings who joined forces to stop him. | pause .45
+s4 | Then he lists their armies. Two thousand chariots, and ten thousand soldiers, of Ahab the Israelite. | pause .45
+s5 | That's the biggest chariot force in the whole list. | pause .4
+s6 | The Bible never mentions this battle. But it does say Ahab's kingdom was strong and rich. | pause .45
+s7 | Some scholars think two thousand is a copying mistake for two hundred. | pause .4
+s8 | Either way, it's the first time Ahab shows up outside the Bible. | pause .4
+s9 | The stone has been in the British Museum since eighteen sixty-three. | pause .2 | speed .95

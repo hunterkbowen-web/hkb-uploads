@@ -1,0 +1,12 @@
+# horus-jesus. Sun May 23, 10:00 AM Eastern.
+h1 | Horus was born of a virgin on December twenty-fifth and had twelve disciples. | pause .3 | speed .95
+h2 | Except none of that is in Egyptian sources. | pause .45
+s1 | You've probably seen the meme. Horus, the Egyptian god, supposedly had everything Jesus had, thousands of years earlier. | pause .45
+s2 | So let's check the actual Egyptian myth. | pause .4
+s3 | The god Seth kills Osiris and tears him apart. His wife, Isis, puts him back together, and conceives Horus by him. | pause .45
+s4 | That's not a virgin birth. | pause .4
+s5 | There are no twelve disciples, no baptizer named Anup, and no birthday on December twenty-fifth. | pause .45
+s6 | Those details come from Gerald Massey, an English poet and amateur Egyptologist in the eighteen hundreds. | pause .45
+s7 | They spread again in two thousand seven, through an online film called Zeitgeist. | pause .4
+s8 | Egyptologists don't back them up. | pause .4
+s9 | Before you share the meme, check the myth. | pause .2 | speed .95

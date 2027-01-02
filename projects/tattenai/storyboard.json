@@ -1,0 +1,276 @@
+{
+"shots": [
+{
+"recipe": "slam",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "long",
+"tunic": "#2a5a5a",
+"trim": "#e8c860",
+"cloak": "#4a2a1a"
+},
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": "STOP BUILDING",
+"prop": "scroll",
+"burst": true
+},
+{
+"at": "h2",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "A LOAN NOTE",
+"at": "h2:loan"
+},
+"prop": "tablet"
+},
+{
+"at": "s1",
+"recipe": "march",
+"mood": "dawn",
+"set": "city",
+"title": {
+"text": "REBUILDING THE TEMPLE",
+"at": "s1:temple"
+}
+},
+{
+"at": "s1:rebuilding",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "REBUILD",
+"at": "s1:rebuilding"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "long",
+"tunic": "#2a5a5a",
+"trim": "#e8c860",
+"cloak": "#4a2a1a"
+},
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "elder1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "WHO SAID YOU COULD?",
+"at": "s2:permission"
+}
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1008",
+"hst": "curl",
+"beard": "long",
+"tunic": "#5a2a6a",
+"trim": "#e8c860",
+"cloak": "#2a2a5a"
+},
+"feel": "calm",
+"crown": 1,
+"act": "teach"
+}
+],
+"title": {
+"text": "CYRUS'S ORDER",
+"at": "s3:cyrus"
+},
+"blank": false
+},
+{
+"at": "s3:and",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1008",
+"hst": "curl",
+"beard": "long",
+"tunic": "#5a2a6a",
+"trim": "#e8c860",
+"cloak": "#2a2a5a"
+},
+"feel": "proud",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "LET THEM BUILD",
+"at": "s3:build"
+}
+},
+{
+"at": "s4",
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "JUST A NAME",
+"at": "s4:name"
+}
+},
+{
+"at": "s5",
+"recipe": "walk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BABYLONIA",
+"at": "s5:babylonia"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s6",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 502,
+"label": "BC"
+},
+{
+"at": "s7",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "TATTANNU",
+"at": "s7:tattannu"
+},
+"prop": "tablet"
+},
+{
+"at": "s7:the",
+"recipe": "close",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "ACROSS THE RIVER",
+"at": "s7:river"
+}
+},
+{
+"at": "s8",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "hall",
+"cast": [
+{
+"who": "modern3",
+"feel": "happy"
+}
+],
+"title": {
+"text": "BERLIN",
+"at": "s8:berlin"
+},
+"prop": "tablet"
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "ON A RECEIPT",
+"at": "s9:receipt"
+}
+}
+]
+}

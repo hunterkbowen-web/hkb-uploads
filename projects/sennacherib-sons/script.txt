@@ -1,0 +1,11 @@
+# sennacherib-sons. Wed May 19, 10:00 AM Eastern.
+h1 | The Bible ends Sennacherib's story in one verse. | pause .3 | speed .95
+h2 | His own sons killed him. | pause .45
+s1 | Sennacherib was the Assyrian king who besieged Jerusalem in the days of Hezekiah. | pause .4
+s2 | Second Kings says he went home to Nineveh. And while he was worshipping in the temple of his god, his sons Adrammelech and Sharezer struck him down. | pause .45
+s3 | Then they fled, and another son, Esarhaddon, took the throne. | pause .4
+s4 | That was about twenty years after the siege, around six eighty BC. | pause .4
+s5 | Babylonian and Assyrian records agree: Sennacherib was killed in a revolt by his own sons. | pause .45
+s6 | Scholars think the ringleader was a son called Urad-Mullissu. Many see him in the Bible's name Adrammelech. | pause .45
+s7 | Esarhaddon, the son who took over, was probably not part of it. | pause .4
+s8 | The Bible didn't know every detail. But it got the ending right. | pause .2 | speed .95

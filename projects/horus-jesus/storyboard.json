@@ -1,0 +1,300 @@
+{
+"shots": [
+{
+"recipe": "slam",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1008",
+"hst": "short",
+"beard": "none",
+"tunic": "#e8e0c8",
+"trim": "#e8c860",
+"cloak": "#2a4a8a"
+},
+"feel": "proud",
+"crown": 1
+}
+],
+"title": "HORUS = JESUS?",
+"prop": "star",
+"burst": true
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "NOT IN EGYPT",
+"at": "h2:egyptian"
+}
+},
+{
+"at": "s1",
+"recipe": "rain",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE MEME",
+"at": "s1:meme"
+},
+"thing": "paper"
+},
+{
+"at": "s1:everything",
+"recipe": "close",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1008",
+"hst": "short",
+"beard": "none",
+"tunic": "#e8e0c8",
+"trim": "#e8c860",
+"cloak": "#2a4a8a"
+},
+"feel": "sly",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "THOUSANDS OF YEARS EARLIER?",
+"at": "s1:thousands"
+}
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "CHECK THE MYTH",
+"at": "s2:check"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "shadow",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1008",
+"hst": "long",
+"beard": "none",
+"tunic": "#e8e0c8",
+"trim": "#e8c860",
+"cloak": "#8a2a4a"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "OSIRIS KILLED",
+"at": "s3:kills"
+}
+},
+{
+"at": "s3:his",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "c",
+"hair": "#1a1008",
+"hst": "long",
+"beard": "none",
+"tunic": "#e8e0c8",
+"trim": "#e8c860",
+"cloak": "#8a2a4a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "ISIS",
+"at": "s3:isis"
+},
+"prop": "star"
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "NOT A VIRGIN BIRTH",
+"at": "s4:virgin"
+}
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NO 12 DISCIPLES",
+"at": "s5:twelve"
+}
+},
+{
+"at": "s5:anup",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "NO ANUP",
+"at": "s5:anup"
+}
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "man3",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "GERALD MASSEY",
+"at": "s6:massey"
+}
+},
+{
+"at": "s6:eighteen",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "1800s",
+"at": "s6:eighteen"
+},
+"blank": false
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ZEITGEIST, 2007",
+"at": "s7:zeitgeist"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "modern2",
+"feel": "sly"
+}
+],
+"title": {
+"text": "EGYPTOLOGISTS SAY NO",
+"at": "s8:egyptologists"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "CHECK FIRST",
+"at": "s9:check"
+}
+}
+]
+}

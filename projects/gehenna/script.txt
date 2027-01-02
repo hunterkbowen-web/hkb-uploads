@@ -1,0 +1,12 @@
+# gehenna. Sat May 22, 10:00 AM Eastern.
+h1 | You may have heard that hell was named after Jerusalem's burning garbage dump. | pause .3 | speed .95
+h2 | There's no evidence that dump existed. | pause .45
+s1 | When Jesus warns about hell, the word in the Gospels is Gehenna, the Valley of Hinnom, just outside Jerusalem. | pause .45
+s2 | Preachers often say it was the city dump, always burning, full of worms. | pause .4
+s3 | But that idea goes back to a Jewish commentator named David Kimhi, around twelve hundred AD. | pause .45
+s4 | That's over a thousand years after Jesus. | pause .4
+s5 | No ancient writer mentions a burning dump there. And digs haven't found one in that valley. | pause .45
+s6 | A real dump from the time of Jesus was found, but in the Kidron Valley, on the other side of the city. | pause .45
+s7 | So why Hinnom? In Jeremiah, it's where people burned their own children at a place called Topheth. | pause .45
+s8 | God says it will become the Valley of Slaughter. It became a picture of judgment. | pause .4
+s9 | Hell was named after a place of sin, not trash. | pause .2 | speed .95

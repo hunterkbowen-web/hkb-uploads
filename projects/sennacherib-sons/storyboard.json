@@ -1,0 +1,245 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "curl",
+"beard": "short",
+"tunic": "#4a2a2a",
+"trim": "#c8a850",
+"cloak": "#1a1a2a"
+},
+"feel": "sly"
+}
+],
+"title": "ONE VERSE",
+"loom": true
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1008",
+"hst": "curl",
+"beard": "long",
+"tunic": "#3a2a6a",
+"trim": "#e8c860",
+"cloak": "#6a2a1a"
+},
+"feel": "scared",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "HIS OWN SONS",
+"at": "h2:sons"
+}
+},
+{
+"at": "s1",
+"recipe": "march",
+"mood": "fire",
+"set": "city",
+"title": {
+"text": "SIEGE OF JERUSALEM",
+"at": "s1:jerusalem"
+}
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1008",
+"hst": "curl",
+"beard": "long",
+"tunic": "#3a2a6a",
+"trim": "#e8c860",
+"cloak": "#6a2a1a"
+},
+"feel": "calm",
+"crown": 1
+}
+],
+"title": {
+"text": "HOME TO NINEVEH",
+"at": "s2:nineveh"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2:and",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "2 KINGS 19:37",
+"at": "s2:struck",
+"white": true
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "proud"
+}
+],
+"title": {
+"text": "ESARHADDON",
+"at": "s3:esarhaddon"
+},
+"prop": "crown"
+},
+{
+"at": "s4",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 680,
+"label": "BC"
+},
+{
+"at": "s5",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A REVOLT BY HIS SONS",
+"at": "s5:revolt"
+},
+"prop": "tablet"
+},
+{
+"at": "s5:killed",
+"recipe": "close",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "HIS OWN SONS",
+"at": "s5:own"
+}
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "URAD-MULLISSU",
+"at": "s6:urad-mullissu"
+}
+},
+{
+"at": "s6:many",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "ADRAMMELECH",
+"at": "s6:adrammelech"
+},
+"blank": false
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NOT IN ON IT",
+"at": "s7:part"
+}
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE RIGHT ENDING",
+"at": "s8:ending"
+}
+}
+]
+}

@@ -1,0 +1,261 @@
+{
+"shots": [
+{
+"recipe": "slam",
+"mood": "fire",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": "DEAD 60 YEARS?",
+"prop": "scroll",
+"burst": true
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a4a6a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "LUKE 3:1",
+"at": "s1:three",
+"white": true
+},
+"blank": false
+},
+{
+"at": "s1:one",
+"recipe": "close",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "short",
+"tunic": "#5a3a6a",
+"trim": "#e8c860",
+"cloak": "#2a1a3a"
+},
+"feel": "proud",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "LYSANIAS",
+"at": "s1:lysanias"
+}
+},
+{
+"at": "s2",
+"recipe": "shadow",
+"mood": "blood",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "short",
+"tunic": "#5a3a6a",
+"trim": "#e8c860",
+"cloak": "#2a1a3a"
+},
+"feel": "scared",
+"crown": 1
+}
+],
+"title": {
+"text": "EXECUTED",
+"at": "s2:executed"
+}
+},
+{
+"at": "s2:antony",
+"recipe": "close",
+"mood": "blood",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "angry",
+"act": "point",
+"look": "camera"
+}
+],
+"title": {
+"text": "MARK ANTONY",
+"at": "s2:antony"
+}
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "LUKE GOT IT WRONG?",
+"at": "s3:wrong"
+}
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ABILA",
+"at": "s4:abila"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "LYSANIAS THE TETRARCH",
+"at": "s5:tetrarch"
+},
+"prop": "stele"
+},
+{
+"at": "s6",
+"recipe": "march",
+"mood": "day",
+"set": "city",
+"title": {
+"text": "THE LORDS AUGUSTI",
+"at": "s6:augusti"
+}
+},
+{
+"at": "s6:a",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "TIBERIUS'S TIME",
+"at": "s6:tiberius"
+}
+},
+{
+"at": "s7",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "short",
+"tunic": "#5a3a6a",
+"trim": "#e8c860",
+"cloak": "#2a1a3a"
+},
+"feel": "calm",
+"crown": 1
+}
+],
+"title": {
+"text": "A LATER LYSANIAS",
+"at": "s7:later"
+},
+"prop": "crown"
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "STILL DEBATED",
+"at": "s8:debate"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "NOT CONFUSED",
+"at": "s9:confused"
+}
+}
+]
+}

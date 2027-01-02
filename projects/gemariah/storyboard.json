@@ -1,0 +1,271 @@
+{
+"shots": [
+{
+"recipe": "page",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a3a2a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "ONE MAN'S ROOM",
+"blank": false
+},
+{
+"at": "h2",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "HIS SEAL",
+"at": "h2:seal"
+},
+"prop": "seal"
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "day",
+"set": "room",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a3a2a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "JEREMIAH 36",
+"at": "s1:thirty-six",
+"white": true
+}
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a3a2a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "GEMARIAH'S ROOM",
+"at": "s2:gemariah"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1008",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a1a2a",
+"trim": "#e8c860",
+"cloak": "#2a1a1a"
+},
+"feel": "angry",
+"crown": 1
+}
+],
+"title": {
+"text": "INTO THE FIRE",
+"at": "s3:fire"
+},
+"prop": "scroll"
+},
+{
+"at": "s3:gemariah",
+"recipe": "close",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "short",
+"beard": "long",
+"tunic": "#2a4a6a",
+"trim": "#e8c860",
+"cloak": "#1a2a3a"
+},
+"feel": "scared",
+"look": "camera"
+}
+],
+"title": {
+"text": "DON'T BURN IT",
+"at": "s3:begs"
+}
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "CITY OF DAVID",
+"at": "s4:david"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "count",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 50,
+"label": "SEALS"
+},
+{
+"at": "s6",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "GEMARYAHU SON OF SHAPHAN",
+"at": "s6:gemaryahu"
+},
+"prop": "seal"
+},
+{
+"at": "s7",
+"recipe": "march",
+"mood": "blood",
+"set": "city",
+"title": {
+"text": "586 BC",
+"at": "s7:eighty-six"
+}
+},
+{
+"at": "s7:babylon",
+"recipe": "close",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "modern0",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "JUST BEFORE",
+"at": "s7:babylon"
+}
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "open"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "GENUINE",
+"at": "s8:genuine"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "IN CLAY",
+"at": "s9:clay"
+}
+}
+]
+}

@@ -1,0 +1,12 @@
+# lysanias. Mon May 17, 10:00 AM Eastern.
+h1 | Luke named a ruler who'd been dead for sixty years. | pause .3 | speed .95
+h2 | Or did he? | pause .45
+s1 | Luke chapter three dates John the Baptist very carefully. One of the rulers he lists is Lysanias, tetrarch of Abilene. | pause .45
+s2 | The famous Lysanias was a king in that region. But Mark Antony had him executed in the thirties BC. | pause .45
+s3 | That's sixty years too early. So critics said Luke got it wrong. | pause .4
+s4 | Then an inscription turned up at Abila, the old capital of Abilene. | pause .4
+s5 | A freed slave of Lysanias the tetrarch says he built a road and a temple there. | pause .45
+s6 | And he made the dedication for the lords Augusti, a phrase many scholars date to the time of Tiberius. | pause .45
+s7 | So there seems to have been a later Lysanias, ruling in Luke's day. | pause .4
+s8 | Josephus never names a second one, and scholars still debate it. | pause .4
+s9 | But Luke may not have been the one who was confused. | pause .2 | speed .95

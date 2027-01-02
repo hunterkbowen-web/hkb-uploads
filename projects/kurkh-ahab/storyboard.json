@@ -1,0 +1,279 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1008",
+"hst": "curl",
+"beard": "long",
+"tunic": "#2a3a7a",
+"trim": "#e8c860",
+"cloak": "#6a1a2a"
+},
+"feel": "proud",
+"crown": 1
+}
+],
+"title": "AHAB, BY NAME",
+"prop": "crown"
+},
+{
+"at": "h2",
+"recipe": "count",
+"mood": "lamp",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1008",
+"hst": "curl",
+"beard": "long",
+"tunic": "#2a3a7a",
+"trim": "#e8c860",
+"cloak": "#6a1a2a"
+},
+"feel": "sly",
+"crown": 1
+}
+],
+"count": 2000,
+"label": "CHARIOTS"
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "KURKH, 1861",
+"at": "s1:kurkh"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:stone",
+"recipe": "artifact",
+"mood": "dawn",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A STONE MONUMENT",
+"at": "s1:monument"
+},
+"prop": "stele"
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1008",
+"hst": "curl",
+"beard": "long",
+"tunic": "#2a3a7a",
+"trim": "#e8c860",
+"cloak": "#6a1a2a"
+},
+"feel": "proud",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "SHALMANESER III",
+"at": "s2:shalmaneser"
+}
+},
+{
+"at": "s3",
+"recipe": "march",
+"mood": "blood",
+"set": "plain",
+"title": {
+"text": "QARQAR, 853 BC",
+"at": "s3:qarqar"
+}
+},
+{
+"at": "s3:against",
+"recipe": "crowd",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": "king",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "KINGS JOIN FORCES",
+"at": "s3:forces"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s4",
+"recipe": "artifact",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "AHAB THE ISRAELITE",
+"at": "s4:ahab"
+},
+"prop": "stele"
+},
+{
+"at": "s4:ten",
+"recipe": "close",
+"mood": "blood",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "short",
+"tunic": "#6a2a2a",
+"trim": "#e8c860",
+"cloak": "#3a1a1a"
+},
+"feel": "proud",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "10,000 SOLDIERS",
+"at": "s4:soldiers"
+}
+},
+{
+"at": "s5",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "short",
+"beard": "short",
+"tunic": "#6a2a2a",
+"trim": "#e8c860",
+"cloak": "#3a1a1a"
+},
+"feel": "proud",
+"crown": 1
+}
+],
+"title": {
+"text": "THE BIGGEST",
+"at": "s5:biggest"
+},
+"prop": "sword"
+},
+{
+"at": "s6",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "1 KINGS 16-22",
+"at": "s6:bible",
+"white": true
+},
+"blank": false
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "200?",
+"at": "s7:hundred"
+}
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE FIRST TIME",
+"at": "s8:first"
+}
+},
+{
+"at": "s9",
+"recipe": "shadow",
+"mood": "dawn",
+"set": "hall",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "BRITISH MUSEUM",
+"at": "s9:museum"
+}
+}
+]
+}

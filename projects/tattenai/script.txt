@@ -1,0 +1,12 @@
+# tattenai. Thu May 20, 10:00 AM Eastern.
+h1 | A Persian governor tried to stop the Temple from being rebuilt. | pause .3 | speed .95
+h2 | His name turned up on a loan note. | pause .45
+s1 | In the book of Ezra, the Jews who came back from exile start rebuilding the Temple in Jerusalem. | pause .4
+s2 | Then Tattenai, the governor of the province Beyond the River, shows up and asks who gave them permission. | pause .45
+s3 | He writes to King Darius to check. Darius finds the old order from Cyrus, and tells Tattenai to let them build. | pause .45
+s4 | For a long time, Tattenai was just a name in Ezra. | pause .4
+s5 | Then scholars read a clay tablet, a promissory note from Babylonia. | pause .4
+s6 | It's dated to the twentieth year of Darius, five oh two BC. | pause .4
+s7 | One witness is a servant of Tattannu, governor of Across the River. The same title Ezra uses. | pause .45
+s8 | The tablet is in a museum in Berlin. | pause .4
+s9 | The governor from Ezra, on a loan receipt. | pause .2 | speed .95

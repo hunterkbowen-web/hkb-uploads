@@ -1,0 +1,262 @@
+{
+"shots": [
+{
+"recipe": "rain",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": "A BURNING DUMP?",
+"thing": "paper"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "NO EVIDENCE",
+"at": "h2:evidence"
+}
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "day",
+"set": "open",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "disciple0",
+"feel": "worried"
+}
+],
+"title": {
+"text": "GEHENNA",
+"at": "s1:gehenna"
+}
+},
+{
+"at": "s1:valley",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "VALLEY OF HINNOM",
+"at": "s1:hinnom"
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "man1",
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "ALWAYS BURNING",
+"at": "s2:burning"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "DAVID KIMHI, 1200 AD",
+"at": "s3:kimhi"
+},
+"blank": false
+},
+{
+"at": "s3:twelve",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"count": 1200,
+"label": "AD"
+},
+{
+"at": "s4",
+"recipe": "count",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"count": 1000,
+"label": "YEARS LATER"
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NO ANCIENT SOURCE",
+"at": "s5:mentions"
+}
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "KIDRON VALLEY",
+"at": "s6:kidron"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s6:other",
+"recipe": "close",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE OTHER SIDE",
+"at": "s6:other"
+}
+},
+{
+"at": "s7",
+"recipe": "shadow",
+"mood": "blood",
+"set": "cave",
+"cast": [
+{
+"who": "modern2",
+"feel": "scared"
+}
+],
+"title": {
+"text": "TOPHETH",
+"at": "s7:topheth"
+}
+},
+{
+"at": "s7:burned",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "elder0",
+"feel": "sad",
+"act": "teach"
+}
+],
+"title": {
+"text": "JEREMIAH 7:31",
+"at": "s7:jeremiah",
+"white": true
+},
+"blank": false
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "storm",
+"set": "open",
+"cast": [
+{
+"who": "elder0",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "VALLEY OF SLAUGHTER",
+"at": "s8:slaughter"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "NOT TRASH",
+"at": "s9:trash"
+}
+}
+]
+}

@@ -1,0 +1,12 @@
+# gemariah. Fri May 21, 10:00 AM Eastern.
+h1 | Jeremiah's scroll was read aloud in one man's room. | pause .3 | speed .95
+h2 | Archaeologists found that man's seal. | pause .45
+s1 | In Jeremiah thirty-six, the prophet's words are written on a scroll by his scribe, Baruch. | pause .4
+s2 | Baruch reads them at the Temple, in the room of Gemariah, son of Shaphan the scribe. | pause .45
+s3 | When King Jehoiakim hears them, he cuts the scroll apart and burns it in his fire. Gemariah begs him not to. | pause .45
+s4 | In the nineteen eighties, Yigal Shiloh was digging in the City of David. | pause .4
+s5 | In a burned building, his team found about fifty clay seal impressions. | pause .4
+s6 | One reads, belonging to Gemaryahu, son of Shaphan. | pause .4
+s7 | It was found in a layer from just before Babylon destroyed the city, in five eighty-six BC. | pause .45
+s8 | It came from a real excavation, so nobody doubts it's genuine. | pause .4
+s9 | The man who tried to save the scroll, in clay. | pause .2 | speed .95
