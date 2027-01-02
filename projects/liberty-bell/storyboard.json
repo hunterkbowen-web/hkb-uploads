@@ -1,17 +1,17 @@
 {
 "shots": [
 {
-"recipe": "reveal",
+"recipe": "close",
 "mood": "gold",
 "set": "hall",
 "cast": [
 {
 "who": "modern1",
-"feel": "shocked"
+"feel": "shocked",
+"look": "camera"
 }
 ],
-"title": "THE LIBERTY BELL",
-"prop": "banner"
+"title": "THE LIBERTY BELL"
 },
 {
 "at": "h2",
@@ -180,7 +180,7 @@
 },
 {
 "at": "s8",
-"recipe": "reveal",
+"recipe": "question",
 "mood": "grim",
 "set": "hall",
 "cast": [
@@ -192,8 +192,7 @@
 "title": {
 "text": "THE CRACK",
 "at": "s8:crack"
-},
-"prop": "banner"
+}
 },
 {
 "at": "s9",
