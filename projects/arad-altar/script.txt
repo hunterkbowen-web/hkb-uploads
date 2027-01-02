@@ -1,0 +1,12 @@
+# arad-altar. Sun Jun 6, 10:00 AM Eastern.
+h1 | Scientists tested a twenty-seven-hundred-year-old altar from the kingdom of Judah. | pause .3 | speed .95
+h2 | It had cannabis on it. | pause .45
+s1 | At Tel Arad, in southern Judah, archaeologists found a small shrine inside a royal fortress. | pause .4
+s2 | In its holy room stood two stone altars for burning incense. | pause .4
+s3 | In twenty twenty, scientists tested the black crust on top of them. | pause .4
+s4 | One held frankincense, mixed with animal fat. | pause .4
+s5 | The other held cannabis, mixed with animal dung, probably to keep it burning. | pause .45
+s6 | It's the first cannabis found in the ancient Near East. But that doesn't mean the Temple in Jerusalem used it. | pause .45
+s7 | This was a shrine outside Jerusalem. The Bible says kings like Hezekiah and Josiah shut down shrines like this. | pause .45
+s8 | And at Arad, the shrine was buried, probably in that same period. | pause .4
+s9 | The Bible's prophets were fighting worship like this. | pause .2 | speed .95

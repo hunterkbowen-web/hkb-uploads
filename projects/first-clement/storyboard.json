@@ -1,0 +1,238 @@
+{
+"shots": [
+{
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": "DID THEY DIE FOR IT?"
+},
+{
+"at": "h2",
+"recipe": "slam",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "A LETTER SAYS YES",
+"at": "h2:yes"
+},
+"prop": "scroll",
+"burst": true
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ROME TO CORINTH",
+"at": "s1:corinth"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#b8b0a0",
+"hst": "short",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"cloak": "#5a3a6a",
+"age": 1
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "1 CLEMENT",
+"at": "s2:clement"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ONE OF THE OLDEST",
+"at": "s3:oldest"
+},
+"prop": "papyrus"
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#b8b0a0",
+"hst": "short",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"cloak": "#5a3a6a",
+"age": 1
+},
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE GOOD APOSTLES",
+"at": "s4:apostles"
+}
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#c8c0b0",
+"hst": "short",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#d8c890",
+"cloak": "#2a3a5a",
+"age": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "PETER",
+"at": "s5:peter"
+}
+},
+{
+"at": "s5:and",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#c8c0b0",
+"hst": "short",
+"beard": "short",
+"tunic": "#5a4a3a",
+"trim": "#d8c890",
+"cloak": "#2a3a5a",
+"age": 1
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "BORE HIS WITNESS",
+"at": "s5:witness"
+},
+"prop": "lamp"
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a4a6a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "PAUL: 7 TIMES IN CHAINS",
+"at": "s6:chains"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s7",
+"recipe": "march",
+"mood": "day",
+"set": "rome",
+"title": {
+"text": "30 YEARS EARLIER",
+"at": "s7:thirty"
+}
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "EVERYONE KNEW",
+"at": "s8:knew"
+}
+}
+]
+}

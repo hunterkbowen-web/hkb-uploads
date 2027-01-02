@@ -1,0 +1,11 @@
+# first-clement. Sat Jun 5, 10:00 AM Eastern.
+h1 | Did the apostles really die for what they preached? | pause .3 | speed .95
+h2 | A letter from about thirty years later says yes. | pause .45
+s1 | Around AD ninety-six, the church in Rome wrote a letter to the church in Corinth. | pause .4
+s2 | We call it First Clement, after the leader who probably wrote it. | pause .4
+s3 | It's one of the oldest Christian writings outside the New Testament. | pause .4
+s4 | In chapter five, he tells them to look at the good apostles. | pause .4
+s5 | Peter, he writes, suffered not one or two but many trials, and after bearing his witness, went to the place of glory. | pause .45
+s6 | Paul was in chains seven times, preached in the East and the West, and bore witness before the rulers. | pause .45
+s7 | He's writing from Rome, where both men died, about thirty years earlier. | pause .4
+s8 | It doesn't say how they died. But it treats their deaths for the faith as something everyone knew. | pause .2 | speed .95

@@ -1,0 +1,12 @@
+# ephesus-theater. Fri Jun 4, 10:00 AM Eastern.
+h1 | Acts says a crowd screamed for two hours in a theater in Ephesus. | pause .3 | speed .95
+h2 | You can still stand in it. | pause .45
+s1 | Paul spent about two years in Ephesus, one of the biggest cities in the Roman Empire. | pause .4
+s2 | Its pride was the temple of the goddess Artemis. | pause .4
+s3 | In Acts nineteen, a silversmith named Demetrius gathers the craftsmen who make little silver shrines of Artemis. | pause .45
+s4 | This Paul, he says, is telling people that gods made by hands aren't gods. He's ruining our business. | pause .45
+s5 | A mob rushes into the theater. For about two hours they shout, great is Artemis of the Ephesians. | pause .45
+s6 | Finally the town clerk calms them down. | pause .4
+s7 | Archaeologists have dug out that theater. It seats around twenty-four thousand people. | pause .4
+s8 | Inscriptions from Ephesus mention silver images of Artemis, and town clerks, just like Luke says. | pause .45
+s9 | The stage for one of the Bible's wildest scenes is still there. | pause .2 | speed .95

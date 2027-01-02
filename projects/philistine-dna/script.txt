@@ -1,0 +1,11 @@
+# philistine-dna. Wed Jun 2, 10:00 AM Eastern.
+h1 | The Bible says the Philistines came from across the sea. | pause .3 | speed .95
+h2 | Their bones seem to agree. | pause .45
+s1 | Goliath was a Philistine. The Philistines lived on the coast of Israel, in cities like Ashkelon and Gath. | pause .45
+s2 | The prophets Amos and Jeremiah say they came from Caphtor, a place over the sea, usually taken to be Crete. | pause .45
+s3 | In twenty nineteen, scientists tested DNA from skeletons buried at Ashkelon. | pause .4
+s4 | People from before the Philistines arrived looked local. | pause .4
+s5 | But people buried in the early Iron Age, right when the Philistines show up, had ancestry linked to southern Europe. | pause .45
+s6 | Within about two hundred years, that signal faded as they married locals. | pause .4
+s7 | The study doesn't say exactly which island they came from. | pause .4
+s8 | But it fits the Bible's claim: newcomers from across the sea. | pause .2 | speed .95

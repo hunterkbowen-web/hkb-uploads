@@ -1,0 +1,12 @@
+# broad-wall. Tue Jun 1, 10:00 AM Eastern.
+h1 | Isaiah accused Jerusalem's leaders of knocking down houses to build a wall. | pause .3 | speed .95
+h2 | In nineteen seventy, they found both. | pause .45
+s1 | In Isaiah twenty-two, the prophet describes Jerusalem getting ready for an attack. | pause .4
+s2 | You counted the houses of Jerusalem, he says, and you broke down the houses to make the wall strong. | pause .45
+s3 | In the late seven hundreds BC, the Assyrian army was coming. King Hezekiah was getting ready. | pause .45
+s4 | In nineteen seventy, Nahman Avigad was digging in Jerusalem's Jewish Quarter. | pause .4
+s5 | He found a city wall about seven meters thick, from Hezekiah's time. | pause .4
+s6 | And it runs straight across the foundations of houses that had been torn down to make room. | pause .45
+s7 | Nehemiah mentions a part of the city called the Broad Wall. That's what it's called today. | pause .4
+s8 | Isaiah wasn't happy about it. He said they trusted the wall, not God. | pause .4
+s9 | You can still see it in Jerusalem. | pause .2 | speed .95

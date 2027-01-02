@@ -1,0 +1,251 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": "TEAR IT DOWN",
+"crowdDo": "riot"
+},
+{
+"at": "h2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern0",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "FOUND BOTH",
+"at": "h2:both"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#c8c0b0",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a3a2a",
+"age": 1
+},
+"feel": "worried",
+"act": "teach"
+}
+],
+"title": {
+"text": "ISAIAH 22",
+"at": "s1:twenty-two",
+"white": true
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#c8c0b0",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a3a2a",
+"age": 1
+},
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "YOU COUNTED THE HOUSES",
+"at": "s2:counted"
+}
+},
+{
+"at": "s3",
+"recipe": "shadow",
+"mood": "blood",
+"set": "plain",
+"cast": [
+{
+"who": "soldier0",
+"feel": "angry"
+}
+],
+"title": {
+"text": "ASSYRIA IS COMING",
+"at": "s3:assyrian"
+},
+"loom": true
+},
+{
+"at": "s3:king",
+"recipe": "close",
+"mood": "storm",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#2a4a6a",
+"trim": "#e8c860",
+"cloak": "#1a2a3a"
+},
+"feel": "worried",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "HEZEKIAH",
+"at": "s3:hezekiah"
+}
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "open"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NAHMAN AVIGAD, 1970",
+"at": "s4:avigad"
+}
+},
+{
+"at": "s5",
+"recipe": "march",
+"mood": "gold",
+"set": "city",
+"title": {
+"text": "7 METERS THICK",
+"at": "s5:thick"
+}
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "lamp",
+"set": "city",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "OVER THE HOUSES",
+"at": "s6:houses"
+}
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy",
+"act": "point"
+}
+],
+"title": {
+"text": "THE BROAD WALL",
+"at": "s7:broad"
+},
+"blank": false
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#c8c0b0",
+"hst": "long",
+"beard": "long",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a3a2a",
+"age": 1
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "THE WALL, NOT GOD",
+"at": "s8:trusted"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "STILL THERE",
+"at": "s9:still"
+}
+}
+]
+}

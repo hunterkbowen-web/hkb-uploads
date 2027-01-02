@@ -1,6 +1,6 @@
 # herod-tomb. Sat May 29, 10:00 AM Eastern.
 h1 | One archaeologist spent thirty-five years hunting a king's tomb. | pause .3 | speed .95
-h2 | It was the last thing he ever found. | pause .45
+h2 | It was the find of his life. | pause .45
 s1 | Herod the Great is the king in Matthew's Gospel who tried to kill the baby Jesus. | pause .4
 s2 | Josephus says he was buried at Herodium, a fortress he built on a hill near Bethlehem. | pause .45
 s3 | In nineteen seventy-two, an Israeli archaeologist named Ehud Netzer started digging there. | pause .4

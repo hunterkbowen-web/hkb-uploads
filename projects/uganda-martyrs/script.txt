@@ -1,0 +1,11 @@
+# uganda-martyrs. Thu Jun 3, 10:00 AM Eastern.
+h1 | On June third, millions of people walk to one place in Uganda. | pause .3 | speed .95
+h2 | It's where young men were burned for their faith. | pause .45
+s1 | In the eighteen eighties, Christianity was new in the kingdom of Buganda, in what's now Uganda. | pause .45
+s2 | Many of the first believers were young pages, serving at the king's court. | pause .4
+s3 | The king, Mwanga the Second, turned against the Christians. | pause .4
+s4 | When one leader, Joseph Mukasa, objected, he was beheaded. | pause .4
+s5 | Charles Lwanga took charge of the young pages. The night before they were arrested, he baptized several of them. | pause .45
+s6 | They were marched to Namugongo. On June third, eighteen eighty-six, they were burned alive. | pause .45
+s7 | Catholics and Anglicans died together. Some were teenagers. | pause .4
+s8 | Instead of wiping out the church, it grew. Today, millions make the pilgrimage every June third. | pause .2 | speed .95

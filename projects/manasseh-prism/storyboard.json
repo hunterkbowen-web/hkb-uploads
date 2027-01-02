@@ -1,0 +1,287 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "blood",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1008",
+"hst": "curl",
+"beard": "long",
+"tunic": "#5a1a2a",
+"trim": "#e8c860",
+"cloak": "#2a1a1a"
+},
+"feel": "sly",
+"crown": 1
+}
+],
+"title": "THE WORST KING",
+"loom": true
+},
+{
+"at": "h2",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "ON A PRISM",
+"at": "h2:prism"
+},
+"prop": "tablet"
+},
+{
+"at": "s1",
+"recipe": "count",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1008",
+"hst": "curl",
+"beard": "long",
+"tunic": "#5a1a2a",
+"trim": "#e8c860",
+"cloak": "#2a1a1a"
+},
+"feel": "proud",
+"crown": 1
+}
+],
+"count": 55,
+"label": "YEARS"
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "sad",
+"act": "teach"
+}
+],
+"title": {
+"text": "2 KINGS 21",
+"at": "s2:kings",
+"white": true
+},
+"blank": false
+},
+{
+"at": "s2:and",
+"recipe": "close",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1008",
+"hst": "curl",
+"beard": "long",
+"tunic": "#5a1a2a",
+"trim": "#e8c860",
+"cloak": "#2a1a1a"
+},
+"feel": "angry",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "INNOCENT BLOOD",
+"at": "s2:blood"
+}
+},
+{
+"at": "s3",
+"recipe": "march",
+"mood": "day",
+"set": "plain",
+"title": {
+"text": "ASSYRIA",
+"at": "s3:assyria"
+}
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1008",
+"hst": "curl",
+"beard": "long",
+"tunic": "#2a3a7a",
+"trim": "#e8c860",
+"cloak": "#6a1a2a"
+},
+"feel": "proud",
+"crown": 1
+}
+],
+"title": {
+"text": "ESARHADDON",
+"at": "s4:esarhaddon"
+},
+"prop": "crown"
+},
+{
+"at": "s4:and",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1008",
+"hst": "curl",
+"beard": "long",
+"tunic": "#2a3a7a",
+"trim": "#e8c860",
+"cloak": "#6a1a2a"
+},
+"feel": "proud",
+"crown": 1,
+"act": "point"
+}
+],
+"title": {
+"text": "SEND MATERIALS",
+"at": "s4:materials"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s5",
+"recipe": "count",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 22,
+"label": "KINGS"
+},
+{
+"at": "s6",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "MANASSEH, KING OF JUDAH",
+"at": "s6:manasseh"
+},
+"prop": "tablet"
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ASHURBANIPAL TOO",
+"at": "s7:ashurbanipal"
+}
+},
+{
+"at": "s8",
+"recipe": "walk",
+"mood": "grim",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1008",
+"hst": "curl",
+"beard": "long",
+"tunic": "#5a1a2a",
+"trim": "#e8c860",
+"cloak": "#2a1a1a"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "IN CHAINS",
+"at": "s8:chains"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s8:assyrian",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "NOT IN ASSYRIA'S RECORDS",
+"at": "s8:records"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE KING IS REAL",
+"at": "s9:real"
+}
+}
+]
+}

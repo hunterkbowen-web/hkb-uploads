@@ -1,0 +1,243 @@
+{
+"shots": [
+{
+"recipe": "march",
+"mood": "storm",
+"set": "open",
+"title": "FROM ACROSS THE SEA"
+},
+{
+"at": "h2",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "THEIR BONES",
+"at": "h2:bones"
+},
+"prop": "ossuary"
+},
+{
+"at": "s1",
+"recipe": "shadow",
+"mood": "blood",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "long",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#c8a850",
+"cloak": "#3a2a1a"
+},
+"feel": "angry"
+}
+],
+"title": {
+"text": "GOLIATH",
+"at": "s1:goliath"
+},
+"loom": true
+},
+{
+"at": "s1:the",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+},
+{
+"who": "modern0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ASHKELON AND GATH",
+"at": "s1:ashkelon"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "CAPHTOR",
+"at": "s2:caphtor"
+},
+"blank": false
+},
+{
+"at": "s2:usually",
+"recipe": "close",
+"mood": "day",
+"set": "open",
+"cast": [
+{
+"who": "modern2",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "CRETE?",
+"at": "s2:crete"
+}
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DNA, 2019",
+"at": "s3:dna"
+}
+},
+{
+"at": "s4",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BEFORE: LOCAL",
+"at": "s4:local"
+}
+},
+{
+"at": "s5",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "SOUTHERN EUROPE",
+"at": "s5:europe"
+},
+"prop": "ossuary"
+},
+{
+"at": "s5:right",
+"recipe": "close",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "long",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#c8a850",
+"cloak": "#3a2a1a"
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "EARLY IRON AGE",
+"at": "s5:iron"
+}
+},
+{
+"at": "s6",
+"recipe": "count",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 200,
+"label": "YEARS"
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "modern0",
+"feel": "sly"
+}
+],
+"title": {
+"text": "WHICH ISLAND? UNKNOWN",
+"at": "s7:island"
+}
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "ACROSS THE SEA",
+"at": "s8:sea"
+}
+}
+]
+}

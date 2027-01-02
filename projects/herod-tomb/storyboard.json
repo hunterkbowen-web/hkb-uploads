@@ -45,8 +45,8 @@
 }
 ],
 "title": {
-"text": "THE LAST FIND",
-"at": "h2:last"
+"text": "THE FIND OF HIS LIFE",
+"at": "h2:find"
 }
 },
 {
@@ -177,17 +177,20 @@
 },
 {
 "at": "s5:with",
-"recipe": "count",
+"recipe": "close",
 "mood": "lamp",
 "set": "lab",
 "cast": [
 {
 "who": "scholar",
-"feel": "calm"
+"feel": "shocked",
+"look": "camera"
 }
 ],
-"count": 100,
-"label": "PIECES"
+"title": {
+"text": "HUNDREDS OF PIECES",
+"at": "s5:hundreds"
+}
 },
 {
 "at": "s6",
@@ -278,7 +281,7 @@
 "text": "STILL OPEN",
 "at": "s9:open"
 },
-"prop": "stone"
+"prop": "ossuary"
 }
 ]
 }

@@ -1,0 +1,12 @@
+# manasseh-prism. Mon May 31, 10:00 AM Eastern.
+h1 | The Bible calls him the worst king Judah ever had. | pause .3 | speed .95
+h2 | His name is on an Assyrian prism. | pause .45
+s1 | Manasseh ruled Judah for fifty-five years, longer than any other king. | pause .4
+s2 | Second Kings says he built altars to other gods, even in the Temple, and filled Jerusalem with innocent blood. | pause .45
+s3 | In his day, Judah paid tribute to Assyria, the superpower of the time. | pause .4
+s4 | The Assyrian king Esarhaddon built a new palace at Nineveh, and he made the kings under him send materials. | pause .45
+s5 | On a clay prism, he lists twenty-two of them. | pause .4
+s6 | One is Manasseh, king of Judah. | pause .4
+s7 | The next Assyrian king, Ashurbanipal, names him too. | pause .4
+s8 | Second Chronicles adds that the Assyrians took Manasseh away in chains, and he repented. Assyrian records don't mention that part. | pause .45
+s9 | But the king is real, right where the Bible puts him. | pause .2 | speed .95

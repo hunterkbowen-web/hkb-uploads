@@ -1,0 +1,357 @@
+{
+"shots": [
+{
+"recipe": "march",
+"mood": "dawn",
+"set": "plain",
+"title": "MILLIONS WALK"
+},
+{
+"at": "h2",
+"recipe": "rain",
+"mood": "fire",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "f",
+"hair": "#1a1410",
+"hst": "short",
+"beard": "none",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"cloak": "#6a4a2a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "BURNED FOR THEIR FAITH",
+"at": "h2:burned"
+},
+"thing": "star"
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "f",
+"hair": "#1a1410",
+"hst": "short",
+"beard": "none",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"cloak": "#6a4a2a"
+},
+"feel": "happy"
+},
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "short",
+"beard": "none",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"kid": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "BUGANDA, 1880s",
+"at": "s1:buganda"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "short",
+"beard": "none",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"kid": 1
+},
+"feel": "happy"
+},
+{
+"who": {
+"skin": "f",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "none",
+"tunic": "#d8ccb0",
+"trim": "#8a6a3a",
+"kid": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "YOUNG PAGES",
+"at": "s2:pages"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s3",
+"recipe": "question",
+"mood": "storm",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "f",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "none",
+"tunic": "#d8ccb0",
+"trim": "#8a6a3a",
+"kid": 1
+},
+"feel": "scared"
+}
+],
+"title": {
+"text": "THE KING TURNED",
+"at": "s3:turned"
+}
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "f",
+"hair": "#1a1410",
+"hst": "short",
+"beard": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a6a3a",
+"cloak": "#3a5a3a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "JOSEPH MUKASA",
+"at": "s4:mukasa"
+}
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "f",
+"hair": "#1a1410",
+"hst": "short",
+"beard": "none",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"cloak": "#6a4a2a"
+},
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "short",
+"beard": "none",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"kid": 1
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "CHARLES LWANGA",
+"at": "s5:lwanga"
+}
+},
+{
+"at": "s5:the",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "f",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "none",
+"tunic": "#d8ccb0",
+"trim": "#8a6a3a",
+"kid": 1
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "BAPTIZED",
+"at": "s5:baptized"
+},
+"prop": "cup"
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "f",
+"hair": "#1a1410",
+"hst": "short",
+"beard": "none",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"cloak": "#6a4a2a"
+},
+"feel": "calm"
+},
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "short",
+"beard": "none",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"kid": 1
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "TO NAMUGONGO",
+"at": "s6:namugongo"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s6:on",
+"recipe": "close",
+"mood": "fire",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "f",
+"hair": "#1a1410",
+"hst": "short",
+"beard": "none",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"cloak": "#6a4a2a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "JUNE 3, 1886",
+"at": "s6:third"
+}
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "short",
+"beard": "none",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"kid": 1
+},
+"feel": "calm"
+},
+{
+"who": {
+"skin": "f",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "none",
+"tunic": "#d8ccb0",
+"trim": "#8a6a3a",
+"kid": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "CATHOLICS AND ANGLICANS",
+"at": "s7:anglicans"
+},
+"crowdDo": "pray"
+},
+{
+"at": "s8",
+"recipe": "march",
+"mood": "gold",
+"set": "plain",
+"title": {
+"text": "THE CHURCH GREW",
+"at": "s8:grew"
+}
+},
+{
+"at": "s8:today",
+"recipe": "close",
+"mood": "dawn",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "short",
+"beard": "none",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"kid": 1
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "EVERY JUNE 3",
+"at": "s8:june"
+}
+}
+]
+}

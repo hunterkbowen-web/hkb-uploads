@@ -34,7 +34,7 @@
 "text": "FOUND ONE",
 "at": "h2:found"
 },
-"prop": "stone"
+"prop": "plaque"
 },
 {
 "at": "s1",
@@ -126,7 +126,7 @@
 "text": "YUDAN SON OF ISHMAEL",
 "at": "s4:yudan"
 },
-"prop": "stone"
+"prop": "plaque"
 },
 {
 "at": "s5",

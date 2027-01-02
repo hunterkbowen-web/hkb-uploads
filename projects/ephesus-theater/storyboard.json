@@ -1,0 +1,285 @@
+{
+"shots": [
+{
+"recipe": "crowd",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#8a6a2a",
+"trim": "#e8c860",
+"cloak": "#4a3a1a"
+},
+"feel": "angry",
+"act": "point"
+}
+],
+"title": "TWO HOURS",
+"crowdDo": "riot"
+},
+{
+"at": "h2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "STILL STANDING",
+"at": "h2:stand"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a4a6a"
+},
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "PAUL IN EPHESUS",
+"at": "s1:ephesus"
+}
+},
+{
+"at": "s2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "ARTEMIS",
+"at": "s2:artemis"
+},
+"prop": "portrait"
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "ACTS 19",
+"at": "s3:nineteen",
+"white": true
+},
+"blank": false
+},
+{
+"at": "s3:gathers",
+"recipe": "close",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#8a6a2a",
+"trim": "#e8c860",
+"cloak": "#4a3a1a"
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "DEMETRIUS",
+"at": "s3:demetrius"
+}
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#8a6a2a",
+"trim": "#e8c860",
+"cloak": "#4a3a1a"
+},
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "RUINING OUR BUSINESS",
+"at": "s4:business"
+}
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "blood",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "angry",
+"act": "point"
+}
+],
+"title": {
+"text": "A MOB",
+"at": "s5:mob"
+},
+"crowdDo": "riot"
+},
+{
+"at": "s5:for",
+"recipe": "close",
+"mood": "fire",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "angry",
+"look": "camera"
+}
+],
+"title": {
+"text": "GREAT IS ARTEMIS!",
+"at": "s5:great"
+}
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE TOWN CLERK",
+"at": "s6:clerk"
+}
+},
+{
+"at": "s7",
+"recipe": "count",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"count": 24000,
+"label": "SEATS"
+},
+{
+"at": "s8",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "SILVER ARTEMIS",
+"at": "s8:silver"
+},
+"prop": "plaque"
+},
+{
+"at": "s8:and",
+"recipe": "question",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "happy"
+}
+],
+"title": {
+"text": "JUST LIKE LUKE",
+"at": "s8:luke"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE STAGE",
+"at": "s9:stage"
+}
+}
+]
+}

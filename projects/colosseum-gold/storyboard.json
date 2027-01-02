@@ -26,8 +26,8 @@
 }
 ],
 "title": {
-"text": "A LASER",
-"at": "h2:laser"
+"text": "A NEW STUDY",
+"at": "h2:study"
 }
 },
 {
@@ -174,7 +174,7 @@
 }
 ],
 "title": {
-"text": "WARWICK, 2025",
+"text": "WARWICK, 2026",
 "at": "s6:warwick"
 },
 "prop": "plaque"
@@ -208,8 +208,8 @@
 }
 ],
 "title": {
-"text": "TENTATIVE",
-"at": "s8:tentative"
+"text": "JUST AS LIKELY",
+"at": "s8:likely"
 }
 },
 {

@@ -1,0 +1,247 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": "AN ALTAR FROM JUDAH",
+"prop": "stele"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "CANNABIS",
+"at": "h2:cannabis"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TEL ARAD",
+"at": "s1:arad"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:a",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "A ROYAL FORTRESS",
+"at": "s1:fortress"
+}
+},
+{
+"at": "s2",
+"recipe": "artifact",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TWO ALTARS",
+"at": "s2:altars"
+},
+"prop": "stele"
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TESTED, 2020",
+"at": "s3:tested"
+}
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "FRANKINCENSE",
+"at": "s4:frankincense"
+},
+"prop": "jar"
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "CANNABIS",
+"at": "s5:cannabis"
+}
+},
+{
+"at": "s6",
+"recipe": "question",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "THE FIRST FOUND",
+"at": "s6:first"
+}
+},
+{
+"at": "s6:but",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NOT JERUSALEM'S TEMPLE",
+"at": "s6:jerusalem"
+}
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "OUTSIDE JERUSALEM",
+"at": "s7:outside"
+},
+"blank": false
+},
+{
+"at": "s7:the",
+"recipe": "crowd",
+"mood": "storm",
+"set": "temple",
+"cast": [
+{
+"who": "king",
+"feel": "angry",
+"act": "stop"
+}
+],
+"title": {
+"text": "SHUT DOWN",
+"at": "s7:shut"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s8",
+"recipe": "march",
+"mood": "grim",
+"set": "desert",
+"title": {
+"text": "BURIED",
+"at": "s8:buried"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE PROPHETS' FIGHT",
+"at": "s9:prophets"
+}
+}
+]
+}
