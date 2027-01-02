@@ -112,31 +112,26 @@
 "recipe": "fjesus",
 "mood": "dawn",
 "set": "open",
-"frame": "bird",
+"frame": "two",
 "wide": true,
 "wideAt": "s6:numbered"
 },
 {
 "at": "s7",
-"recipe": "fworry",
+"recipe": "fjesus",
 "mood": "gold",
-"set": "village",
+"set": "open",
 "title": {
 "text": "NUMBERED?"
 },
-"len0": 4.5,
-"len1": 4.5,
-"cam": "wide",
-"look": [
-0.4,
--0.9
-],
-"talk": true
+"frame": "bird",
+"speak": "f",
+"wide": true
 },
 {
 "at": "s8",
 "recipe": "fjesus",
-"mood": "dawn",
+"mood": "day",
 "set": "open",
 "title": {
 "text": "MATTHEW 10:31",
@@ -201,6 +196,17 @@
 },
 {
 "at": "s10",
+"recipe": "fmarket",
+"mood": "gold",
+"set": "village",
+"title": {
+"text": "MATTHEW 10:29",
+"white": true
+},
+"n": 2
+},
+{
+"at": "s10:copper",
 "recipe": "artifact",
 "mood": "lamp",
 "set": "room",
@@ -208,17 +214,6 @@
 "text": "ONE COIN"
 },
 "prop": "coin"
-},
-{
-"at": "s10:luke",
-"recipe": "fmarket",
-"mood": "gold",
-"set": "village",
-"title": {
-"text": "LUKE 12:6",
-"white": true
-},
-"glow": "s10:forgotten"
 },
 {
 "at": "s11",
@@ -241,8 +236,8 @@
 "mood": "gold",
 "set": "open",
 "title": {
-"text": "MATTHEW 10:29-31",
-"white": true
+"text": "WORTH MORE",
+"sub": "matthew 10:31"
 },
 "frame": "two",
 "calm0": 1
