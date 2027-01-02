@@ -1,0 +1,241 @@
+{
+"shots": [
+{
+"recipe": "rain",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "long",
+"tunic": "#6a5a3a",
+"trim": "#8a7a5a",
+"age": 1
+},
+"feel": "shocked"
+}
+],
+"title": "LIGHTS IN A FIELD",
+"thing": "star"
+},
+{
+"at": "h2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "HUNDREDS OF MILES",
+"at": "h2:hundreds"
+},
+"style": "walk"
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "curl",
+"beard": "long",
+"tunic": "#3a5a8a",
+"trim": "#e8c860",
+"cloak": "#8a6a3a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "JAMES",
+"at": "s1:james"
+}
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "blood",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "sad",
+"act": "teach"
+}
+],
+"title": {
+"text": "ACTS 12",
+"at": "s2:twelve",
+"white": true
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "storm",
+"set": "open",
+"cast": [
+{
+"who": "disciple2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "BY BOAT TO SPAIN?",
+"at": "s3:boat"
+},
+"prop": "boat"
+},
+{
+"at": "s4",
+"recipe": "question",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "long",
+"tunic": "#6a5a3a",
+"trim": "#8a7a5a",
+"age": 1
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "PELAGIUS",
+"at": "s4:pelagius"
+}
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#e8c860",
+"cloak": "#6a1a2a"
+},
+"feel": "proud",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "long",
+"tunic": "#6a5a3a",
+"trim": "#8a7a5a",
+"age": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "BISHOP THEODEMIR",
+"at": "s5:theodemir"
+}
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "SANTIAGO DE COMPOSTELA",
+"at": "s6:santiago"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s7",
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+},
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE CAMINO",
+"at": "s7:way"
+},
+"style": "walk"
+},
+{
+"at": "s8",
+"recipe": "artifact",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THE BISHOP'S BONES",
+"at": "s8:bones"
+},
+"prop": "plaque"
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "NOBODY CAN PROVE IT",
+"at": "s9:prove"
+}
+}
+]
+}

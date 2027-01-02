@@ -1,0 +1,195 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": "I AM",
+"prop": "lamp"
+},
+{
+"at": "h2",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"count": 7,
+"label": "I AM SAYINGS"
+},
+{
+"at": "s1",
+"recipe": "reveal",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "jesus",
+"feel": "happy"
+}
+],
+"title": {
+"text": "1. BREAD",
+"at": "s1:bread"
+},
+"prop": "bread"
+},
+{
+"at": "s2",
+"recipe": "reveal",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+}
+],
+"title": {
+"text": "2. LIGHT",
+"at": "s2:light"
+},
+"prop": "lamp"
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "shepherd0",
+"feel": "calm"
+},
+{
+"who": "kid0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "3. DOOR",
+"at": "s3:door"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "shepherd1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "4. SHEPHERD",
+"at": "s4:shepherd"
+}
+},
+{
+"at": "s5",
+"recipe": "shadow",
+"mood": "grim",
+"set": "cave",
+"cast": [
+{
+"who": "jesus",
+"feel": "sad"
+}
+],
+"title": {
+"text": "5. LIFE",
+"at": "s5:resurrection"
+}
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+},
+{
+"who": "disciple0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "6. WAY",
+"at": "s6:way"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "disciple1",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "7. VINE",
+"at": "s7:vine"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s8",
+"recipe": "page",
+"mood": "fire",
+"set": "desert",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"act": "teach"
+}
+],
+"title": {
+"text": "I AM WHO I AM",
+"at": "s8:bush"
+},
+"blank": false
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "BREAD LIGHT DOOR SHEPHERD LIFE WAY VINE",
+"at": "s9:vine"
+}
+}
+]
+}

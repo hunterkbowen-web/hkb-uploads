@@ -1,0 +1,12 @@
+# james-compostela. Sun Jul 25, 10:00 AM Eastern.
+h1 | Acts says James died in Jerusalem. | pause .3 | speed .95
+h2 | So why do pilgrims walk hundreds of miles to his tomb in Spain? | pause .45
+s1 | James was one of Jesus's closest disciples, the brother of John. | pause .4
+s2 | Acts twelve says King Herod had him killed with the sword, around AD forty-four. | pause .4
+s3 | Much later, a story said his followers carried his body by boat to Spain. | pause .4
+s4 | Around eight thirteen, a hermit named Pelagius said he saw lights over a field. | pause .4
+s5 | The local bishop, Theodemir, found a tomb there and declared it James's. | pause .4
+s6 | A church was built, and the town of Santiago de Compostela grew around it. | pause .4
+s7 | Pilgrims have walked the Way of Saint James ever since. Today, hundreds of thousands a year. | pause .45
+s8 | In twenty twenty-four, a study found the bones under Theodemir's own tombstone are probably his. | pause .45
+s9 | Whose bones lie in the shrine itself, nobody can prove. | pause .2 | speed .95

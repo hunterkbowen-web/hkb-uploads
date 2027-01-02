@@ -1,0 +1,202 @@
+{
+"shots": [
+{
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": "5 KINGS",
+"prop": "stele"
+},
+{
+"at": "h2",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"count": 5,
+"label": "ENEMY RECORDS"
+},
+{
+"at": "s1",
+"recipe": "artifact",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "1. OMRI, MESHA STELE",
+"at": "s1:omri"
+},
+"prop": "stele"
+},
+{
+"at": "s2",
+"recipe": "march",
+"mood": "blood",
+"set": "plain",
+"title": {
+"text": "2. AHAB, 2,000 CHARIOTS",
+"at": "s2:ahab"
+}
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "sad",
+"crown": 1
+}
+],
+"title": {
+"text": "3. JEHU, BLACK OBELISK",
+"at": "s3:jehu"
+},
+"prop": "stele"
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "storm",
+"set": "city",
+"cast": [
+{
+"who": "king",
+"feel": "worried",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "4. HEZEKIAH",
+"at": "s4:hezekiah"
+}
+},
+{
+"at": "s4:like",
+"recipe": "question",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": "king",
+"feel": "sad",
+"crown": 1
+}
+],
+"title": {
+"text": "A BIRD IN A CAGE",
+"at": "s4:cage"
+}
+},
+{
+"at": "s5",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "5. JEHOIACHIN, RATIONS",
+"at": "s5:jehoiachin"
+},
+"prop": "tablet"
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "BRAGGING, NOT HELPING",
+"at": "s6:bragging"
+}
+},
+{
+"at": "s7",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "TAKEN SERIOUSLY",
+"at": "s7:seriously"
+}
+},
+{
+"at": "s8",
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "ALL IN MUSEUMS",
+"at": "s8:museum"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s9",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "OMRI AHAB JEHU HEZEKIAH JEHOIACHIN",
+"at": "s9:records"
+},
+"prop": "stele"
+}
+]
+}

@@ -1,0 +1,12 @@
+# mary-magdalene. Thu Jul 22, 10:00 AM Eastern.
+h1 | The Bible never says Mary Magdalene was a prostitute. | pause .3 | speed .95
+h2 | So where did that idea come from? | pause .45
+s1 | Luke says Jesus drove seven demons out of her, and that she helped support his ministry. | pause .45
+s2 | She stood near the cross. She watched where he was buried. | pause .4
+s3 | And all four Gospels put her at the empty tomb, the first to hear he'd risen. | pause .4
+s4 | Nothing in them calls her a prostitute. | pause .4
+s5 | Around five ninety-one, Pope Gregory the Great preached a sermon that joined three women into one. | pause .45
+s6 | Mary Magdalene, the sinful woman in Luke seven, and Mary of Bethany. | pause .4
+s7 | He called her a sinner. Over time, people read that as a prostitute. | pause .4
+s8 | In nineteen sixty-nine, the Catholic calendar separated them again. | pause .4
+s9 | In twenty sixteen, her day was raised to a feast. She's called the apostle to the apostles. | pause .2 | speed .95

@@ -1,0 +1,271 @@
+{
+"shots": [
+{
+"recipe": "close",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "curl",
+"tunic": "#c8302a",
+"trim": "#e8c860",
+"cloak": "#2a6aa0"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": "THE ROBE"
+},
+{
+"at": "h2",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"count": 4,
+"label": "GARMENTS"
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#c8c0b0",
+"hst": "long",
+"beard": "long",
+"tunic": "#5a3a1a",
+"trim": "#c8a850",
+"age": 1
+},
+"feel": "happy",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "curl",
+"tunic": "#c8302a",
+"trim": "#e8c860",
+"cloak": "#2a6aa0"
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "1. A SPECIAL ROBE",
+"at": "s1:robe"
+}
+},
+{
+"at": "s2",
+"recipe": "shadow",
+"mood": "blood",
+"set": "plain",
+"cast": [
+{
+"who": "man2",
+"feel": "angry"
+}
+],
+"title": {
+"text": "STRIPPED AND SOLD",
+"at": "s2:sell"
+}
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#1a1008",
+"hst": "long",
+"tunic": "#6a1a4a",
+"trim": "#e8c860",
+"long": 1
+},
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "curl",
+"tunic": "#e8e0cc",
+"trim": "#8a7a5a"
+},
+"feel": "scared"
+}
+],
+"title": {
+"text": "2. THE CLOAK",
+"at": "s3:cloak"
+}
+},
+{
+"at": "s4",
+"recipe": "question",
+"mood": "storm",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "curl",
+"tunic": "#e8e0cc",
+"trim": "#8a7a5a"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "PRISON",
+"at": "s4:prison"
+}
+},
+{
+"at": "s5",
+"recipe": "walk",
+"mood": "dawn",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "curl",
+"tunic": "#e8e0cc",
+"trim": "#8a7a5a"
+},
+"feel": "worried"
+},
+{
+"who": "guard0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "3. A CHANGE OF CLOTHES",
+"at": "s5:changes"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s6",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "short",
+"tunic": "#f0ece0",
+"trim": "#e8c860",
+"cloak": "#e8c860"
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "4. FINE LINEN",
+"at": "s6:linen"
+},
+"prop": "ring"
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "USED TO LIE, THEN TO RAISE",
+"at": "s7:raised"
+}
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "short",
+"tunic": "#f0ece0",
+"trim": "#e8c860",
+"cloak": "#e8c860"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "GOD MEANT IT FOR GOOD",
+"at": "s8:good"
+}
+},
+{
+"at": "s9",
+"recipe": "crowd",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "short",
+"tunic": "#f0ece0",
+"trim": "#e8c860",
+"cloak": "#e8c860"
+},
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "ROBE, CLOAK, CHANGE, LINEN",
+"at": "s9:linen"
+},
+"crowdDo": "cheer"
+}
+]
+}

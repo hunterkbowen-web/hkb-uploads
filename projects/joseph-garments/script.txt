@@ -1,0 +1,12 @@
+# joseph-garments. Wed Jul 21, 10:00 AM Eastern.
+h1 | Joseph's story can be told through his clothes. | pause .3 | speed .95
+h2 | Every time he loses a garment, his life turns. | pause .45
+s1 | First, his father gives him a special robe. His brothers hate him for it. | pause .4
+s2 | They strip it off, sell him, and dip the robe in goat's blood. | pause .4
+s3 | Second, in Egypt, Potiphar's wife grabs his cloak. He runs, and leaves it in her hand. | pause .45
+s4 | She uses the cloak to accuse him, and he's thrown in prison. | pause .4
+s5 | Third, Pharaoh calls for him. He shaves, changes his clothes, and stands before the king. | pause .45
+s6 | Fourth, Pharaoh dresses him in fine linen, with a gold chain and his own ring. | pause .4
+s7 | Two garments were used to lie about him. The last one raised him up. | pause .4
+s8 | Years later, he told his brothers, you meant evil against me, but God meant it for good. | pause .45
+s9 | A robe, a cloak, a change and a royal linen. Four turns in one life. | pause .2 | speed .95

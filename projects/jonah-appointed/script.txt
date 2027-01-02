@@ -1,0 +1,12 @@
+# jonah-appointed. Tue Jul 20, 10:00 AM Eastern.
+h1 | Everyone remembers Jonah's fish. | pause .3 | speed .95
+h2 | But the book says God appointed four things, and the fish is only the first. | pause .45
+s1 | One. The Lord appointed a great fish to swallow Jonah. | pause .4
+s2 | Jonah prays, the fish spits him out, and he finally goes to Nineveh. | pause .4
+s3 | Nineveh repents. God spares the city. Jonah is furious. | pause .4
+s4 | Two. God appointed a plant to shade Jonah's head, and Jonah is glad. | pause .4
+s5 | Three. At dawn, God appointed a worm, and the plant withered. | pause .4
+s6 | Four. God appointed a scorching east wind, and Jonah wanted to die. | pause .4
+s7 | Then God asks him, you pity a plant. Should I not pity Nineveh? | pause .4
+s8 | The book ends on that question. We never hear Jonah's answer. | pause .4
+s9 | A fish, a plant, a worm and a wind. All four were lessons for one man. | pause .2 | speed .95

@@ -1,0 +1,12 @@
+# forty. Fri Jul 23, 10:00 AM Eastern.
+h1 | In the Bible, forty keeps showing up right before something new begins. | pause .3 | speed .95
+h2 | Here are six times. | pause .45
+s1 | One. The flood rain fell forty days and forty nights. | pause .4
+s2 | Two. Moses was on Mount Sinai forty days, receiving the law. | pause .4
+s3 | Three. The spies explored Canaan for forty days. | pause .4
+s4 | Four. Israel then wandered in the wilderness forty years. | pause .4
+s5 | Five. Elijah walked forty days and nights to Mount Horeb. | pause .4
+s6 | Six. Jesus fasted forty days in the wilderness before his ministry began. | pause .4
+s7 | Each forty is a time of testing, and each ends with a new start. | pause .4
+s8 | It's also why Lent lasts forty days. | pause .4
+s9 | Flood, Sinai, spies, wilderness, Elijah, Jesus. Six forties, one pattern. | pause .2 | speed .95

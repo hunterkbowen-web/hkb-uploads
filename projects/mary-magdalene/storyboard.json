@@ -1,0 +1,209 @@
+{
+"shots": [
+{
+"recipe": "question",
+"mood": "night",
+"set": "village",
+"cast": [
+{
+"who": "magdalene",
+"feel": "sad"
+}
+],
+"title": "NEVER SAID"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "storm",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "WHERE FROM?",
+"at": "h2:where"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "magdalene",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "SEVEN DEMONS GONE",
+"at": "s1:seven"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "grim",
+"set": "plain",
+"cast": [
+{
+"who": "magdalene",
+"feel": "sad",
+"act": "pray"
+}
+],
+"title": {
+"text": "AT THE CROSS",
+"at": "s2:cross"
+},
+"crowdDo": "pray"
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "dawn",
+"set": "cave",
+"cast": [
+{
+"who": "magdalene",
+"feel": "joy",
+"look": "camera"
+}
+],
+"title": {
+"text": "FIRST AT THE TOMB",
+"at": "s3:tomb"
+}
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "NOT A PROSTITUTE",
+"at": "s4:prostitute"
+},
+"blank": false
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#e8c860",
+"cloak": "#6a1a2a",
+"age": 1
+},
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "GREGORY, 591",
+"at": "s5:gregory"
+}
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "woman0",
+"feel": "calm"
+},
+{
+"who": "woman1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THREE WOMEN, ONE NAME",
+"at": "s6:bethany"
+},
+"style": "walk"
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "SINNER",
+"at": "s7:sinner"
+}
+},
+{
+"at": "s8",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy"
+}
+],
+"title": {
+"text": "SEPARATED, 1969",
+"at": "s8:separated"
+},
+"prop": "book"
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "magdalene",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "APOSTLE TO THE APOSTLES",
+"at": "s9:apostles"
+}
+}
+]
+}

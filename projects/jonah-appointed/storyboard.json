@@ -1,0 +1,290 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "storm",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#5a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a4a6a"
+},
+"feel": "scared"
+}
+],
+"title": "THE FISH",
+"prop": "fish"
+},
+{
+"at": "h2",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"count": 4,
+"label": "THINGS GOD SENT"
+},
+{
+"at": "s1",
+"recipe": "reveal",
+"mood": "night",
+"set": "open",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#5a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a4a6a"
+},
+"feel": "scared"
+}
+],
+"title": {
+"text": "1. A FISH",
+"at": "s1:fish"
+},
+"prop": "fish"
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#5a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a4a6a"
+},
+"feel": "worried"
+},
+{
+"who": "man1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TO NINEVEH",
+"at": "s2:nineveh"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3",
+"recipe": "crowd",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": "king",
+"feel": "sad",
+"act": "pray"
+}
+],
+"title": {
+"text": "NINEVEH REPENTS",
+"at": "s3:repents"
+},
+"crowdDo": "pray"
+},
+{
+"at": "s3:jonah",
+"recipe": "close",
+"mood": "fire",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#5a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a4a6a"
+},
+"feel": "angry",
+"look": "camera"
+}
+],
+"title": {
+"text": "FURIOUS",
+"at": "s3:furious"
+}
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#5a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a4a6a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "2. A PLANT",
+"at": "s4:plant"
+},
+"prop": "leaf"
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#5a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a4a6a"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "3. A WORM",
+"at": "s5:worm"
+}
+},
+{
+"at": "s6",
+"recipe": "rain",
+"mood": "fire",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#5a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a4a6a"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "4. A SCORCHING WIND",
+"at": "s6:wind"
+},
+"thing": "paper"
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#5a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a4a6a"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "SHOULD I NOT PITY?",
+"at": "s7:pity"
+}
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "night",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#5a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a4a6a"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "NO ANSWER",
+"at": "s8:answer"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#5a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a4a6a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "FISH, PLANT, WORM, WIND",
+"at": "s9:wind"
+}
+}
+]
+}
