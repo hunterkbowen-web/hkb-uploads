@@ -1,351 +1,352 @@
 {
-"shots": [
-{
-"recipe": "reveal",
-"mood": "night",
-"set": "room",
-"cast": [
-{
-"who": {
-"skin": "a",
-"hair": "#3a2a1e",
-"hst": "short",
-"beard": "short",
-"tunic": "#26262e",
-"trim": "#f0ece0",
-"cloak": "#1a1a20"
-},
-"feel": "shocked"
-}
-],
-"title": "A WITCH?",
-"prop": "star"
-},
-{
-"at": "h1:save",
-"recipe": "shadow",
-"mood": "blood",
-"set": "city",
-"cast": [
-{
-"who": {
-"skin": "a",
-"hair": "#d8d4cc",
-"hst": "long",
-"tunic": "#4a3a4a",
-"trim": "#8a7a6a",
-"cloak": "#2e2430"
-},
-"feel": "worried"
-}
-],
-"title": {
-"text": "HIS OWN MOTHER",
-"at": "h1:mother"
-}
-},
-{
-"at": "h2",
-"recipe": "close",
-"mood": "grim",
-"set": "cave",
-"cast": [
-{
-"who": {
-"skin": "a",
-"hair": "#d8d4cc",
-"hst": "long",
-"tunic": "#4a3a4a",
-"trim": "#8a7a6a",
-"cloak": "#2e2430"
-},
-"feel": "sad",
-"look": "camera"
-}
-],
-"title": {
-"text": "IN CHAINS",
-"at": "h2:chains"
-}
-},
-{
-"at": "s1",
-"recipe": "page",
-"mood": "lamp",
-"set": "room",
-"cast": [
-{
-"who": {
-"skin": "a",
-"hair": "#3a2a1e",
-"hst": "short",
-"beard": "short",
-"tunic": "#26262e",
-"trim": "#f0ece0",
-"cloak": "#1a1a20"
-},
-"feel": "calm",
-"act": "teach"
-}
-],
-"title": {
-"text": "JOHANNES KEPLER",
-"at": "s1:kepler"
-},
-"blank": false
-},
-{
-"at": "s1:he",
-"recipe": "rain",
-"mood": "night",
-"set": "plain",
-"cast": [
-{
-"who": {
-"skin": "a",
-"hair": "#3a2a1e",
-"hst": "short",
-"beard": "short",
-"tunic": "#26262e",
-"trim": "#f0ece0",
-"cloak": "#1a1a20"
-},
-"feel": "happy"
-}
-],
-"title": {
-"text": "STARS HONOR GOD",
-"at": "s1:honor"
-},
-"thing": "star"
-},
-{
-"at": "s2",
-"recipe": "talk",
-"mood": "fire",
-"set": "village",
-"cast": [
-{
-"who": "woman2",
-"feel": "angry",
-"talk": true,
-"act": "point"
-},
-{
-"who": {
-"skin": "a",
-"hair": "#d8d4cc",
-"hst": "long",
-"tunic": "#4a3a4a",
-"trim": "#8a7a6a",
-"cloak": "#2e2430"
-},
-"feel": "shocked"
-}
-],
-"title": {
-"text": "POISONED?",
-"at": "s2:poisoned"
-}
-},
-{
-"at": "s3",
-"recipe": "crowd",
-"mood": "grim",
-"set": "village",
-"cast": [
-{
-"who": {
-"skin": "a",
-"hair": "#d8d4cc",
-"hst": "long",
-"tunic": "#4a3a4a",
-"trim": "#8a7a6a",
-"cloak": "#2e2430"
-},
-"feel": "worried"
-}
-],
-"title": {
-"text": "RUMORS SPREAD",
-"at": "s3:rumors"
-},
-"crowdDo": "murmur"
-},
-{
-"at": "s4",
-"recipe": "march",
-"mood": "night",
-"set": "village",
-"title": {
-"text": "ARRESTED",
-"at": "s4:arrested"
-}
-},
-{
-"at": "s5",
-"recipe": "walk",
-"mood": "dawn",
-"set": "plain",
-"cast": [
-{
-"who": {
-"skin": "a",
-"hair": "#3a2a1e",
-"hst": "short",
-"beard": "short",
-"tunic": "#26262e",
-"trim": "#f0ece0",
-"cloak": "#1a1a20"
-},
-"feel": "worried"
-}
-],
-"title": {
-"text": "ACROSS GERMANY",
-"at": "s5:germany"
-},
-"style": "hurry",
-"crowd": false
-},
-{
-"at": "s6",
-"recipe": "page",
-"mood": "gold",
-"set": "hall",
-"cast": [
-{
-"who": {
-"skin": "a",
-"hair": "#3a2a1e",
-"hst": "short",
-"beard": "short",
-"tunic": "#26262e",
-"trim": "#f0ece0",
-"cloak": "#1a1a20"
-},
-"feel": "angry",
-"act": "point"
-}
-],
-"title": {
-"text": "ONE CHARGE AT A TIME",
-"at": "s6:charges"
-},
-"blank": false
-},
-{
-"at": "s7",
-"recipe": "shadow",
-"mood": "blood",
-"set": "hall",
-"cast": [
-{
-"who": "man2",
-"feel": "sly"
-}
-],
-"title": {
-"text": "THE TORTURE TOOLS",
-"at": "s7:torture"
-}
-},
-{
-"at": "s8",
-"recipe": "close",
-"mood": "lamp",
-"set": "hall",
-"cast": [
-{
-"who": {
-"skin": "a",
-"hair": "#d8d4cc",
-"hst": "long",
-"tunic": "#4a3a4a",
-"trim": "#8a7a6a",
-"cloak": "#2e2430"
-},
-"feel": "proud",
-"look": "camera"
-}
-],
-"title": {
-"text": "NOTHING TO CONFESS",
-"at": "s8:nothing"
-}
-},
-{
-"at": "s9",
-"recipe": "count",
-"mood": "dawn",
-"set": "village",
-"cast": [
-{
-"who": {
-"skin": "a",
-"hair": "#d8d4cc",
-"hst": "long",
-"tunic": "#4a3a4a",
-"trim": "#8a7a6a",
-"cloak": "#2e2430"
-},
-"feel": "happy"
-}
-],
-"count": 14,
-"label": "MONTHS"
-},
-{
-"at": "s10",
-"recipe": "talk",
-"mood": "lamp",
-"set": "room",
-"cast": [
-{
-"who": {
-"skin": "a",
-"hair": "#3a2a1e",
-"hst": "short",
-"beard": "short",
-"tunic": "#26262e",
-"trim": "#f0ece0",
-"cloak": "#1a1a20"
-},
-"feel": "sad"
-},
-{
-"who": {
-"skin": "a",
-"hair": "#d8d4cc",
-"hst": "long",
-"tunic": "#4a3a4a",
-"trim": "#8a7a6a",
-"cloak": "#2e2430"
-},
-"feel": "calm"
-}
-],
-"title": {
-"text": "SIX MONTHS LEFT",
-"at": "s10:six"
-}
-},
-{
-"at": "s10:her",
-"recipe": "rain",
-"mood": "gold",
-"set": "lab",
-"cast": [
-{
-"who": "modern1",
-"feel": "happy"
-}
-],
-"title": {
-"text": "STILL STEERING SPACECRAFT",
-"at": "s10:spacecraft"
-},
-"thing": "star"
-}
-]
+ "shots": [
+  {
+   "recipe": "reveal",
+   "mood": "night",
+   "set": "room",
+   "cast": [
+    {
+     "who": {
+      "skin": "a",
+      "hair": "#3a2a1e",
+      "hst": "short",
+      "beard": "short",
+      "tunic": "#26262e",
+      "trim": "#f0ece0",
+      "cloak": "#1a1a20"
+     },
+     "feel": "shocked"
+    }
+   ],
+   "title": "A WITCH?",
+   "prop": "star"
+  },
+  {
+   "at": "h1:save",
+   "recipe": "shadow",
+   "mood": "blood",
+   "set": "city",
+   "cast": [
+    {
+     "who": {
+      "skin": "a",
+      "hair": "#d8d4cc",
+      "hst": "long",
+      "tunic": "#4a3a4a",
+      "trim": "#8a7a6a",
+      "cloak": "#2e2430"
+     },
+     "feel": "worried"
+    }
+   ],
+   "title": {
+    "text": "HIS OWN MOTHER",
+    "at": "h1:mother"
+   }
+  },
+  {
+   "at": "h2",
+   "recipe": "close",
+   "mood": "grim",
+   "set": "cave",
+   "cast": [
+    {
+     "who": {
+      "skin": "a",
+      "hair": "#d8d4cc",
+      "hst": "long",
+      "tunic": "#4a3a4a",
+      "trim": "#8a7a6a",
+      "cloak": "#2e2430"
+     },
+     "feel": "sad",
+     "look": "camera"
+    }
+   ],
+   "title": {
+    "text": "IN CHAINS",
+    "at": "h2:chains"
+   }
+  },
+  {
+   "at": "s1",
+   "recipe": "page",
+   "mood": "lamp",
+   "set": "room",
+   "cast": [
+    {
+     "who": {
+      "skin": "a",
+      "hair": "#3a2a1e",
+      "hst": "short",
+      "beard": "short",
+      "tunic": "#26262e",
+      "trim": "#f0ece0",
+      "cloak": "#1a1a20"
+     },
+     "feel": "calm",
+     "act": "teach"
+    }
+   ],
+   "title": {
+    "text": "JOHANNES KEPLER",
+    "at": "s1:kepler"
+   },
+   "blank": false
+  },
+  {
+   "at": "s1:he",
+   "recipe": "rain",
+   "mood": "night",
+   "set": "plain",
+   "cast": [
+    {
+     "who": {
+      "skin": "a",
+      "hair": "#3a2a1e",
+      "hst": "short",
+      "beard": "short",
+      "tunic": "#26262e",
+      "trim": "#f0ece0",
+      "cloak": "#1a1a20"
+     },
+     "feel": "happy"
+    }
+   ],
+   "title": {
+    "text": "STARS HONOR GOD",
+    "at": "s1:honor"
+   },
+   "thing": "star"
+  },
+  {
+   "at": "s2",
+   "recipe": "talk",
+   "mood": "fire",
+   "set": "village",
+   "cast": [
+    {
+     "who": "woman2",
+     "feel": "angry",
+     "talk": true,
+     "act": "point"
+    },
+    {
+     "who": {
+      "skin": "a",
+      "hair": "#d8d4cc",
+      "hst": "long",
+      "tunic": "#4a3a4a",
+      "trim": "#8a7a6a",
+      "cloak": "#2e2430"
+     },
+     "feel": "shocked"
+    }
+   ],
+   "title": {
+    "text": "POISONED?",
+    "at": "s2:poisoned"
+   }
+  },
+  {
+   "at": "s3",
+   "recipe": "crowd",
+   "mood": "grim",
+   "set": "village",
+   "cast": [
+    {
+     "who": {
+      "skin": "a",
+      "hair": "#d8d4cc",
+      "hst": "long",
+      "tunic": "#4a3a4a",
+      "trim": "#8a7a6a",
+      "cloak": "#2e2430"
+     },
+     "feel": "worried"
+    }
+   ],
+   "title": {
+    "text": "RUMORS SPREAD",
+    "at": "s3:rumors"
+   },
+   "crowdDo": "murmur"
+  },
+  {
+   "at": "s4",
+   "recipe": "march",
+   "mood": "night",
+   "set": "village",
+   "title": {
+    "text": "ARRESTED",
+    "at": "s4:arrested"
+   }
+  },
+  {
+   "at": "s5",
+   "recipe": "walk",
+   "mood": "dawn",
+   "set": "plain",
+   "cast": [
+    {
+     "who": {
+      "skin": "a",
+      "hair": "#3a2a1e",
+      "hst": "short",
+      "beard": "short",
+      "tunic": "#26262e",
+      "trim": "#f0ece0",
+      "cloak": "#1a1a20"
+     },
+     "feel": "worried"
+    }
+   ],
+   "title": {
+    "text": "ACROSS GERMANY",
+    "at": "s5:germany"
+   },
+   "style": "hurry",
+   "crowd": false
+  },
+  {
+   "at": "s6",
+   "recipe": "page",
+   "mood": "gold",
+   "set": "hall",
+   "cast": [
+    {
+     "who": {
+      "skin": "a",
+      "hair": "#3a2a1e",
+      "hst": "short",
+      "beard": "short",
+      "tunic": "#26262e",
+      "trim": "#f0ece0",
+      "cloak": "#1a1a20"
+     },
+     "feel": "angry",
+     "act": "point"
+    }
+   ],
+   "title": {
+    "text": "ONE CHARGE AT A TIME",
+    "at": "s6:charges"
+   },
+   "blank": false
+  },
+  {
+   "at": "s7",
+   "recipe": "shadow",
+   "mood": "blood",
+   "set": "hall",
+   "cast": [
+    {
+     "who": "man2",
+     "feel": "sly"
+    }
+   ],
+   "title": {
+    "text": "THE TORTURE TOOLS",
+    "at": "s7:torture"
+   },
+   "loom": true
+  },
+  {
+   "at": "s8",
+   "recipe": "close",
+   "mood": "lamp",
+   "set": "hall",
+   "cast": [
+    {
+     "who": {
+      "skin": "a",
+      "hair": "#d8d4cc",
+      "hst": "long",
+      "tunic": "#4a3a4a",
+      "trim": "#8a7a6a",
+      "cloak": "#2e2430"
+     },
+     "feel": "proud",
+     "look": "camera"
+    }
+   ],
+   "title": {
+    "text": "NOTHING TO CONFESS",
+    "at": "s8:nothing"
+   }
+  },
+  {
+   "at": "s9",
+   "recipe": "count",
+   "mood": "dawn",
+   "set": "village",
+   "cast": [
+    {
+     "who": {
+      "skin": "a",
+      "hair": "#d8d4cc",
+      "hst": "long",
+      "tunic": "#4a3a4a",
+      "trim": "#8a7a6a",
+      "cloak": "#2e2430"
+     },
+     "feel": "happy"
+    }
+   ],
+   "count": 14,
+   "label": "MONTHS"
+  },
+  {
+   "at": "s10",
+   "recipe": "talk",
+   "mood": "lamp",
+   "set": "room",
+   "cast": [
+    {
+     "who": {
+      "skin": "a",
+      "hair": "#3a2a1e",
+      "hst": "short",
+      "beard": "short",
+      "tunic": "#26262e",
+      "trim": "#f0ece0",
+      "cloak": "#1a1a20"
+     },
+     "feel": "sad"
+    },
+    {
+     "who": {
+      "skin": "a",
+      "hair": "#d8d4cc",
+      "hst": "long",
+      "tunic": "#4a3a4a",
+      "trim": "#8a7a6a",
+      "cloak": "#2e2430"
+     },
+     "feel": "calm"
+    }
+   ],
+   "title": {
+    "text": "SIX MONTHS LEFT",
+    "at": "s10:six"
+   }
+  },
+  {
+   "at": "s10:her",
+   "recipe": "rain",
+   "mood": "gold",
+   "set": "lab",
+   "cast": [
+    {
+     "who": "modern1",
+     "feel": "happy"
+    }
+   ],
+   "title": {
+    "text": "STILL STEERING SPACECRAFT",
+    "at": "s10:spacecraft"
+   },
+   "thing": "star"
+  }
+ ]
 }

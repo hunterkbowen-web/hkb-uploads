@@ -1,738 +1,739 @@
 {
-"format": "long",
-"shots": [
-{
-"recipe": "walk",
-"mood": "dawn",
-"set": "city",
-"cast": [
-{
-"who": "modern1",
-"feel": "happy"
-},
-{
-"who": "kid0",
-"feel": "happy"
-}
-],
-"title": "1. JESUS'S JERUSALEM",
-"style": "walk",
-"crowd": false
-},
-{
-"at": "a2",
-"recipe": "shadow",
-"mood": "fire",
-"set": "city",
-"cast": [
-{
-"who": "elder1",
-"feel": "sad"
-}
-],
-"title": {
-"text": "MOSTLY GONE",
-"at": "a2:gone"
-}
-},
-{
-"at": "a2:but",
-"recipe": "reveal",
-"mood": "gold",
-"set": "lab",
-"cast": [
-{
-"who": "scholar",
-"feel": "happy"
-}
-],
-"title": {
-"text": "MORE THAN YOU'D THINK",
-"at": "a2:expect"
-},
-"prop": "chest"
-},
-{
-"at": "a3",
-"recipe": "question",
-"mood": "day",
-"set": "lab",
-"cast": [
-{
-"who": "modern0",
-"feel": "sly"
-}
-],
-"title": {
-"text": "PLACE BY PLACE",
-"at": "a3:place:2"
-}
-},
-{
-"at": "b1",
-"recipe": "crowd",
-"mood": "gold",
-"set": "temple",
-"cast": [
-{
-"who": "king",
-"feel": "proud",
-"act": "open"
-}
-],
-"title": "2. THE TEMPLE MOUNT",
-"crowdDo": "murmur"
-},
-{
-"at": "b1:by",
-"recipe": "close",
-"mood": "day",
-"set": "temple",
-"cast": [
-{
-"who": "king",
-"feel": "proud",
-"look": "camera"
-}
-],
-"title": {
-"text": "HEROD THE GREAT",
-"at": "b1:great"
-}
-},
-{
-"at": "b2",
-"recipe": "rain",
-"mood": "day",
-"set": "city",
-"cast": [
-{
-"who": "modern2",
-"feel": "shocked"
-}
-],
-"title": {
-"text": "HUNDREDS OF TONS",
-"at": "b2:tons"
-},
-"thing": "star"
-},
-{
-"at": "b2:the",
-"recipe": "walk",
-"mood": "dawn",
-"set": "city",
-"cast": [
-{
-"who": "modern1",
-"feel": "calm"
-},
-{
-"who": "modern3",
-"feel": "calm"
-}
-],
-"title": {
-"text": "THE WESTERN WALL",
-"at": "b2:western"
-},
-"style": "solemn",
-"crowd": false
-},
-{
-"at": "b3",
-"recipe": "reveal",
-"mood": "lamp",
-"set": "lab",
-"cast": [
-{
-"who": "scholar",
-"feel": "shocked"
-}
-],
-"title": {
-"text": "1871",
-"at": "b3:seventy-one"
-},
-"prop": "book"
-},
-{
-"at": "b3:no",
-"recipe": "page",
-"mood": "lamp",
-"set": "temple",
-"cast": [
-{
-"who": "guard1",
-"feel": "angry",
-"act": "stop"
-}
-],
-"title": {
-"text": "NO FOREIGNERS",
-"at": "b3:foreigner"
-},
-"blank": false
-},
-{
-"at": "b4",
-"recipe": "shadow",
-"mood": "blood",
-"set": "temple",
-"cast": [
-{
-"who": "guard0",
-"feel": "sly"
-}
-],
-"title": {
-"text": "THE DEATH THAT FOLLOWS",
-"at": "b4:death"
-}
-},
-{
-"at": "c1",
-"recipe": "rain",
-"mood": "day",
-"set": "city",
-"cast": [
-{
-"who": "kid1",
-"feel": "happy"
-}
-],
-"title": "3. TWO POOLS",
-"thing": "star"
-},
-{
-"at": "c2",
-"recipe": "page",
-"mood": "lamp",
-"set": "room",
-"cast": [
-{
-"who": "elder2",
-"feel": "calm",
-"act": "teach"
-}
-],
-"title": {
-"text": "JOHN 5",
-"at": "c2:bethesda"
-},
-"blank": false
-},
-{
-"at": "c2:excavations",
-"recipe": "close",
-"mood": "day",
-"set": "city",
-"cast": [
-{
-"who": "modern0",
-"feel": "shocked",
-"look": "camera"
-}
-],
-"title": {
-"text": "TWO POOLS",
-"at": "c2:pools"
-}
-},
-{
-"at": "c3",
-"recipe": "count",
-"mood": "dawn",
-"set": "city",
-"cast": [
-{
-"who": "modern1",
-"feel": "calm"
-}
-],
-"count": 2004,
-"label": "AD"
-},
-{
-"at": "c3:found",
-"recipe": "reveal",
-"mood": "gold",
-"set": "city",
-"cast": [
-{
-"who": "modern2",
-"feel": "shocked"
-}
-],
-"title": {
-"text": "THE POOL OF SILOAM",
-"at": "c3:siloam"
-},
-"prop": "lamp"
-},
-{
-"at": "c3:where",
-"recipe": "walk",
-"mood": "day",
-"set": "city",
-"cast": [
-{
-"who": "man2",
-"feel": "joy"
-}
-],
-"title": {
-"text": "HE COULD SEE",
-"at": "c3:see"
-},
-"style": "walk",
-"crowd": false
-},
-{
-"at": "d1",
-"recipe": "talk",
-"mood": "lamp",
-"set": "hall",
-"cast": [
-{
-"who": "elder0",
-"feel": "angry",
-"talk": true,
-"act": "point"
-},
-{
-"who": "jesus",
-"feel": "calm"
-}
-],
-"title": "4. THE HIGH PRIEST"
-},
-{
-"at": "d2",
-"recipe": "count",
-"mood": "day",
-"set": "plain",
-"cast": [
-{
-"who": "modern3",
-"feel": "calm"
-}
-],
-"count": 1990,
-"label": "AD"
-},
-{
-"at": "d2:broke",
-"recipe": "shadow",
-"mood": "night",
-"set": "cave",
-"cast": [
-{
-"who": "modern0",
-"feel": "scared"
-}
-],
-"title": {
-"text": "A BURIAL CAVE",
-"at": "d2:cave"
-}
-},
-{
-"at": "d3",
-"recipe": "reveal",
-"mood": "lamp",
-"set": "cave",
-"cast": [
-{
-"who": "modern0",
-"feel": "shocked"
-}
-],
-"title": {
-"text": "SON OF CAIAPHAS",
-"at": "d3:caiaphas"
-},
-"prop": "chest"
-},
-{
-"at": "d3:many",
-"recipe": "question",
-"mood": "day",
-"set": "lab",
-"cast": [
-{
-"who": "scholar",
-"feel": "worried"
-}
-],
-"title": {
-"text": "HIS BONES?",
-"at": "d3:bones"
-}
-},
-{
-"at": "d4",
-"recipe": "crowd",
-"mood": "gold",
-"set": "city",
-"cast": [
-{
-"who": "elder1",
-"feel": "proud",
-"act": "open"
-}
-],
-"title": {
-"text": "THE UPPER CITY",
-"at": "d4:upper"
-},
-"crowdDo": "murmur"
-},
-{
-"at": "d4:excavators",
-"recipe": "march",
-"mood": "fire",
-"set": "city",
-"title": {
-"text": "BURNED BY ROME",
-"at": "d4:romans"
-}
-},
-{
-"at": "e1",
-"recipe": "walk",
-"mood": "dawn",
-"set": "rome",
-"cast": [
-{
-"who": "pilate",
-"feel": "calm"
-},
-{
-"who": "soldier0",
-"feel": "calm"
-}
-],
-"title": "5. THE GOVERNOR",
-"style": "solemn",
-"crowd": false
-},
-{
-"at": "e1:came",
-"recipe": "crowd",
-"mood": "day",
-"set": "city",
-"cast": [
-{
-"who": "pilate",
-"feel": "sly",
-"act": "open"
-}
-],
-"title": {
-"text": "FOR THE FEASTS",
-"at": "e1:feasts"
-},
-"crowdDo": "murmur"
-},
-{
-"at": "e2",
-"recipe": "count",
-"mood": "lamp",
-"set": "lab",
-"cast": [
-{
-"who": "scholar",
-"feel": "calm"
-}
-],
-"count": 1961,
-"label": "AD"
-},
-{
-"at": "e2:found",
-"recipe": "reveal",
-"mood": "gold",
-"set": "lab",
-"cast": [
-{
-"who": "scholar",
-"feel": "shocked"
-}
-],
-"title": {
-"text": "PREFECT OF JUDEA",
-"at": "e2:judea"
-},
-"prop": "book"
-},
-{
-"at": "e3",
-"recipe": "talk",
-"mood": "day",
-"set": "lab",
-"cast": [
-{
-"who": "scholar",
-"feel": "calm",
-"talk": true,
-"act": "point"
-},
-{
-"who": "modern1",
-"feel": "calm"
-}
-],
-"title": {
-"text": "HEROD'S PALACE",
-"at": "e3:palace"
-}
-},
-{
-"at": "e3:not",
-"recipe": "walk",
-"mood": "lamp",
-"set": "city",
-"cast": [
-{
-"who": "man0",
-"feel": "calm"
-},
-{
-"who": "woman0",
-"feel": "calm"
-}
-],
-"title": {
-"text": "THE WAY OF THE CROSS",
-"at": "e3:cross"
-},
-"style": "solemn",
-"crowd": false
-},
-{
-"at": "f1",
-"recipe": "walk",
-"mood": "dawn",
-"set": "garden",
-"cast": [
-{
-"who": "disciple0",
-"feel": "calm"
-},
-{
-"who": "disciple1",
-"feel": "calm"
-}
-],
-"title": "6. GETHSEMANE",
-"style": "walk",
-"crowd": false
-},
-{
-"at": "f2",
-"recipe": "close",
-"mood": "gold",
-"set": "garden",
-"cast": [
-{
-"who": "man1",
-"feel": "happy",
-"look": "camera"
-}
-],
-"title": {
-"text": "OIL PRESS",
-"at": "f2:press"
-}
-},
-{
-"at": "f2:some",
-"recipe": "question",
-"mood": "day",
-"set": "garden",
-"cast": [
-{
-"who": "scholar",
-"feel": "sly"
-}
-],
-"title": {
-"text": "THAT OLD?",
-"at": "f2:time"
-}
-},
-{
-"at": "g1",
-"recipe": "shadow",
-"mood": "grim",
-"set": "plain",
-"cast": [
-{
-"who": "woman1",
-"feel": "sad"
-}
-],
-"title": "7. GOLGOTHA"
-},
-{
-"at": "g1:the",
-"recipe": "walk",
-"mood": "dawn",
-"set": "garden",
-"cast": [
-{
-"who": "magdalene",
-"feel": "sad"
-},
-{
-"who": "woman0",
-"feel": "sad"
-}
-],
-"title": {
-"text": "OUTSIDE THE CITY",
-"at": "g1:city"
-},
-"style": "solemn",
-"crowd": false
-},
-{
-"at": "g2",
-"recipe": "crowd",
-"mood": "gold",
-"set": "temple",
-"cast": [
-{
-"who": "bishop",
-"feel": "proud",
-"act": "bless"
-}
-],
-"title": {
-"text": "CONSTANTINE",
-"at": "g2:constantine's"
-},
-"crowdDo": "cheer"
-},
-{
-"at": "g2:and",
-"recipe": "close",
-"mood": "lamp",
-"set": "temple",
-"cast": [
-{
-"who": "monk",
-"feel": "calm",
-"look": "camera"
-}
-],
-"title": {
-"text": "THE HOLY SEPULCHRE",
-"at": "g2:sepulchre"
-}
-},
-{
-"at": "g3",
-"recipe": "reveal",
-"mood": "lamp",
-"set": "cave",
-"cast": [
-{
-"who": "modern2",
-"feel": "shocked"
-}
-],
-"title": {
-"text": "ROCK-CUT TOMBS",
-"at": "g3:tombs"
-},
-"prop": "lamp"
-},
-{
-"at": "g3:which",
-"recipe": "talk",
-"mood": "day",
-"set": "lab",
-"cast": [
-{
-"who": "scholar",
-"feel": "calm",
-"talk": true,
-"act": "point"
-},
-{
-"who": "modern0",
-"feel": "calm"
-}
-],
-"title": {
-"text": "OUTSIDE THE WALLS",
-"at": "g3:walls"
-}
-},
-{
-"at": "g4",
-"recipe": "question",
-"mood": "lamp",
-"set": "lab",
-"cast": [
-{
-"who": "scholar",
-"feel": "worried"
-}
-],
-"title": {
-"text": "CAN'T BE PROVEN",
-"at": "g4:proven"
-}
-},
-{
-"at": "h1",
-"recipe": "march",
-"mood": "blood",
-"set": "city",
-"title": "8. WHAT'S LEFT"
-},
-{
-"at": "h2",
-"recipe": "walk",
-"mood": "gold",
-"set": "city",
-"cast": [
-{
-"who": "modern1",
-"feel": "happy"
-},
-{
-"who": "kid0",
-"feel": "happy"
-}
-],
-"title": {
-"text": "IT FITS",
-"at": "h2:describe"
-},
-"style": "walk",
-"crowd": false
-},
-{
-"at": "h3",
-"recipe": "crowd",
-"mood": "dawn",
-"set": "city",
-"cast": [
-{
-"who": "modern2",
-"feel": "happy",
-"act": "open"
-}
-],
-"title": {
-"text": "WHERE WOULD YOU GO?",
-"at": "h3:person"
-},
-"crowdDo": "cheer"
-}
-]
+ "format": "long",
+ "shots": [
+  {
+   "recipe": "walk",
+   "mood": "dawn",
+   "set": "city",
+   "cast": [
+    {
+     "who": "modern1",
+     "feel": "happy"
+    },
+    {
+     "who": "kid0",
+     "feel": "happy"
+    }
+   ],
+   "title": "1. JESUS'S JERUSALEM",
+   "style": "walk",
+   "crowd": false
+  },
+  {
+   "at": "a2",
+   "recipe": "shadow",
+   "mood": "fire",
+   "set": "city",
+   "cast": [
+    {
+     "who": "elder1",
+     "feel": "sad"
+    }
+   ],
+   "title": {
+    "text": "MOSTLY GONE",
+    "at": "a2:gone"
+   }
+  },
+  {
+   "at": "a2:but",
+   "recipe": "reveal",
+   "mood": "gold",
+   "set": "lab",
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "happy"
+    }
+   ],
+   "title": {
+    "text": "MORE THAN YOU'D THINK",
+    "at": "a2:expect"
+   },
+   "prop": "chest"
+  },
+  {
+   "at": "a3",
+   "recipe": "question",
+   "mood": "day",
+   "set": "lab",
+   "cast": [
+    {
+     "who": "modern0",
+     "feel": "sly"
+    }
+   ],
+   "title": {
+    "text": "PLACE BY PLACE",
+    "at": "a3:place:2"
+   }
+  },
+  {
+   "at": "b1",
+   "recipe": "crowd",
+   "mood": "gold",
+   "set": "temple",
+   "cast": [
+    {
+     "who": "king",
+     "feel": "proud",
+     "act": "open"
+    }
+   ],
+   "title": "2. THE TEMPLE MOUNT",
+   "crowdDo": "murmur"
+  },
+  {
+   "at": "b1:by",
+   "recipe": "close",
+   "mood": "day",
+   "set": "temple",
+   "cast": [
+    {
+     "who": "king",
+     "feel": "proud",
+     "look": "camera"
+    }
+   ],
+   "title": {
+    "text": "HEROD THE GREAT",
+    "at": "b1:great"
+   }
+  },
+  {
+   "at": "b2",
+   "recipe": "rain",
+   "mood": "day",
+   "set": "city",
+   "cast": [
+    {
+     "who": "modern2",
+     "feel": "shocked"
+    }
+   ],
+   "title": {
+    "text": "HUNDREDS OF TONS",
+    "at": "b2:tons"
+   },
+   "thing": "star"
+  },
+  {
+   "at": "b2:the",
+   "recipe": "walk",
+   "mood": "dawn",
+   "set": "city",
+   "cast": [
+    {
+     "who": "modern1",
+     "feel": "calm"
+    },
+    {
+     "who": "modern3",
+     "feel": "calm"
+    }
+   ],
+   "title": {
+    "text": "THE WESTERN WALL",
+    "at": "b2:western"
+   },
+   "style": "solemn",
+   "crowd": false
+  },
+  {
+   "at": "b3",
+   "recipe": "reveal",
+   "mood": "lamp",
+   "set": "lab",
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "shocked"
+    }
+   ],
+   "title": {
+    "text": "1871",
+    "at": "b3:seventy-one"
+   },
+   "prop": "book"
+  },
+  {
+   "at": "b3:no",
+   "recipe": "page",
+   "mood": "lamp",
+   "set": "temple",
+   "cast": [
+    {
+     "who": "guard1",
+     "feel": "angry",
+     "act": "stop"
+    }
+   ],
+   "title": {
+    "text": "NO FOREIGNERS",
+    "at": "b3:foreigner"
+   },
+   "blank": false
+  },
+  {
+   "at": "b4",
+   "recipe": "shadow",
+   "mood": "blood",
+   "set": "temple",
+   "cast": [
+    {
+     "who": "guard0",
+     "feel": "sly"
+    }
+   ],
+   "title": {
+    "text": "THE DEATH THAT FOLLOWS",
+    "at": "b4:death"
+   },
+   "loom": true
+  },
+  {
+   "at": "c1",
+   "recipe": "rain",
+   "mood": "day",
+   "set": "city",
+   "cast": [
+    {
+     "who": "kid1",
+     "feel": "happy"
+    }
+   ],
+   "title": "3. TWO POOLS",
+   "thing": "star"
+  },
+  {
+   "at": "c2",
+   "recipe": "page",
+   "mood": "lamp",
+   "set": "room",
+   "cast": [
+    {
+     "who": "elder2",
+     "feel": "calm",
+     "act": "teach"
+    }
+   ],
+   "title": {
+    "text": "JOHN 5",
+    "at": "c2:bethesda"
+   },
+   "blank": false
+  },
+  {
+   "at": "c2:excavations",
+   "recipe": "close",
+   "mood": "day",
+   "set": "city",
+   "cast": [
+    {
+     "who": "modern0",
+     "feel": "shocked",
+     "look": "camera"
+    }
+   ],
+   "title": {
+    "text": "TWO POOLS",
+    "at": "c2:pools"
+   }
+  },
+  {
+   "at": "c3",
+   "recipe": "count",
+   "mood": "dawn",
+   "set": "city",
+   "cast": [
+    {
+     "who": "modern1",
+     "feel": "calm"
+    }
+   ],
+   "count": 2004,
+   "label": "AD"
+  },
+  {
+   "at": "c3:found",
+   "recipe": "reveal",
+   "mood": "gold",
+   "set": "city",
+   "cast": [
+    {
+     "who": "modern2",
+     "feel": "shocked"
+    }
+   ],
+   "title": {
+    "text": "THE POOL OF SILOAM",
+    "at": "c3:siloam"
+   },
+   "prop": "lamp"
+  },
+  {
+   "at": "c3:where",
+   "recipe": "walk",
+   "mood": "day",
+   "set": "city",
+   "cast": [
+    {
+     "who": "man2",
+     "feel": "joy"
+    }
+   ],
+   "title": {
+    "text": "HE COULD SEE",
+    "at": "c3:see"
+   },
+   "style": "walk",
+   "crowd": false
+  },
+  {
+   "at": "d1",
+   "recipe": "talk",
+   "mood": "lamp",
+   "set": "hall",
+   "cast": [
+    {
+     "who": "elder0",
+     "feel": "angry",
+     "talk": true,
+     "act": "point"
+    },
+    {
+     "who": "jesus",
+     "feel": "calm"
+    }
+   ],
+   "title": "4. THE HIGH PRIEST"
+  },
+  {
+   "at": "d2",
+   "recipe": "count",
+   "mood": "day",
+   "set": "plain",
+   "cast": [
+    {
+     "who": "modern3",
+     "feel": "calm"
+    }
+   ],
+   "count": 1990,
+   "label": "AD"
+  },
+  {
+   "at": "d2:broke",
+   "recipe": "shadow",
+   "mood": "night",
+   "set": "cave",
+   "cast": [
+    {
+     "who": "modern0",
+     "feel": "scared"
+    }
+   ],
+   "title": {
+    "text": "A BURIAL CAVE",
+    "at": "d2:cave"
+   }
+  },
+  {
+   "at": "d3",
+   "recipe": "reveal",
+   "mood": "lamp",
+   "set": "cave",
+   "cast": [
+    {
+     "who": "modern0",
+     "feel": "shocked"
+    }
+   ],
+   "title": {
+    "text": "SON OF CAIAPHAS",
+    "at": "d3:caiaphas"
+   },
+   "prop": "chest"
+  },
+  {
+   "at": "d3:many",
+   "recipe": "question",
+   "mood": "day",
+   "set": "lab",
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "worried"
+    }
+   ],
+   "title": {
+    "text": "HIS BONES?",
+    "at": "d3:bones"
+   }
+  },
+  {
+   "at": "d4",
+   "recipe": "crowd",
+   "mood": "gold",
+   "set": "city",
+   "cast": [
+    {
+     "who": "elder1",
+     "feel": "proud",
+     "act": "open"
+    }
+   ],
+   "title": {
+    "text": "THE UPPER CITY",
+    "at": "d4:upper"
+   },
+   "crowdDo": "murmur"
+  },
+  {
+   "at": "d4:excavators",
+   "recipe": "march",
+   "mood": "fire",
+   "set": "city",
+   "title": {
+    "text": "BURNED BY ROME",
+    "at": "d4:romans"
+   }
+  },
+  {
+   "at": "e1",
+   "recipe": "walk",
+   "mood": "dawn",
+   "set": "rome",
+   "cast": [
+    {
+     "who": "pilate",
+     "feel": "calm"
+    },
+    {
+     "who": "soldier0",
+     "feel": "calm"
+    }
+   ],
+   "title": "5. THE GOVERNOR",
+   "style": "solemn",
+   "crowd": false
+  },
+  {
+   "at": "e1:came",
+   "recipe": "crowd",
+   "mood": "day",
+   "set": "city",
+   "cast": [
+    {
+     "who": "pilate",
+     "feel": "sly",
+     "act": "open"
+    }
+   ],
+   "title": {
+    "text": "FOR THE FEASTS",
+    "at": "e1:feasts"
+   },
+   "crowdDo": "murmur"
+  },
+  {
+   "at": "e2",
+   "recipe": "count",
+   "mood": "lamp",
+   "set": "lab",
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "calm"
+    }
+   ],
+   "count": 1961,
+   "label": "AD"
+  },
+  {
+   "at": "e2:found",
+   "recipe": "reveal",
+   "mood": "gold",
+   "set": "lab",
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "shocked"
+    }
+   ],
+   "title": {
+    "text": "PREFECT OF JUDEA",
+    "at": "e2:judea"
+   },
+   "prop": "book"
+  },
+  {
+   "at": "e3",
+   "recipe": "talk",
+   "mood": "day",
+   "set": "lab",
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "calm",
+     "talk": true,
+     "act": "point"
+    },
+    {
+     "who": "modern1",
+     "feel": "calm"
+    }
+   ],
+   "title": {
+    "text": "HEROD'S PALACE",
+    "at": "e3:palace"
+   }
+  },
+  {
+   "at": "e3:not",
+   "recipe": "walk",
+   "mood": "lamp",
+   "set": "city",
+   "cast": [
+    {
+     "who": "man0",
+     "feel": "calm"
+    },
+    {
+     "who": "woman0",
+     "feel": "calm"
+    }
+   ],
+   "title": {
+    "text": "THE WAY OF THE CROSS",
+    "at": "e3:cross"
+   },
+   "style": "solemn",
+   "crowd": false
+  },
+  {
+   "at": "f1",
+   "recipe": "walk",
+   "mood": "dawn",
+   "set": "garden",
+   "cast": [
+    {
+     "who": "disciple0",
+     "feel": "calm"
+    },
+    {
+     "who": "disciple1",
+     "feel": "calm"
+    }
+   ],
+   "title": "6. GETHSEMANE",
+   "style": "walk",
+   "crowd": false
+  },
+  {
+   "at": "f2",
+   "recipe": "close",
+   "mood": "gold",
+   "set": "garden",
+   "cast": [
+    {
+     "who": "man1",
+     "feel": "happy",
+     "look": "camera"
+    }
+   ],
+   "title": {
+    "text": "OIL PRESS",
+    "at": "f2:press"
+   }
+  },
+  {
+   "at": "f2:some",
+   "recipe": "question",
+   "mood": "day",
+   "set": "garden",
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "sly"
+    }
+   ],
+   "title": {
+    "text": "THAT OLD?",
+    "at": "f2:time"
+   }
+  },
+  {
+   "at": "g1",
+   "recipe": "shadow",
+   "mood": "grim",
+   "set": "plain",
+   "cast": [
+    {
+     "who": "woman1",
+     "feel": "sad"
+    }
+   ],
+   "title": "7. GOLGOTHA"
+  },
+  {
+   "at": "g1:the",
+   "recipe": "walk",
+   "mood": "dawn",
+   "set": "garden",
+   "cast": [
+    {
+     "who": "magdalene",
+     "feel": "sad"
+    },
+    {
+     "who": "woman0",
+     "feel": "sad"
+    }
+   ],
+   "title": {
+    "text": "OUTSIDE THE CITY",
+    "at": "g1:city"
+   },
+   "style": "solemn",
+   "crowd": false
+  },
+  {
+   "at": "g2",
+   "recipe": "crowd",
+   "mood": "gold",
+   "set": "temple",
+   "cast": [
+    {
+     "who": "bishop",
+     "feel": "proud",
+     "act": "bless"
+    }
+   ],
+   "title": {
+    "text": "CONSTANTINE",
+    "at": "g2:constantine's"
+   },
+   "crowdDo": "cheer"
+  },
+  {
+   "at": "g2:and",
+   "recipe": "close",
+   "mood": "lamp",
+   "set": "temple",
+   "cast": [
+    {
+     "who": "monk",
+     "feel": "calm",
+     "look": "camera"
+    }
+   ],
+   "title": {
+    "text": "THE HOLY SEPULCHRE",
+    "at": "g2:sepulchre"
+   }
+  },
+  {
+   "at": "g3",
+   "recipe": "reveal",
+   "mood": "lamp",
+   "set": "cave",
+   "cast": [
+    {
+     "who": "modern2",
+     "feel": "shocked"
+    }
+   ],
+   "title": {
+    "text": "ROCK-CUT TOMBS",
+    "at": "g3:tombs"
+   },
+   "prop": "lamp"
+  },
+  {
+   "at": "g3:which",
+   "recipe": "talk",
+   "mood": "day",
+   "set": "lab",
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "calm",
+     "talk": true,
+     "act": "point"
+    },
+    {
+     "who": "modern0",
+     "feel": "calm"
+    }
+   ],
+   "title": {
+    "text": "OUTSIDE THE WALLS",
+    "at": "g3:walls"
+   }
+  },
+  {
+   "at": "g4",
+   "recipe": "question",
+   "mood": "lamp",
+   "set": "lab",
+   "cast": [
+    {
+     "who": "scholar",
+     "feel": "worried"
+    }
+   ],
+   "title": {
+    "text": "CAN'T BE PROVEN",
+    "at": "g4:proven"
+   }
+  },
+  {
+   "at": "h1",
+   "recipe": "march",
+   "mood": "blood",
+   "set": "city",
+   "title": "8. WHAT'S LEFT"
+  },
+  {
+   "at": "h2",
+   "recipe": "walk",
+   "mood": "gold",
+   "set": "city",
+   "cast": [
+    {
+     "who": "modern1",
+     "feel": "happy"
+    },
+    {
+     "who": "kid0",
+     "feel": "happy"
+    }
+   ],
+   "title": {
+    "text": "IT FITS",
+    "at": "h2:describe"
+   },
+   "style": "walk",
+   "crowd": false
+  },
+  {
+   "at": "h3",
+   "recipe": "crowd",
+   "mood": "dawn",
+   "set": "city",
+   "cast": [
+    {
+     "who": "modern2",
+     "feel": "happy",
+     "act": "open"
+    }
+   ],
+   "title": {
+    "text": "WHERE WOULD YOU GO?",
+    "at": "h3:person"
+   },
+   "crowdDo": "cheer"
+  }
+ ]
 }
