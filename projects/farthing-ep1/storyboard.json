@@ -51,7 +51,7 @@
 "text": "JUST ONE MORE"
 },
 "len0": 2.6,
-"len1": 6.0,
+"len1": 4.5,
 "grow": "s2",
 "gdur": 1.3,
 "hop": "s2:more",
@@ -124,8 +124,8 @@
 "title": {
 "text": "NUMBERED?"
 },
-"len0": 6.0,
-"len1": 6.0,
+"len0": 4.5,
+"len1": 4.5,
 "cam": "wide",
 "look": [
 0.4,
@@ -229,7 +229,7 @@
 "text": "#50 CAN WAIT"
 },
 "feel": "calm",
-"len0": 6.0,
+"len0": 4.5,
 "len1": 0.3,
 "grow": "s11",
 "gdur": 1.2,
