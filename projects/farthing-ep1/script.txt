@@ -22,7 +22,7 @@ s8 | So do not be afraid; you are worth more than many sparrows. | pause .55
 # N
 s9 | Jesus said this to His twelve disciples, as He sent them out into danger. | pause .3
 # N
-s10 | In the market, two sparrows cost one small copper coin. In Luke, it's five for two, and not one of them is forgotten by God. | pause .45
+s10 | In Matthew, two sparrows sell for one small copper coin. In Luke, five sell for two coins, and not one of them is forgotten by God. | pause .45
 # F
 s11 | Worry number fifty can wait. | pause .4
 # N
