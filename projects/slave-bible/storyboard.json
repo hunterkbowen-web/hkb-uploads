@@ -51,7 +51,6 @@
 "skin": "f",
 "hair": "#1a1410",
 "hst": "curl",
-"beard": "none",
 "tunic": "#a8946a",
 "trim": "#5a4a2a"
 },
@@ -117,9 +116,9 @@
 {
 "who": {
 "skin": "e",
+"long": 1,
 "hair": "#1a1410",
 "hst": "long",
-"beard": "none",
 "tunic": "#8a6a4a",
 "trim": "#5a4a2a"
 },
@@ -160,7 +159,6 @@
 "skin": "f",
 "hair": "#1a1410",
 "hst": "curl",
-"beard": "none",
 "tunic": "#a8946a",
 "trim": "#5a4a2a"
 },
@@ -182,9 +180,9 @@
 {
 "who": {
 "skin": "e",
+"long": 1,
 "hair": "#1a1410",
 "hst": "long",
-"beard": "none",
 "tunic": "#8a6a4a",
 "trim": "#5a4a2a"
 },
@@ -238,7 +236,6 @@
 "skin": "f",
 "hair": "#1a1410",
 "hst": "curl",
-"beard": "none",
 "tunic": "#a8946a",
 "trim": "#5a4a2a"
 },
@@ -260,9 +257,9 @@
 {
 "who": {
 "skin": "e",
+"long": 1,
 "hair": "#1a1410",
 "hst": "long",
-"beard": "none",
 "tunic": "#8a6a4a",
 "trim": "#5a4a2a"
 },

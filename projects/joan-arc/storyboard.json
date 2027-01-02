@@ -10,11 +10,9 @@
 "skin": "a",
 "hair": "#5a3a1a",
 "hst": "bowl",
-"beard": "none",
 "tunic": "#8a8a9a",
 "trim": "#e0d8c4",
-"cloak": "#2a3a6a",
-"girl": 1
+"cloak": "#2a3a6a"
 },
 "feel": "calm"
 }
@@ -51,11 +49,9 @@
 "skin": "a",
 "hair": "#5a3a1a",
 "hst": "bowl",
-"beard": "none",
 "tunic": "#8a8a9a",
 "trim": "#e0d8c4",
-"cloak": "#2a3a6a",
-"girl": 1
+"cloak": "#2a3a6a"
 },
 "feel": "happy"
 }
@@ -105,11 +101,9 @@
 "skin": "a",
 "hair": "#5a3a1a",
 "hst": "bowl",
-"beard": "none",
 "tunic": "#8a8a9a",
 "trim": "#e0d8c4",
-"cloak": "#2a3a6a",
-"girl": 1
+"cloak": "#2a3a6a"
 },
 "feel": "scared",
 "look": "camera"
@@ -131,7 +125,6 @@
 "skin": "a",
 "hair": "#c8c0b0",
 "hst": "bald",
-"beard": "none",
 "tunic": "#6a1a2a",
 "trim": "#e8c860",
 "cloak": "#3a1a2a",
@@ -157,7 +150,6 @@
 "skin": "a",
 "hair": "#c8c0b0",
 "hst": "bald",
-"beard": "none",
 "tunic": "#6a1a2a",
 "trim": "#e8c860",
 "cloak": "#3a1a2a",
@@ -172,11 +164,9 @@
 "skin": "a",
 "hair": "#5a3a1a",
 "hst": "bowl",
-"beard": "none",
 "tunic": "#8a8a9a",
 "trim": "#e0d8c4",
-"cloak": "#2a3a6a",
-"girl": 1
+"cloak": "#2a3a6a"
 },
 "feel": "worried"
 }
@@ -213,11 +203,9 @@
 "skin": "a",
 "hair": "#5a3a1a",
 "hst": "bowl",
-"beard": "none",
 "tunic": "#8a8a9a",
 "trim": "#e0d8c4",
-"cloak": "#2a3a6a",
-"girl": 1
+"cloak": "#2a3a6a"
 },
 "feel": "calm",
 "look": "camera"
@@ -239,11 +227,9 @@
 "skin": "a",
 "hair": "#5a3a1a",
 "hst": "bowl",
-"beard": "none",
 "tunic": "#8a8a9a",
 "trim": "#e0d8c4",
-"cloak": "#2a3a6a",
-"girl": 1
+"cloak": "#2a3a6a"
 },
 "feel": "calm"
 }

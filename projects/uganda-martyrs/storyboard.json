@@ -17,7 +17,6 @@
 "skin": "f",
 "hair": "#1a1410",
 "hst": "short",
-"beard": "none",
 "tunic": "#e8e0cc",
 "trim": "#c8a850",
 "cloak": "#6a4a2a"
@@ -42,7 +41,6 @@
 "skin": "f",
 "hair": "#1a1410",
 "hst": "short",
-"beard": "none",
 "tunic": "#e8e0cc",
 "trim": "#c8a850",
 "cloak": "#6a4a2a"
@@ -54,7 +52,6 @@
 "skin": "e",
 "hair": "#1a1410",
 "hst": "short",
-"beard": "none",
 "tunic": "#e8e0cc",
 "trim": "#c8a850",
 "kid": 1
@@ -80,7 +77,6 @@
 "skin": "e",
 "hair": "#1a1410",
 "hst": "short",
-"beard": "none",
 "tunic": "#e8e0cc",
 "trim": "#c8a850",
 "kid": 1
@@ -92,7 +88,6 @@
 "skin": "f",
 "hair": "#1a1410",
 "hst": "curl",
-"beard": "none",
 "tunic": "#d8ccb0",
 "trim": "#8a6a3a",
 "kid": 1
@@ -117,7 +112,6 @@
 "skin": "f",
 "hair": "#1a1410",
 "hst": "curl",
-"beard": "none",
 "tunic": "#d8ccb0",
 "trim": "#8a6a3a",
 "kid": 1
@@ -166,7 +160,6 @@
 "skin": "f",
 "hair": "#1a1410",
 "hst": "short",
-"beard": "none",
 "tunic": "#e8e0cc",
 "trim": "#c8a850",
 "cloak": "#6a4a2a"
@@ -180,7 +173,6 @@
 "skin": "e",
 "hair": "#1a1410",
 "hst": "short",
-"beard": "none",
 "tunic": "#e8e0cc",
 "trim": "#c8a850",
 "kid": 1
@@ -204,7 +196,6 @@
 "skin": "f",
 "hair": "#1a1410",
 "hst": "curl",
-"beard": "none",
 "tunic": "#d8ccb0",
 "trim": "#8a6a3a",
 "kid": 1
@@ -229,7 +220,6 @@
 "skin": "f",
 "hair": "#1a1410",
 "hst": "short",
-"beard": "none",
 "tunic": "#e8e0cc",
 "trim": "#c8a850",
 "cloak": "#6a4a2a"
@@ -241,7 +231,6 @@
 "skin": "e",
 "hair": "#1a1410",
 "hst": "short",
-"beard": "none",
 "tunic": "#e8e0cc",
 "trim": "#c8a850",
 "kid": 1
@@ -267,7 +256,6 @@
 "skin": "f",
 "hair": "#1a1410",
 "hst": "short",
-"beard": "none",
 "tunic": "#e8e0cc",
 "trim": "#c8a850",
 "cloak": "#6a4a2a"
@@ -292,7 +280,6 @@
 "skin": "e",
 "hair": "#1a1410",
 "hst": "short",
-"beard": "none",
 "tunic": "#e8e0cc",
 "trim": "#c8a850",
 "kid": 1
@@ -304,7 +291,6 @@
 "skin": "f",
 "hair": "#1a1410",
 "hst": "curl",
-"beard": "none",
 "tunic": "#d8ccb0",
 "trim": "#8a6a3a",
 "kid": 1
@@ -339,7 +325,6 @@
 "skin": "e",
 "hair": "#1a1410",
 "hst": "short",
-"beard": "none",
 "tunic": "#e8e0cc",
 "trim": "#c8a850",
 "kid": 1

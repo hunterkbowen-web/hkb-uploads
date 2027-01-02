@@ -10,7 +10,6 @@
 "skin": "c",
 "hair": "#1a1008",
 "hst": "short",
-"beard": "none",
 "tunic": "#e8e0c8",
 "trim": "#e8c860",
 "cloak": "#2a4a8a"
@@ -68,7 +67,6 @@
 "skin": "c",
 "hair": "#1a1008",
 "hst": "short",
-"beard": "none",
 "tunic": "#e8e0c8",
 "trim": "#e8c860",
 "cloak": "#2a4a8a"
@@ -110,9 +108,9 @@
 {
 "who": {
 "skin": "c",
+"long": 1,
 "hair": "#1a1008",
 "hst": "long",
-"beard": "none",
 "tunic": "#e8e0c8",
 "trim": "#e8c860",
 "cloak": "#8a2a4a"
@@ -134,9 +132,9 @@
 {
 "who": {
 "skin": "c",
+"long": 1,
 "hair": "#1a1008",
 "hst": "long",
-"beard": "none",
 "tunic": "#e8e0c8",
 "trim": "#e8c860",
 "cloak": "#8a2a4a"
