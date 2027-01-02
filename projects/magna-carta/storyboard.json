@@ -1,0 +1,285 @@
+{
+"shots": [
+{
+"recipe": "slam",
+"mood": "fire",
+"set": "plain",
+"cast": [
+{
+"who": "elder1",
+"feel": "shocked"
+}
+],
+"title": "CLAUSE 1",
+"prop": "scroll",
+"burst": true
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "none",
+"tunic": "#e8e0cc",
+"trim": "#e8c860",
+"cloak": "#6a1a2a",
+"age": 1
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE CHURCH",
+"at": "h2:church"
+}
+},
+{
+"at": "s1",
+"recipe": "crowd",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "short",
+"beard": "short",
+"tunic": "#8a1a1a",
+"trim": "#e8c860",
+"cloak": "#2a1a3a"
+},
+"feel": "angry",
+"crown": 1,
+"act": "stop"
+}
+],
+"title": {
+"text": "JUNE 15, 1215",
+"at": "s1:fifteenth"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s1:in",
+"recipe": "walk",
+"mood": "dawn",
+"set": "open",
+"cast": [
+{
+"who": "man1",
+"feel": "calm"
+},
+{
+"who": "man2",
+"feel": "worried"
+}
+],
+"title": {
+"text": "RUNNYMEDE",
+"at": "s1:runnymede"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "gold",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "none",
+"tunic": "#e8e0cc",
+"trim": "#e8c860",
+"cloak": "#6a1a2a",
+"age": 1
+},
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "short",
+"beard": "short",
+"tunic": "#8a1a1a",
+"trim": "#e8c860",
+"cloak": "#2a1a3a"
+},
+"feel": "sly",
+"crown": 1
+}
+],
+"title": {
+"text": "STEPHEN LANGTON",
+"at": "s2:langton"
+}
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THE CHURCH SHALL BE FREE",
+"at": "s3:free"
+},
+"blank": false
+},
+{
+"at": "s3:with",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "none",
+"tunic": "#e8e0cc",
+"trim": "#e8c860",
+"cloak": "#6a1a2a",
+"age": 1
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "RIGHTS AND LIBERTIES",
+"at": "s3:liberties"
+},
+"prop": "scroll"
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "NO FREE MAN IMPRISONED",
+"at": "s4:imprisoned"
+}
+},
+{
+"at": "s4:except",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "BY LAWFUL JUDGMENT",
+"at": "s4:judgment"
+},
+"prop": "scroll"
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "THEN IT GOT STRANGE",
+"at": "s5:strange"
+}
+},
+{
+"at": "s5:within",
+"recipe": "close",
+"mood": "storm",
+"set": "hall",
+"cast": [
+{
+"who": "elder0",
+"feel": "angry",
+"look": "camera"
+}
+],
+"title": {
+"text": "CANCELLED",
+"at": "s5:did"
+}
+},
+{
+"at": "s6",
+"recipe": "march",
+"mood": "day",
+"set": "city",
+"title": {
+"text": "REISSUED",
+"at": "s6:reissued"
+}
+},
+{
+"at": "s7",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"count": 4,
+"label": "COPIES LEFT"
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "TO THE CONSTITUTION",
+"at": "s8:constitution"
+}
+}
+]
+}

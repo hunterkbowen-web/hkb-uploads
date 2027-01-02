@@ -1,0 +1,279 @@
+{
+"shots": [
+{
+"recipe": "rain",
+"mood": "fire",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": "CUT OUT",
+"thing": "paper"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "storm",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "NO EXODUS",
+"at": "h2:gone"
+}
+},
+{
+"at": "s1",
+"recipe": "march",
+"mood": "day",
+"set": "open",
+"title": {
+"text": "LONDON, 1807",
+"at": "s1:london"
+}
+},
+{
+"at": "s1:missionaries",
+"recipe": "crowd",
+"mood": "grim",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "f",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "none",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "THE WEST INDIES",
+"at": "s1:indies"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "SELECT PARTS",
+"at": "s2:select"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "count",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sad"
+}
+],
+"count": 90,
+"label": "% OF OLD TESTAMENT GONE"
+},
+{
+"at": "s4",
+"recipe": "walk",
+"mood": "storm",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "f",
+"hair": "#1a1410",
+"hst": "short",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#5a4a2a",
+"age": 1
+},
+"feel": "sad"
+},
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "none",
+"tunic": "#8a6a4a",
+"trim": "#5a4a2a"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "THE EXODUS: CUT",
+"at": "s4:cut"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "sad"
+}
+],
+"title": {
+"text": "BUT THIS STAYED",
+"at": "s5:obedient"
+}
+},
+{
+"at": "s6",
+"recipe": "reveal",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "f",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "none",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "joy"
+}
+],
+"title": {
+"text": "A GOD WHO FREES",
+"at": "s6:free"
+},
+"prop": "book"
+},
+{
+"at": "s6:enslaved",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "none",
+"tunic": "#8a6a4a",
+"trim": "#5a4a2a"
+},
+"feel": "joy",
+"act": "open"
+},
+{
+"who": {
+"skin": "f",
+"hair": "#1a1410",
+"hst": "short",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#5a4a2a",
+"age": 1
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "THEY READ IT",
+"at": "s6:read"
+},
+"crowdDo": "sing"
+},
+{
+"at": "s7",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "3 COPIES",
+"at": "s7:three"
+},
+"prop": "book"
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "f",
+"hair": "#1a1410",
+"hst": "curl",
+"beard": "none",
+"tunic": "#a8946a",
+"trim": "#5a4a2a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "FISK UNIVERSITY",
+"at": "s8:fisk"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "long",
+"beard": "none",
+"tunic": "#8a6a4a",
+"trim": "#5a4a2a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "ON THE SIDE OF FREEDOM",
+"at": "s9:freedom"
+}
+}
+]
+}

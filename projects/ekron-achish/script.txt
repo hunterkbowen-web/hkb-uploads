@@ -1,0 +1,12 @@
+# ekron-achish. Mon Jun 14, 10:00 AM Eastern.
+h1 | David once hid with a Philistine king named Achish. | pause .3 | speed .95
+h2 | Archaeologists found that royal name carved in stone. | pause .45
+s1 | In First Samuel, David runs from King Saul and takes shelter with Achish, the king of Gath. | pause .45
+s2 | Critics wondered if names like that were invented long after. | pause .4
+s3 | In nineteen ninety-six, at Tel Miqne, the ancient Philistine city of Ekron, diggers found a stone block in a temple. | pause .45
+s4 | It's a royal dedication. Achish, son of Padi, ruler of Ekron, built this temple for his goddess. | pause .45
+s5 | It even names the city, Ekron, confirming where it was. | pause .4
+s6 | This Achish ruled around seven hundred BC, centuries after David, and in a different city. | pause .45
+s7 | So he's not David's Achish. But it shows Achish really was a Philistine royal name. | pause .45
+s8 | And Padi, his father, is named in the records of Sennacherib of Assyria. | pause .4
+s9 | The Bible's Philistine names check out. | pause .2 | speed .95

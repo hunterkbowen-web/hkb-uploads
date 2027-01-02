@@ -1,0 +1,12 @@
+# slave-bible. Sat Jun 19, 10:00 AM Eastern.
+h1 | In eighteen oh seven, someone printed a Bible with most of it cut out. | pause .3 | speed .95
+h2 | The Exodus was gone. | pause .45
+s1 | It was published in London for missionaries working with enslaved Africans in the British West Indies. | pause .45
+s2 | Its title says it all. Select Parts of the Holy Bible, for the use of the Negro Slaves. | pause .45
+s3 | About ninety percent of the Old Testament was removed. About half of the New. | pause .4
+s4 | The story of God freeing Israel from slavery in Egypt? Mostly cut. | pause .4
+s5 | But verses like, servants, be obedient to your masters, stayed in. | pause .4
+s6 | The full Bible was dangerous to slavery. Enslaved people who read it found a God who sets captives free. | pause .45
+s7 | Only three copies of this book are known today. | pause .4
+s8 | One is at Fisk University, a historically Black college in Nashville. | pause .4
+s9 | They cut the Bible because the whole Bible was on the side of freedom. | pause .2 | speed .95

@@ -1,0 +1,246 @@
+{
+"shots": [
+{
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": "NO SYNAGOGUES?"
+},
+{
+"at": "h2",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "A STONE",
+"at": "h2:stone"
+},
+"prop": "plaque"
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "elder1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "IN THE SYNAGOGUES",
+"at": "s1:synagogues"
+}
+},
+{
+"at": "s1:paul",
+"recipe": "close",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "elder1",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "PAUL ARGUES",
+"at": "s1:paul"
+}
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "CITY OF DAVID, 1913",
+"at": "s2:david"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "grim",
+"set": "cave",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "IN A CISTERN",
+"at": "s3:cistern"
+},
+"prop": "plaque"
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#c8c0b0",
+"hst": "short",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#2a4a8a",
+"cloak": "#4a3a2a",
+"age": 1
+},
+"feel": "proud",
+"look": "camera"
+}
+],
+"title": {
+"text": "THEODOTUS",
+"at": "s4:theodotus"
+}
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#c8c0b0",
+"hst": "short",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#2a4a8a",
+"cloak": "#4a3a2a",
+"age": 1
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "READING THE LAW",
+"at": "s5:law"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#c8c0b0",
+"hst": "short",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#2a4a8a",
+"cloak": "#4a3a2a",
+"age": 1
+},
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "ROOMS FOR VISITORS",
+"at": "s6:visitors"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s7",
+"recipe": "count",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 70,
+"label": "AD"
+},
+{
+"at": "s8",
+"recipe": "walk",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "jesus",
+"feel": "calm"
+},
+{
+"who": "disciple0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE SAME ERA",
+"at": "s8:era"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "ISRAEL MUSEUM",
+"at": "s9:museum"
+}
+}
+]
+}

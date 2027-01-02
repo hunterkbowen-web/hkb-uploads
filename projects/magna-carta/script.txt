@@ -1,0 +1,11 @@
+# magna-carta. Tue Jun 15, 10:00 AM Eastern.
+h1 | The first promise in the Magna Carta wasn't about the barons. | pause .3 | speed .95
+h2 | It was about the Church. | pause .45
+s1 | On June fifteenth, twelve fifteen, King John of England met his rebel barons in a meadow called Runnymede. | pause .45
+s2 | The man in the middle, pushing for a deal, was the Archbishop of Canterbury, Stephen Langton. | pause .45
+s3 | The charter's very first clause says, the English Church shall be free, with its rights and liberties unharmed. | pause .45
+s4 | It goes on to say no free man shall be imprisoned except by the lawful judgment of his peers, or the law of the land. | pause .45
+s5 | Then things got strange. King John asked the Pope to cancel it. Within ten weeks, Pope Innocent the Third did. | pause .45
+s6 | But after John died, it was reissued, again and again. | pause .4
+s7 | Four copies of the twelve fifteen charter still survive. | pause .4
+s8 | And ideas from it helped shape the rights in the American Constitution. | pause .2 | speed .95

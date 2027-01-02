@@ -1,0 +1,256 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#8a4a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a5a3a",
+"trim": "#d8c890",
+"cloak": "#3a5a3a"
+},
+"feel": "worried"
+}
+],
+"title": "DAVID HID HERE",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "h2",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "CARVED IN STONE",
+"at": "h2:carved"
+},
+"prop": "plaque"
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "long",
+"beard": "short",
+"tunic": "#6a2a2a",
+"trim": "#e8c860",
+"cloak": "#3a1a1a"
+},
+"feel": "proud",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "ACHISH OF GATH",
+"at": "s1:achish"
+}
+},
+{
+"at": "s2",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "INVENTED?",
+"at": "s2:invented"
+}
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TEL MIQNE, 1996",
+"at": "s3:miqne"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3:diggers",
+"recipe": "reveal",
+"mood": "day",
+"set": "temple",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "IN A TEMPLE",
+"at": "s3:temple"
+},
+"prop": "plaque"
+},
+{
+"at": "s4",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ACHISH, SON OF PADI",
+"at": "s4:padi"
+},
+"prop": "plaque"
+},
+{
+"at": "s4:ruler",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "long",
+"beard": "short",
+"tunic": "#6a2a2a",
+"trim": "#e8c860",
+"cloak": "#3a1a1a"
+},
+"feel": "proud",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "RULER OF EKRON",
+"at": "s4:ruler"
+}
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "EKRON",
+"at": "s5:ekron"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "count",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 700,
+"label": "BC"
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A REAL ROYAL NAME",
+"at": "s7:royal"
+}
+},
+{
+"at": "s8",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "proud"
+}
+],
+"title": {
+"text": "IN SENNACHERIB'S RECORDS",
+"at": "s8:sennacherib"
+},
+"prop": "tablet"
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE NAMES CHECK OUT",
+"at": "s9:check"
+}
+}
+]
+}

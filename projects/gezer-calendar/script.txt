@@ -1,0 +1,11 @@
+# gezer-calendar. Wed Jun 16, 10:00 AM Eastern.
+h1 | One of the oldest Hebrew writings ever found is a farmer's calendar. | pause .3 | speed .95
+h2 | Maybe a schoolkid's homework. | pause .45
+s1 | In nineteen oh eight, an Irish archaeologist was digging at Gezer, a city in ancient Israel. | pause .4
+s2 | He found a small limestone tablet, about the size of a hand. | pause .4
+s3 | It's usually dated to the nine hundreds BC, around the time of King Solomon. | pause .4
+s4 | It lists the farming year. Two months of harvest. Two months of planting. A month of barley harvest. | pause .45
+s5 | It looks like it was scratched, rubbed out and written again. Some think it was a practice tablet. | pause .45
+s6 | Scholars debate whether its language is early Hebrew or a close neighbor. | pause .4
+s7 | First Kings says a Pharaoh gave Gezer to Solomon, and Solomon rebuilt it. | pause .4
+s8 | The tablet is now in the museum in Istanbul. | pause .2 | speed .95

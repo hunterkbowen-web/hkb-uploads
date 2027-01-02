@@ -1,0 +1,11 @@
+# fathers-day. Sun Jun 20, 10:00 AM Eastern.
+h1 | Father's Day started with a daughter sitting in a church pew. | pause .3 | speed .95
+h2 | And a sermon about mothers. | pause .45
+s1 | In nineteen oh nine, Sonora Smart Dodd was in church in Spokane, Washington, listening to a Mother's Day sermon. | pause .45
+s2 | She thought of her own father, William Smart. | pause .4
+s3 | When her mother died in childbirth, he raised her and her five brothers on his own, on a farm. | pause .45
+s4 | So she asked the ministers in Spokane to set aside a day to honor fathers. | pause .4
+s5 | They agreed. The first Father's Day was held on June nineteenth, nineteen ten. | pause .4
+s6 | She asked for it in June, because that was her father's birthday month. | pause .4
+s7 | It took more than sixty years to become a national holiday, in nineteen seventy-two. | pause .4
+s8 | It started with a daughter who was grateful. Happy Father's Day. | pause .2 | speed .95

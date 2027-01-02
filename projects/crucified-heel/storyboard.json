@@ -1,0 +1,181 @@
+{
+"shots": [
+{
+"recipe": "shadow",
+"mood": "grim",
+"set": "cave",
+"cast": [
+{
+"who": "modern3",
+"feel": "worried"
+}
+],
+"title": "NO BURIAL?"
+},
+{
+"at": "h2",
+"recipe": "artifact",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "A HEEL BONE",
+"at": "h2:heel"
+},
+"prop": "ossuary"
+},
+{
+"at": "s1",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "BURIED IN A TOMB",
+"at": "s1:buried"
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern0",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "LEFT TO ROT?",
+"at": "s2:rot"
+}
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "dawn",
+"set": "city",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "JERUSALEM, 1968",
+"at": "s3:jerusalem"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "YEHOHANAN",
+"at": "s4:yehohanan"
+},
+"prop": "ossuary"
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "A NAIL IN THE HEEL",
+"at": "s5:nail"
+}
+},
+{
+"at": "s6",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sad"
+}
+],
+"title": {
+"text": "IT HIT A KNOT",
+"at": "s6:knot"
+}
+},
+{
+"at": "s7",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "elder0",
+"feel": "sad",
+"act": "pray"
+}
+],
+"title": {
+"text": "A PROPER BURIAL",
+"at": "s7:proper"
+},
+"crowdDo": "pray"
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "IT COULD HAPPEN",
+"at": "s8:happen"
+}
+}
+]
+}

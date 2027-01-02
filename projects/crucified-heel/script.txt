@@ -1,0 +1,11 @@
+# crucified-heel. Fri Jun 18, 10:00 AM Eastern.
+h1 | Some critics said a crucified man would never get a proper burial. | pause .3 | speed .95
+h2 | Then archaeologists found this heel bone. | pause .45
+s1 | The Gospels say Jesus was buried in a tomb after he was crucified. | pause .4
+s2 | Skeptics argued that Romans usually left crucified bodies to rot, or threw them in a pit. | pause .45
+s3 | In nineteen sixty-eight, builders in Jerusalem broke into a family tomb from the first century. | pause .4
+s4 | Inside was a bone box with a name on it. Yehohanan. | pause .4
+s5 | His right heel bone still had an iron nail through it, bent at the tip, with bits of olive wood. | pause .45
+s6 | The nail had hit a knot in the wood and couldn't be pulled out. So they buried him with it. | pause .45
+s7 | He was a crucified Jewish man, and his family gave him a proper burial. | pause .4
+s8 | It doesn't prove the Gospel story. But it shows a burial like that could happen. | pause .2 | speed .95

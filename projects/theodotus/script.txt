@@ -1,0 +1,12 @@
+# theodotus. Thu Jun 17, 10:00 AM Eastern.
+h1 | Skeptics used to say there were no synagogue buildings in Jesus's time. | pause .3 | speed .95
+h2 | Then a stone turned up in Jerusalem. | pause .45
+s1 | The Gospels and Acts mention synagogues all the time. Jesus teaches in them. Paul argues in them. | pause .45
+s2 | In nineteen thirteen, a French archaeologist was digging in the City of David, in Jerusalem. | pause .4
+s3 | In a cistern, he found a limestone plaque written in Greek. | pause .4
+s4 | It says a man named Theodotus, a priest and synagogue leader, built this synagogue. | pause .45
+s5 | For the reading of the Law, and the teaching of the commandments. | pause .4
+s6 | And he built a guest house, with rooms and water, for visitors from abroad. | pause .4
+s7 | Most scholars date it before the Temple was destroyed in AD seventy. | pause .4
+s8 | It's a synagogue in Jerusalem, in the era when Jesus and the apostles walked the city. | pause .45
+s9 | It's in the Israel Museum. | pause .2 | speed .95

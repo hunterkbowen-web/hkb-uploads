@@ -1,0 +1,217 @@
+{
+"shots": [
+{
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": "A FARMER'S CALENDAR",
+"prop": "plaque"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "lamp",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "curl",
+"beard": "none",
+"tunic": "#8a7a5a",
+"trim": "#d8c890",
+"kid": 1
+},
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": {
+"text": "HOMEWORK?",
+"at": "h2:homework"
+}
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "dawn",
+"set": "desert",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "GEZER, 1908",
+"at": "s1:gezer"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:digging",
+"recipe": "close",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "ANCIENT ISRAEL",
+"at": "s1:city"
+}
+},
+{
+"at": "s2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "HAND-SIZED",
+"at": "s2:hand"
+},
+"prop": "plaque"
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#5a2a6a",
+"trim": "#e8c860",
+"cloak": "#2a1a3a"
+},
+"feel": "proud",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "SOLOMON'S TIME",
+"at": "s3:solomon"
+}
+},
+{
+"at": "s4",
+"recipe": "crowd",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": "man1",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "HARVEST, PLANTING, BARLEY",
+"at": "s4:barley"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s5",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "curl",
+"beard": "none",
+"tunic": "#8a7a5a",
+"trim": "#d8c890",
+"kid": 1
+},
+"feel": "worried",
+"act": "teach"
+}
+],
+"title": {
+"text": "WRITTEN AGAIN",
+"at": "s5:again"
+},
+"blank": false
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true,
+"act": "point"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "HEBREW?",
+"at": "s6:hebrew"
+}
+},
+{
+"at": "s7",
+"recipe": "march",
+"mood": "day",
+"set": "city",
+"title": {
+"text": "GEZER REBUILT",
+"at": "s7:rebuilt"
+}
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "ISTANBUL",
+"at": "s8:istanbul"
+}
+}
+]
+}
