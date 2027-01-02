@@ -218,13 +218,24 @@
 },
 {
 "at": "s8",
-"recipe": "march",
+"recipe": "walk",
 "mood": "grim",
 "set": "desert",
+"cast": [
+{
+"who": "man1",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
 "title": {
 "text": "BURIED",
 "at": "s8:buried"
-}
+},
+"style": "walk"
 },
 {
 "at": "s9",

@@ -298,13 +298,24 @@
 },
 {
 "at": "s8",
-"recipe": "march",
+"recipe": "walk",
 "mood": "day",
 "set": "plain",
+"cast": [
+{
+"who": "man1",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
 "title": {
 "text": "50 YEARS",
 "at": "s8:fifty"
-}
+},
+"style": "walk"
 },
 {
 "at": "s8:preaching",

@@ -264,13 +264,24 @@
 },
 {
 "at": "s8",
-"recipe": "march",
+"recipe": "walk",
 "mood": "dawn",
 "set": "plain",
+"cast": [
+{
+"who": "man1",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
 "title": {
 "text": "AUGSBURG CONFESSION",
 "at": "s8:confession"
-}
+},
+"style": "walk"
 },
 {
 "at": "s8:for",

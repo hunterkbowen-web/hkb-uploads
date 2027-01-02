@@ -1,7 +1,7 @@
 {
 "shots": [
 {
-"recipe": "reveal",
+"recipe": "close",
 "mood": "gold",
 "set": "hall",
 "cast": [
@@ -15,11 +15,11 @@
 "cloak": "#6a1a2a",
 "age": 1
 },
-"feel": "calm"
+"feel": "calm",
+"look": "camera"
 }
 ],
-"title": "A RED HAT",
-"prop": "crown"
+"title": "A RED HAT"
 },
 {
 "at": "h2",
@@ -170,7 +170,7 @@
 "text": "A CARDINAL",
 "at": "s4:cardinal"
 },
-"prop": "crown"
+"prop": "scroll"
 },
 {
 "at": "s5",

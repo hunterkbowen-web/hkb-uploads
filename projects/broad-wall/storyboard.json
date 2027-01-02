@@ -162,13 +162,24 @@
 },
 {
 "at": "s5",
-"recipe": "march",
+"recipe": "walk",
 "mood": "gold",
 "set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
 "title": {
 "text": "7 METERS THICK",
 "at": "s5:thick"
-}
+},
+"style": "walk"
 },
 {
 "at": "s6",

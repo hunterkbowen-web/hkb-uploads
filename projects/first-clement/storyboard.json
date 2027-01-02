@@ -204,13 +204,24 @@
 },
 {
 "at": "s7",
-"recipe": "march",
+"recipe": "walk",
 "mood": "day",
 "set": "rome",
+"cast": [
+{
+"who": "man1",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
 "title": {
 "text": "30 YEARS EARLIER",
 "at": "s7:thirty"
-}
+},
+"style": "walk"
 },
 {
 "at": "s8",

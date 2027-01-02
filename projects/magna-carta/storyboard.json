@@ -239,13 +239,24 @@
 },
 {
 "at": "s6",
-"recipe": "march",
+"recipe": "walk",
 "mood": "day",
 "set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
 "title": {
 "text": "REISSUED",
 "at": "s6:reissued"
-}
+},
+"style": "walk"
 },
 {
 "at": "s7",

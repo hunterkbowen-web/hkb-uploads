@@ -173,13 +173,24 @@
 },
 {
 "at": "s6",
-"recipe": "march",
+"recipe": "walk",
 "mood": "day",
 "set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
 "title": {
 "text": "THE LORDS AUGUSTI",
 "at": "s6:augusti"
-}
+},
+"style": "walk"
 },
 {
 "at": "s6:a",

@@ -32,13 +32,24 @@
 },
 {
 "at": "s1",
-"recipe": "march",
+"recipe": "walk",
 "mood": "day",
 "set": "open",
+"cast": [
+{
+"who": "man1",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
 "title": {
 "text": "LONDON, 1807",
 "at": "s1:london"
-}
+},
+"style": "walk"
 },
 {
 "at": "s1:missionaries",

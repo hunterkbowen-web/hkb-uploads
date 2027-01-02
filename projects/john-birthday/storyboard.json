@@ -15,13 +15,24 @@
 },
 {
 "at": "h2",
-"recipe": "march",
+"recipe": "walk",
 "mood": "dawn",
 "set": "open",
+"cast": [
+{
+"who": "man1",
+"feel": "happy"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
 "title": {
 "text": "HIDDEN IN THE SKY",
 "at": "h2:sky"
-}
+},
+"style": "walk"
 },
 {
 "at": "s1",
