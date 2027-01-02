@@ -1,0 +1,293 @@
+{
+"shots": [
+{
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "side",
+"beard": "short",
+"tunic": "#3a2a4a",
+"trim": "#c8b890",
+"cloak": "#1a1a2a"
+},
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "bowl",
+"tunic": "#2a1a1a",
+"trim": "#e8c860",
+"cloak": "#6a1a2a"
+},
+"feel": "sly",
+"crown": 1
+}
+],
+"title": "READ ALOUD"
+},
+{
+"at": "h2",
+"recipe": "count",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "side",
+"beard": "short",
+"tunic": "#3a2a4a",
+"trim": "#c8b890",
+"cloak": "#1a1a2a"
+},
+"feel": "happy"
+}
+],
+"count": 2,
+"label": "HOURS"
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "bowl",
+"tunic": "#2a1a1a",
+"trim": "#e8c860",
+"cloak": "#6a1a2a"
+},
+"feel": "proud",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "CHARLES V",
+"at": "s1:charles"
+}
+},
+{
+"at": "s1:to",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "AUGSBURG, 1530",
+"at": "s1:augsburg"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "night",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#4a3a2a",
+"hst": "bowl",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "LUTHER: AN OUTLAW",
+"at": "s2:outlaw"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a6a4a",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#2a2a30",
+"trim": "#8a7a5a"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "MELANCHTHON",
+"at": "s3:melanchthon"
+},
+"blank": false
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a6a4a",
+"hst": "bowl",
+"beard": "long",
+"tunic": "#2a2a30",
+"trim": "#8a7a5a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "28 ARTICLES",
+"at": "s4:articles"
+},
+"prop": "book"
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "day",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "side",
+"beard": "short",
+"tunic": "#3a2a4a",
+"trim": "#c8b890",
+"cloak": "#1a1a2a"
+},
+"feel": "happy",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "elder1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "IN GERMAN",
+"at": "s5:german"
+}
+},
+{
+"at": "s5:loud",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": "man2",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "THE CROWD OUTSIDE",
+"at": "s5:outside"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "storm",
+"set": "hall",
+"cast": [
+{
+"who": "king",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "PRINCES SIGNED",
+"at": "s6:signed"
+}
+},
+{
+"at": "s7",
+"recipe": "close",
+"mood": "night",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "bowl",
+"tunic": "#2a1a1a",
+"trim": "#e8c860",
+"cloak": "#6a1a2a"
+},
+"feel": "angry",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "REJECTED",
+"at": "s7:rejected"
+}
+},
+{
+"at": "s8",
+"recipe": "march",
+"mood": "dawn",
+"set": "plain",
+"title": {
+"text": "AUGSBURG CONFESSION",
+"at": "s8:confession"
+}
+},
+{
+"at": "s8:for",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "STILL CONFESSED",
+"at": "s8:lutheran"
+}
+}
+]
+}

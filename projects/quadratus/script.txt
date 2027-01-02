@@ -1,0 +1,11 @@
+# quadratus. Wed Jun 23, 10:00 AM Eastern.
+h1 | Around AD one twenty-five, a Christian wrote to the Roman emperor. | pause .3 | speed .95
+h2 | He said people Jesus healed were still alive. | pause .45
+s1 | His name was Quadratus. He wrote a defense of the faith to the emperor Hadrian. | pause .4
+s2 | It's the oldest Christian apology we know of. An apology here means a defense. | pause .4
+s3 | Almost all of it is lost. But the historian Eusebius quoted one line. | pause .4
+s4 | The works of our Savior were always there to see, because they were real. | pause .4
+s5 | Those who were healed, and those who rose from the dead, were seen not only when it happened, but for a long time after. | pause .45
+s6 | Some of them, Quadratus says, lived right up to our own time. | pause .4
+s7 | He was pointing to living witnesses. It's an early claim, not proof. | pause .4
+s8 | But it shows Christians were saying it within about a hundred years. | pause .2 | speed .95

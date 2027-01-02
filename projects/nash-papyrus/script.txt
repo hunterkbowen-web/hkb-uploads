@@ -1,0 +1,12 @@
+# nash-papyrus. Sat Jun 26, 10:00 AM Eastern.
+h1 | Before the Dead Sea Scrolls, this scrap was the oldest Hebrew Bible text anyone had. | pause .3 | speed .95
+h2 | It holds the Ten Commandments. | pause .45
+s1 | In nineteen oh two, a British collector named W. L. Nash bought a few pieces of papyrus from a dealer in Egypt. | pause .45
+s2 | One was a small sheet, written in Hebrew. | pause .4
+s3 | When scholars read it, they found the Ten Commandments. | pause .4
+s4 | And then the Shema. Hear, O Israel, the Lord our God, the Lord is one. | pause .4
+s5 | It seems to be a page for prayer or teaching, not a scroll of a whole book. | pause .4
+s6 | It's dated to around one fifty to one hundred BC. | pause .4
+s7 | For almost fifty years, it was the oldest Hebrew Bible text known. | pause .4
+s8 | Then in nineteen forty-seven, the Dead Sea Scrolls turned up. | pause .4
+s9 | The Nash Papyrus is at Cambridge University. | pause .2 | speed .95

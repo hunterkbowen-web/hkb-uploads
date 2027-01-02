@@ -1,0 +1,219 @@
+{
+"shots": [
+{
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly",
+"look": "camera"
+}
+],
+"title": "WHY JUNE 24?"
+},
+{
+"at": "h2",
+"recipe": "march",
+"mood": "dawn",
+"set": "open",
+"title": {
+"text": "HIDDEN IN THE SKY",
+"at": "h2:sky"
+}
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#8a6a3a",
+"trim": "#6a4a2a",
+"cloak": "#5a3a1a"
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "JOHN THE BAPTIST",
+"at": "s1:baptist"
+}
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": "mary",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ONLY JESUS AND MARY",
+"at": "s2:mary"
+},
+"crowdDo": "pray"
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "LUKE 1:36",
+"at": "s3:luke",
+"white": true
+},
+"blank": false
+},
+{
+"at": "s3:her",
+"recipe": "talk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "mary",
+"feel": "happy",
+"talk": true,
+"act": "open"
+},
+{
+"who": "woman0",
+"feel": "joy"
+}
+],
+"title": {
+"text": "SIX MONTHS",
+"at": "s3:six"
+}
+},
+{
+"at": "s4",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "DECEMBER 25",
+"at": "s4:december"
+}
+},
+{
+"at": "s4:john",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"count": 6,
+"label": "MONTHS EARLIER"
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "AUGUSTINE NOTICED",
+"at": "s5:augustine"
+}
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "fire",
+"set": "open",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "DAYS GET SHORTER",
+"at": "s6:shorter"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s7",
+"recipe": "walk",
+"mood": "dawn",
+"set": "open",
+"cast": [
+{
+"who": "modern0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "DAYS GET LONGER",
+"at": "s7:longer"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s8",
+"recipe": "close",
+"mood": "gold",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#8a6a3a",
+"trim": "#6a4a2a",
+"cloak": "#5a3a1a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "HE MUST INCREASE",
+"at": "s8:increase"
+}
+}
+]
+}

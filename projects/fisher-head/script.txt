@@ -1,0 +1,12 @@
+# fisher-head. Tue Jun 22, 10:00 AM Eastern.
+h1 | The Pope made him a cardinal and sent him a red hat. | pause .3 | speed .95
+h2 | King Henry said he'd send the head to Rome instead. | pause .45
+s1 | John Fisher was the bishop of Rochester, one of the most respected scholars in England. | pause .4
+s2 | When Henry the Eighth broke with Rome to end his marriage, he demanded every leader swear an oath to his new order. | pause .45
+s3 | Fisher refused. He was locked in the Tower of London. | pause .4
+s4 | While he was in prison, Pope Paul the Third named him a cardinal. | pause .4
+s5 | Henry was furious. According to the story, he said Fisher would have no head to put the hat on. | pause .45
+s6 | On June twenty-second, fifteen thirty-five, Fisher was beheaded on Tower Hill. | pause .4
+s7 | His head was set on London Bridge. | pause .4
+s8 | Two weeks later, his friend Thomas More died the same way. | pause .4
+s9 | Both were named saints in nineteen thirty-five. | pause .2 | speed .95

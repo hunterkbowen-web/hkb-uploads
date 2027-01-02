@@ -1,0 +1,12 @@
+# amazing-grace. Sun Jun 27, 10:00 AM Eastern.
+h1 | The man who wrote Amazing Grace had been a slave ship captain. | pause .3 | speed .95
+h2 | The hymn is his own story. | pause .45
+s1 | John Newton went to sea as a boy. He was wild, and proud of mocking God. | pause .4
+s2 | In seventeen forty-eight, his ship was nearly wrecked in a storm in the Atlantic. He prayed for the first time in years. | pause .45
+s3 | That was the start of his faith. But for years after, he kept working in the slave trade, even as a captain. | pause .45
+s4 | Later he left the sea, became a minister, and served a small church in Olney, England. | pause .4
+s5 | For New Year's Day, seventeen seventy-three, he wrote a hymn for his sermon. | pause .4
+s6 | Amazing grace, how sweet the sound, that saved a wretch like me. | pause .45
+s7 | In seventeen eighty-eight, he published a pamphlet against the slave trade, and backed William Wilberforce. | pause .45
+s8 | He called his own part in it a shame to remember. | pause .4
+s9 | I once was lost, but now am found. | pause .2 | speed .95

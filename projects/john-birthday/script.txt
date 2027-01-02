@@ -1,0 +1,11 @@
+# john-birthday. Thu Jun 24, 10:00 AM Eastern.
+h1 | Why is John the Baptist's birthday on June twenty-fourth? | pause .3 | speed .95
+h2 | The answer is hidden in the sky. | pause .45
+s1 | Most saints are remembered on the day they died. John the Baptist also gets a birthday. | pause .4
+s2 | Only Jesus and Mary share that honor. | pause .4
+s3 | Luke says that when the angel came to Mary, her cousin Elizabeth was already six months pregnant with John. | pause .45
+s4 | So if Jesus is born on December twenty-fifth, John comes about six months earlier. June twenty-fourth. | pause .45
+s5 | Augustine noticed something about those dates. | pause .4
+s6 | After John's birthday, near midsummer, the days start getting shorter. | pause .4
+s7 | After Christmas, near midwinter, the days start getting longer. | pause .4
+s8 | And John once said of Jesus, he must increase, but I must decrease. | pause .2 | speed .95

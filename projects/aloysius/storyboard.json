@@ -1,0 +1,325 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm",
+"crown": 1
+}
+],
+"title": "BORN TO RULE",
+"prop": "crown"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "DEAD AT 23",
+"at": "h2:twenty-three"
+}
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "ALOYSIUS GONZAGA",
+"at": "s1:gonzaga"
+}
+},
+{
+"at": "s1:the",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "short",
+"beard": "short",
+"tunic": "#6a1a2a",
+"trim": "#e8c860",
+"cloak": "#2a1a3a",
+"age": 1
+},
+"feel": "proud",
+"act": "point"
+}
+],
+"title": {
+"text": "A MARQUIS'S HEIR",
+"at": "s1:marquis"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2",
+"recipe": "march",
+"mood": "day",
+"set": "plain",
+"title": {
+"text": "SOLDIER AND PRINCE",
+"at": "s2:prince"
+}
+},
+{
+"at": "s3",
+"recipe": "talk",
+"mood": "storm",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "short",
+"beard": "short",
+"tunic": "#6a1a2a",
+"trim": "#e8c860",
+"cloak": "#2a1a3a",
+"age": 1
+},
+"feel": "angry",
+"talk": true,
+"act": "stop"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "worried"
+}
+],
+"title": {
+"text": "A PRIEST?",
+"at": "s3:priest"
+}
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "SIGNED IT AWAY",
+"at": "s4:signed"
+},
+"blank": false
+},
+{
+"at": "s4:and",
+"recipe": "walk",
+"mood": "dawn",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE JESUITS",
+"at": "s4:jesuits"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "rain",
+"mood": "grim",
+"set": "rome",
+"cast": [
+{
+"who": "modern3",
+"feel": "scared"
+}
+],
+"title": {
+"text": "EPIDEMIC, 1591",
+"at": "s5:ninety-one"
+},
+"thing": "paper"
+},
+{
+"at": "s6",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A HOSPITAL",
+"at": "s6:hospital"
+},
+"prop": "lamp"
+},
+{
+"at": "s6:aloysius",
+"recipe": "walk",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm"
+},
+{
+"who": "man2",
+"feel": "sad"
+}
+],
+"title": {
+"text": "CARRIED THEM IN",
+"at": "s6:carried"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s7",
+"recipe": "close",
+"mood": "storm",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "HE CAUGHT IT",
+"at": "s7:caught"
+}
+},
+{
+"at": "s8",
+"recipe": "shadow",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#3a2a1a",
+"hst": "short",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "JUNE 21",
+"at": "s8:twenty-first"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "PATRON OF YOUTH",
+"at": "s9:patron"
+}
+}
+]
+}

@@ -1,0 +1,254 @@
+{
+"shots": [
+{
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "short",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"cloak": "#3a4a6a",
+"age": 1
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "TO THE EMPEROR",
+"blank": false
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "short",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"cloak": "#3a4a6a",
+"age": 1
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "STILL ALIVE",
+"at": "h2:alive"
+}
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "lamp",
+"set": "rome",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a3a1a",
+"hst": "curl",
+"beard": "short",
+"tunic": "#6a1a1a",
+"trim": "#e8c860",
+"cloak": "#8a2a2a"
+},
+"feel": "proud",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "HADRIAN",
+"at": "s1:hadrian"
+}
+},
+{
+"at": "s2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE OLDEST APOLOGY",
+"at": "s2:oldest"
+},
+"prop": "scroll"
+},
+{
+"at": "s3",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sad"
+}
+],
+"title": {
+"text": "ALMOST ALL LOST",
+"at": "s3:lost"
+}
+},
+{
+"at": "s3:but",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "EUSEBIUS QUOTED IT",
+"at": "s3:eusebius"
+}
+},
+{
+"at": "s4",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "short",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#c8a850",
+"cloak": "#3a4a6a",
+"age": 1
+},
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "THEY WERE REAL",
+"at": "s4:real"
+},
+"blank": false
+},
+{
+"at": "s5",
+"recipe": "crowd",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "THE HEALED",
+"at": "s5:healed"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s5:seen",
+"recipe": "walk",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": "elder0",
+"feel": "happy"
+},
+{
+"who": "kid0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "LONG AFTER",
+"at": "s5:after"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": "elder0",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "TO OUR OWN TIME",
+"at": "s6:time"
+}
+},
+{
+"at": "s7",
+"recipe": "talk",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "A CLAIM, NOT PROOF",
+"at": "s7:proof"
+}
+},
+{
+"at": "s8",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"count": 100,
+"label": "YEARS"
+}
+]
+}

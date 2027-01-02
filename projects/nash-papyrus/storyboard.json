@@ -1,0 +1,225 @@
+{
+"shots": [
+{
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": "THE OLDEST",
+"prop": "papyrus"
+},
+{
+"at": "h2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "TEN COMMANDMENTS",
+"at": "h2:commandments"
+},
+"blank": false
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "desert",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "side",
+"beard": "short",
+"tunic": "#3a3a44",
+"trim": "#c8b890",
+"cloak": "#2a2a30"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "EGYPT, 1902",
+"at": "s1:egypt"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s1:bought",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a5a4a",
+"hst": "side",
+"beard": "short",
+"tunic": "#3a3a44",
+"trim": "#c8b890",
+"cloak": "#2a2a30"
+},
+"feel": "calm",
+"act": "point"
+}
+],
+"title": {
+"text": "W. L. NASH",
+"at": "s1:nash"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "IN HEBREW",
+"at": "s2:hebrew"
+},
+"prop": "papyrus"
+},
+{
+"at": "s3",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE TEN COMMANDMENTS",
+"at": "s3:commandments"
+}
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "kid0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "HEAR, O ISRAEL",
+"at": "s4:hear"
+}
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "FOR PRAYER?",
+"at": "s5:prayer"
+}
+},
+{
+"at": "s6",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 150,
+"label": "BC"
+},
+{
+"at": "s7",
+"recipe": "reveal",
+"mood": "day",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "OLDEST FOR 50 YEARS",
+"at": "s7:fifty"
+},
+"prop": "papyrus"
+},
+{
+"at": "s8",
+"recipe": "walk",
+"mood": "dawn",
+"set": "cave",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "THEN: QUMRAN, 1947",
+"at": "s8:forty-seven"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "CAMBRIDGE",
+"at": "s9:cambridge"
+}
+}
+]
+}

@@ -1,0 +1,274 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#e8c860",
+"cloak": "#6a1a2a",
+"age": 1
+},
+"feel": "calm"
+}
+],
+"title": "A RED HAT",
+"prop": "crown"
+},
+{
+"at": "h2",
+"recipe": "shadow",
+"mood": "blood",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c87a3a",
+"hst": "short",
+"beard": "short",
+"tunic": "#8a1a1a",
+"trim": "#e8c860",
+"cloak": "#2a1a3a"
+},
+"feel": "angry",
+"crown": 1
+}
+],
+"title": {
+"text": "THE HEAD INSTEAD",
+"at": "h2:head"
+},
+"loom": true
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#e8c860",
+"cloak": "#6a1a2a",
+"age": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "JOHN FISHER",
+"at": "s1:fisher"
+}
+},
+{
+"at": "s2",
+"recipe": "crowd",
+"mood": "fire",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c87a3a",
+"hst": "short",
+"beard": "short",
+"tunic": "#8a1a1a",
+"trim": "#e8c860",
+"cloak": "#2a1a3a"
+},
+"feel": "proud",
+"crown": 1,
+"act": "point"
+}
+],
+"title": {
+"text": "SWEAR THE OATH",
+"at": "s2:oath"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s2:he",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "HENRY VIII",
+"at": "s2:henry"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "night",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#e8c860",
+"cloak": "#6a1a2a",
+"age": 1
+},
+"feel": "calm"
+},
+{
+"who": "soldier0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE TOWER",
+"at": "s3:tower"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "dawn",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#e8c860",
+"cloak": "#6a1a2a",
+"age": 1
+},
+"feel": "sad"
+}
+],
+"title": {
+"text": "A CARDINAL",
+"at": "s4:cardinal"
+},
+"prop": "crown"
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "blood",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c87a3a",
+"hst": "short",
+"beard": "short",
+"tunic": "#8a1a1a",
+"trim": "#e8c860",
+"cloak": "#2a1a3a"
+},
+"feel": "angry",
+"talk": true,
+"act": "point"
+},
+{
+"who": "elder1",
+"feel": "scared"
+}
+],
+"title": {
+"text": "NO HEAD FOR THE HAT",
+"at": "s5:hat"
+}
+},
+{
+"at": "s6",
+"recipe": "close",
+"mood": "grim",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#c8c0b0",
+"hst": "bald",
+"tunic": "#e8e0cc",
+"trim": "#e8c860",
+"cloak": "#6a1a2a",
+"age": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "JUNE 22, 1535",
+"at": "s6:twenty-second"
+}
+},
+{
+"at": "s7",
+"recipe": "march",
+"mood": "storm",
+"set": "city",
+"title": {
+"text": "LONDON BRIDGE",
+"at": "s7:bridge"
+}
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "sad"
+}
+],
+"title": {
+"text": "THOMAS MORE",
+"at": "s8:more"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "SAINTS, 1935",
+"at": "s9:saints"
+}
+}
+]
+}
