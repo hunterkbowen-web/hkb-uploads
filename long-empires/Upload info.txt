@@ -2,7 +2,7 @@ POST
 Tue Apr 6, 4:00 PM Eastern
 
 TITLE
-6 Empires Ruled Israel. Here's What Each One Left Behind.
+History of Israel: 6 Empires and What Each One Left Behind
 
 DESCRIPTION
 Egypt, Assyria, Babylon, Persia, Greece and Rome all ruled the land of the Bible. We follow them in order, with what each left behind: the Amarna letters and the Merneptah Stele (about 1208 BC), Sennacherib's Prism (701 BC), the ration lists naming King Jehoiachin, the Cyrus Cylinder, the Maccabean revolt against Antiochus IV, and the Arch of Titus.
@@ -31,7 +31,7 @@ PINNED COMMENT
 Which empire should we cover in full?
 
 RELATED VIDEO
-The Bible Remembered an Empire That History Forgot (Short)
+The Bible Remembered the Hittites When History Forgot Them (Short)
 
 SETTINGS
 Made for kids: No
