@@ -1,0 +1,12 @@
+# quirinius. Fri Jun 18, 10:00 AM Eastern.
+h1 | Luke says Jesus was born during a census, when Quirinius governed Syria. | pause .3 | speed .95
+h2 | Josephus puts that census about ten years after King Herod died. | pause .45
+s1 | Matthew and Luke both place Jesus's birth while Herod the Great was still king. | pause .4
+s2 | Most historians date Herod's death to about four BC. | pause .4
+s3 | But Josephus says Quirinius held a census in Judea in AD six, when Rome took direct control. | pause .45
+s4 | So did Luke get it wrong? Scholars give a few serious answers. | pause .4
+s5 | One answer: Luke simply made a mistake. | pause .4
+s6 | Another: Herod died a few years later than we think, and the dates shift. | pause .4
+s7 | A third: Luke's Greek can be read as a registration before Quirinius governed. | pause .45
+s8 | No answer has won everyone over. It's still an open question. | pause .4
+s9 | And it's one worth looking at honestly. | pause .2 | speed .95

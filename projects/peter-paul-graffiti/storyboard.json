@@ -1,0 +1,259 @@
+{
+"shots": [
+{
+"recipe": "artifact",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "short",
+"tunic": "#8a6a3a",
+"trim": "#d8c890"
+},
+"feel": "calm"
+}
+],
+"title": "THE APPIAN WAY",
+"prop": "graffito"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "short",
+"tunic": "#8a6a3a",
+"trim": "#d8c890"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "PRAY FOR VICTOR",
+"at": "h2:victor"
+}
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#c8c0b0",
+"hst": "curl",
+"beard": "short",
+"tunic": "#3a5a8a",
+"trim": "#e8c860",
+"cloak": "#c8a850",
+"age": 1
+},
+"feel": "happy",
+"talk": true,
+"act": "open"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "long",
+"tunic": "#6a1a1a",
+"trim": "#e8c860",
+"cloak": "#3a4a6a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "JUNE 29",
+"at": "s1:twenty-ninth"
+}
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "AD 354 CALENDAR",
+"at": "s2:calendar"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy"
+},
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"title": {
+"text": "SAN SEBASTIANO",
+"at": "s3:sebastiano"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3:digs",
+"recipe": "crowd",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "man1",
+"feel": "calm",
+"act": "open"
+}
+],
+"title": {
+"text": "FUNERAL MEALS",
+"at": "s3:meals"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s4",
+"recipe": "artifact",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "HUNDREDS OF PRAYERS",
+"at": "s4:hundreds"
+},
+"prop": "graffito"
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#c8c0b0",
+"hst": "curl",
+"beard": "short",
+"tunic": "#3a5a8a",
+"trim": "#e8c860",
+"cloak": "#c8a850",
+"age": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "PETER AND PAUL",
+"at": "s5:name"
+}
+},
+{
+"at": "s6",
+"recipe": "walk",
+"mood": "night",
+"set": "rome",
+"cast": [
+{
+"who": "disciple1",
+"feel": "worried"
+},
+{
+"who": "disciple2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "MOVED HERE?",
+"at": "s6:moved"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s7",
+"recipe": "question",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "OR A MEMORIAL?",
+"at": "s7:honor"
+}
+},
+{
+"at": "s8",
+"recipe": "crowd",
+"mood": "gold",
+"set": "cave",
+"cast": [
+{
+"who": "woman0",
+"feel": "happy",
+"act": "open"
+}
+],
+"title": {
+"text": "THE 200s",
+"at": "s8:hundreds"
+},
+"crowdDo": "pray"
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "CAME TO PRAY",
+"at": "s9:pray"
+}
+}
+]
+}

@@ -1,0 +1,229 @@
+{
+"shots": [
+{
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": "LUKE 2:2",
+"blank": false
+},
+{
+"at": "h2",
+"recipe": "talk",
+"mood": "storm",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "10 YEARS OFF?",
+"at": "h2:ten"
+}
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#2a1a10",
+"hst": "curl",
+"beard": "long",
+"tunic": "#6a1a2a",
+"trim": "#e8c860",
+"cloak": "#3a1a3a",
+"age": 1
+},
+"feel": "proud",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "UNDER HEROD",
+"at": "s1:herod"
+}
+},
+{
+"at": "s2",
+"recipe": "count",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm"
+}
+],
+"count": 4,
+"label": "BC"
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a1a1a",
+"cloak": "#8a1a1a"
+},
+"feel": "proud"
+}
+],
+"title": {
+"text": "QUIRINIUS",
+"at": "s3:quirinius"
+},
+"prop": "scroll"
+},
+{
+"at": "s3:when",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "worried",
+"act": "point"
+}
+],
+"title": {
+"text": "CENSUS, AD 6",
+"at": "s3:six"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s4",
+"recipe": "question",
+"mood": "night",
+"set": "room",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "DID LUKE GET IT WRONG?",
+"at": "s4:wrong"
+}
+},
+{
+"at": "s5",
+"recipe": "close",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "modern2",
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "1. A MISTAKE",
+"at": "s5:mistake"
+}
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "2. HEROD DIED LATER",
+"at": "s6:later"
+}
+},
+{
+"at": "s7",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "3. BEFORE QUIRINIUS",
+"at": "s7:before"
+},
+"blank": false
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "storm",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "STILL OPEN",
+"at": "s8:open"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "LOOK HONESTLY",
+"at": "s9:honestly"
+}
+}
+]
+}

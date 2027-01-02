@@ -1,0 +1,12 @@
+# didache. Wed Jun 30, 10:00 AM Eastern.
+h1 | In eighteen seventy-three, a Greek bishop opened an old book in Constantinople. | pause .3 | speed .95
+h2 | Inside was a church manual lost for centuries. | pause .45
+s1 | Philotheos Bryennios found it bound into a manuscript copied in ten fifty-six. | pause .4
+s2 | It's called the Didache, the Teaching of the Twelve Apostles. | pause .4
+s3 | Most scholars date it to the late first or early second century. | pause .4
+s4 | It opens with two ways, one of life and one of death. | pause .4
+s5 | It says to baptize in running water if you can, and to fast on Wednesdays and Fridays. | pause .45
+s6 | It tells Christians to pray the Lord's Prayer three times a day. | pause .4
+s7 | And it forbids killing a child, whether before birth or after. | pause .4
+s8 | Early Christian writers knew the book. Then copies disappeared, until that library shelf. | pause .45
+s9 | It's a window onto how some of the first Christians lived. | pause .2 | speed .95

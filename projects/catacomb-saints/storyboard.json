@@ -1,0 +1,227 @@
+{
+"shots": [
+{
+"recipe": "walk",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "man1",
+"feel": "shocked"
+},
+{
+"who": "man2",
+"feel": "scared"
+}
+],
+"title": "ROME, 1578",
+"style": "walk",
+"crowd": false
+},
+{
+"at": "h2",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#1a1a1a",
+"hst": "long",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30",
+"long": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "DRESSED IN GOLD",
+"at": "h2:gold"
+},
+"prop": "crown"
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "night",
+"set": "cave",
+"cast": [
+{
+"who": "man1",
+"feel": "shocked",
+"look": "camera"
+}
+],
+"title": {
+"text": "VIA SALARIA",
+"at": "s1:salaria"
+}
+},
+{
+"at": "s2",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "proud",
+"talk": true,
+"act": "point"
+},
+{
+"who": "monk",
+"feel": "calm"
+}
+],
+"title": {
+"text": "MARTYRS?",
+"at": "s2:martyrs"
+}
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": "monk",
+"feel": "calm"
+},
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "TO GERMANY",
+"at": "s3:germany"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#1a1a1a",
+"hst": "long",
+"tunic": "#1a1a20",
+"trim": "#e0d8c4",
+"cloak": "#2a2a30",
+"long": 1
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "3 YEARS EACH",
+"at": "s4:three"
+},
+"prop": "crown"
+},
+{
+"at": "s5",
+"recipe": "artifact",
+"mood": "grim",
+"set": "cave",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "M = MARCUS?",
+"at": "s5:marcus"
+},
+"prop": "plaque"
+},
+{
+"at": "s6",
+"recipe": "reveal",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly"
+}
+],
+"title": {
+"text": "PERFUME?",
+"at": "s6:perfume"
+},
+"prop": "jar"
+},
+{
+"at": "s7",
+"recipe": "close",
+"mood": "storm",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#e8e0d0",
+"hst": "side",
+"tunic": "#e8e0cc",
+"trim": "#e8c860",
+"cloak": "#2a3a6a"
+},
+"feel": "angry",
+"crown": 1,
+"look": "camera"
+}
+],
+"title": {
+"text": "JOSEPH II",
+"at": "s7:joseph"
+}
+},
+{
+"at": "s8",
+"recipe": "crowd",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": "modern2",
+"feel": "shocked",
+"act": "open"
+}
+],
+"title": {
+"text": "WALDSASSEN",
+"at": "s8:waldsassen"
+},
+"crowdDo": "murmur"
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "lamp",
+"set": "cave",
+"cast": [
+{
+"who": "monk",
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "CHRISTIANS OF ROME",
+"at": "s9:christians"
+}
+}
+]
+}

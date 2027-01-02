@@ -1,0 +1,12 @@
+# liberty-bell. Sun Jul 4, 10:00 AM Eastern.
+h1 | America's most famous bell carries a verse from Leviticus. | pause .3 | speed .95
+h2 | And abolitionists gave it its name. | pause .45
+s1 | In seventeen fifty-one, Pennsylvania's assembly ordered a new bell for its State House. | pause .4
+s2 | They chose Leviticus twenty-five, verse ten. Proclaim liberty throughout all the land. | pause .45
+s3 | In Leviticus, that verse announces the Jubilee, when land went back and slaves went free. | pause .45
+s4 | The bell came from London, and it cracked the first time it was rung. | pause .4
+s5 | Two Philadelphia workers, Pass and Stow, melted it down and cast it again. | pause .4
+s6 | In the eighteen thirties, abolitionists made it their symbol, and called it the Liberty Bell. | pause .45
+s7 | To them, all the inhabitants meant everyone. | pause .4
+s8 | The famous crack came later, by the eighteen forties. | pause .4
+s9 | The verse is still there, in the bronze. | pause .2 | speed .95

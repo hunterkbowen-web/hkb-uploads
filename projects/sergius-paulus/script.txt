@@ -1,0 +1,12 @@
+# sergius-paulus. Fri Jul 2, 10:00 AM Eastern.
+h1 | Acts says a Roman governor of Cyprus believed Paul's message. | pause .3 | speed .95
+h2 | His family name turned up in stone, right where Paul went next. | pause .45
+s1 | In Acts thirteen, Paul and Barnabas cross Cyprus to the city of Paphos. | pause .4
+s2 | The proconsul there, Sergius Paulus, sends for them, and he believes. | pause .4
+s3 | Luke uses the right title. Cyprus was ruled by a proconsul at the time. | pause .4
+s4 | In Rome, an inscription names a Lucius Sergius Paullus on a board that managed the river Tiber, under Claudius. | pause .45
+s5 | Many scholars think he's the same man. | pause .4
+s6 | And in Pisidian Antioch, in Turkey, inscriptions name members of the Sergius Paullus family. | pause .45
+s7 | That's the very next city Paul travels to. | pause .4
+s8 | Some scholars think that's no accident, though Acts never says why Paul went. | pause .4
+s9 | Luke's details keep fitting what the stones say. | pause .2 | speed .95

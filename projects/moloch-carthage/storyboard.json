@@ -1,0 +1,286 @@
+{
+"shots": [
+{
+"recipe": "page",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "sad",
+"act": "teach"
+}
+],
+"title": "LEVITICUS 18:21",
+"blank": false
+},
+{
+"at": "h2",
+"recipe": "talk",
+"mood": "storm",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true,
+"act": "stop"
+},
+{
+"who": "modern1",
+"feel": "worried"
+}
+],
+"title": {
+"text": "PROPAGANDA?",
+"at": "h2:propaganda"
+}
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "fire",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#6a4a2a",
+"cloak": "#5a3a1a",
+"age": 1
+},
+"feel": "angry",
+"look": "camera"
+}
+],
+"title": {
+"text": "LEVITICUS AND JEREMIAH",
+"at": "s1:molech"
+}
+},
+{
+"at": "s1:jeremiah",
+"recipe": "page",
+"mood": "grim",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "sad",
+"act": "teach"
+}
+],
+"title": {
+"text": "JEREMIAH 7:31",
+"at": "s1:topheth"
+},
+"blank": false
+},
+{
+"at": "s2",
+"recipe": "walk",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "calm"
+},
+{
+"who": "woman0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "CARTHAGE, 800 BC",
+"at": "s2:eight"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried",
+"act": "teach"
+}
+],
+"title": {
+"text": "GREEK AND ROMAN WRITERS",
+"at": "s3:roman"
+},
+"blank": false
+},
+{
+"at": "s4",
+"recipe": "artifact",
+"mood": "grim",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sad"
+}
+],
+"title": {
+"text": "URNS AND STONES",
+"at": "s4:urns"
+},
+"prop": "jar"
+},
+{
+"at": "s4:they",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "worried",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE TOPHET",
+"at": "s4:tophet"
+}
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "worried"
+}
+],
+"title": {
+"text": "A CEMETERY?",
+"at": "s5:cemetery"
+}
+},
+{
+"at": "s6",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "long",
+"tunic": "#2a3a5a",
+"trim": "#c8b890",
+"long": 1
+},
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "scholar",
+"feel": "worried"
+}
+],
+"title": {
+"text": "MORE RECENTLY",
+"at": "s6:recently"
+}
+},
+{
+"at": "s6:oxford's",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#6a4a2a",
+"hst": "long",
+"tunic": "#2a3a5a",
+"trim": "#c8b890",
+"long": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "JOSEPHINE QUINN",
+"at": "s6:quinn"
+}
+},
+{
+"at": "s7",
+"recipe": "artifact",
+"mood": "fire",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sad"
+}
+],
+"title": {
+"text": "A VOW",
+"at": "s7:vow"
+},
+"prop": "stele"
+},
+{
+"at": "s8",
+"recipe": "question",
+"mood": "storm",
+"set": "lab",
+"cast": [
+{
+"who": "modern1",
+"feel": "sly"
+}
+],
+"title": {
+"text": "GOD OR OFFERING?",
+"at": "s8:offering"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "grim",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "long",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#6a4a2a",
+"cloak": "#5a3a1a",
+"age": 1
+},
+"feel": "sad",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE PROPHETS",
+"at": "s9:prophets"
+}
+}
+]
+}

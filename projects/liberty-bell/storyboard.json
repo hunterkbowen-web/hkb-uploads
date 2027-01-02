@@ -1,0 +1,216 @@
+{
+"shots": [
+{
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "shocked"
+}
+],
+"title": "THE LIBERTY BELL",
+"prop": "banner"
+},
+{
+"at": "h2",
+"recipe": "crowd",
+"mood": "day",
+"set": "city",
+"cast": [
+{
+"who": "man1",
+"feel": "proud",
+"act": "point"
+}
+],
+"title": {
+"text": "NAMED BY ABOLITIONISTS",
+"at": "h2:abolitionists"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s1",
+"recipe": "talk",
+"mood": "lamp",
+"set": "hall",
+"cast": [
+{
+"who": "elder0",
+"feel": "calm",
+"talk": true,
+"act": "point"
+},
+{
+"who": "man2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "PENNSYLVANIA, 1751",
+"at": "s1:assembly"
+}
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "LEVITICUS 25:10",
+"at": "s2:leviticus"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "walk",
+"mood": "dawn",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "joy"
+},
+{
+"who": "woman0",
+"feel": "happy"
+}
+],
+"title": {
+"text": "THE JUBILEE",
+"at": "s3:jubilee"
+},
+"style": "walk"
+},
+{
+"at": "s4",
+"recipe": "question",
+"mood": "storm",
+"set": "hall",
+"cast": [
+{
+"who": "man2",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "CRACKED!",
+"at": "s4:cracked"
+}
+},
+{
+"at": "s5",
+"recipe": "talk",
+"mood": "fire",
+"set": "village",
+"cast": [
+{
+"who": "man1",
+"feel": "calm",
+"talk": true,
+"act": "open"
+},
+{
+"who": "man3",
+"feel": "happy"
+}
+],
+"title": {
+"text": "PASS AND STOW",
+"at": "s5:pass"
+}
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "e",
+"hair": "#1a1410",
+"hst": "short",
+"tunic": "#2a2a44",
+"trim": "#c8b890"
+},
+"feel": "proud",
+"act": "open"
+}
+],
+"title": {
+"text": "THE 1830s",
+"at": "s6:thirties"
+},
+"crowdDo": "cheer"
+},
+{
+"at": "s7",
+"recipe": "close",
+"mood": "gold",
+"set": "city",
+"cast": [
+{
+"who": {
+"skin": "f",
+"hair": "#1a1410",
+"hst": "short",
+"tunic": "#3a3a5a",
+"trim": "#c8b890",
+"long": 1
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "EVERYONE",
+"at": "s7:everyone"
+}
+},
+{
+"at": "s8",
+"recipe": "reveal",
+"mood": "grim",
+"set": "hall",
+"cast": [
+{
+"who": "modern2",
+"feel": "sad"
+}
+],
+"title": {
+"text": "THE CRACK",
+"at": "s8:crack"
+},
+"prop": "banner"
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "STILL IN THE BRONZE",
+"at": "s9:bronze"
+}
+}
+]
+}

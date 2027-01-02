@@ -1,0 +1,12 @@
+# abercius. Sat Jul 3, 10:00 AM Eastern.
+h1 | A bishop wrote his own grave inscription, in words only Christians would understand. | pause .3 | speed .95
+h2 | It's one of the oldest Christian monuments in the world. | pause .45
+s1 | Abercius was a bishop in Phrygia, in what's now Turkey, in the late one hundreds. | pause .4
+s2 | At seventy-two, he wrote a short poem for his tomb. | pause .4
+s3 | It speaks of a holy shepherd, and a fish from the spring, caught by a pure virgin. | pause .45
+s4 | The fish stood for Christ. Christians used it as a sign. | pause .4
+s5 | He says he traveled to Rome and east to the Euphrates, with Paul as his companion. | pause .45
+s6 | Everywhere he went, he says, faith gave him the fish to eat, with bread and wine. | pause .45
+s7 | In eighteen eighty-three, William Ramsay found pieces of the stone in a bathhouse wall. | pause .4
+s8 | The sultan gave them to Pope Leo the Thirteenth. They're in the Vatican Museums today. | pause .45
+s9 | It ends with a request. Whoever understands this, pray for Abercius. | pause .2 | speed .95

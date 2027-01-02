@@ -1,0 +1,12 @@
+# catacomb-saints. Sun Jun 27, 10:00 AM Eastern.
+h1 | In fifteen seventy-eight, vineyard workers in Rome broke into a forgotten catacomb. | pause .3 | speed .95
+h2 | Later, nuns dressed its skeletons in gold and jewels. | pause .45
+s1 | The catacomb lay under the Via Salaria, full of early Christian graves. | pause .4
+s2 | Church officials declared many of the bones to be martyrs, and sent them north. | pause .4
+s3 | Churches in southern Germany had lost their relics in the Reformation, and wanted new ones. | pause .45
+s4 | Nuns spent up to three years dressing a single skeleton in gauze, gold and gems. | pause .45
+s5 | But the proof was thin. A letter M on a grave was read as martyr, but it might just mean Marcus. | pause .45
+s6 | And the little vials of martyr's blood may have held perfume. | pause .4
+s7 | In the late seventeen hundreds, Emperor Joseph the Second had many of them removed. | pause .4
+s8 | Some still stand today. Waldsassen Basilica in Bavaria shows ten. | pause .4
+s9 | Whoever they were, they were Christians buried in Rome long ago. | pause .2 | speed .95

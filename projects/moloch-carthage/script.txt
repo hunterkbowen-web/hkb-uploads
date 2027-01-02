@@ -1,0 +1,12 @@
+# moloch-carthage. Mon Jun 28, 10:00 AM Eastern.
+h1 | The Bible says some nations burned their children for a god. | pause .3 | speed .95
+h2 | For decades, scholars called the Carthage reports propaganda. | pause .45
+s1 | Leviticus forbids giving children to Molech. Jeremiah condemns the Topheth, in the Valley of Hinnom. | pause .45
+s2 | Carthage was a Phoenician colony in North Africa, founded around eight hundred BC. | pause .4
+s3 | Greek and Roman writers said its people sacrificed their children. | pause .4
+s4 | Archaeologists found a huge burial ground there, packed with urns and carved stones. They call it the Tophet. | pause .45
+s5 | Some argued it was only a cemetery for babies who died young. | pause .4
+s6 | But more recently, a team including Oxford's Josephine Quinn argued the evidence points to sacrifice. | pause .45
+s7 | The stones record gifts to the gods, made to fulfill a vow. | pause .4
+s8 | Others still disagree, and whether Moloch was a god or a kind of offering is still argued. | pause .45
+s9 | It helps explain why the prophets spoke so fiercely against it. | pause .2 | speed .95

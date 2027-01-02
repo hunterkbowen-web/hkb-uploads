@@ -1,0 +1,261 @@
+{
+"shots": [
+{
+"recipe": "artifact",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": "A CODED TOMBSTONE",
+"prop": "stele"
+},
+{
+"at": "h2",
+"recipe": "close",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "ONE OF THE OLDEST",
+"at": "h2:oldest"
+}
+},
+{
+"at": "s1",
+"recipe": "close",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8c860",
+"cloak": "#3a4a6a",
+"age": 1
+},
+"feel": "calm",
+"look": "camera"
+}
+],
+"title": {
+"text": "ABERCIUS",
+"at": "s1:abercius"
+}
+},
+{
+"at": "s2",
+"recipe": "page",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8c860",
+"cloak": "#3a4a6a",
+"age": 1
+},
+"feel": "happy",
+"act": "teach"
+}
+],
+"title": {
+"text": "AGE 72",
+"at": "s2:seventy-two"
+},
+"blank": false
+},
+{
+"at": "s3",
+"recipe": "reveal",
+"mood": "gold",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8c860",
+"cloak": "#3a4a6a",
+"age": 1
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "A HOLY SHEPHERD",
+"at": "s3:shepherd"
+},
+"prop": "fish"
+},
+{
+"at": "s4",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"talk": true,
+"act": "teach"
+},
+{
+"who": "modern1",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE FISH = CHRIST",
+"at": "s4:christ"
+}
+},
+{
+"at": "s5",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8c860",
+"cloak": "#3a4a6a",
+"age": 1
+},
+"feel": "calm"
+},
+{
+"who": "disciple2",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ROME TO THE EUPHRATES",
+"at": "s5:euphrates"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s6",
+"recipe": "crowd",
+"mood": "gold",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8c860",
+"cloak": "#3a4a6a",
+"age": 1
+},
+"feel": "joy",
+"act": "open"
+}
+],
+"title": {
+"text": "BREAD AND WINE",
+"at": "s6:bread"
+},
+"crowdDo": "pray"
+},
+{
+"at": "s7",
+"recipe": "artifact",
+"mood": "day",
+"set": "village",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#8a6a4a",
+"hst": "side",
+"beard": "short",
+"tunic": "#3a3a44",
+"trim": "#c8b890",
+"cloak": "#2a2a30"
+},
+"feel": "shocked"
+}
+],
+"title": {
+"text": "RAMSAY, 1883",
+"at": "s7:ramsay"
+},
+"prop": "stele"
+},
+{
+"at": "s8",
+"recipe": "reveal",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": "bishop",
+"feel": "happy"
+}
+],
+"title": {
+"text": "VATICAN MUSEUMS",
+"at": "s8:vatican"
+},
+"prop": "stele"
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "lamp",
+"set": "temple",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#c8c0b0",
+"hst": "bald",
+"beard": "long",
+"tunic": "#e8e0cc",
+"trim": "#e8c860",
+"cloak": "#3a4a6a",
+"age": 1
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "PRAY FOR ABERCIUS",
+"at": "s9:pray"
+}
+}
+]
+}

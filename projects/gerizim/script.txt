@@ -1,0 +1,12 @@
+# gerizim. Thu Jul 1, 10:00 AM Eastern.
+h1 | At a well in Samaria, a woman pointed to a mountain. | pause .3 | speed .95
+h2 | Our fathers worshipped on this mountain, she told Jesus. | pause .45
+s1 | In John four, Jesus talks with a Samaritan woman at Jacob's well. | pause .4
+s2 | She says Samaritans worship on this mountain, but Jews say it must be Jerusalem. | pause .45
+s3 | The mountain was Gerizim, rising right above the well. | pause .4
+s4 | In the nineteen eighties, archaeologist Yitzhak Magen began digging its summit. The work went on for over twenty years. | pause .45
+s5 | He found a sacred precinct, with thousands of coins and inscriptions. | pause .4
+s6 | The temple there seems to go back to the Persian period, around the four hundreds BC. | pause .45
+s7 | Josephus says the Jewish ruler John Hyrcanus destroyed it, more than a century before Jesus. | pause .45
+s8 | So when she pointed up the mountain, she was pointing at ruins. | pause .4
+s9 | Samaritans still gather on Gerizim for Passover today. | pause .2 | speed .95

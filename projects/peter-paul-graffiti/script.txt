@@ -1,0 +1,12 @@
+# peter-paul-graffiti. Tue Jun 29, 10:00 AM Eastern.
+h1 | On the Appian Way, early Christians scratched a prayer into a wall. | pause .3 | speed .95
+h2 | Paul and Peter, pray for Victor. | pause .45
+s1 | June twenty-ninth is the feast of Peter and Paul, one of the oldest feasts in the church. | pause .4
+s2 | A Roman calendar from AD three fifty-four lists it, along with the year two fifty-eight. | pause .45
+s3 | Under the church of San Sebastiano, digs starting in nineteen fifteen found a room for funeral meals. | pause .45
+s4 | Its walls are covered with hundreds of scratched prayers, in Latin and Greek. | pause .4
+s5 | Again and again, they call on Peter and Paul by name. | pause .4
+s6 | Some scholars think the apostles' remains were moved here for a time, during a persecution. | pause .45
+s7 | Others think it was simply a place to honor them. | pause .4
+s8 | Either way, it shows Roman Christians asking both apostles for help in the two hundreds. | pause .4
+s9 | Every line was scratched by someone who came here to pray. | pause .2 | speed .95

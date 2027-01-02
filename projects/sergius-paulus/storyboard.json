@@ -1,0 +1,300 @@
+{
+"shots": [
+{
+"recipe": "talk",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "long",
+"tunic": "#6a1a1a",
+"trim": "#e8c860",
+"cloak": "#3a4a6a"
+},
+"feel": "calm",
+"talk": true,
+"act": "teach"
+},
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a1a1a",
+"cloak": "#8a1a1a"
+},
+"feel": "shocked"
+}
+],
+"title": "A ROMAN GOVERNOR"
+},
+{
+"at": "h2",
+"recipe": "artifact",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "HIS NAME IN STONE",
+"at": "h2:stone"
+},
+"prop": "plaque"
+},
+{
+"at": "s1",
+"recipe": "walk",
+"mood": "day",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "long",
+"tunic": "#6a1a1a",
+"trim": "#e8c860",
+"cloak": "#3a4a6a"
+},
+"feel": "calm"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#5a3a1a",
+"hst": "curl",
+"beard": "long",
+"tunic": "#3a5a3a",
+"trim": "#c8b890",
+"cloak": "#2a3a2a"
+},
+"feel": "happy"
+}
+],
+"title": {
+"text": "CYPRUS",
+"at": "s1:cyprus"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s2",
+"recipe": "close",
+"mood": "gold",
+"set": "hall",
+"cast": [
+{
+"who": {
+"skin": "a",
+"hair": "#5a4a3a",
+"hst": "short",
+"tunic": "#e8e0cc",
+"trim": "#8a1a1a",
+"cloak": "#8a1a1a"
+},
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "SERGIUS PAULUS",
+"at": "s2:sergius"
+}
+},
+{
+"at": "s3",
+"recipe": "page",
+"mood": "lamp",
+"set": "room",
+"cast": [
+{
+"who": "scholar",
+"feel": "calm",
+"act": "teach"
+}
+],
+"title": {
+"text": "PROCONSUL",
+"at": "s3:proconsul"
+},
+"blank": false
+},
+{
+"at": "s4",
+"recipe": "reveal",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy"
+}
+],
+"title": {
+"text": "ROME",
+"at": "s4:rome"
+},
+"prop": "plaque"
+},
+{
+"at": "s4:on",
+"recipe": "walk",
+"mood": "day",
+"set": "rome",
+"cast": [
+{
+"who": "modern1",
+"feel": "calm"
+},
+{
+"who": "modern2",
+"feel": "calm"
+}
+],
+"title": {
+"text": "THE TIBER BOARD",
+"at": "s4:tiber"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s5",
+"recipe": "question",
+"mood": "night",
+"set": "lab",
+"cast": [
+{
+"who": "modern3",
+"feel": "sly"
+}
+],
+"title": {
+"text": "THE SAME MAN?",
+"at": "s5:same"
+}
+},
+{
+"at": "s6",
+"recipe": "artifact",
+"mood": "gold",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "shocked"
+}
+],
+"title": {
+"text": "PISIDIAN ANTIOCH",
+"at": "s6:pisidian"
+},
+"prop": "stele"
+},
+{
+"at": "s6:inscriptions",
+"recipe": "close",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "THE SERGII PAULLI",
+"at": "s6:family"
+}
+},
+{
+"at": "s7",
+"recipe": "walk",
+"mood": "dawn",
+"set": "plain",
+"cast": [
+{
+"who": {
+"skin": "b",
+"hair": "#3a2a1a",
+"hst": "bald",
+"beard": "long",
+"tunic": "#6a1a1a",
+"trim": "#e8c860",
+"cloak": "#3a4a6a"
+},
+"feel": "calm"
+},
+{
+"who": {
+"skin": "b",
+"hair": "#5a3a1a",
+"hst": "curl",
+"beard": "long",
+"tunic": "#3a5a3a",
+"trim": "#c8b890",
+"cloak": "#2a3a2a"
+},
+"feel": "calm"
+}
+],
+"title": {
+"text": "PAUL'S NEXT STOP",
+"at": "s7:next"
+},
+"style": "walk",
+"crowd": false
+},
+{
+"at": "s8",
+"recipe": "talk",
+"mood": "lamp",
+"set": "lab",
+"cast": [
+{
+"who": "scholar",
+"feel": "sly",
+"talk": true,
+"act": "open"
+},
+{
+"who": "modern0",
+"feel": "calm"
+}
+],
+"title": {
+"text": "NO ACCIDENT?",
+"at": "s8:accident"
+}
+},
+{
+"at": "s9",
+"recipe": "close",
+"mood": "gold",
+"set": "room",
+"cast": [
+{
+"who": "modern1",
+"feel": "happy",
+"look": "camera"
+}
+],
+"title": {
+"text": "DETAILS THAT FIT",
+"at": "s9:fitting"
+}
+}
+]
+}
