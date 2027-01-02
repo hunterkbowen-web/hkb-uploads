@@ -10,6 +10,8 @@ const BR='#8e5c38',BR2='#6a4028',CR='#f1e2c4',DK='#1e1410',BK='#e2a23c',BL='#e89
 
 // ---------------------------------------------------------------- FARTHING
 // about 0.9 units tall, feet at y=0, facing us. o.plain: a plain market sparrow (no blush, no tuft, no list)
+// grey paper pigeon, bigger than Farthing, facing right (flip with scale.x)
+function pigeonG(){const g=new T.Group();part(g,'M-26 0Q-14 -20 6 -16Q10 -30 22 -28Q32 -26 34 -18L24 -14Q22 8 0 10Q-14 10 -40 14Z','#8d9096',0,{t:.04});part(g,'M4 -17Q10 -28 20 -27Q26 -24 24 -16Q14 -12 4 -17Z','#6f8a86',.04,{t:.01});part(g,'M-22 -2Q-4 -14 10 -4Q-2 8 -22 -2Z','#6c6f76',.04,{t:.02});part(g,'M-40 14L-52 18L-38 6Z','#4e5158',.01,{t:.02});part(g,el(25,-21,2.2,2.2),'#e07a2a',.045,{t:.004,b:0});part(g,el(25,-21,1,1),'#1e1410',.05,{t:.003,b:0});part(g,'M33 -19L40 -17L33 -15Z','#c9a36a',.045,{t:.01});return g}
 export function farthing(o={}){
   const g=new T.Group(),F={g,plain:!!o.plain};
   F.legs=[-1,1].map(d=>{const l=grp(g,d*.11,.02,.02);part(l,'M-2 -30H2V0H-2Z',LG,0,{t:.02});part(l,'M-9 0L0 -5L9 0L0 2Z',LG,.01,{t:.02});return l});
@@ -64,7 +66,7 @@ export const recipes={
       else X.push(t,c.a,c.e+.4,[-.55,1.05,.6+3.6/z],[-.7,.95,.6+3.1/z],[-.85,.5,.6],[-.85,.52,.6]);X.hand(t,.5)}},
   // big pigeons taking the crumbs, little Farthing in front
   fpigeons:{b:(o,c)=>{const s=stage(o,'day','village');s.F=farthing();s.F.g.position.set(.35,0,1.3);s.add(s.F.g);
-      s.P=[[-.9,0,-.3,1],[ .05,0,-.6,-1],[-.45,0,.3,1]].map(([x,y,z,d])=>{const p=grp(s,x,y+.02,z);const k=C.pigeon();k.scale.set(2.5*d,2.5,2.5);k.position.y=.38;p.add(k);return p});
+      s.P=[[-.9,0,-.3,1],[ .05,0,-.6,-1],[-.45,0,.3,1]].map(([x,y,z,d])=>{const p=grp(s,x,y+.02,z);const k=pigeonG();k.scale.set(2.5*d,2.5,2.5);k.position.y=.38;p.add(k);return p});
       s.cr=Array.from({length:14},(_,i)=>{const m=grp(s,-1.2+rnd(i,1)*2.0,.02,-.4+rnd(i,2)*1.0);part(m,el(0,0,3,2),'#d9b070',0,{t:.03});return m});return s},
     d:(s,t,o,c)=>{s.bg(t);s.P.forEach((p,i)=>{const q=(t*1.4+i*.37)%1;p.rotation.z=q<.3?-.35*Math.sin(q/.3*PI):0;p.position.x+=.0;p.children[0].position.y=.38+.04*Math.abs(Math.sin(t*5+i))});
       s.cr.forEach((m,i)=>m.visible=t<c.a+.6+rnd(i,4)*(c.e-c.a));fpose(s.F,t,{worry:1,look:[-.8,-.2],talk:o.talk});
@@ -74,17 +76,17 @@ export const recipes={
       s.k=pt(s,-1.4,3.6,3,0xffe0b0,4,9);s.du=X.dots(s,22,{c:'#ffe4b8'});return s},
     d:(s,t,o,c)=>{s.bg(t);const lim=o.until!==undefined?c.T(o.until):1e9,ca=o.calm!==undefined?tw(t,c.T(o.calm),.6,'io'):(o.calm0||0);
       const jt=o.speak=='j'&&t<lim&&Math.sin(t*9.5)>-.15,ft=o.speak=='f'&&t<lim;
-      P(s.J,{look:o.frame=='jesus'&&o.eyes=='camera'?[0,0]:[.7,-.35],mouth:jt?'o':'smile',eye:1,brow:.05,by:.1,lean:.04},t);
+      P(s.J,{look:o.frame=='jesus'&&o.eyes=='camera'?[0,0]:[.7,-.35],mouth:jt?'o':'smile',eye:.82,brow:.12,by:0,lean:.04},t);
       X.gesture(s.J,o.act||'offer',tw(t,c.a+.15,.6,'act'),{t,beat:o.speak=='j'?.6:0,flip:1});X.alive(s.J,t,3,{blink:1,amount:.6});
       const hp=o.hop!==undefined?c.T(o.hop):null,hv=hp!==null?Math.max(0,.1*Math.sin(cl((t-hp)/.35)*PI)):0;
       fpose(s.F,t,{talk:ft,worry:1-ca,calm:ca,happy:ca,look:[-.9,.35],hop:hv,wide:o.wide&&t>(o.wideAt!==undefined?c.T(o.wideAt):0),flap:o.flap?1:0});
       s.du.up(i=>{const q=(t*.18+rnd(i,1))%1;return[(rnd(i,2)-.5)*3,.6+3*q,.6+.8*rnd(i,3),.04,.5*Math.sin(q*PI)]});
       const f=o.frame||'two';
-      if(f=='jesus')X.push(t,c.a,c.e+.4,[-.15,2.55,3.9],[-.25,2.5,3.3],[-.3,2.4,0],[-.3,2.42,0]);
+      if(f=='jesus')X.push(t,c.a,c.e+.4,[-.15,2.75,4.5],[-.25,2.7,3.9],[-.3,2.6,0],[-.3,2.62,0]);
       else if(f=='bird')X.push(t,c.a,c.e+.4,[.65,1.95,.42+4.1],[.6,1.9,.42+3.6],[.5,1.78,.42],[.5,1.8,.42]);
       else X.push(t,c.a,c.e+.4,[.15,2.3,4.9],[.05,2.25,4.3],[.07,2.1,0],[.07,2.12,0]);X.hand(t,.5)}},
   // market table: five plain sparrows and a coin; the fifth is lit at o.glow
-  fmarket:{b:(o,c)=>{const s=stage(o,'gold','village');box(s,3.2,.9,1.2,'#7a5236',0,.45,.2);s.B=[-1.1,-.55,0,.55,1.1].map((x,i)=>{const F=farthing({plain:1,c:['#8e6a4a','#7e5a3c','#9a7050','#86603e','#8e5c38'][i]});F.seed=i*.7;F.g.scale.setScalar(.5);F.g.position.set(x,.9,.55);s.add(F.g);return F});
+  fmarket:{b:(o,c)=>{const s=stage(o,'gold','village');box(s,3.2,.9,1.2,'#7a5236',0,.45,.2);s.B=(o.n==2?[-.3,.3]:[-1.1,-.55,0,.55,1.1]).map((x,i)=>{const F=farthing({plain:1,c:['#8e6a4a','#7e5a3c','#9a7050','#86603e','#8e5c38'][i]});F.seed=i*.7;F.g.scale.setScalar(.5);F.g.position.set(x,.9,.55);s.add(F.g);return F});
       s.co=PROP.coin?PROP.coin(s):null;if(s.co){s.co.position.set(-.2,1.02,1.05);s.co.scale.setScalar(.28);s.co.rotation.x=-1.2}s.gl=X.glow(s,1.1,1.25,.6,.5,'#ffe6a0',.0);return s},
     d:(s,t,o,c)=>{s.bg(t);const gu=o.glow!==undefined?tw(t,c.T(o.glow),.5):0;s.B.forEach((F,i)=>fpose(F,t+i*.4,{look:[i==4?-.4:.4*Math.sin(t+i),0],hop:i==4&&gu>0&&gu<1?.06*Math.sin(gu*PI):0}));s.gl.up(gu*1.6,1+.1*Math.sin(t*3));
       X.push(t,c.a,c.e+.4,[.2,2.0,5.2],[.3,1.9,4.6],[0,1.2,.4],[.15,1.2,.5]);X.hand(t,.5)}}
