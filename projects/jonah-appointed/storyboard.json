@@ -1,7 +1,7 @@
 {
 "shots": [
 {
-"recipe": "reveal",
+"recipe": "close",
 "mood": "storm",
 "set": "open",
 "cast": [
@@ -15,11 +15,12 @@
 "trim": "#d8c890",
 "cloak": "#3a4a6a"
 },
-"feel": "scared"
+"feel": "scared",
+"look": "camera"
 }
 ],
 "title": "THE FISH",
-"prop": "fish"
+"shaky": true
 },
 {
 "at": "h2",
@@ -37,7 +38,7 @@
 },
 {
 "at": "s1",
-"recipe": "reveal",
+"recipe": "talk",
 "mood": "night",
 "set": "open",
 "cast": [
@@ -51,14 +52,14 @@
 "trim": "#d8c890",
 "cloak": "#3a4a6a"
 },
-"feel": "scared"
+"feel": "scared",
+"look": "up"
 }
 ],
 "title": {
 "text": "1. A FISH",
 "at": "s1:fish"
-},
-"prop": "fish"
+}
 },
 {
 "at": "s2",
@@ -135,7 +136,7 @@
 },
 {
 "at": "s4",
-"recipe": "reveal",
+"recipe": "close",
 "mood": "gold",
 "set": "desert",
 "cast": [
@@ -149,14 +150,14 @@
 "trim": "#d8c890",
 "cloak": "#3a4a6a"
 },
-"feel": "happy"
+"feel": "happy",
+"look": "up"
 }
 ],
 "title": {
 "text": "2. A PLANT",
 "at": "s4:plant"
-},
-"prop": "leaf"
+}
 },
 {
 "at": "s5",

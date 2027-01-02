@@ -102,13 +102,15 @@
 },
 {
 "at": "s5",
-"recipe": "shadow",
-"mood": "grim",
-"set": "cave",
+"recipe": "close",
+"mood": "gold",
+"set": "garden",
 "cast": [
 {
 "who": "jesus",
-"feel": "sad"
+"feel": "calm",
+"turn": "s5:resurrection",
+"to": "happy"
 }
 ],
 "title": {

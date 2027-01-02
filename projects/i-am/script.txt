@@ -5,7 +5,7 @@ s1 | One. I am the bread of life. | pause .4
 s2 | Two. I am the light of the world. | pause .4
 s3 | Three. I am the door of the sheep. | pause .4
 s4 | Four. I am the good shepherd. | pause .4
-s5 | Five. I am the resurrection and the life, said at a grave. | pause .4
+s5 | Five. I am the resurrection and the life, said to a grieving sister. | pause .4
 s6 | Six. I am the way, the truth and the life. | pause .4
 s7 | Seven. I am the true vine. | pause .4
 s8 | Many scholars hear an echo of God's name at the burning bush: I am who I am. | pause .45

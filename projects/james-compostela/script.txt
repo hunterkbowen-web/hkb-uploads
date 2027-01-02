@@ -8,5 +8,5 @@ s4 | Around eight thirteen, a hermit named Pelagius said he saw lights over a fi
 s5 | The local bishop, Theodemir, found a tomb there and declared it James's. | pause .4
 s6 | A church was built, and the town of Santiago de Compostela grew around it. | pause .4
 s7 | Pilgrims have walked the Way of Saint James ever since. Today, hundreds of thousands a year. | pause .45
-s8 | In twenty twenty-four, a study found the bones under Theodemir's own tombstone are probably his. | pause .45
+s8 | In twenty twenty-four, a study found the bones under Theodemir's own tombstone could well be his. | pause .45
 s9 | Whose bones lie in the shrine itself, nobody can prove. | pause .2 | speed .95

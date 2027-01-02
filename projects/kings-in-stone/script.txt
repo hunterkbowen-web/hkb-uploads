@@ -1,12 +1,12 @@
 # kings-in-stone. Sat Jul 24, 10:00 AM Eastern.
-h1 | Five kings of Israel and Judah were named in stone by their enemies. | pause .3 | speed .95
+h1 | Five kings of Israel and Judah were named by their enemies, in stone and clay. | pause .3 | speed .95
 h2 | Here's each one, and who named him. | pause .45
 s1 | One. Omri of Israel. The Mesha Stele, from Moab, says he oppressed Moab many days. | pause .45
 s2 | Two. Ahab of Israel. An Assyrian king listed his two thousand chariots at Qarqar. | pause .45
 s3 | Three. Jehu of Israel. The Black Obelisk shows a bowing king, named as Jehu, bringing tribute. | pause .45
 s4 | Four. Hezekiah of Judah. Sennacherib's prism says he shut him up in Jerusalem like a bird in a cage. | pause .45
 s5 | Five. Jehoiachin of Judah. Babylon's ration tablets list oil for him and his sons. | pause .45
-s6 | None of these wrote to support the Bible. They were bragging about their own power. | pause .45
+s6 | None of these wrote to support the Bible. Most were kings bragging about their own power. | pause .45
 s7 | That's part of why historians take them seriously. | pause .4
 s8 | Every one of these is in a museum today. | pause .4
 s9 | Omri, Ahab, Jehu, Hezekiah, Jehoiachin. Five kings, five enemy records. | pause .2 | speed .95
