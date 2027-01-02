@@ -127,7 +127,7 @@
 },
 {
 "at": "s3:his",
-"recipe": "reveal",
+"recipe": "close",
 "mood": "gold",
 "set": "temple",
 "cast": [
@@ -141,14 +141,14 @@
 "trim": "#e8c860",
 "cloak": "#8a2a4a"
 },
-"feel": "happy"
+"feel": "happy",
+"look": "camera"
 }
 ],
 "title": {
 "text": "ISIS",
 "at": "s3:isis"
-},
-"prop": "star"
+}
 },
 {
 "at": "s4",
